@@ -138,7 +138,113 @@
         "text": "In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.\n\nI also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.\n\nhttps://t.co/YWi0uQQ7Te"
       },
       "x_long": true,
-      "article_summary_zh": "文章提出前沿 AI 立法的五条原则：风险评估要求（覆盖内部训练和内部部署）、政府或其授权第三方的强制测试与审计（可叫停发布和内部训练）、拥有“类员工权限”的嵌入式评估员、防止完全递归自我改进（RSI）的“限速”，以及按安全进展为前沿“控速”，且只适用于接近前沿的公司。Anthropic 已先行试点：对内部训练和部署做风险评估；每个推进前沿的新模型训练完成后 14 天内不用于提升下一代模型能力的研究；把下一代模型预训练从 11 月推迟到 1 月，主要用于加强权重安全和对齐。文章还披露，已有数十名来自 RL、预训练、推理团队的技术人员转去对齐与安全方向，另有 100 多人正在调岗；公司建了高度受限的算力集群防止权重被盗，并修复了内部 18,000 多个安全问题。Dario 表示，暂停 AI 既不可行也不可取，但在“最危险的一段路”上必须放慢速度，并对 OpenAI 发布基于困惑度的能力衡量指标表示赞赏。"
+      "article_summary_zh": "文章提出前沿 AI 立法的五条原则：风险评估要求（覆盖内部训练和内部部署）、政府或其授权第三方的强制测试与审计（可叫停发布和内部训练）、拥有“类员工权限”的嵌入式评估员、防止完全递归自我改进（RSI）的“限速”，以及按安全进展为前沿“控速”，且只适用于接近前沿的公司。Anthropic 已先行试点：对内部训练和部署做风险评估；每个推进前沿的新模型训练完成后 14 天内不用于提升下一代模型能力的研究；把下一代模型预训练从 11 月推迟到 1 月，主要用于加强权重安全和对齐。文章还披露，已有数十名来自 RL、预训练、推理团队的技术人员转去对齐与安全方向，另有 100 多人正在调岗；公司建了高度受限的算力集群防止权重被盗，并修复了内部 18,000 多个安全问题。Dario 表示，暂停 AI 既不可行也不可取，但在“最危险的一段路”上必须放慢速度，并对 OpenAI 发布基于困惑度的能力衡量指标表示赞赏。",
+      "attached_posts": [
+        {
+          "id": "2127397381683785753",
+          "url": "https://x.com/Polymarket/status/2127397381683785753",
+          "handle": "Polymarket",
+          "display_name": "Polymarket",
+          "avatar": "https://pbs.twimg.com/profile_images/2005664281002491904/bz2ZO_nU_normal.jpg",
+          "verified": true,
+          "followers": 2095554,
+          "created_at": "2026-11-30T13:40:35.000Z",
+          "lang": "en",
+          "text": "BREAKING: Dario Amodei publishes “We Must Pace the Frontier, Part 2,” revealing Anthropic delayed pretraining its next AI model by at least 6 weeks to improve security &amp; alignment.",
+          "text_zh": "快讯：Dario Amodei 发布《We Must Pace the Frontier》第二部，披露 Anthropic 为提升安全与对齐，将下一代 AI 模型的预训练推迟至少 6 周。",
+          "summary_zh": "Polymarket 快讯：Dario Amodei 发布《We Must Pace the Frontier》第二部，披露 Anthropic 将下一代模型预训练推迟至少六周，以提升安全与对齐。",
+          "relation_zh": "母帖是 Dario 原文，这条用一句话点出最受关注的信息——预训练推迟至少六周，传播量也最大。",
+          "metrics": {
+            "likes": 652,
+            "retweets": 30,
+            "replies": 54,
+            "quotes": 16,
+            "bookmarks": 58,
+            "views": 61439
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-01T02:33:27.002Z"
+        },
+        {
+          "id": "2127478077756424659",
+          "url": "https://x.com/ethmos_ai/status/2127478077756424659",
+          "handle": "ethmos_ai",
+          "display_name": "Ethmos",
+          "avatar": "https://pbs.twimg.com/profile_images/2112981783855628288/zPVHQO61_normal.jpg",
+          "verified": false,
+          "followers": 915,
+          "created_at": "2026-11-30T19:01:15.000Z",
+          "lang": "en",
+          "text": "Dario Amodei's two “We Must Pace the Frontier” essays  as an 11-minute film. https://t.co/pdSN4Ymns0",
+          "text_zh": "Dario Amodei 的两篇《We Must Pace the Frontier》文章，做成了 11 分钟的短片。",
+          "summary_zh": "有人把 Dario 的两篇《We Must Pace the Frontier》做成 11 分钟短片。",
+          "relation_zh": "把第一、二部串起来，方便不想读长文的人快速了解 Dario 的完整论点。",
+          "metrics": {
+            "likes": 5,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 4,
+            "views": 416
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2127473173381730304/vid/avc1/1920x1080/OOekXcbqxuz2NPUy.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2127473173381730304/img/mq9aCM7jww-3aBmE.jpg",
+              "duration_ms": 682529
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-01T02:33:27.002Z"
+        },
+        {
+          "id": "2127524933060407349",
+          "url": "https://x.com/TheAhmadOsman/status/2127524933060407349",
+          "handle": "TheAhmadOsman",
+          "display_name": "Ahmad",
+          "avatar": "https://pbs.twimg.com/profile_images/1831406651829559296/iMbSOxdP_normal.jpg",
+          "verified": false,
+          "followers": 82540,
+          "created_at": "2026-11-30T22:07:26.000Z",
+          "text": "In general, if Dario and Anthropic wants us to pace the frontier we should do the opposite\n\nAccelerate",
+          "text_zh": "总的来说，如果 Dario 和 Anthropic 想让我们放缓前沿，那我们应该反着来。加速。",
+          "summary_zh": "对 Dario 呼吁「放缓前沿」的反对声音：与其放慢，不如反过来加速。",
+          "relation_zh": "代表评论区中占比不小的「反对放缓、主张加速」阵营，与母帖的立法主张形成对照。",
+          "metrics": {
+            "likes": 372,
+            "retweets": 32,
+            "replies": 32,
+            "quotes": 2,
+            "bookmarks": 7,
+            "views": 8253
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-01T02:33:27.002Z"
+        }
+      ]
     },
     {
       "id": "2127538548119339339",
@@ -289,7 +395,79 @@
         "text": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\n\nThe results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).\n\nFor real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.\n\nWe shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.\n\nThe statement can be found here: https://t.co/dJ6eM3aZM3\n\nAll four papers are available here: https://t.co/m8GOB0kRx8"
       },
       "x_long": true,
-      "article_summary_zh": "Anthropic 用尚未发布的 Claude 模型发现了一个量子算法，在理论上能以渐近更快的速度求解 ML-KEM 和 ML-DSA 背后的格难题，但只对远超实际的超大密钥有效。在现实密钥长度下，该方法仍远慢于现有攻击，Anthropic 测试后确认无法扩展成实际威胁，仍认为两者是最强的公钥算法之一。结果降低了对“结构化格”的长期信心，另外三篇论文则提升了对“非结构化格”的信心。成果事先与外部密码学家小组（CIRG）和美国政府共享，论文与 Lean 形式化证明已在 GitHub 公开，官方建议继续推进后量子迁移并采用混合、可快速切换的方案。"
+      "article_summary_zh": "Anthropic 用尚未发布的 Claude 模型发现了一个量子算法，在理论上能以渐近更快的速度求解 ML-KEM 和 ML-DSA 背后的格难题，但只对远超实际的超大密钥有效。在现实密钥长度下，该方法仍远慢于现有攻击，Anthropic 测试后确认无法扩展成实际威胁，仍认为两者是最强的公钥算法之一。结果降低了对“结构化格”的长期信心，另外三篇论文则提升了对“非结构化格”的信心。成果事先与外部密码学家小组（CIRG）和美国政府共享，论文与 Lean 形式化证明已在 GitHub 公开，官方建议继续推进后量子迁移并采用混合、可快速切换的方案。",
+      "attached_posts": [
+        {
+          "id": "2127509140369199441",
+          "url": "https://x.com/humanityledger/status/2127509140369199441",
+          "handle": "humanityledger",
+          "display_name": "Humanity Ledger",
+          "avatar": "https://pbs.twimg.com/profile_images/2116594964335407104/z4SVfsgn_normal.jpg",
+          "verified": false,
+          "followers": 90,
+          "created_at": "2026-11-30T21:04:40.000Z",
+          "text": "@HormuzLetter Anthropic has not classically broken ML-KEM. \n\nThe result is a quasi-polynomial quantum algorithm against integral lattices and module lattices of small rank over power-of-two cyclotomic rings, the exact algebraic structure underlying both ML-KEM (FIPS 203) and ML-DSA.\n\nThis is",
+          "text_zh": "Anthropic 并没有用经典方法破解 ML-KEM。结果是一种针对整格以及 2 的幂次分圆环上小秩模格的拟多项式量子算法，而这正是 ML-KEM（FIPS 203）和 ML-DSA 所依赖的代数结构。",
+          "summary_zh": "技术评论澄清：Anthropic 并未用经典方法破解 ML-KEM，成果是针对特定整格与小秩模格的拟多项式量子算法，作用在 ML-KEM 与 ML-DSA 所依赖的代数结构上。",
+          "relation_zh": "官方称对现实密钥无威胁，这条更细地说明结果的范围（量子、拟多项式、特定环），避免被「破解加密」的标题误导。",
+          "metrics": {
+            "likes": 7,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 2,
+            "views": 1358
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-01T02:33:27.002Z"
+        },
+        {
+          "id": "2127539757190377746",
+          "url": "https://x.com/CaktusJxck/status/2127539757190377746",
+          "handle": "CaktusJxck",
+          "display_name": "Caktus Jxck🌵",
+          "avatar": "https://pbs.twimg.com/profile_images/2028558108121866241/8MoA_Ugd_normal.jpg",
+          "verified": false,
+          "followers": 4229,
+          "created_at": "2026-11-30T23:06:20.000Z",
+          "text": "Anthropic ( $ANT ) released four cryptography research papers after unreleased Claude models discovered a theoretical weakness in the mathematics behind two U.S. quantum-resistant security standards, ML-KEM and ML-DSA. The findings pose no immediate security threat.\n\n-  Quantum https://t.co/CHQMiyLHC3",
+          "text_zh": "Anthropic（$ANT）在未发布的 Claude 模型发现美国两项抗量子安全标准 ML-KEM 和 ML-DSA 背后数学的理论弱点后，发布了四篇密码学研究论文。该发现不构成即时安全威胁。",
+          "summary_zh": "Anthropic（$ANT）发布四篇密码学论文：未发布的 Claude 模型发现了 ML-KEM 与 ML-DSA 两项美国抗量子标准背后数学的理论弱点，但不构成即时安全威胁。",
+          "relation_zh": "市场向的转述并附图，把「理论弱点、无即时威胁」与两项美国标准联系起来，说明为什么金融与加密圈在关注。",
+          "metrics": {
+            "likes": 3,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 811
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1320,
+              "h": 826,
+              "alt": null,
+              "url": "https://pbs.twimg.com/media/HYaKIiWX0AAFg8O.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-01T02:33:27.002Z"
+        }
+      ]
     },
     {
       "id": "2127548009206669335",
@@ -548,7 +726,71 @@
         "text": "People must remain in control of the future.\n\nWe believe AI should expand human potential, not diminish human agency. That belief is both the reason to keep building smarter AI and the reason to place limits on superintelligence.\n\nWe propose two principles to help chart that path:\n\nhttps://t.co/zeKRFpD5O0"
       },
       "x_long": true,
-      "article_summary_zh": "文章由 Sam Altman、Greg Brockman 和 OpenAI 联署，核心观点是 AI 应最大化人的能力，并确保人类掌控未来。OpenAI 提出两条共同标准：一是对超级智能相对人类的聪明程度设定“可演进的上限”，随安全、对齐技术的成熟和人类能力的提升逐步放宽；二是每跨过一个能力阈值，都必须先证明已有足够的安全保障。OpenAI 认为“困惑度”（最接近模型 IQ 的指标）配合其他评测最适合作为能力阈值的共同标准，第一个阈值的放行标准应聚焦“可监控性”。文中披露，OpenAI 9 月曾暂停最强模型的训练和评估以做安全工作，并决定公开其困惑度进展；结尾表示“宁可永远不造超级智能，也不能以让人类失去对未来的掌控为代价”。"
+      "article_summary_zh": "文章由 Sam Altman、Greg Brockman 和 OpenAI 联署，核心观点是 AI 应最大化人的能力，并确保人类掌控未来。OpenAI 提出两条共同标准：一是对超级智能相对人类的聪明程度设定“可演进的上限”，随安全、对齐技术的成熟和人类能力的提升逐步放宽；二是每跨过一个能力阈值，都必须先证明已有足够的安全保障。OpenAI 认为“困惑度”（最接近模型 IQ 的指标）配合其他评测最适合作为能力阈值的共同标准，第一个阈值的放行标准应聚焦“可监控性”。文中披露，OpenAI 9 月曾暂停最强模型的训练和评估以做安全工作，并决定公开其困惑度进展；结尾表示“宁可永远不造超级智能，也不能以让人类失去对未来的掌控为代价”。",
+      "attached_posts": [
+        {
+          "id": "2127475421830852976",
+          "url": "https://x.com/sama/status/2127475421830852976",
+          "handle": "sama",
+          "display_name": "Sam Altman",
+          "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_normal.jpg",
+          "verified": false,
+          "followers": 6475628,
+          "created_at": "2026-11-30T18:50:41.000Z",
+          "lang": "en",
+          "text": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.\n\nWe need this because we must ensure that people remain in control of the future.\n\nAI systems vastly beyond our understanding may also be beyond our control. In the immediate term, the limiters on progress will be around monitorability and alignment, but soon society will have to decide how much smarter than people we are comfortable with AI becoming, and this is a very deep question.\n\nThis is a high-level idea, and the details will matter a lot, but it seems quite important.  It is not a natural position for me to be excited about, but I am. I love technology, and I love technological acceleration, but I love people more.\n\nhttps://t.co/DrJH4BF1jE",
+          "text_zh": "我们需要为超级智能相对于人类能有多聪明设限，这些上限可随安全措施信心提高和人类能力成长而逐步抬高。因为必须确保人类掌控未来——远超我们理解的 AI 系统也可能超出我们的控制。短期内进展的限制因素将是可监控性和对齐，但很快社会就要决定我们愿意 AI 比人聪明多少，这是个很深的问题。这只是高层想法，细节很关键，但似乎相当重要。这不是我天然会兴奋的立场，但我确实兴奋：我热爱技术和加速，但我更爱人。",
+          "summary_zh": "Altman 亲自解释「可演进上限」：设限随安全信心和人类能力提高而放宽，短期瓶颈是可监控性与对齐。",
+          "relation_zh": "官方文章讲原则，这条是 Altman 本人的白话版，并承认这是高层想法、细节待定，也说明他对这立场并非天然偏好。",
+          "metrics": {
+            "likes": 9253,
+            "retweets": 885,
+            "replies": 2598,
+            "quotes": 904,
+            "bookmarks": 2658,
+            "views": 1320895
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-01T02:33:27.002Z"
+        },
+        {
+          "id": "2127474022829216009",
+          "url": "https://x.com/gdb/status/2127474022829216009",
+          "handle": "gdb",
+          "display_name": "Greg Brockman",
+          "avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_normal.jpg",
+          "verified": false,
+          "followers": 1102652,
+          "created_at": "2026-11-30T18:45:08.000Z",
+          "lang": "en",
+          "text": "There is growing consensus that we need shared standards on safety, security, and alignment as AI models get smarter.\n\nWe propose an additional standard: that there should be evolving limits on how smart superintelligence can become relative to people. Determining how far superintelligence should exceed human intelligence will be one of the most consequential questions of our time.\n\nWe believe that AI should maximize human empowerment and ensure that people remain in control of the future, and those are reasons both to keep building smarter AI and to place thoughtful limits on superintelligence.\n\nhttps://t.co/eL7kq9uwSy",
+          "text_zh": "随着模型越来越聪明，业界逐渐形成对安全、安保和对齐共同标准的共识。我们提议再加一条：应对超级智能相对人类能超出多少设置不断演进的上限。超级智能该比人聪明多少，将是本时代最关键的问题之一。AI 应最大化人的赋能并确保人类掌控未来，这既是继续做更聪明 AI 的理由，也是对超级智能设限的理由。",
+          "summary_zh": "Brockman 转述文章要点：在安全、安保、对齐标准之外，再加一条「超级智能相对人类的演进上限」。",
+          "relation_zh": "与 Altman 的帖子互补，来自同署名的第二位作者，确认这是 OpenAI 领导层的联合立场。",
+          "metrics": {
+            "likes": 1226,
+            "retweets": 105,
+            "replies": 468,
+            "quotes": 104,
+            "bookmarks": 272,
+            "views": 144656
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-01T02:33:27.002Z"
+        }
+      ]
     },
     {
       "id": "2127510153205608636",
@@ -968,7 +1210,83 @@
         "text": "🎙️ Meet Qwen-Audio-3.1-Live, a full-duplex real-time speech model for live conversations and task collaboration. It supports custom backend models and integration with your business agent systems.\n\nMain upgrades:\n- Interleaved dual-stream architecture: User audio and assistant states align on a shared timeline. The model jointly learns what to say and when to say it.\n- Smarter turn-taking: The model corrects barge-ins and false stops as new audio arrives. It follows up on details the user just mentioned.\n- Continuous generation and streaming execution: Interpretation, shadowing, and voice adjustments run alongside incoming speech, while reasoning and tool calls continue without pauses.\n- Real-time task harness: The harness integrates speech, a backend model or custom agent, tools, context, and task management to enable parallel conversation and task execution.\n\nQwen-Audio-3.1-Live is built for customer service, mobile productivity, education, in-vehicle assistants, digital humans, and more. \n\n🙌 Try it on QwenCloud:\nhttps://t.co/vZt9utsfgx"
       },
       "x_long": true,
-      "article_summary_zh": "Qwen-Audio-3.1-Live 是阿里通义推出的全双工实时语音模型，采用双流交错架构，让用户语音和助手状态共享同一时间轴，模型同时学会内容与说话时机。它能在新音频到来时纠正误判的打断和停顿，并在说话的同时持续推理、调用工具。配套的实时任务 harness 把语音、后端模型或自定义 Agent、工具、上下文和任务管理整合起来，支持对话与任务并行。官方定位客服、移动办公、教育、车载、数字人等场景，已在 QwenCloud 上线。"
+      "article_summary_zh": "Qwen-Audio-3.1-Live 是阿里通义推出的全双工实时语音模型，采用双流交错架构，让用户语音和助手状态共享同一时间轴，模型同时学会内容与说话时机。它能在新音频到来时纠正误判的打断和停顿，并在说话的同时持续推理、调用工具。配套的实时任务 harness 把语音、后端模型或自定义 Agent、工具、上下文和任务管理整合起来，支持对话与任务并行。官方定位客服、移动办公、教育、车载、数字人等场景，已在 QwenCloud 上线。",
+      "attached_posts": [
+        {
+          "id": "2127430666560110944",
+          "url": "https://x.com/CobusGreylingZA/status/2127430666560110944",
+          "handle": "CobusGreylingZA",
+          "display_name": "Cobus Greyling",
+          "avatar": "https://pbs.twimg.com/profile_images/1521868818812968961/--1zQ1NB_normal.jpg",
+          "verified": false,
+          "followers": 3037,
+          "created_at": "2026-11-30T15:52:51.000Z",
+          "lang": "en",
+          "text": "Qwen-Audio-3.1-Live is out... It's a full-duplex real-time speech model. It listens while it talks, learns what to say and when to say it on one shared timeline, and corrects itself when someone cuts in or pauses halfway through a sentence.\n\nThe interesting part is what happens while it talks, a  foreground voice model keeps the conversation going, while your app, or a backend model QwenCloud calls for you, handles the reasoning and the tool calls in the background.\n\nFor years, building a voicebot meant stitching together separate providers for speech-to-text, the model in the middle and text-to-speech, and then fighting the latency at every handoff. Qwen now sells listening, speaking, turn-taking and task handoff as one service, at about $2.56 an hour.\n\nThat puts real pressure on anyone who sells only one piece of that chain.\n\nThe model is one box in the architecture, and you still need to build everything around it:\n↳ A media bridge from phone or web into a WebSocket stream\n↳ An orchestration service for session, state and guardrails\n↳ The business tools behind every function call\n↳ Handoff to a live agent, traces, PII redaction\n\nAnd because it's hosted only, with no open weights, you can't tune the voice. The only part you truly control is the harness around it.\n\n#VoiceAI #AIAgents #HarnessEngineering #ConversationalAI #RealTimeAI",
+          "text_zh": "Qwen-Audio-3.1-Live 发布：全双工实时语音模型，在同一时间线上边听边说，被打断或说到一半停顿时能自我修正。前台语音模型负责维持对话，应用或 QwenCloud 调用的后端模型在后台做推理和工具调用。过去搭语音机器人要拼接语音识别、模型、语音合成三家服务并与各环节延迟搏斗，现在 Qwen 把听、说、轮流发言和任务交接打包成一项服务，约 2.56 美元/小时，会给只卖链条中某一环的厂商带来压力。但它仅托管、无开源权重，无法调音色，真正可控的只有外围 harness。",
+          "summary_zh": "第三方解读 Qwen-Audio-3.1-Live：听说转接一体化、约 2.56 美元/小时，但仅云端托管，企业仍需自建媒体桥、编排、工具与转人工等外围。",
+          "relation_zh": "母帖是官方发布，这条给出价格（约 2.56 美元/小时）和「只托管、无权重」的取舍，帮创业者判断是否该接入。",
+          "metrics": {
+            "likes": 10,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 10,
+            "views": 1294
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2127430576890114049/vid/avc1/1920x1080/9iQqevPk_x-0Fd9C.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2127430576890114049/img/1M4oOp_8GV9nc2_M.jpg",
+              "duration_ms": 58500
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-01T02:33:27.002Z"
+        },
+        {
+          "id": "2127531868253823395",
+          "url": "https://x.com/vibeleaderboard/status/2127531868253823395",
+          "handle": "vibeleaderboard",
+          "display_name": "VibeLeaderboard",
+          "avatar": "https://pbs.twimg.com/profile_images/2093853722090827777/lYPOdzK3_normal.jpg",
+          "verified": false,
+          "followers": 17,
+          "created_at": "2026-11-30T22:34:59.000Z",
+          "lang": "en",
+          "text": "NEW MODEL: Alibaba's Qwen-Audio-3.1-Live keeps talking while your agent runs tool calls in the background",
+          "text_zh": "新模型：阿里 Qwen-Audio-3.1-Live 在你的 Agent 后台执行工具调用时仍能继续说话。",
+          "summary_zh": "一句话点出 Qwen-Audio-3.1-Live 的核心卖点：Agent 后台跑工具时语音不中断。",
+          "relation_zh": "补充母帖「全双工 + 后端模型」设计的最直观用户体验：等待工具时不再冷场。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 9
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-01T02:33:27.002Z"
+        }
+      ]
     },
     {
       "id": "2127405079850271079",
@@ -3003,7 +3321,71 @@
       "is_article": false,
       "external_url": "https://twitter.com/sama/status/1598038815599661056",
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2127482054468386835",
+          "url": "https://x.com/sama/status/2127482054468386835",
+          "handle": "sama",
+          "display_name": "Sam Altman",
+          "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_normal.jpg",
+          "verified": false,
+          "followers": 6475628,
+          "created_at": "2026-11-30T19:17:03.000Z",
+          "lang": "en",
+          "text": "(For example, I don't really know how to make a prediction like this for the next 4 years.) https://t.co/Ud9pvTR4tZ",
+          "text_zh": "（比如，我真不知道该怎么对未来四年做这样的预测。）",
+          "summary_zh": "Sam Altman 在周年帖后的补充：自认无法预测未来四年，呼应「更有保留」的基调。",
+          "relation_zh": "母帖说对下四年既兴奋又更保留，这条补一句坦承难以预测，印证他语气的谨慎。",
+          "metrics": {
+            "likes": 12934,
+            "retweets": 571,
+            "replies": 709,
+            "quotes": 136,
+            "bookmarks": 1572,
+            "views": 1616541
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-01T02:33:27.002Z"
+        },
+        {
+          "id": "2127478499531477005",
+          "url": "https://x.com/gdb/status/2127478499531477005",
+          "handle": "gdb",
+          "display_name": "Greg Brockman",
+          "avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_normal.jpg",
+          "verified": false,
+          "followers": 1102652,
+          "created_at": "2026-11-30T19:02:55.000Z",
+          "lang": "en",
+          "text": "happy 4th birthday, chatgpt! https://t.co/PgatKV8Tyb",
+          "text_zh": "ChatGPT 四岁生日快乐！",
+          "summary_zh": "OpenAI 总裁 Greg Brockman 为 ChatGPT 四周年发帖庆祝。",
+          "relation_zh": "与 Altman 周年长帖同日，来自 OpenAI 另一位联合创始人的官方庆祝，说明这是公司层面的纪念节点。",
+          "metrics": {
+            "likes": 1646,
+            "retweets": 85,
+            "replies": 77,
+            "quotes": 5,
+            "bookmarks": 98,
+            "views": 57506
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-01T02:33:27.002Z"
+        }
+      ]
     },
     {
       "id": "2127435763276988739",
