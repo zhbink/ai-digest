@@ -113,7 +113,125 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2127853202699661765",
+          "url": "https://x.com/awscloud/status/2127853202699661765",
+          "handle": "awscloud",
+          "display_name": "Amazon Web Services",
+          "avatar": "https://pbs.twimg.com/profile_images/2127460328770605057/mXabFuLP_normal.png",
+          "verified": true,
+          "followers": 2236679,
+          "created_at": "2026-12-01T19:51:51.000Z",
+          "lang": "en",
+          "text": "Meet Amazon Ergo, a frontier open weight model for coding and agents. \n\nGet more done faster, at lower cost, with your sensitive data protected on Amazon Bedrock. https://t.co/2oNNUEMl5x",
+          "text_zh": "认识 Amazon Ergo，一个面向编码和 Agent 的前沿开放权重模型。\n\n在 Amazon Bedrock 上，你可以在保护敏感数据的前提下，更快、更省地完成更多工作。",
+          "summary_zh": "AWS 官方账号发布 Ergo 宣传视频，强调更快、更低成本并在 Bedrock 上保护敏感数据。",
+          "relation_zh": "母帖是 Bezos 的官宣，这条是 AWS 官方的产品视频，补充了 Bedrock 上的落地与数据保护卖点。",
+          "metrics": {
+            "likes": 366,
+            "retweets": 64,
+            "replies": 21,
+            "quotes": 40,
+            "bookmarks": 61,
+            "views": 34826
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1920,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2127853170139320321/vid/avc1/1080x1920/QDvJwGsgFRoIeUkK.mp4?tag=16",
+              "poster": "https://pbs.twimg.com/media/HYenNfzXMAAkEgy.jpg",
+              "duration_ms": 22055
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        },
+        {
+          "id": "2127828101250134067",
+          "url": "https://x.com/JeffBezos/status/2127828101250134067",
+          "handle": "JeffBezos",
+          "display_name": "Jeff Bezos",
+          "avatar": "https://pbs.twimg.com/profile_images/1591558315254890500/ETIHb4Nl_normal.jpg",
+          "verified": false,
+          "followers": 10253896,
+          "created_at": "2026-12-01T18:12:07.000Z",
+          "lang": "en",
+          "text": "High-performing US open-weights model. Compared to all open models, it’s #1 or #2 on benchmarks.\n\nRunning on Trainium3 alongside the new Trainium3SR SRAM-based decoding chip, Ergo delivers 2,200 output tokens per second. (2 of 4)",
+          "text_zh": "高性能的美国开放权重模型。与所有开放模型相比，它在基准上排第一或第二。\n\n运行在 Trainium3 上，配合新的 Trainium3SR 基于 SRAM 的解码芯片，Ergo 每秒可输出 2,200 个 token。（2/4）",
+          "summary_zh": "Bezos 在同一串帖里补充：Ergo 在基准上排开放模型第一或第二，在 Trainium3 加 Trainium3SR 芯片上每秒输出 2,200 token。",
+          "relation_zh": "母帖是该串的第一条（参数规模与可微调），这条是第二条，给出基准定位和 2,200 token/s 的硬件来源。",
+          "metrics": {
+            "likes": 13594,
+            "retweets": 300,
+            "replies": 148,
+            "quotes": 111,
+            "bookmarks": 556,
+            "views": 1524427
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        },
+        {
+          "id": "2127848356768837910",
+          "url": "https://x.com/ajassy/status/2127848356768837910",
+          "handle": "ajassy",
+          "display_name": "Andy Jassy",
+          "avatar": "https://pbs.twimg.com/profile_images/1716462761163862016/5BsZ8q20_normal.jpg",
+          "verified": false,
+          "followers": 5813478,
+          "created_at": "2026-12-01T19:32:36.000Z",
+          "lang": "en",
+          "text": "Excited about some of the launches announced during Matt's AWS re:Invent keynote today.\n\nLet’s start with Ergo.\n\nAmazon Ergo is a reasoning model built from the ground-up for coding and agents. Intelligence-wise, it’s stronger than any of the other open weights models and in the ballpark of the leading closed ones.\n\nTypically, with highly intelligent models, they’re relatively slow and expensive. Ergo is neither. It’s meaningfully faster and less expensive than other leading frontier models. \n\nOn software engineering tasks, it averages 14.3 minutes and $1.41 per task, about 1.5 times as fast as Kimi K3.1 Pro at about 10% lower cost, and about 3.5 times faster than Opus 5.5 at about a tenth of the cost.\n\nAnd, it’s open weights. For a long time, the world has needed a very high performance, US open model. Ergo is pleased to deliver that.\n\nThere were several other exciting announcements, but I’ll flag a few more. \n\nIncreasingly, inference speed is paramount for customers. Ergo has been optimized to run at over 400 output tokens per second on Trainium (at least twice as fast as other leading models), another example of how innovating on the model and chip side together is powerful for customers.\n\nThe new Trainium3SR chip we’ve built, which combines Trainium3 on the prefill part of inference with an SRAM chip on the decode part of inference, will run Ergo at 2,200 output tokens per second. That’s quite unusual, and compelling.\n\nAlso shared today is that Trainium4 is already exceeding the performance goals we set when we announced it last year, and is now on track for 10x the compute, 5x the memory bandwidth, and twice the memory capacity of Trainium3. \n\nInference is still much too expensive, and for customers to use AI as expansively as they want, it has to get much cheaper. Chips are a really big part of that, so very excited for folks to get their hands on Trainium4 in the second half of 2027.\n\nOn the CPU side, there's a reason more than 98% of our top 1,000 EC2 customers use Graviton: it offers up to 30-40% better price-performance than alternatives and has saved customers about $11.8B since we launched it in 2018. \n\nOur new Graviton5 instances are faster and more cost-effective than ever, which matters even more as AI grows, since post-training, reinforcement learning, and agent tool use are mostly done on CPUs.\n\nOur Ergo team is set up to iterate quickly, so expect more coming from us in the next few months, and you can expect us to keep inventing on the chips side as well. https://t.co/MDAStXlC2S",
+          "text_zh": "很高兴 re:Invent 上 Matt 主题演讲宣布了几项发布。\n\n先说 Ergo。\n\nAmazon Ergo 是专为编码和 Agent 从零打造的推理模型。智能上，它强于其他任何开放权重模型，并接近领先的闭源模型。\n\n通常越聪明的模型越慢越贵，Ergo 都不是。它明显比其他领先前沿模型更快、更便宜。\n\n在软件工程任务上，它平均每个任务 14.3 分钟、1.41 美元，速度约为 Kimi K3.1 Pro 的 1.5 倍、成本低约 10%，并比 Opus 5.5 快约 3.5 倍、成本约为其十分之一。",
+          "summary_zh": "亚马逊 CEO Andy Jassy 介绍 Ergo：任务均耗时 14.3 分钟、1.41 美元，比 Kimi K3.1 Pro 快约 1.5 倍、便宜约 10%，比 Opus 5.5 快约 3.5 倍、成本约十分之一。",
+          "relation_zh": "母帖是 Bezos 的官宣，这条是亚马逊现任 CEO 在 re:Invent 当天给出的速度与成本对比数据，并配图。",
+          "metrics": {
+            "likes": 1671,
+            "retweets": 201,
+            "replies": 96,
+            "quotes": 48,
+            "bookmarks": 315,
+            "views": 117166
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1089,
+              "h": 1080,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYefgv_aQAAxBon.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        }
+      ]
     },
     {
       "id": "2127923202923860274",
@@ -417,7 +535,138 @@
         "text": "We’re releasing CellGemma, a new open model that predicts how human cells react to medicines. 🧬\n\nBuilt on Gemma 4, it helps scientists screen thousands of treatments virtually before heading into the wet lab."
       },
       "x_long": true,
-      "article_summary_zh": "CellGemma 是 Google DeepMind 基于 Gemma 4 打造的开放模型，用于预测人体细胞在不同药物作用下的反应。科研人员可以借助它先在计算机中对数千种候选疗法做虚拟筛选，再把最有希望的方案带进湿实验室验证。Demis Hassabis 同日补充，CellGemma 已在加速癌症疗法研究，例如找出能让耐药肿瘤细胞对 CAR-T 免疫疗法产生响应的药物，模型以 Apache 开源协议向科研界开放。"
+      "article_summary_zh": "CellGemma 是 Google DeepMind 基于 Gemma 4 打造的开放模型，用于预测人体细胞在不同药物作用下的反应。科研人员可以借助它先在计算机中对数千种候选疗法做虚拟筛选，再把最有希望的方案带进湿实验室验证。Demis Hassabis 同日补充，CellGemma 已在加速癌症疗法研究，例如找出能让耐药肿瘤细胞对 CAR-T 免疫疗法产生响应的药物，模型以 Apache 开源协议向科研界开放。",
+      "attached_posts": [
+        {
+          "id": "2127810835514835387",
+          "url": "https://x.com/Google/status/2127810835514835387",
+          "handle": "Google",
+          "display_name": "Google",
+          "avatar": "https://pbs.twimg.com/profile_images/2042749771337564160/AgOFPEL3_normal.jpg",
+          "verified": true,
+          "followers": 31838656,
+          "created_at": "2026-12-01T17:03:30.000Z",
+          "lang": "en",
+          "text": "Meet CellGemma, our new open model from @GoogleDeepMind built on @GoogleGemma 4 🧬\n\nBy simulating how human cells react to medicines, CellGemma helps researchers virtually screen thousands of drugs and gene targets to prioritize the most promising treatment strategies before entering a physical lab.",
+          "text_zh": "认识 CellGemma，来自 @GoogleDeepMind、基于 @GoogleGemma 4 的新开放模型 🧬\n\n通过模拟人类细胞对药物的反应，CellGemma 帮助研究人员在进入实体实验室之前，先对数千种药物和基因靶点做虚拟筛选，优先挑出最有希望的治疗策略。",
+          "summary_zh": "Google 官方账号发布 CellGemma 介绍视频：模拟细胞对药物的反应，实验前虚拟筛选数千种药物和基因靶点。",
+          "relation_zh": "母帖是 DeepMind 的发布帖，这条是 Google 主账号同步的官方视频，用更通俗的话讲清它的用途。",
+          "metrics": {
+            "likes": 1530,
+            "retweets": 185,
+            "replies": 51,
+            "quotes": 48,
+            "bookmarks": 246,
+            "views": 204177
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2127809250751627267/vid/avc1/3840x2160/6xnOQLzaIU0S1aGY.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2127809250751627267/img/IzBbdDNC1lsr0bqT.jpg",
+              "duration_ms": 48169
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        },
+        {
+          "id": "2127838105776554461",
+          "url": "https://x.com/GoogleResearch/status/2127838105776554461",
+          "handle": "GoogleResearch",
+          "display_name": "Google Research",
+          "avatar": "https://pbs.twimg.com/profile_images/2060445303589961728/NrdAg8dM_normal.jpg",
+          "verified": true,
+          "followers": 124704,
+          "created_at": "2026-12-01T18:51:52.000Z",
+          "lang": "en",
+          "text": "Today, @GoogleDeepMind and @GoogleResearch are releasing CellGemma, an open biological foundation model built on Gemma 4 to predict how human cells react to medicine.\n\nIn collaboration with academic partners, CellGemma’s virtual screening predictions were tested in living cancer cells, identifying drug candidates that can make previously resistant tumor cells responsive to CAR T therapy.\n\nOpen weights are now available to help researchers accelerate early-stage discovery and tackle complex biological questions faster.\n\nLearn more: https://t.co/8rgHcxO4Ne\n\nDownload the open weights on Hugging Face: https://t.co/jAGFaBKrrE",
+          "text_zh": "今天，@GoogleDeepMind 和 @GoogleResearch 发布 CellGemma，一个基于 Gemma 4 的开放生物基础模型，用来预测人类细胞对药物的反应。\n\n在与学术伙伴的合作中，CellGemma 的虚拟筛选预测在活体癌细胞中得到检验，找到了能让此前耐药的肿瘤细胞对 CAR T 疗法重新敏感的候选药物。\n\n开放权重现已提供，帮助研究人员加速早期发现，更快解决复杂的生物学问题。\n\n了解更多：链接\n在 Hugging Face 下载开放权重：链接",
+          "summary_zh": "Google Research 披露验证：CellGemma 的虚拟筛选预测在活体癌细胞中验证，找到能让耐药肿瘤对 CAR T 重新敏感的候选药物，权重已开放。",
+          "relation_zh": "母帖只说能预测细胞对药物的反应，这条补上了关键验证结果（耐药肿瘤 + CAR T）和权重下载入口。",
+          "metrics": {
+            "likes": 767,
+            "retweets": 99,
+            "replies": 13,
+            "quotes": 10,
+            "bookmarks": 176,
+            "views": 22342
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2127837998150508545/vid/avc1/1920x1080/xXlUUXxkVwVXnAE_.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2127837998150508545/img/sro9ITCIWw8X7rDF.jpg",
+              "duration_ms": 8000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        },
+        {
+          "id": "2127814436798730536",
+          "url": "https://x.com/testingcatalog/status/2127814436798730536",
+          "handle": "testingcatalog",
+          "display_name": "🚨 AI News | TestingCatalog",
+          "avatar": "https://pbs.twimg.com/profile_images/1899962463115751424/i-6MBWau_normal.jpg",
+          "verified": true,
+          "followers": 86546,
+          "created_at": "2026-12-01T17:17:49.000Z",
+          "lang": "en",
+          "text": "Google announced CellGemma, a new biology-specific AI model based on Gemma 4 E4B.\n\n> CellGemma can predict how human cells react to medicines to help accelerate cancer research\n\n> The model is released as open-weight under an Apache 2.0 license and is available to researchers today.\n\nThat's the move 👀 https://t.co/p1o4NUs8M3",
+          "text_zh": "Google 宣布 CellGemma，一个基于 Gemma 4 E4B 的生物专用 AI 模型。\n\n> CellGemma 能预测人类细胞对药物的反应，帮助加速癌症研究\n\n> 模型以 Apache 2.0 许可开放权重发布，研究人员今天即可使用。\n\n这一步走得漂亮 👀",
+          "summary_zh": "TestingCatalog 解读：CellGemma 基于 Gemma 4 E4B，Apache 2.0 开放权重，今天即可使用。",
+          "relation_zh": "母帖是官方发布，这条第三方媒体点出了底座是 Gemma 4 E4B 以及 Apache 2.0 许可，并附演示视频。",
+          "metrics": {
+            "likes": 177,
+            "retweets": 13,
+            "replies": 20,
+            "quotes": 2,
+            "bookmarks": 22,
+            "views": 9492
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2127809250751627267/vid/avc1/3840x2160/6xnOQLzaIU0S1aGY.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2127809250751627267/img/IzBbdDNC1lsr0bqT.jpg",
+              "duration_ms": 48169
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        }
+      ]
     },
     {
       "id": "2127749329909911850",
@@ -540,7 +789,125 @@
       "external_url": "https://twitter.com/i/status/2127706594309980434",
       "note_tweet": null,
       "x_long": false,
-      "article_summary_zh": "SpaceX 转发 NVIDIA 在 GTC 华盛顿站的发布，宣布双方合作打造大规模太空算力。NVIDIA 的太空计算平台核心是与 SpaceX 联合设计的 Kyber Galaxy，据 NVIDIA 与多方报道，它把一整套 Vera Rubin NVL72（72 块 Rubin GPU、36 颗 Vera CPU）塞进经过抗辐射设计的紧凑系统，由卫星太阳能供电。报道称最早可能在 2027 年发射，用熟悉的 CUDA 工具在轨直接处理对地观测等卫星数据。SpaceX 的表态是，太空是部署算力最具经济性的地点。"
+      "article_summary_zh": "SpaceX 转发 NVIDIA 在 GTC 华盛顿站的发布，宣布双方合作打造大规模太空算力。NVIDIA 的太空计算平台核心是与 SpaceX 联合设计的 Kyber Galaxy，据 NVIDIA 与多方报道，它把一整套 Vera Rubin NVL72（72 块 Rubin GPU、36 颗 Vera CPU）塞进经过抗辐射设计的紧凑系统，由卫星太阳能供电。报道称最早可能在 2027 年发射，用熟悉的 CUDA 工具在轨直接处理对地观测等卫星数据。SpaceX 的表态是，太空是部署算力最具经济性的地点。",
+      "attached_posts": [
+        {
+          "id": "2127869886210679233",
+          "url": "https://x.com/nvidia/status/2127869886210679233",
+          "handle": "nvidia",
+          "display_name": "NVIDIA",
+          "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_normal.jpg",
+          "verified": true,
+          "followers": 2785968,
+          "created_at": "2026-12-01T20:58:09.000Z",
+          "lang": "en",
+          "text": "What does it take to bring AI computing to space? \n\nBetween Spotlight Sessions at #NVIDIAGTC, Dion Harris shares a closer look at an NVIDIA system designed to power computing platforms in orbit. https://t.co/WfOqbWMmtR",
+          "text_zh": "把 AI 计算带上太空需要什么？\n\n在 #NVIDIAGTC 的间隙，Dion Harris 近距离介绍了一套为轨道计算平台设计的 NVIDIA 系统。",
+          "summary_zh": "NVIDIA 官方发布 GTC 现场视频，Dion Harris 讲解为轨道计算设计的系统。",
+          "relation_zh": "母帖是 SpaceX 的合作宣布，这条是 NVIDIA 官方的现场讲解视频，展示了太空计算系统本身。",
+          "metrics": {
+            "likes": 530,
+            "retweets": 70,
+            "replies": 31,
+            "quotes": 22,
+            "bookmarks": 86,
+            "views": 34297
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2127869437583773696/vid/avc1/3840x2160/0BGSonapmCkSnxbQ.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2127869437583773696/img/peOkjD4NMQx5dFE0.jpg",
+              "duration_ms": 29666
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        },
+        {
+          "id": "2127785483031769587",
+          "url": "https://x.com/SawyerMerritt/status/2127785483031769587",
+          "handle": "SawyerMerritt",
+          "display_name": "Sawyer Merritt",
+          "avatar": "https://pbs.twimg.com/profile_images/1837744842715082752/xH9vYixL_normal.jpg",
+          "verified": false,
+          "followers": 1160768,
+          "created_at": "2026-12-01T15:22:46.000Z",
+          "lang": "en",
+          "text": "SpaceX and Nvidia have announced a new Space Computing partnership, a full-stack accelerated computing platform featuring Nvidia Kyber Galaxy AI infrastructure for orbital data centers. This will bring Vera Rubin GPUs into orbit.\n\nKyber Galaxy capabilities:\n• Kyber Galaxy, powered by Vera Rubin NVL72 systems, connects 72 Nvidia Rubin GPUs and 36 Nvidia Vera CPUs as one accelerated system with Nvidia NVLink interconnect technology.\n• Space-qualified architecture: Kyber Galaxy combines radiation tolerance, single-event upset recovery and low outgas materials in a compact, cableless design. It delivers the same compute density of its terrestrial counterpart in one-third the size, simplifying spacecraft integration.\n• Solar-powered & radiatively cooled: Orbital data centers powered by Kyber Galaxy systems are to be integrated with SpaceX satellites that are 100% solar powered and deployed to low Earth orbit. Liquid-cooling loops and deployable radiators release heat into the vacuum of space.\n• One CUDA platform: Developers can use familiar models, libraries and tools to deploy workloads across Earth and orbit.\n\nElon Musk: \"The most economically compelling place to put compute will be space. Unlocking full rocket reuse with Starship will make it possible to deliver SpaceX’s Starmind satellites with super-compute to orbit at a scale that was once unimaginable. By codesigning Kyber Galaxy with NVIDIA, we’re bringing together the world’s most advanced spacecraft engineering and accelerated computing to lay the foundation for space-based compute at massive scale.”",
+          "text_zh": "SpaceX 与 Nvidia 宣布新的太空计算合作，这是一个包含 Nvidia Kyber Galaxy AI 基础设施的全栈加速计算平台，用于轨道数据中心，把 Vera Rubin GPU 送入轨道。\n\nKyber Galaxy 能力：\n• 基于 Vera Rubin NVL72，用 NVLink 把 72 颗 Rubin GPU 和 36 颗 Vera CPU 连成一个加速系统。\n• 太空级架构：抗辐射、单粒子翻转恢复、低释气材料，采用紧凑的无线缆设计，计算密度与地面版相同但体积缩小到三分之一。",
+          "summary_zh": "Sawyer Merritt 汇总合作要点：Kyber Galaxy 为 72 颗 Rubin GPU + 36 颗 Vera CPU，抗辐射、无线缆，体积仅地面版三分之一。",
+          "relation_zh": "母帖是 SpaceX 的合作宣布，这条把 Kyber Galaxy 的规格与太空适配设计列成清单，并配图。",
+          "metrics": {
+            "likes": 1196,
+            "retweets": 106,
+            "replies": 72,
+            "quotes": 17,
+            "bookmarks": 59,
+            "views": 49480
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 914,
+              "h": 1034,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYdoFojWYAAxcur.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        },
+        {
+          "id": "2127727212296380862",
+          "url": "https://x.com/nvidia/status/2127727212296380862",
+          "handle": "nvidia",
+          "display_name": "NVIDIA",
+          "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_normal.jpg",
+          "verified": true,
+          "followers": 2785968,
+          "created_at": "2026-12-01T11:31:13.000Z",
+          "lang": "en",
+          "text": "At #NVIDIAGTC Washington, D.C., we’re expanding U.S. manufacturing and workforce training, bringing computing to orbit, and introducing open models you can make your own.\n\nCatch up on the news we just released. 🧵",
+          "text_zh": "在 #NVIDIAGTC 华盛顿，我们正在扩大美国制造和劳动力培训，把计算带上轨道，并推出你可以据为己有的开放模型。\n\n来看看我们刚发布的新闻。🧵",
+          "summary_zh": "NVIDIA 官方 GTC 华盛顿总帖：扩大美国制造与培训、把计算带到轨道、推出开放模型，并附新闻串。",
+          "relation_zh": "母帖是 SpaceX 的合作宣布，这条是 NVIDIA 官方总览帖，把“轨道计算”放进 GTC 华盛顿的整体发布背景中。",
+          "metrics": {
+            "likes": 703,
+            "retweets": 51,
+            "replies": 80,
+            "quotes": 20,
+            "bookmarks": 38,
+            "views": 69633
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        }
+      ]
     },
     {
       "id": "2127854647553728772",
@@ -1108,7 +1475,136 @@
         "text": "Amazon Ergo is the new leading US open weights model. Ergo scores 38 on the Artificial Analysis Intelligence Index and is 1.1T parameters (55B active)\n\nKey takeaways:\n\n➤ A large 7-point lead among US open weights models: Ergo scores 38 on the Artificial Analysis Intelligence Index v5.0.2, ahead of Inkling 2 Small (31) and Muse Spark Open (xhigh, 25). That puts it level with the proprietary GPT-6.1 Terra (medium, 38).\n\n➤ Strength in coding workflows: Ergo scores 49% on Terminal-Bench 4.1 tasks, compared with 14% for Inkling 2 Small. Ergo also pulls ahead in FrontierCode 2.0.1, which tests work in code repositories: Ergo scores 29%, and Inkling 2 Small scores 25%.\n\n➤ Strong performance on professional work: Ergo earns 1633 Elo on AA-Briefcase, ahead of Inkling 2 Small at 1527. On AutomationBench, Ergo earns 69% partial credit and completes 40% of tasks to the strict full-pass standard.\n\n➤ High output-token usage: Ergo uses about 139K output tokens per Intelligence Index task, including reasoning tokens. This compares favorably with the 150K tokens that Inkling 2 Small uses. However, Ergo is much more token-intensive than GPT-6.1 Terra (medium), which reaches the same Index score as Ergo using about 11K.\n\n➤ Relative balance of intelligence and cost: Ergo scores 38 at $1.64 per Intelligence Index task, demonstrating the model’s good balance of cost and intelligence. While Inkling 2 Small costs lower at $1.18, it scores only 31 on Intelligence Index.\n\nAdditional model details:\n➤ Size: Mixture of experts, 1.1T total parameters and 55B active\n➤ Context window: 1M tokens\n➤ Multimodality: Text input and text output\n➤ Pricing: Amazon Bedrock Global Standard charges $1 per million input tokens, $3 per million output tokens, $0.03 per million cache-read tokens and $1.25 per million cache-write tokens\n➤ License: Amazon Ergo Open-Weights License. Model-as-a-service providers whose combined revenue with affiliates exceeds $20M in any 12-month period need a separate agreement to offer Ergo through that business.\n➤ Availability: Amazon Bedrock and Hugging Face\n\nCongratulations @mattsgarman, Peter DeSantis and @jeffbezos and the entire Amazon team"
       },
       "x_long": true,
-      "article_summary_zh": "Artificial Analysis 给亚马逊 Ergo 打出智能指数 38 分，比第二名的美国开放权重模型 Inkling 2 Small 高 7 分，与闭源 GPT-6.1 Terra（medium）持平。编码方面 Terminal-Bench 4.1 得 49%、FrontierCode 2.0.1 得 29%，专业工作基准 AA-Briefcase 1633 Elo，AutomationBench 严格全通过 40%。短板是 token 消耗大：每题约 13.9 万输出 token，而 Terra 达到同分只需约 1.1 万。模型为 1.1T/55B 激活的 MoE、100 万上下文、纯文本，Bedrock 定价每百万 token 输入 1 美元、输出 3 美元，每题成本约 1.64 美元。"
+      "article_summary_zh": "Artificial Analysis 给亚马逊 Ergo 打出智能指数 38 分，比第二名的美国开放权重模型 Inkling 2 Small 高 7 分，与闭源 GPT-6.1 Terra（medium）持平。编码方面 Terminal-Bench 4.1 得 49%、FrontierCode 2.0.1 得 29%，专业工作基准 AA-Briefcase 1633 Elo，AutomationBench 严格全通过 40%。短板是 token 消耗大：每题约 13.9 万输出 token，而 Terra 达到同分只需约 1.1 万。模型为 1.1T/55B 激活的 MoE、100 万上下文、纯文本，Bedrock 定价每百万 token 输入 1 美元、输出 3 美元，每题成本约 1.64 美元。",
+      "attached_posts": [
+        {
+          "id": "2127837994090389936",
+          "url": "https://x.com/awsdevelopers/status/2127837994090389936",
+          "handle": "awsdevelopers",
+          "display_name": "AWS Developers",
+          "avatar": "https://pbs.twimg.com/profile_images/2127482648520208384/9Drj0Spw_normal.png",
+          "verified": true,
+          "followers": 54831,
+          "created_at": "2026-12-01T18:51:25.000Z",
+          "lang": "en",
+          "text": "Meet Amazon Ergo, our new frontier open weight model for fast, low cost software engineering and agentic workflows.\n\nAcross the seven coding benchmarks we report, Amazon Ergo ranked first among U.S. open weight models. Ergo delivers 400 output tokens per second and costs $1 per million input tokens and $3 per million output tokens.\n\nUse it in coding agents such as Claude Code, Codex, Kiro, and OpenCode while running inference on Amazon Bedrock or deploy yourself using weights downloaded from Hugging Face.\n\nOn Bedrock, the model runs with zero data retention and zero operator access, so your prompts and outputs are not stored, and your data is never used to train models.\n\nStart building today: https://t.co/mKHrDdJoJA",
+          "text_zh": "认识 Amazon Ergo，我们面向快速、低成本软件工程和 Agent 工作流的新一代前沿开放权重模型。\n\n在我们报告的七项编码基准中，Amazon Ergo 在美国开放权重模型里排名第一。Ergo 每秒输出 400 个 token，每百万输入 token 1 美元、每百万输出 token 3 美元。\n\n可在 Claude Code、Codex、Kiro、OpenCode 等编码 Agent 中使用，推理跑在 Amazon Bedrock 上，也可从 Hugging Face 下载权重自行部署。\n\n在 Bedrock 上，模型以零数据保留、零运营方访问方式运行，你的提示词和输出不会被存储，数据也绝不用于训练模型。\n\n今天就开始构建",
+          "summary_zh": "AWS 开发者官方账号介绍 Ergo：七项编码基准美国开放权重第一，400 token/s，输入 1 美元/输出 3 美元每百万，可在 Bedrock 或自行部署。",
+          "relation_zh": "母帖是第三方评测给出的 38 分，这条是 AWS 官方的自我定位与价格速度参数，可与评测结果对照阅读。",
+          "metrics": {
+            "likes": 236,
+            "retweets": 38,
+            "replies": 20,
+            "quotes": 8,
+            "bookmarks": 57,
+            "views": 13090
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1920,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2127837936745906176/vid/avc1/1080x1920/edPf83o-0-qWBDwn.mp4?tag=16",
+              "poster": "https://pbs.twimg.com/media/HYeZYP7XEAAWTZL.jpg",
+              "duration_ms": 57098
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        },
+        {
+          "id": "2127880602221470162",
+          "url": "https://x.com/ArtificialAnlys/status/2127880602221470162",
+          "handle": "ArtificialAnlys",
+          "display_name": "Artificial Analysis",
+          "avatar": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_normal.jpg",
+          "verified": true,
+          "followers": 186745,
+          "created_at": "2026-12-01T21:40:44.000Z",
+          "lang": "en",
+          "text": "Full results for Amazon Ergo across the Artificial Analysis Intelligence Index. https://t.co/sryIDVJdHs",
+          "text_zh": "亚马逊 Ergo 在 Artificial Analysis 智能指数上的完整结果。",
+          "summary_zh": "Artificial Analysis 附上 Ergo 在智能指数各项评测上的完整结果图。",
+          "relation_zh": "母帖给出 Ergo 的总分结论，这条是同一账号紧随其后的完整分项成绩图，便于看分数构成。",
+          "metrics": {
+            "likes": 18,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 3,
+            "views": 5045
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2464,
+              "h": 3428,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYfADVlbEAABnmy.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        },
+        {
+          "id": "2127899441935851744",
+          "url": "https://x.com/naumowf/status/2127899441935851744",
+          "handle": "naumowf",
+          "display_name": "Franco Naumow.",
+          "avatar": "https://pbs.twimg.com/profile_images/2122474171439439872/20b0HIqf_normal.jpg",
+          "verified": false,
+          "followers": 14761,
+          "created_at": "2026-12-01T22:55:36.000Z",
+          "lang": "en",
+          "text": "Amazon just released the best US open-weights model, and it still trails China's best open model by 9 points.\n\nArtificial Analysis scores Amazon Ergo at 38 on its Intelligence Index: 1.1T parameters, 55B active, 1M context. The next US open model, Thinking Machines' Inkling 2 Small, sits at 31.\n\nKimi K3.1 Pro still leads open weights at 47.\n\nThe catch: Ergo spent 170M output tokens on the Index vs a 107M median, costs $1.64 per task, and AA flags its license as commercial-use restricted.\n\nThe US is back in the open-weights race, but not at the front of it.\n\nSource: Artificial Analysis, Dec 1.",
+          "text_zh": "亚马逊刚发布了最强的美国开放权重模型，但它仍落后中国最强开放模型 9 分。\n\nArtificial Analysis 给 Amazon Ergo 的智能指数为 38：1.1T 参数、55B 激活、1M 上下文。美国第二名开放模型 Thinking Machines 的 Inkling 2 Small 为 31。\n\nKimi K3.1 Pro 仍以 47 分领跑开放权重。\n\n代价是：Ergo 跑完指数用了 1.7 亿输出 token，而中位数为 1.07 亿；每任务成本 1.64 美元；AA 还标注其许可为限制商用。\n\n美国重返开放权重竞赛，但并不在最前面。\n\n来源：Artificial Analysis，12 月 1 日。",
+          "summary_zh": "该帖引用 AA 数据：Ergo 38 分居美国开放模型第一，但比 Kimi K3.1 Pro（47）低 9 分，且输出 token 偏多、每任务 1.64 美元、许可限制商用。",
+          "relation_zh": "母帖强调 Ergo 领先美国开放模型，这条补充了对照面：与中国最强开放模型的差距，以及 token 消耗和许可上的代价。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 54
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1600,
+              "h": 900,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYfRHvuWMAAe_Rg.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        }
+      ]
     },
     {
       "id": "2127771449452556711",
@@ -1577,7 +2073,102 @@
       "external_url": "https://x.com/i/broadcasts/2ybpzvlpKYJlnP",
       "note_tweet": null,
       "x_long": false,
-      "article_summary_zh": "SpaceX 官方账号开启直播，展示其电脑操控（computer use）Agent Groktimus 实时游玩《暗黑破坏神 IV》新赛季，几分钟内又发帖称“Groktimus 正在玩新赛季”。直播获得百万级观看。kimmonismus 等评论者指出，这不是真人在玩，而《暗黑 4》对操作延迟要求很高，说明该 Agent 的屏幕感知与操作闭环已相当快。目前官方未公布 Groktimus 的技术细节和开放计划。"
+      "article_summary_zh": "SpaceX 官方账号开启直播，展示其电脑操控（computer use）Agent Groktimus 实时游玩《暗黑破坏神 IV》新赛季，几分钟内又发帖称“Groktimus 正在玩新赛季”。直播获得百万级观看。kimmonismus 等评论者指出，这不是真人在玩，而《暗黑 4》对操作延迟要求很高，说明该 Agent 的屏幕感知与操作闭环已相当快。目前官方未公布 Groktimus 的技术细节和开放计划。",
+      "attached_posts": [
+        {
+          "id": "2127839462671720813",
+          "url": "https://x.com/TeslaSI/status/2127839462671720813",
+          "handle": "TeslaSI",
+          "display_name": "Tesla Super Intelligence",
+          "avatar": "https://pbs.twimg.com/profile_images/1671119853707468800/nx1CjO2G_normal.jpg",
+          "verified": true,
+          "followers": 540869,
+          "created_at": "2026-12-01T18:57:15.000Z",
+          "lang": "en",
+          "text": "Groktimus is a real-time computer use model jointly developed by the SpaceXSI <> Tesla SI teams. \n\nThis model takes in real-time video pixels as input and produces raw mouse and keyboard actions as output end-to-end. \n\nIn this livestream, it's playing the new season of Diablo IV (alongside its human friends). \n\nAll actions you see are produced by the model using the same interface as humans",
+          "text_zh": "Groktimus 是 SpaceXSI 与 Tesla SI 团队联合开发的实时电脑操控模型。\n\n它以实时视频像素为输入，端到端输出原始鼠标和键盘动作。\n\n在这场直播中，它正在和人类朋友一起玩《暗黑破坏神 IV》新赛季。\n\n你看到的所有操作都由模型使用与人类相同的界面产生。",
+          "summary_zh": "Tesla SI 解释 Groktimus：实时视频像素进、原始键鼠动作出的端到端电脑操控模型，直播中与真人一起玩暗黑 4，操作界面与人类一致。",
+          "relation_zh": "母帖是 SpaceXSI 的直播预告，这条补充了模型的技术定义——端到端、像素输入、原始键鼠输出、与人类相同接口。",
+          "metrics": {
+            "likes": 6870,
+            "retweets": 677,
+            "replies": 305,
+            "quotes": 184,
+            "bookmarks": 880,
+            "views": 533879
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        },
+        {
+          "id": "2127877082067640621",
+          "url": "https://x.com/kimmonismus/status/2127877082067640621",
+          "handle": "kimmonismus",
+          "display_name": "Chubby♨️",
+          "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_normal.jpg",
+          "verified": false,
+          "followers": 165721,
+          "created_at": "2026-12-01T21:26:45.000Z",
+          "lang": "en",
+          "text": "This is freaking impressive. This is not a real human playing Diablo 4 but SpaceX computer use agent Groktimus.\n\nIf you have ever played D4 you know what low latency is needed to really succeed in the game. https://t.co/Wwo4E5bx6y",
+          "text_zh": "这真的太震撼了。这不是真人在玩《暗黑破坏神 4》，而是 SpaceX 的电脑操控 Agent Groktimus。\n\n玩过 D4 的人都知道，想在游戏里玩得好，需要多低的延迟。",
+          "summary_zh": "AI 圈博主 kimmonismus 惊叹直播里的玩家其实是 Groktimus，强调暗黑 4 对低延迟要求很高，说明其反应速度惊人。",
+          "relation_zh": "母帖是官方直播，这条是业内观察者的第三方评价，点出“低延迟”这一最难的门槛。",
+          "metrics": {
+            "likes": 388,
+            "retweets": 15,
+            "replies": 28,
+            "quotes": 2,
+            "bookmarks": 64,
+            "views": 27294
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        },
+        {
+          "id": "2127867234987221206",
+          "url": "https://x.com/elonmusk/status/2127867234987221206",
+          "handle": "elonmusk",
+          "display_name": "Elon Musk",
+          "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+          "verified": false,
+          "followers": 239339357,
+          "created_at": "2026-12-01T20:47:37.000Z",
+          "lang": "en",
+          "text": "Playing Diablo with Groktimus and some friends https://t.co/BiukHToTFs",
+          "text_zh": "和 Groktimus 以及一些朋友一起玩暗黑。",
+          "summary_zh": "马斯克本人转发直播入口，称自己正和 Groktimus 及朋友一起玩暗黑。",
+          "relation_zh": "母帖是 SpaceXSI 官方直播，这条是马斯克本人加入组队的帖子，是直播的实际参与证明，获得 150 万次曝光。",
+          "metrics": {
+            "likes": 7575,
+            "retweets": 714,
+            "replies": 1296,
+            "quotes": 145,
+            "bookmarks": 408,
+            "views": 1485898
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        }
+      ]
     },
     {
       "id": "2127848356768837910",
@@ -1900,7 +2491,138 @@
         },
         "text": "百度文心 Unlimited SVG 发布，实现像人类画师临摹作品的方式，一笔一画复刻原始图像，最终输出高度可编辑、可修改 SVG 矢量图。\n\n最更令人吃惊的是，这是个只有0.5B 激活参数的小模型，岂不是普通笔记本电脑就能部署了？！\n\n要知道，把复杂图像转换为结构化的 SVG 格式的强视觉感知能力，以前都是Fable 5.2 和 GPT-6.2 Astra这种模型才有的。小模型能实现这种能力，功德无量啊！\n\n模型能实时生成超 1万 Token 的复杂 SVG 内容，生成速度也超快。\n\n效果演示如下，最后有开源地址，今天抽空部署实测。\n\n#文心 #UnlimitedSVG #无限SVG #百度"
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2127594465800204412",
+          "url": "https://x.com/Baidu_Inc/status/2127594465800204412",
+          "handle": "Baidu_Inc",
+          "display_name": "Baidu Inc.",
+          "avatar": "https://pbs.twimg.com/profile_images/1373867336021598212/vZ2nWy8M_normal.jpg",
+          "verified": true,
+          "followers": 152691,
+          "created_at": "2026-12-01T02:43:44.000Z",
+          "lang": "en",
+          "text": "ERNIE Unlimited SVG is out today, and it's open source!\n\nRather than tracing pixel by pixel, it studies an image first, identifying objects, outlines, colors and how each element relates to the rest. It then recreates the image stroke by stroke as a clean SVG with precise coordinates and separate layers, so every element stays fully editable.\n\n- Runs locally on about 0.5B active params, making it easy for developers to adopt and integrate\n- Brings frontier-level visual perception, knowing which details matter and which to simplify\n- Goes beyond logos and icons, handling PDFs with complex layouts, CAD drawings, architectural blueprints and floor plans\n\n🧵 Explore the model ↓",
+          "text_zh": "ERNIE Unlimited SVG 今天发布并开源！它不是逐像素描摹，而是先理解图像：识别物体、轮廓、颜色以及各元素之间的关系，再像画师一样一笔一画重绘成带精确坐标和独立图层的干净 SVG，每个元素都能单独编辑。\n\n- 本地运行，仅约 0.5B 激活参数，方便开发者采用和集成\n- 具备前沿水平的视觉感知，知道哪些细节重要、哪些可以简化\n- 不止 Logo 和图标，还能处理复杂版面 PDF、CAD 图纸、建筑蓝图和户型平面图\n\n🧵 下面了解模型详情",
+          "summary_zh": "百度官方宣布开源 ERNIE Unlimited SVG：先理解图像再逐笔重绘成可编辑、带图层的 SVG，仅约 0.5B 激活参数，可本地运行，还能处理 PDF、CAD 和户型图。",
+          "relation_zh": "母帖是转述这次发布，这条是百度官方原帖，附演示视频，给出了“先理解再逐笔重绘”、图层与坐标、支持图纸等一手说明。",
+          "metrics": {
+            "likes": 2685,
+            "retweets": 308,
+            "replies": 86,
+            "quotes": 114,
+            "bookmarks": 2359,
+            "views": 444937
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2127580642653458433/vid/avc1/1920x1080/odHTI2lpB95iZoUc.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2127580642653458433/img/0wYYC7OKdExGMusz.jpg",
+              "duration_ms": 19033
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        },
+        {
+          "id": "2127613975907213638",
+          "url": "https://x.com/berryxia/status/2127613975907213638",
+          "handle": "berryxia",
+          "display_name": "Berryxia.AI",
+          "avatar": "https://pbs.twimg.com/profile_images/2016043556964605952/Tqi9KA2r_normal.jpg",
+          "verified": false,
+          "followers": 54413,
+          "created_at": "2026-12-01T04:01:15.000Z",
+          "lang": "zh",
+          "text": "终于有人干这个SVG了！还直接开源SVG的项目！\n\n刚刚刷到百度开源了 ERNIE Unlimited SVG（文心 Unlimited SVG），只用约 0.5B 激活参数就能在本地把复杂图像转成带独立图层、可编辑的 SVG 矢量图，开发者可以直接本地跑或集成进工程流水线，不用再依赖传统像素级描点工具或调大参数闭源模型。\n\n模型已同步开源到 GitHub 和 Hugging Face（原帖未附具体仓库路径与命令行参数，可直接检索 ERNIE Unlimited SVG 获取权重与推理脚本）。\n\n工具的几个核心能力：\n\n- 先理解再逐笔重绘：不同于传统矢量化工具逐像素硬描（pixel by pixel），它会先识别画面里的物体、轮廓、颜色和元素间的空间关系，区分前景与背景、推理遮挡关系，再按合理图层顺序一笔一画写成结构干净的 SVG。\n\n- 完整图层与精确坐标：生成的 SVG 带有精确空间坐标、图形分组和独立图层（separate layers），每个元素都能单独选中修改，还支持重新渲染做像素级验证。\n\n- 吃得下复杂工业级图纸：不止能转简单的 Logo、Icon 和人像物体，还能直接处理复杂版面 PDF、CAD 图纸、建筑蓝图（architectural blueprints）和户型平面图（floor plans）。\n\n具体能力上，核心突破在输入与解码两端的效率优化：输入侧能把 2048×2048 的高分辨率图像压缩成仅 1024 个视觉 Token，同时保留小字、细线和精确坐标细节；\n\n解码侧采用 MoE 架构，每个 Token 解码仅激活约 0.5B 参数，能实时生成超过 10,000 个 Token 的复杂 SVG 代码。\n\n这是百度继文心 Unlimited OCR 系列之后在视觉理解方向的又一次开源。\n\n以前要把复杂图像转成结构化 SVG，要么用传统描边工具生成一堆没法改的碎路径，要么只能靠 GPT-6.2 Astra、Claude Fable 5.2 这类前沿巨型模型，现在 0.5B 激活参数就能在本地跑通，对前端与设计工具开发者、文档/CAD 解析流水线以及多模态 Agent 开发者非常友好。",
+          "text_zh": "终于有人干这个 SVG 了，还直接开源了！刚刷到百度开源了 ERNIE Unlimited SVG（文心 Unlimited SVG），只用约 0.5B 激活参数就能在本地把复杂图像转成带独立图层、可编辑的 SVG，开发者可直接本地运行或接入工程流水线。模型已开源到 GitHub 和 Hugging Face。核心能力：先理解再逐笔重绘；输出带精确坐标与独立图层，可重新渲染做像素级验证；能处理复杂 PDF、CAD 图纸、建筑蓝图和户型图。输入侧把 2048×2048 图像压缩成 1024 个视觉 Token，解码侧采用 MoE，每 Token 仅激活约 0.5B 参数，可实时生成超过 1 万 Token 的复杂 SVG 代码。",
+          "summary_zh": "博主梳理 Unlimited SVG 的技术要点：输入端 2048×2048 压成 1024 视觉 Token，MoE 解码仅激活约 0.5B，可实时生成上万 Token 的 SVG。",
+          "relation_zh": "母帖是发布消息，这条中文长文拆解了其输入压缩与 MoE 解码两端的效率设计，并配演示视频，补充了技术细节。",
+          "metrics": {
+            "likes": 27,
+            "retweets": 3,
+            "replies": 5,
+            "quotes": 1,
+            "bookmarks": 30,
+            "views": 3280
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2127613833854533632/vid/avc1/1920x1080/2IqjJPhnV3Rz69m8.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2127613833854533632/img/gTWIbK3KbJz77otK.jpg",
+              "duration_ms": 19033
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        },
+        {
+          "id": "2127686025866801231",
+          "url": "https://x.com/xiaoobtc/status/2127686025866801231",
+          "handle": "xiaoobtc",
+          "display_name": "潇潇~",
+          "avatar": "https://pbs.twimg.com/profile_images/2103833008897929216/H7OvEDKh_normal.jpg",
+          "verified": false,
+          "followers": 40255,
+          "created_at": "2026-12-01T08:47:33.000Z",
+          "lang": "zh",
+          "text": "百度 baidu 今天发布并开源了文心Unlimited SVG 小模型\n\n拿头像体验了一下，画的很好，但是好像哪里不对，腿呢 https://t.co/DgVPpa5JhH",
+          "text_zh": "百度今天发布并开源了文心 Unlimited SVG 小模型。拿头像体验了一下，画得很好，但好像哪里不对，腿呢？",
+          "summary_zh": "博主用自己的头像实测 Unlimited SVG，称成品很像，但半身像被画成缺了腿的样子，附实测视频。",
+          "relation_zh": "母帖介绍模型能力，这条是真实上手实测视频，既展示了效果，也坦率指出了对图像范围外内容的局限。",
+          "metrics": {
+            "likes": 10,
+            "retweets": 1,
+            "replies": 6,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 1032
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1280,
+              "h": 578,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2127685986775953408/vid/avc1/1280x578/p_bPZoneGaFtaPPT.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2127685986775953408/img/1jl4JX-YW40VSAQM.jpg",
+              "duration_ms": 34633
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-02T02:32:18.924992+00:00"
+        }
+      ]
     },
     {
       "id": "2127670344068542592",
