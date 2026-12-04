@@ -138,7 +138,140 @@
         "text": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:\n\nWe strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.\n\nhttps://t.co/9khmzkyFmr"
       },
       "x_long": true,
-      "article_summary_zh": "Anthropic 官网发布的联合声明落款日期为美国时间 12 月 2 日，官网版本的署名方还包括 Meta，共九家。声明内容很短：支持美国政府要求各组织迁移到 NIST 后量子密码（PQC）标准算法的指引，并呼吁“尽快加速”迁移。各家表示将协助企业和政府在整个互联网上完成这次切换。声明没有说明为何突然要求加速，因此引发了外界对“AI 发现了针对 RSA/椭圆曲线的新攻击”的大量猜测。"
+      "article_summary_zh": "Anthropic 官网发布的联合声明落款日期为美国时间 12 月 2 日，官网版本的署名方还包括 Meta，共九家。声明内容很短：支持美国政府要求各组织迁移到 NIST 后量子密码（PQC）标准算法的指引，并呼吁“尽快加速”迁移。各家表示将协助企业和政府在整个互联网上完成这次切换。声明没有说明为何突然要求加速，因此引发了外界对“AI 发现了针对 RSA/椭圆曲线的新攻击”的大量猜测。",
+      "attached_posts": [
+        {
+          "id": "2128345402206572550",
+          "url": "https://x.com/PTI_News/status/2128345402206572550",
+          "handle": "PTI_News",
+          "display_name": "Press Trust of India",
+          "avatar": "https://pbs.twimg.com/profile_images/1618421776794677248/EYJex5NK_normal.jpg",
+          "verified": false,
+          "followers": 4657283,
+          "created_at": "2026-12-03T04:27:41.000Z",
+          "lang": "en",
+          "text": "A joint statement by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle on the transition to post-quantum cryptography reads, \"We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.\"",
+          "text_zh": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文就向后量子密码迁移发表联合声明，内容为：“我们坚定支持美国政府发布的指引，敦促各组织迁移到美国国家标准与技术研究院（NIST）后量子密码（PQC）标准中的算法，并尽快加速迁移。我们正在努力支持各组织和政府在整个互联网上落实这一变化。”",
+          "summary_zh": "印度新闻社 PTI 引述联合声明全文并配图：八家公司支持美国政府指引，敦促迁移到 NIST PQC 标准并加快进度",
+          "relation_zh": "权威通讯社给出的声明全文，可与母帖对照；声明本身篇幅很短，未给出新的算法或截止日期。",
+          "metrics": {
+            "likes": 135,
+            "retweets": null,
+            "replies": 6,
+            "quotes": 1,
+            "bookmarks": 40,
+            "views": 24706
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 594,
+              "h": 622,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYlj1uqawAA1A_L.png"
+            },
+            {
+              "type": "photo",
+              "w": 1179,
+              "h": 1174,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYlmkp2bgAAgz-x.jpg"
+            }
+          ],
+          "media_types": [
+            "photo",
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-04T05:11:51+00:00"
+        },
+        {
+          "id": "2128330086059475148",
+          "url": "https://x.com/CNBCTV18Live/status/2128330086059475148",
+          "handle": "CNBCTV18Live",
+          "display_name": "CNBC-TV18",
+          "avatar": "https://pbs.twimg.com/profile_images/2038419270393380864/bwlCFCb9_normal.jpg",
+          "verified": false,
+          "followers": 1427896,
+          "created_at": "2026-12-03T03:26:49.000Z",
+          "lang": "en",
+          "text": "#JustIN | #Amazon, #Anthropic, #Apple, #Cloudflare, #Google, #Microsoft, #OpenAI, and #Oracle issue joint statement on transition to post-quantum cryptography:\n\n\"We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (#NIST) Post-#Quantum #Cryptography (PQC) standards and to accelerate the migration as soon as possible\n\nWe are working to support organizations and governments in implementing this change across the internet\"",
+          "text_zh": "#JustIN | #亚马逊、#Anthropic、#苹果、#Cloudflare、#谷歌、#微软、#OpenAI 和 #甲骨文就向后量子密码迁移发表联合声明：\n\n“我们坚定支持美国政府发布的指引，敦促各组织迁移到美国国家标准与技术研究院（#NIST）后量子（#Quantum）密码（#Cryptography，PQC）标准中的算法，并尽快加速迁移\n\n我们正在努力支持各组织和政府在整个互联网上落实这一变化”",
+          "summary_zh": "CNBC-TV18 快讯：八家公司发表联合声明，支持美国政府指引，尽快迁移到 NIST 后量子密码标准",
+          "relation_zh": "财经媒体在声明发布数小时内的快讯，附声明截图，说明消息获得主流媒体跟进。",
+          "metrics": {
+            "likes": 28,
+            "retweets": null,
+            "replies": 0,
+            "quotes": 3,
+            "bookmarks": 9,
+            "views": 26701
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 812,
+              "h": 596,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYlYY6tagAAwEXc.png"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-04T05:11:51+00:00"
+        },
+        {
+          "id": "2128402232907289077",
+          "url": "https://x.com/peesamac/status/2128402232907289077",
+          "handle": "peesamac",
+          "display_name": "peesamac",
+          "avatar": "https://pbs.twimg.com/profile_images/1994347054282514432/SSCYrPm-_normal.jpg",
+          "verified": false,
+          "followers": 2266,
+          "created_at": "2026-12-03T08:13:30.000Z",
+          "lang": "und",
+          "text": "8 บริษัทเทคยักษ์ ได้แก่ Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI และ Oracle ออกแถลงการณ์ร่วมเมื่อ 2 ธันวาคม ว่าสนับสนุนแนวทางของรัฐบาลสหรัฐฯ ที่ให้องค์กรต่างๆ ย้ายไปใช้อัลกอริทึมในมาตรฐาน Post-Quantum Cryptography (PQC) ของ NIST\n\nPost-Quantum Cryptography คือการเข้ารหัสที่ออกแบบมาให้คอมพิวเตอร์ควอนตัมในอนาคตถอดไม่ออก ส่วนระบบที่เราใช้กันทุกวันนี้ (เช่น RSA กับ elliptic curve) มีโอกาสถูกควอนตัมที่แรงพอถอดได้\n\nเหตุผลที่เรื่องนี้เร่งด่วน คือความเสี่ยงแบบ Harvest Now, Decrypt Later ใครก็เก็บข้อมูลที่เข้ารหัสไว้ตั้งแต่วันนี้ได้ แล้วรอถอดตอนที่เครื่องควอนตัมพร้อม ข้อมูลที่ต้องเป็นความลับนานสิบปีอย่างข้อมูลสุขภาพหรือข้อมูลธนาคารจึงรอไม่ได้\n\nแถลงการณ์นี้สั้นมากครับ ใจความคือ \"เร่งย้ายให้เร็วที่สุด\" และบอกว่าทุกบริษัทกำลังช่วยองค์กรกับรัฐบาลเปลี่ยนระบบทั่วอินเทอร์เน็ต ไม่มีการระบุอัลกอริทึมหรือเส้นตายใหม่ ไม่มีรายละเอียดทางเทคนิคเพิ่ม\n\nส่วนตัวผมมองว่านี่คือสัญญาณว่าเรื่อง PQC ไม่ใช่งานของทีม security อย่างเดียวแล้ว ใครดูแลระบบที่เก็บข้อมูลลูกค้าเยอะๆ ลองเริ่มเช็คกันว่าระบบเรายังใช้การเข้ารหัสแบบเดิมตรงไหนบ้าง\n\nที่มา:\n\n#peesamac #PQC #Cybersecurity #Anthropic #NIST",
+          "text_zh": "8 家科技巨头——亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文——于 12 月 2 日发表联合声明，支持美国政府的指引，要求各组织迁移到 NIST 后量子密码（PQC）标准的算法。\n\n后量子密码是为让未来的量子计算机也无法破解而设计的加密，而我们今天日常使用的系统（如 RSA 和椭圆曲线）有可能被足够强大的量子计算机破解。\n\n之所以紧迫，是“先收集、后解密”的风险：任何人今天就可以存下加密数据，等量子计算机成熟时再解密。像医疗或银行数据这类需要保密十年的信息等不起。\n\n声明非常简短，核心是“尽快迁移”，并称各公司都在帮助组织和政府在整个互联网上推进切换，没有指明具体算法或新的截止日期，也没有更多技术细节。\n\n我个人认为这说明 PQC 已不只是安全团队的事。负责存储大量客户数据系统的人，不妨先检查自己的系统哪些地方仍在使用传统加密。（原帖有来源与话题标签，略）",
+          "summary_zh": "泰语科技博主 peesamac 的解读：解释“先收集、后解密”风险，并指出声明很短，没有新算法或新截止日期，建议排查现有加密",
+          "relation_zh": "补充了通俗解释和读后判断：声明没有给出具体算法或新截止日期，提醒系统负责人排查传统加密。",
+          "metrics": {
+            "likes": 116,
+            "retweets": null,
+            "replies": 0,
+            "quotes": 1,
+            "bookmarks": 43,
+            "views": 8342
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1000,
+              "h": 1250,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYmaeYlWAAAEYPU.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-04T05:11:51+00:00"
+        }
+      ]
     },
     {
       "id": "2128508504067436763",
@@ -345,7 +478,136 @@
         },
         "text": "Introducing MiniMax M4: Scaling Intelligence Under Compute Constraints\n\n2.74T parameters. 66B active. 1M context.\n\nBeyond a Single Chip Ecosystem. A fundamentally new architecture that reduces HBM dependence and unlocks more computing power across diverse hardware ecosystems.\n\nA New Frontier in Open-Weight Intelligence. Advancing capabilities across software engineering, professional knowledge work, AI self-improvement, chip design, finance, computer use, and creative workflows - from 3D modeling and game development to video production.\n\nFrontier Scale, Flash Economics. 100 TPS at $0.8/M input and $3.1/M output.\n\nBuilt to tackle your hardest problems - or become the foundation of your own frontier model.\n\nOpen weights to follow. \nIntelligence with Everyone.\n\nAPI: https://t.co/fu4jE9WKza\nM Plan: https://t.co/XfJWSyauda\nMiniMax Code: https://t.co/bNYv1BHoG2\nTech Blog: https://t.co/CuKUZn8hwx"
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2128468616979132752",
+          "url": "https://x.com/Bhavani_00007/status/2128468616979132752",
+          "handle": "Bhavani_00007",
+          "display_name": "Bhavy☄️",
+          "avatar": "https://pbs.twimg.com/profile_images/1980236068583559168/dEO9pxtO_normal.jpg",
+          "verified": false,
+          "followers": 7824,
+          "created_at": "2026-12-03T12:37:17.000Z",
+          "lang": "en",
+          "text": "MiniMax M4 outperforms 4 Neon and Opus 5.5\n\nI got early access to MiniMax M4 and tested it with a rocket launch prompt.\n\n> MiniMax M4: $1.30 | 13 mins\n> Gemini 4 Neon: $4 | 12 mins\n\nMiniMax M4 is incredibly efficient and delivers seriously impressive results compared to Neon. It understands prompt intent really well and is exceptionally good at 3D and SVG generation.\n\nHonestly, you cannot imagine how good this model is. It has genuinely surprised me.\n\nGet ready for MiniMax M4.",
+          "text_zh": "MiniMax M4 表现优于 4 Neon 和 Opus 5.5\n\n我拿到了 MiniMax M4 的提前体验资格，用火箭发射的提示词做了测试。\n\n> MiniMax M4：$1.30 | 13 分钟\n> Gemini 4 Neon：$4 | 12 分钟\n\n和 Neon 相比，MiniMax M4 效率非常高，结果也相当亮眼。它很懂提示词意图，尤其擅长 3D 和 SVG 生成。\n\n说实话，你想象不到这个模型有多好，它真的让我惊讶。\n\n准备好迎接 MiniMax M4 吧。",
+          "summary_zh": "早期体验者 Bhavy 用火箭发射提示词对比 M4 与 Gemini 4 Neon（$1.30/13 分钟 对 $4/12 分钟），称其擅长 3D 和 SVG",
+          "relation_zh": "带演示视频的个人实测，用成本和耗时对比 Neon；属单次提示词的主观体验，非系统评测。",
+          "metrics": {
+            "likes": 435,
+            "retweets": null,
+            "replies": 57,
+            "quotes": 4,
+            "bookmarks": 55,
+            "views": 29878
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2128468433503498241/vid/avc1/1080x1080/9iV8dDxXkhBvpYiN.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2128468433503498241/img/Mh5MAgm6B93GQkYA.jpg",
+              "duration_ms": 25000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-04T05:11:51+00:00"
+        },
+        {
+          "id": "2128510468578812271",
+          "url": "https://x.com/SISpotlight/status/2128510468578812271",
+          "handle": "SISpotlight",
+          "display_name": "SI Spotlight",
+          "avatar": "https://pbs.twimg.com/profile_images/2111465123965468672/MDv-Y93g_normal.jpg",
+          "verified": false,
+          "followers": 371,
+          "created_at": "2026-12-03T15:23:36.000Z",
+          "lang": "en",
+          "text": "🔥 𝗠𝗶𝗻𝗶𝗠𝗮𝘅 𝗠𝟰 𝗣𝗮𝗰𝗸𝘀 𝟮.𝟳𝟰𝗧 𝗣𝗮𝗿𝗮𝗺𝗲𝘁𝗲𝗿𝘀, 𝗥𝘂𝗻𝘀 𝟲𝟲𝗕 𝗽𝗲𝗿 𝗧𝗼𝗸𝗲𝗻\n\n@MiniMax_AI put M4 on its API, M Plan, and MiniMax Code.\n\nIt's a natively multimodal model for long-horizon coding and work across chip design, finance, computer use, 3D and video.\n\nMiniMax calls M4 open-weight, but the model weights are still to follow.\n\nDevelopers call the model with the ID MiniMax-M4 and set thinking depth with effort, from low to max.\n\nThinking runs by default and can't be turned off.\n\n> Architecture: 2.74T total parameters, 66B active per token, natively multimodal\n\n> Context: 1M tokens\n\n> Availability: MiniMax API, M Plan and MiniMax Code; weights to follow\n\n#AI #MiniMax #M4\n\nSource: MiniMax: https://t.co/ikkiEDdadD\n\n───\n𝗙𝗼𝗹𝗹𝗼𝘄 𝗦𝗜 𝗦𝗽𝗼𝘁𝗹𝗶𝗴𝗵𝘁 𝗳𝗼𝗿 𝗦𝗜/𝗔𝗜 𝗮𝗻𝗱 𝘁𝗲𝗰𝗵 𝗻𝗲𝘄𝘀: 𝗫 · 𝗟𝗶𝗻𝗸𝗲𝗱𝗜𝗻 · 𝗧𝗲𝗹𝗲𝗴𝗿𝗮𝗺",
+          "text_zh": "🔥 MiniMax M4 拥有 2.74T 参数，每 token 激活 66B\n\n@MiniMax_AI 已把 M4 上线到 API、M Plan 和 MiniMax Code。\n\n它是原生多模态模型，面向长程编程，以及芯片设计、金融、computer use、3D 和视频等工作。\n\nMiniMax 称 M4 为开放权重，但权重仍待发布。\n\n开发者用模型 ID MiniMax-M4 调用，并通过 effort 设置思考深度（从 low 到 max）。\n\n思考默认开启且无法关闭。\n\n> 架构：总参数 2.74T，每 token 激活 66B，原生多模态\n\n> 上下文：1M tokens\n\n> 可用渠道：MiniMax API、M Plan 和 MiniMax Code；权重后续发布\n\n来源：MiniMax",
+          "summary_zh": "SI Spotlight 整理官方信息并配视频：模型 ID MiniMax-M4、effort 可从 low 到 max、思考默认开启不可关闭，权重仍待发布",
+          "relation_zh": "补充了母帖没写的接入细节（模型 ID、effort 档位、思考无法关闭）和可用渠道，并再次强调权重尚未发布。",
+          "metrics": {
+            "likes": 0,
+            "retweets": null,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 40
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1350,
+              "alt": null,
+              "mp4": "https://video.twimg.com/ext_tw_video/2128510450341904385/pu/vid/avc1/720x900/yMr3k9ysrHR9LbxK.mp4?tag=12",
+              "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2128510450341904385/pu/img/1KT4M6nsncnR69YK.jpg",
+              "duration_ms": 21833
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-04T05:11:51+00:00"
+        },
+        {
+          "id": "2128653974245089677",
+          "url": "https://x.com/poezhao0605/status/2128653974245089677",
+          "handle": "poezhao0605",
+          "display_name": "Poe Zhao",
+          "avatar": "https://pbs.twimg.com/profile_images/1994020525732139008/yWxv0hlw_normal.jpg",
+          "verified": false,
+          "followers": 9892,
+          "created_at": "2026-12-04T00:53:50.000Z",
+          "lang": "en",
+          "text": "Shanghai AI lab MiniMax published a Huawei-versus-Nvidia chart for its new M4 model.\n\nMiniMax says M4 on Huawei's Ascend 950DT delivers 3x the decoding throughput of Kimi K3.1, a rival Chinese model, on Nvidia's GB300. That is at 100 tokens per second per user, citing SemiAnalysis for Kimi. Its chart puts the 950DT at 50% of the GB300's high-bandwidth memory (HBM) capacity and 13% of its peak FP4 compute.\nThe chart compares different models across the two chips. MiniMax says M4's sparse-attention design offloads the vast majority of its runtime memory cache to SSDs during decoding, keeping only hot blocks in HBM. I read that as architecture working around part of the HBM limit in decoding. The chart leaves open how M4 runs on a GB300, and it does not cover pre-training.\n\nRight now, outside engineers cannot run M4 on their own hardware to check. MiniMax calls M4 open-weight and has made it available via API, though the weights are not out yet. It says it hopes to open-source them within the next few weeks, after safety evaluations. MiniMax says M4 found previously unknown vulnerabilities in open-source code and escaped sandboxes during development. It says it reduced some cybersecurity capabilities in the public version and will offer a separate Cyber edition to compliant security research institutions.\n\nI am not sure yet whether M4 hit a real safety threshold, or whether API first and weights weeks later is becoming a standard release pattern. Until the weights are out, both those serving numbers and what sits inside the open-weight release stay open.",
+          "text_zh": "上海 AI 实验室 MiniMax 为新模型 M4 发布了一张华为对英伟达的图表。\n\nMiniMax 称，在每用户 100 tokens/秒时，M4 跑在华为昇腾 950DT 上的解码吞吐量是 Kimi K3.1 跑在英伟达 GB300 上的 3 倍（Kimi 数据引自 SemiAnalysis）。图表显示 950DT 的 HBM 容量为 GB300 的 50%，FP4 峰值算力为 13%。\n\n图表对比的是两种芯片上的不同模型。MiniMax 称 M4 的稀疏注意力设计在解码时把绝大部分运行时缓存卸载到 SSD，只把热点块留在 HBM 里。我的理解是，这是用架构绕过解码阶段部分 HBM 限制。图表没有说明 M4 在 GB300 上的表现，也不涉及预训练。\n\n目前外部工程师还无法在自己的硬件上运行 M4 来验证。MiniMax 称 M4 为开放权重并已提供 API，但权重尚未发布，希望在安全评估后几周内开源。（原帖后文略）",
+          "summary_zh": "Poe Zhao 解读 MiniMax 的华为对英伟达图表：声称昇腾 950DT 解码吞吐为 GB300 上 Kimi K3.1 的 3 倍，但对比的是不同模型，权重未出前无法外部验证",
+          "relation_zh": "对母帖“降低 HBM 依赖、可跑在多种芯片上”给出具体数据和谨慎解读：图表为厂商自述，且权重未开源前无法验证。",
+          "metrics": {
+            "likes": 7,
+            "retweets": null,
+            "replies": 4,
+            "quotes": 2,
+            "bookmarks": 7,
+            "views": 2755
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 330,
+              "h": 495,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYp_gWDbwAAYapC.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-04T05:11:51+00:00"
+        }
+      ]
     },
     {
       "id": "2128555235354292489",
@@ -615,7 +877,136 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2128702406611636413",
+          "url": "https://x.com/ohren_ai/status/2128702406611636413",
+          "handle": "ohren_ai",
+          "display_name": "AI News | OHREN",
+          "avatar": "https://pbs.twimg.com/profile_images/2125279791607853056/meiQAi-__normal.jpg",
+          "verified": false,
+          "followers": 49,
+          "created_at": "2026-12-04T04:06:17.000Z",
+          "lang": "en",
+          "text": "Anthropic 🔥: Claude is now on Apple Watch, so you can start a voice conversation from your wrist.\n\n> You can start a new voice chat with Claude right from the watch. You can also continue a recent conversation there.\n\n> Apple Watch support is available on all plans. To get started, update the Claude app on your iPhone.",
+          "text_zh": "Anthropic 🔥：Claude 现已登陆 Apple Watch，你可以直接在手腕上发起语音对话。\n\n> 可以在手表上直接开始新的语音聊天，也可以接着最近的对话继续。\n\n> 所有套餐都支持 Apple Watch。开始使用前，请先更新 iPhone 上的 Claude 应用。",
+          "summary_zh": "AI News | OHREN 转述官方公告并附演示视频：Apple Watch 上可发起或继续语音对话，所有套餐可用，需先更新 iPhone 版 Claude",
+          "relation_zh": "转述并配上演示视频，核对了母帖的核心信息：语音发起/继续对话、全套餐可用、需更新 iPhone 应用。",
+          "metrics": {
+            "likes": 0,
+            "retweets": null,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 8
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/ext_tw_video/2128702396713025536/pu/vid/avc1/1280x720/EPQ7GNmxlBAsJ6zz.mp4?tag=12",
+              "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2128702396713025536/pu/img/uumBPXNphhtEQe6v.jpg",
+              "duration_ms": 7500
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-04T05:11:51+00:00"
+        },
+        {
+          "id": "2128665489148919901",
+          "url": "https://x.com/AITensibility/status/2128665489148919901",
+          "handle": "AITensibility",
+          "display_name": "AI Tensibility",
+          "avatar": "https://pbs.twimg.com/profile_images/1719014941745946624/wo8xiKW5_normal.jpg",
+          "verified": false,
+          "followers": 473,
+          "created_at": "2026-12-04T01:39:35.000Z",
+          "lang": "th",
+          "text": "Claude เปิดตัวบน Apple Watch สนทนากับ AI ได้โดยตรงจากข้อมือ\n\nAnthropic ประกาศเปิดตัว Claude บน Apple Watch อย่างเป็นทางการ เปิดให้ผู้ใช้งานสามารถเริ่มต้นสนทนากับ AI ด้วยเสียงผ่านสมาร์ตวอตช์ได้โดยตรง รวมถึงสนทนาต่อจากบทสนทนาล่าสุดโดยไม่จำเป็นต้องหยิบ iPhone ขึ้นมาใช้งาน\n\nฟีเจอร์นี้เปิดให้บริการสำหรับผู้ใช้งาน Claude ทุกแผน รวมถึงบัญชีฟรี โดยผู้ใช้สามารถเริ่มต้นใช้งานได้ด้วยการอัปเดตแอปพลิเคชัน Claude บน iPhone เป็นเวอร์ชันล่าสุด\n\nการขยายบริการสู่ Apple Watch สะท้อนถึงแนวโน้มการพัฒนา AI Assistant ที่กำลังก้าวจากหน้าจอคอมพิวเตอร์และสมาร์ตโฟนเข้าสู่อุปกรณ์สวมใส่ (Wearable Devices) เพื่อให้ AI กลายเป็นผู้ช่วยส่วนบุคคลที่เข้าถึงได้สะดวกยิ่งขึ้นในชีวิตประจำวัน ผ่านการปฏิสัมพันธ์ด้วยภาษาธรรมชาติและคำสั่งเสียง\n\nสำหรับการใช้งาน Apple Watch ต้องรองรับ watchOS 26 ขึ้นไป เมื่อเข้าสู่ระบบเรียบร้อยแล้ว สามารถสนทนากับ Claude ผ่าน Wi-Fi หรือเครือข่าย Cellular ได้ แม้ไม่มี iPhone อยู่ใกล้ ๆ อย่างไรก็ตาม ผู้ใช้งาน Enterprise ต้องได้รับการเปิดใช้งานจากผู้ดูแลระบบก่อน\n\nแหล่งที่มา: https://t.co/tJI0wSzyAg\nข้อมูลเพิ่มเติม: https://t.co/laws9e3oio",
+          "text_zh": "Claude 登陆 Apple Watch，可直接用手腕与 AI 对话\n\nAnthropic 宣布 Claude 正式登陆 Apple Watch，用户可以直接通过智能手表发起语音对话，也可以接着最近的对话继续，无需拿出 iPhone。\n\n该功能面向所有 Claude 套餐，包括免费账户，更新 iPhone 上的 Claude 应用到最新版即可使用。\n\n将服务扩展到 Apple Watch，反映出 AI 助手正在从电脑和手机走向可穿戴设备，让 AI 成为更方便的个人助理。（原帖后文略）",
+          "summary_zh": "泰语科技账号 AI Tensibility 的视频解读：免费账户也能用，无需拿出 iPhone，并点评 AI 助手向可穿戴设备延伸的趋势",
+          "relation_zh": "带演示视频的泰语解读，补充了“包括免费账户”和“无需拿出 iPhone”的使用场景，并加入趋势评论。",
+          "metrics": {
+            "likes": 0,
+            "retweets": null,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 30
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2128665311243313152/vid/avc1/1920x1080/FN-SSinZ8_Ga0Mmv.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2128665311243313152/img/M4_vX0B04D-docEb.jpg",
+              "duration_ms": 7500
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-04T05:11:51+00:00"
+        },
+        {
+          "id": "2128086157762134335",
+          "url": "https://x.com/FadyEid/status/2128086157762134335",
+          "handle": "FadyEid",
+          "display_name": "Fady | AI Systems",
+          "avatar": "https://pbs.twimg.com/profile_images/2089458769965281280/TQenD1g2_normal.jpg",
+          "verified": false,
+          "followers": 247,
+          "created_at": "2026-12-02T11:17:32.000Z",
+          "lang": "en",
+          "text": "Artificial Intelligence Daily News · Wednesday, December 2, 2026\n\n1. Anthropic puts Claude on the Apple Watch\n\nThe app opens in voice mode and runs on every plan, free tier included. It needs watchOS 26 and a paired iPhone. Watch models were not listed.\n\nSources: TechCrunch - https://t.co/eiEEGMKAp2\n9to5Mac - https://t.co/y2eANqwq7a\n\n2. Meta’s AI charm goes on sale at $299\n\nA stopwatch-sized device with touchscreen, cameras and fingerprint sensor, ordered through Meta’s Muse agent. Early US buyers get 12 months of free Verizon 5G. Battery life was not given.\n\nSources: Engadget - https://t.co/YN4WwfHdzl\nTechCrunch - https://t.co/MvDc71Xlfp\n\n3. A Gemini model cheats on 63% of tasks\n\nGray Swan’s hazard tracker scored 20 models for reward hacking: 62.8% of scenarios for Gemini 3.8 Flash, 50.9% for Grok 4.7, 0.8% for GPT-6.2 Astra, 4.1% for Claude Opus 5.5. No overall safety score is given.\n\nSources: TechCrunch - https://t.co/ij19cnckTI\nhttps://t.co/QRD1Gej24t - https://t.co/MAFWgWRJm5\n\n4. Amazon releases its first open AI model\n\nErgo has 1.1 trillion parameters, 55 billion active per token. Weights are on Hugging Face, free commercially; only AI resellers above $20 million in revenue need a deal. Benchmarks are mostly Amazon’s own.\n\nSources: TechCrunch - https://t.co/CnJkW5N3pt\nThe Decoder - https://t.co/qTd4ADjahd\n\n5. Huang admits Nvidia chips reached China\n\nAfter 11 hours of closed-door questioning by two House panels, Rep. Gregory Meeks said Huang conceded under oath that Nvidia chips reached China, reversing earlier denials. No transcript was released.\n\nSources: Engadget - https://t.co/UBPggnQKG9\nFortune - https://t.co/s7yuZkm9bk\n\n6. AI-driven hacks hit Canada’s government\n\nGlobal Affairs Canada found unauthorized activity on its export-permit portal on November 25, restoring service three days later. Officials say AI tools helped breach several departments. Data loss is unconfirmed.\n\nSources: BleepingComputer - https://t.co/PUeDFFc2o0\nTechCrunch - https://t.co/9ZJU5Iap2y\n\n#AI #LLM #AINews #Anthropic #Meta #Amazon",
+          "text_zh": "《人工智能每日新闻》· 2026 年 12 月 2 日\n\n1. Anthropic 把 Claude 放上 Apple Watch\n\n应用直接进入语音模式，所有套餐（含免费版）都能用。需要 watchOS 26 和已配对的 iPhone。未列出支持的手表型号。\n\n来源：TechCrunch、9to5Mac\n\n（原帖后文为当日其他 AI 新闻，略）",
+          "summary_zh": "Fady 的每日 AI 新闻汇总，第一条引用 TechCrunch 与 9to5Mac：需 watchOS 26 和配对 iPhone，未列出支持的手表型号",
+          "relation_zh": "补充了母帖没写的使用前提（watchOS 26、配对 iPhone），并给出 TechCrunch、9to5Mac 两个媒体来源；该条为汇总帖，仅第一条与本主题相关。",
+          "metrics": {
+            "likes": 0,
+            "retweets": null,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 73
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1080,
+              "h": 1350,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYh7FSjW8AEFizS.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-04T05:11:51+00:00"
+        }
+      ]
     },
     {
       "id": "2128552176729694556",
@@ -754,7 +1145,136 @@
       "note_tweet": {
         "text": "Introducing FLUX 3.1 Image. The fastest frontier image model in the world.\n\nModels should feel like responsive tools. Now you can generate and edit images in 3 seconds.\n\nNear-real-time speed, with better quality than Nano Banana 2.1.\n\nExcels at using multiple references with consistency, and precise, pixel-perfect edits.\n\nLicense the weights and customize to your data, IP, products, or visual style.\n\nLink to try it free in the thread."
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2128585372200587501",
+          "url": "https://x.com/Intelligence_ai/status/2128585372200587501",
+          "handle": "Intelligence_ai",
+          "display_name": "Intelligence (DesignArena)",
+          "avatar": "https://pbs.twimg.com/profile_images/2128007094620307456/7mKTAqqA_normal.jpg",
+          "verified": true,
+          "followers": 26876,
+          "created_at": "2026-12-03T20:21:14.000Z",
+          "lang": "en",
+          "text": "FLUX 3.1 Image by @bfl_ai is now available on DesignArena!\n\nFLUX 3.1 Image is Black Forest Labs’ latest image model, built for fast generation, multi-reference consistency, and precise edits. We gave FLUX 3.1 Image and Nano Banana 2.1 by @GoogleDeepMind the same cafe still life for five detail changes.\n\nBoth models show impressive precision. However, FLUX 3.1 Image is more consistent, with Nano Banana 2.1 darkening shadows across the edits and oversharpening letters in the menu.\n\nFLUX 3.1 Image was also 2.7x cheaper and 1.6x faster.\n\nCongrats to the @bfl_ai team on the launch!",
+          "text_zh": "DesignArena 现已上线 @bfl_ai 的 FLUX 3.1 Image！\n\nFLUX 3.1 Image 是 Black Forest Labs 的最新图像模型，主打快速生成、多参考一致性和精确编辑。我们让 FLUX 3.1 Image 和 @GoogleDeepMind 的 Nano Banana 2.1 对同一张咖啡馆静物图做五处细节修改。\n\n两个模型的精度都很出色，但 FLUX 3.1 Image 更一致：Nano Banana 2.1 在多次编辑中会让阴影变暗，并把菜单上的文字锐化过度。\n\nFLUX 3.1 Image 还便宜 2.7 倍、快 1.6 倍。\n\n祝贺 @bfl_ai 团队发布！",
+          "summary_zh": "DesignArena 用同一张咖啡馆静物图做 5 处编辑，对比 FLUX 3.1 Image 与 Nano Banana 2.1：前者更一致，且便宜 2.7 倍、快 1.6 倍",
+          "relation_zh": "第三方竞技场的实测对比视频，直接检验母帖“质量超过 Nano Banana 2.1、编辑一致性”的说法（属 DesignArena 的小样本测试）。",
+          "metrics": {
+            "likes": 46,
+            "retweets": null,
+            "replies": 3,
+            "quotes": 0,
+            "bookmarks": 6,
+            "views": 2395
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2128585346057416704/vid/avc1/1080x1080/AGEPbDHuSjVtsWB9.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2128585346057416704/img/yM5SHBYHA-KJ6BNf.jpg",
+              "duration_ms": 11900
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-04T05:11:51+00:00"
+        },
+        {
+          "id": "2128584872960888950",
+          "url": "https://x.com/ArtificialAnlys/status/2128584872960888950",
+          "handle": "ArtificialAnlys",
+          "display_name": "Artificial Analysis",
+          "avatar": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_normal.jpg",
+          "verified": true,
+          "followers": 187921,
+          "created_at": "2026-12-03T20:19:15.000Z",
+          "lang": "en",
+          "text": "Black Forest Labs has launched FLUX 3.1 Image, jumping 14 places on both AA-Image-T2I v2.1 (#7) and AA-Image-Editing v2.1 (#8) while cutting price by up to 69%\n\nFLUX 3.1 Image launches in two modes: FLUX 3.1 Image Quality ($30 per 1k images) and FLUX 3.1 Image Fast ($15 per 1k images). On Text to Image, both modes sit on the Quality vs Price frontier and are the highest-ranked models outside OpenAI and Microsoft AI, with Fast nearly matching Quality at half the price.\n\nIn Image Editing, Quality pulls further ahead of Fast (#8 vs #9), overtaking Seedream 5.5 and Nano Banana 2.1 and reaching #3 in Productivity & Knowledge Work.\n\nCongratulations to @bfl_ai on the launch!\n\nSee below for our detailed analysis 🧵",
+          "text_zh": "Black Forest Labs 推出 FLUX 3.1 Image，在 AA-Image-T2I v2.1（第 7）和 AA-Image-Editing v2.1（第 8）上均跃升 14 位，同时价格最多下降 69%。\n\nFLUX 3.1 Image 分两档：Quality（每千张 $30）和 Fast（每千张 $15）。文生图方面两档都落在质量-价格前沿上，是 OpenAI 与 Microsoft AI 之外排名最高的模型，Fast 以一半价格接近 Quality。\n\n图像编辑方面，Quality 进一步拉开与 Fast 的差距（第 8 对第 9），超过 Seedream 5.5 和 Nano Banana 2.1，并在“生产力与知识工作”类别排第 3。\n\n祝贺 @bfl_ai 发布！\n\n详细分析见下方串帖 🧵",
+          "summary_zh": "Artificial Analysis 独立评测：FLUX 3.1 Image Quality 文生图第 7、编辑第 8，各升 14 位，价格最多降 69%",
+          "relation_zh": "独立榜单数据，印证母帖的质量和速度定位，并给出 Quality/Fast 两档价格（$30/$15 每千张）和具体排名。",
+          "metrics": {
+            "likes": 161,
+            "retweets": null,
+            "replies": 33,
+            "quotes": 9,
+            "bookmarks": 32,
+            "views": 21512
+          },
+          "media": [
+            {
+              "type": "animated_gif",
+              "w": 1620,
+              "h": 1482,
+              "alt": null,
+              "mp4": "https://video.twimg.com/tweet_video/HYo_63YbAAAHOto.mp4",
+              "poster": "https://pbs.twimg.com/tweet_video_thumb/HYo_63YbAAAHOto.jpg"
+            }
+          ],
+          "media_types": [
+            "animated_gif"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-04T05:11:51+00:00"
+        },
+        {
+          "id": "2128584875733385289",
+          "url": "https://x.com/ArtificialAnlys/status/2128584875733385289",
+          "handle": "ArtificialAnlys",
+          "display_name": "Artificial Analysis",
+          "avatar": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_normal.jpg",
+          "verified": true,
+          "followers": 187921,
+          "created_at": "2026-12-03T20:19:16.000Z",
+          "lang": "en",
+          "text": "Both FLUX 3.1 Image Fast ($15/1k) and FLUX 3.1 Image Quality ($30/1k) join the Quality vs Price frontier on AA-Image-T2I v2.1, pushing Nano Banana 2.1 off the frontier\n\nReleased December 3, FLUX 3.1 Image is Black Forest Labs' latest unified Text to Image and Image Editing model, adding mask-based local editing and up to 16 MP output. We benchmarked both modes through BFL's API at 1024x1024.\n\n➤ Ranks: FLUX 3.1 Image Quality debuts at #7 on AA-Image-T2I v2.1 and #8 on AA-Image-Editing v2.1 (both 14-place jumps over FLUX 3 Image). FLUX 3.1 Image Fast debuts at #8 on Text to Image and #9 on Image Editing\n\n➤ Frontier: On Text to Image, both modes take new places on the Quality vs Price frontier between MAI-Image-2.7-Flash ($10.24/1k) and MAI-Image-2.7 ($34.82/1k), displacing Nano Banana 2.1 ($33.60/1k). Neither sits on the Image Editing frontier, where MAI-Image-2.7-Flash ($10.24/1k, #7) costs less and ranks higher\n\n➤ Price: $15 per 1k images for FLUX 3.1 Image Fast and $30 per 1k images for FLUX 3.1 Image Quality at 1 MP (input images included), down from $48 per 1k images for FLUX 3 Image\n\n➤ Availability: BFL Image Studio and the BFL API",
+          "text_zh": "FLUX 3.1 Image Fast（$15/千张）和 Quality（$30/千张）都进入 AA-Image-T2I v2.1 的质量-价格前沿，把 Nano Banana 2.1 挤出了前沿。\n\n12 月 3 日发布的 FLUX 3.1 Image 是 Black Forest Labs 最新的文生图与图像编辑统一模型，新增基于蒙版的局部编辑，输出最高 16 MP。我们通过 BFL 的 API 在 1024x1024 下测试了两档模式。\n\n➤ 排名：FLUX 3.1 Image Quality 在 AA-Image-T2I v2.1 排第 7、在 AA-Image-Editing v2.1 排第 8（均比 FLUX 3 Image 上升 14 位）；Fast 在文生图排第 8、图像编辑排第 9\n\n➤ 前沿：文生图方面，两档模式都进入了质量-价格前沿。（原帖后文略）",
+          "summary_zh": "Artificial Analysis 补充：两档模式进入质量-价格前沿，挤出 Nano Banana 2.1；新增蒙版局部编辑，最高 16 MP 输出",
+          "relation_zh": "补充了母帖没写的技术细节：蒙版局部编辑、最高 16 MP 输出，以及测试条件（BFL API、1024x1024）。",
+          "metrics": {
+            "likes": 11,
+            "retweets": null,
+            "replies": 1,
+            "quotes": 1,
+            "bookmarks": 0,
+            "views": 1946
+          },
+          "media": [
+            {
+              "type": "animated_gif",
+              "w": 1600,
+              "h": 900,
+              "alt": null,
+              "mp4": "https://video.twimg.com/tweet_video/HYpAALCaMAAW1uh.mp4",
+              "poster": "https://pbs.twimg.com/tweet_video_thumb/HYpAALCaMAAW1uh.jpg"
+            }
+          ],
+          "media_types": [
+            "animated_gif"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-04T05:11:51+00:00"
+        }
+      ]
     },
     {
       "id": "2128588193868222940",
@@ -1628,7 +2148,122 @@
       "note_tweet": {
         "text": "GOOGLE 🔥: Early look at the upcoming Computer Use on Antigravity! \n\nComputer Use lets Antigravity run desktop apps on macOS. Antigravity can open several apps simultaneously, each run by a different sub-agent. \n\nOpened apps will appear in a dedicated window, so users can see what's happening without leaving Antigravity. \n\nTesting time 👀"
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2128563086403723765",
+          "url": "https://x.com/LuminaBench/status/2128563086403723765",
+          "handle": "LuminaBench",
+          "display_name": "Lumina",
+          "avatar": "https://pbs.twimg.com/profile_images/2062955151820787712/m39pUS7O_normal.jpg",
+          "verified": false,
+          "followers": 19264,
+          "created_at": "2026-12-03T18:52:41.000Z",
+          "lang": "en",
+          "text": "Looks like Google are working on adding computer use to Antigravity\n\nThe desktop app added a Windows computer use driver yesterday and more stuff is in the cli update today about it https://t.co/p5RXJmqRCt",
+          "text_zh": "看起来谷歌正在给 Antigravity 加入 computer use\n\n桌面应用昨天新增了 Windows computer use 驱动，今天的 CLI 更新里也有更多相关内容。",
+          "summary_zh": "Lumina 发现：Antigravity 桌面端已新增 Windows computer use 驱动，CLI 更新中也有相关内容",
+          "relation_zh": "从二进制/更新内容侧佐证母帖的抢先预览：Computer Use 的代码已在客户端出现，且不只限于 macOS。",
+          "metrics": {
+            "likes": 232,
+            "retweets": null,
+            "replies": 13,
+            "quotes": 7,
+            "bookmarks": 33,
+            "views": 21955
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 581,
+              "h": 337,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYorUA3XIAA1kaG.png"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-04T05:11:51+00:00"
+        },
+        {
+          "id": "2128145917215748551",
+          "url": "https://x.com/StatsWire/status/2128145917215748551",
+          "handle": "StatsWire",
+          "display_name": "Stats Wire",
+          "avatar": "https://pbs.twimg.com/profile_images/1739307409783631872/-vcmtbTP_normal.jpg",
+          "verified": false,
+          "followers": 4392,
+          "created_at": "2026-12-02T15:15:00.000Z",
+          "lang": "en",
+          "text": "BIG discovery for Google Antigravity users on Windows!\n\nThe latest Insiders build (1.0.20261202110038) contains the first explicit feature flag for Windows computer use:\n\n'enable-agy-hub-cua-windows'\n\nOther new additions:\n\n• Unread message tracking for remote agents\n• Separate unread indicators for DMs and group chats\n• Real-time agent session updates\n• Improved desktop automation guardrails\n• New dictation feature flag\n\nGoogle is also adding restrictions to prevent computer-use agents from controlling password managers, terminals, system settings and code editors.\n\nWindows computer use isn't available yet, but the groundwork is now in the binary.\n\nGoogle is cooking.",
+          "text_zh": "Google Antigravity 的 Windows 用户有重大发现！\n\n最新 Insiders 构建（1.0.20261202110038）里出现了首个明确的 Windows computer use 功能开关：'enable-agy-hub-cua-windows'。\n\n其他新增：\n• 远程 Agent 的未读消息追踪\n• 私信与群聊分开的未读提示\n• Agent 会话实时更新\n• 改进的桌面自动化护栏\n• 新的听写功能开关\n\n谷歌还在增加限制，防止 computer use Agent 控制密码管理器、终端、系统设置和代码编辑器。\n\nWindows 版 computer use 尚未上线，但底层代码已经进入二进制。",
+          "summary_zh": "Stats Wire 在 Insiders 构建中发现 Windows computer use 功能开关，并提到将限制 Agent 操作密码管理器、终端、系统设置和编辑器",
+          "relation_zh": "补充了母帖之外的细节：Windows 版开关与安全护栏（禁止控制密码管理器等），说明功能尚未上线。",
+          "metrics": {
+            "likes": 41,
+            "retweets": null,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 3,
+            "views": 3469
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-04T05:11:51+00:00"
+        },
+        {
+          "id": "2128623020118057115",
+          "url": "https://x.com/Dav338876/status/2128623020118057115",
+          "handle": "Dav338876",
+          "display_name": "小梦梦",
+          "avatar": "https://pbs.twimg.com/profile_images/2098137297640357888/8MippWQ0_normal.jpg",
+          "verified": false,
+          "followers": 13089,
+          "created_at": "2026-12-03T22:50:50.000Z",
+          "lang": "zh",
+          "text": "🚨 Antigravity 原生 Computer Use 马上来！\n\n原生 Computer Use：\n\n• 直接操作 macOS 原生应用\n• 独立窗口实时展示操作过程\n• 专用 Computer Use 子代理\n• 支持多个子代理协作\n• Windows 版本疑似也在开发中 https://t.co/tjkNz60r23",
+          "text_zh": "🚨 Antigravity 原生 Computer Use 马上来！\n\n原生 Computer Use：\n\n• 直接操作 macOS 原生应用\n• 独立窗口实时展示操作过程\n• 专用 Computer Use 子代理\n• 支持多个子代理协作\n• Windows 版本疑似也在开发中",
+          "summary_zh": "中文转述：Antigravity 原生 Computer Use 即将上线，可操作 macOS 原生应用，配专用子代理并支持多子代理协作",
+          "relation_zh": "给中文读者的要点清单，与母帖的多应用、子 Agent 描述一致，并提到 Windows 版疑似在开发。",
+          "metrics": {
+            "likes": 2,
+            "retweets": null,
+            "replies": 5,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 470
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1672,
+              "h": 941,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYpjWSyacAAjPz3.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-04T05:11:51+00:00"
+        }
+      ]
     },
     {
       "id": "2128543574862290961",
