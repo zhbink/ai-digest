@@ -167,7 +167,148 @@
       "external_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
       "note_tweet": null,
       "x_long": false,
-      "article_summary_zh": "Kaplan 回应 OpenAI 首席科学家 Jakub Pachocki 的提议，公开了 Anthropic 历代 Claude 的预训练损失曲线，以及 Anthropic 内部版能力指数 AECI 的走势，图中包括已发布模型和最强的内部部署模型。文章指出损失是很好的研究工具，但作为“限速”指标有三个缺陷：看不到强化学习带来的能力提升（如 GPT-4o、o1、o3 损失几乎不变，AECI 却从 127 升到 149）；容易被刻意或无意地“刷”；只限制预训练会促使各家转向风险可能更大的 RL 扩张。他还透露，今年发布的多数 Claude 模型（包括推动前沿的模型）训练算力低于 1e26 FLOPs，算法进步才是能力增长的主因。结论是限速机制需要组合多种指标，并配合嵌入式评估员审计，以及 Dario 提出的“新模型训练后若干天内不用于 AI 能力研发”的延迟方案。"
+      "article_summary_zh": "Kaplan 回应 OpenAI 首席科学家 Jakub Pachocki 的提议，公开了 Anthropic 历代 Claude 的预训练损失曲线，以及 Anthropic 内部版能力指数 AECI 的走势，图中包括已发布模型和最强的内部部署模型。文章指出损失是很好的研究工具，但作为“限速”指标有三个缺陷：看不到强化学习带来的能力提升（如 GPT-4o、o1、o3 损失几乎不变，AECI 却从 127 升到 149）；容易被刻意或无意地“刷”；只限制预训练会促使各家转向风险可能更大的 RL 扩张。他还透露，今年发布的多数 Claude 模型（包括推动前沿的模型）训练算力低于 1e26 FLOPs，算法进步才是能力增长的主因。结论是限速机制需要组合多种指标，并配合嵌入式评估员审计，以及 Dario 提出的“新模型训练后若干天内不用于 AI 能力研发”的延迟方案。",
+      "attached_posts": [
+        {
+          "id": "2128936640332611630",
+          "url": "https://x.com/choblin29/status/2128936640332611630",
+          "handle": "choblin29",
+          "display_name": "Choblin",
+          "avatar": "https://pbs.twimg.com/profile_images/2085656969873149952/dDMt4puX_normal.jpg",
+          "verified": false,
+          "followers": 6610,
+          "created_at": "2026-12-04T19:37:03.000Z",
+          "lang": "en",
+          "text": "🚨ANTHROPIC CO-FOUNDER & CHIEF SCIENCE OFFICER JARED KAPLAN JUST DROPPED ANTHROPIC’S INTERNAL PRETRAINING LOSS CURVE, WITH SOME WILD CONFESSIONS BURIED INSIDE\n\nResponding to OpenAI Chief Scientist Jakub Pachocki’s pacing proposal, Kaplan pushed back on using pretraining loss as…",
+          "text_zh": "🚨Anthropic 联合创始人兼首席科学官 Jared Kaplan 刚刚公开了 Anthropic 内部的预训练损失曲线，里面藏着一些惊人的“坦白”\n\n针对 OpenAI 首席科学家 Jakub Pachocki 的“节奏”提议，Kaplan 反驳了以预训练损失作为……（原文截断）",
+          "summary_zh": "带三张图：Kaplan 回应 OpenAI 的节奏提议，反对用预训练损失作为前沿 AI 的限速指标",
+          "relation_zh": "配了 Kaplan 原帖的三张图，交代这次公开是在回应 OpenAI 的 Pachocki；标题较夸张，结论以原帖为准。",
+          "metrics": {
+            "likes": 65,
+            "retweets": 4,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 55,
+            "views": 13687
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1621,
+              "h": 607,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYt_xaYWMAAukUc.jpg"
+            },
+            {
+              "type": "photo",
+              "w": 1039,
+              "h": 768,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYt_2GPWYAAMU4Y.jpg"
+            },
+            {
+              "type": "photo",
+              "w": 1533,
+              "h": 568,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYuADN6WkAAg5eO.jpg"
+            }
+          ],
+          "media_types": [
+            "photo",
+            "photo",
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "id": "2128938105885409436",
+          "url": "https://x.com/aitoolboxnews/status/2128938105885409436",
+          "handle": "aitoolboxnews",
+          "display_name": "AI Toolbox",
+          "avatar": "https://pbs.twimg.com/profile_images/2127420882423279616/W6LCaGsL_normal.jpg",
+          "verified": false,
+          "followers": 182807,
+          "created_at": "2026-12-04T19:42:52.000Z",
+          "lang": "en",
+          "text": "Anthropic just published the pretraining loss curve for its Claude models, showing 3 internal models with lower loss than anything it has released.\n\nChief Science Officer Jared Kaplan shared it in response to OpenAI, which published its own loss trend last month.",
+          "text_zh": "Anthropic 刚刚公布了 Claude 系列模型的预训练损失曲线，其中有 3 个内部模型的损失低于任何已发布模型。\n\n首席科学官 Jared Kaplan 为回应 OpenAI 上月公布的损失趋势而分享了这张图。",
+          "summary_zh": "AI Toolbox：Kaplan 的曲线里有 3 个未发布内部模型，损失低于所有已发布的 Claude",
+          "relation_zh": "点出母帖图里最关键的信息——三个未发布的内部模型，并说明这是对 OpenAI 上月做法的回应。",
+          "metrics": {
+            "likes": 4,
+            "retweets": 3,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 3,
+            "views": 1514
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2400,
+              "h": 1350,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYuB0DeWgAAH4ga.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "id": "2128992755158241689",
+          "url": "https://x.com/andrewontech/status/2128992755158241689",
+          "handle": "andrewontech",
+          "display_name": "Andrew",
+          "avatar": "https://pbs.twimg.com/profile_images/2119934159229706241/_7lXhYNf_normal.jpg",
+          "verified": false,
+          "followers": 178,
+          "created_at": "2026-12-04T23:20:02.000Z",
+          "lang": "en",
+          "text": "🚨 BREAKING: anthropic just published its pretraining loss curve, internal models included.\n\njared kaplan: most claude models released this year used under 1e26 FLOPs. the big jumps came from RL, not loss.\n\nbetter methods > bigger runs.",
+          "text_zh": "🚨 突发：Anthropic 刚公布了包含内部模型的预训练损失曲线。\n\nJared Kaplan：今年发布的大多数 Claude 模型训练算力低于 1e26 FLOPs。真正的大幅进步来自 RL，而不是损失下降。\n\n更好的方法 > 更大的训练规模。",
+          "summary_zh": "总结要点：今年多数 Claude 训练算力低于 1e26 FLOPs，大幅提升来自 RL 而非损失",
+          "relation_zh": "一句话概括 Kaplan 的核心论点；这是二手转述，措辞比原帖更强，应以原帖为准。",
+          "metrics": {
+            "likes": 1,
+            "retweets": null,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 46
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1200,
+              "h": 675,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYuzoPTWUAAlQ1F.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-05T08:30:00+00:00"
+        }
+      ]
     },
     {
       "id": "2128672205282435077",
@@ -329,7 +470,130 @@
         "text": "Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! 🎉\n\n⚡ Qwen4-35B-A3B:\n- A native multimodal MoE model (35B total, 3B activated), 1M-token native context.\n- Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size.\n- Enhanced agentic capabilities for professional tasks, excelling in practical scenarios like long-document analysis, enterprise knowledge bases, and edge deployment. \n\nRuns on a single GPU when quantized. Try the model and start building. 👇\n- Hugging Face: \nhttps://t.co/ra5GxhM1qD\n- ModelScope: \nhttps://t.co/6GVnJG8E0d"
       },
       "x_long": true,
-      "article_summary_zh": "模型卡介绍，Qwen4 架构采用线性注意力与稀疏注意力混合设计，长序列推理更快、KV 缓存占用大幅降低，从而原生支持 100 万 token 上下文，并引入 n-gram 嵌入在不增加算力和显存的前提下提升质量。官方称 Qwen4 在长周期 Agent 任务上进步明显，在前端、3D 建模和游戏开发等可视化创意类编程上也更强。旗舰 Qwen4-Max 是面向长周期 Agent 应用的超稀疏模型，Qwen4 开源系列会陆续发布，35B-A3B 是第一款。权重兼容 Transformers、vLLM、SGLang 等框架，官方 API 名为 qwen4-35b-a3b；页面列出的评测包括 GPQA Diamond 86.9、Deep SWE 61.8。"
+      "article_summary_zh": "模型卡介绍，Qwen4 架构采用线性注意力与稀疏注意力混合设计，长序列推理更快、KV 缓存占用大幅降低，从而原生支持 100 万 token 上下文，并引入 n-gram 嵌入在不增加算力和显存的前提下提升质量。官方称 Qwen4 在长周期 Agent 任务上进步明显，在前端、3D 建模和游戏开发等可视化创意类编程上也更强。旗舰 Qwen4-Max 是面向长周期 Agent 应用的超稀疏模型，Qwen4 开源系列会陆续发布，35B-A3B 是第一款。权重兼容 Transformers、vLLM、SGLang 等框架，官方 API 名为 qwen4-35b-a3b；页面列出的评测包括 GPQA Diamond 86.9、Deep SWE 61.8。",
+      "attached_posts": [
+        {
+          "id": "2128919833559654436",
+          "url": "https://x.com/arena/status/2128919833559654436",
+          "handle": "arena",
+          "display_name": "Arena.ai",
+          "avatar": "https://pbs.twimg.com/profile_images/2017015061454438400/iNKfXZ_I_normal.jpg",
+          "verified": true,
+          "followers": 246175,
+          "created_at": "2026-12-04T18:30:16.000Z",
+          "lang": "en",
+          "text": "Qwen4-35B-A3B details and highlights from @Alibaba_Qwen:\n\n- Size and context: 35B total parameters, 3B active per token, 1M-token context window.\n- Pricing: Qwen Cloud charges $0.06 per million input tokens, $0.48 per million output tokens, and $0.003 per million cache-read tokens. Agent Arena's median cost per task is $0.10.\n- Alibaba doesn't publish a tokens-per-second figure.",
+          "text_zh": "Arena 整理的 Qwen4-35B-A3B 要点：\n\n- 规模与上下文：总参数 35B，每 token 激活 3B，上下文窗口 1M token。\n- 定价：Qwen Cloud 输入 $0.06/百万 token，输出 $0.48/百万 token，缓存读取 $0.003/百万 token；Agent Arena 单任务成本中位数 $0.10。\n- 阿里没有公布每秒 token 数。",
+          "summary_zh": "Arena 汇总 Qwen4-35B-A3B：35B/3B 激活、1M 上下文、输出 $0.48/百万 token，单任务中位成本 $0.10",
+          "relation_zh": "评测平台给出母帖没写的定价和实测单任务成本，并指出官方未披露推理速度。",
+          "metrics": {
+            "likes": 9,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 2,
+            "views": 3500
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "id": "2129049330615210160",
+          "url": "https://x.com/xlrxin/status/2129049330615210160",
+          "handle": "xlrxin",
+          "display_name": "法斯特",
+          "avatar": "https://pbs.twimg.com/profile_images/2006976976717070336/QbzfZ0Ap_normal.jpg",
+          "verified": false,
+          "followers": 53,
+          "created_at": "2026-12-05T03:04:50.000Z",
+          "lang": "zh",
+          "text": "刚测了4070+64g 跑30G的Qwen4-35B-A3B-UD-Q4_K_M 和 33G的Qwen4-35B-A3B-abliterated-Mix-33G ,速度都在40-45左右,响应速度很快,应该还有优化空间.",
+          "text_zh": "刚测了4070+64g 跑30G的Qwen4-35B-A3B-UD-Q4_K_M 和 33G的Qwen4-35B-A3B-abliterated-Mix-33G ,速度都在40-45左右,响应速度很快,应该还有优化空间.",
+          "summary_zh": "带视频实测：RTX 4070 + 64GB 内存跑 Qwen4-35B-A3B Q4_K_M，约 40–45 tok/s",
+          "relation_zh": "消费级显卡本地运行的真实速度和演示视频，对应母帖“量化后可单卡运行”的说法。",
+          "metrics": {
+            "likes": 0,
+            "retweets": null,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 89
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1788,
+              "h": 1814,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/amplify_video_thumb/2129049094329098240/img/xt4MPXtwmeCJPQ9E.jpg"
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "id": "2129015277144637579",
+          "url": "https://x.com/Seyoon_Han/status/2129015277144637579",
+          "handle": "Seyoon_Han",
+          "display_name": "Seyoon Han",
+          "avatar": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+          "verified": false,
+          "followers": 5,
+          "created_at": "2026-12-05T00:49:31.000Z",
+          "lang": "en",
+          "text": "Trying Qwen4-35B-A3B in llama.cpp? The Hugging Face launch post says :Q6_K, but ggml-org rebuilt the GGUF repo this morning and Q6_K isn't in it anymore. Drop the tag and you get Q4_K_M, about 33 GB in 3 shards. --spec-type draft-mtp --spec-draft-n-max 3 turns on the MTP draft head. Older llama.cpp builds can't load qwen4_moe, so update first.",
+          "text_zh": "在 llama.cpp 里试 Qwen4-35B-A3B？Hugging Face 发布文章写的是 :Q6_K，但 ggml-org 今早重建了 GGUF 仓库，Q6_K 已不在其中。去掉标签会得到约 33 GB、3 个分片的 Q4_K_M。--spec-type draft-mtp --spec-draft-n-max 3 可开启 MTP 草稿头。旧版 llama.cpp 无法加载 qwen4_moe，需先更新。",
+          "summary_zh": "llama.cpp 踩坑：Qwen4 GGUF 仓库已重建，Q6_K 标签失效，需用 Q4_K_M 并升级到支持 qwen4_moe 的版本",
+          "relation_zh": "本地部署的实用提醒，补充母帖没涉及的 GGUF 与 MTP 推测解码用法；账号很小，属个人实测。",
+          "metrics": {
+            "likes": 0,
+            "retweets": null,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 3
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1520,
+              "h": 870,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYvICBrXkAA1p6m.jpg"
+            },
+            {
+              "type": "photo",
+              "w": 1273,
+              "h": 426,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYvICBpXMAAtwkz.png"
+            }
+          ],
+          "media_types": [
+            "photo",
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-05T08:30:00+00:00"
+        }
+      ]
     },
     {
       "id": "2128970780583354567",
@@ -843,7 +1107,132 @@
         "text": "Copilot Fusion in GitHub Copilot leads the Artificial Analysis Coding Agent Index with a score of 60, at a third of the Cost per Task of Claude Opus 5.5 in Claude Code\n\nCopilot Fusion orchestrates requests using multiple model families such as models from Anthropic and OpenAI. In the GitHub Copilot CLI, Copilot Fusion (max) scores 60 on the Coding Agent Index v2.1, 1 point ahead of Gemini 4 Neon in Antigravity CLI (xhigh, 59), and 2 points ahead of Claude Fable 5.2 in Claude Code (xhigh, 58) and Devin Fusion with Claude Opus 5.5 (max) + GPT-6 Luna (high) (58).\n\nKey takeaways:\n\n➤ Lower Cost per Task than other leading agents: Copilot Fusion sits on the Coding Agent Index vs. Cost per Task Pareto frontier at $4.13 per task. That compares with $6.86 for Gemini 4 Neon (xhigh), $8.75 for Devin Fusion and $12.61 for Claude Opus 5.5 in Claude Code (max).\n\n➤ Leads Terminal-Bench 4.1: Copilot Fusion scores 71% on Terminal-Bench 4.1, ahead of Claude Opus 5.5 in Claude Code (max, 65%) and Gemini 4 Neon (65%). It scores 63% on SWE-Atlas-QnA-AA, behind Devin Fusion (68%) and Claude Opus 5.5 in Claude Code (max, 66%). On FrontierCode 2.0 it scores 46%, behind Claude Fable 5.2 (xhigh, 49%).\n\n➤ Half the tokens of Opus 5.5 in Claude Code: Copilot Fusion uses 7.7M tokens per task, compared with 15.9M for Claude Opus 5.5 in Claude Code (max), 13.8M for Gemini 4 Neon (xhigh) and 12.4M for Devin Fusion."
       },
       "x_long": true,
-      "article_summary_zh": "Artificial Analysis 的编程 Agent 指数 v2.1 显示，GitHub Copilot CLI 中的 Copilot Fusion（max）以 60 分排名第一，领先 Antigravity CLI 中的 Gemini 4 Neon（59）、Claude Code 中的 Fable 5.2 和 Devin Fusion（均为 58）。Copilot Fusion 通过编排 Anthropic、OpenAI 等多家模型完成任务，单任务成本 4.13 美元，处于得分-成本帕累托前沿，而 Claude Code 跑 Opus 5.5（max）为 12.61 美元。它在 Terminal-Bench 4.1 上以 71% 领先，但在 SWE-Atlas-QnA-AA（63%）和 FrontierCode 2.0（46%）上并非第一。每个任务平均消耗 770 万 token，约为 Claude Code + Opus 5.5 的一半。"
+      "article_summary_zh": "Artificial Analysis 的编程 Agent 指数 v2.1 显示，GitHub Copilot CLI 中的 Copilot Fusion（max）以 60 分排名第一，领先 Antigravity CLI 中的 Gemini 4 Neon（59）、Claude Code 中的 Fable 5.2 和 Devin Fusion（均为 58）。Copilot Fusion 通过编排 Anthropic、OpenAI 等多家模型完成任务，单任务成本 4.13 美元，处于得分-成本帕累托前沿，而 Claude Code 跑 Opus 5.5（max）为 12.61 美元。它在 Terminal-Bench 4.1 上以 71% 领先，但在 SWE-Atlas-QnA-AA（63%）和 FrontierCode 2.0（46%）上并非第一。每个任务平均消耗 770 万 token，约为 Claude Code + Opus 5.5 的一半。",
+      "attached_posts": [
+        {
+          "id": "2128913324612219128",
+          "url": "https://x.com/satyanadella/status/2128913324612219128",
+          "handle": "satyanadella",
+          "display_name": "Satya Nadella",
+          "avatar": "https://pbs.twimg.com/profile_images/1221837516816306177/_Ld4un5A_normal.jpg",
+          "verified": false,
+          "followers": 9540059,
+          "created_at": "2026-12-04T18:04:24.000Z",
+          "lang": "en",
+          "text": "Copilot Fusion is now #1 on the @ArtificialAnlys Agent Index, delivering the highest quality of any coding agent tested, at up to 67% lower cost per task.",
+          "text_zh": "Copilot Fusion 现已登顶 @ArtificialAnlys Agent 指数，在所有被测编码 Agent 中质量最高，每个任务成本最多降低 67%。",
+          "summary_zh": "微软 CEO 纳德拉亲自转发：Copilot Fusion 登顶 Artificial Analysis Agent 指数，单任务成本最多低 67%",
+          "relation_zh": "微软官方高层背书，确认榜单结论和“最多低 67%”的成本说法。",
+          "metrics": {
+            "likes": 1557,
+            "retweets": 125,
+            "replies": 182,
+            "quotes": 55,
+            "bookmarks": 224,
+            "views": 192645
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2668,
+              "h": 2048,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYtcaPMXIAAtuYe.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "id": "2128897427465707825",
+          "url": "https://x.com/ArtificialAnlys/status/2128897427465707825",
+          "handle": "ArtificialAnlys",
+          "display_name": "Artificial Analysis",
+          "avatar": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_normal.jpg",
+          "verified": true,
+          "followers": 189123,
+          "created_at": "2026-12-04T17:01:14.000Z",
+          "lang": "en",
+          "text": "Copilot Fusion sits on the Coding Agent Index vs. Cost per Task Pareto frontier. At $4.13 per task, Copilot Fusion costs about a third of Claude Opus 5.5 in Claude Code (max, $12.61) and less than half of Devin Fusion ($8.75), while scoring 2 points higher than both.",
+          "text_zh": "Copilot Fusion 位于编码 Agent 指数与单任务成本的帕累托前沿。每任务 $4.13，约为 Claude Code 中 Claude Opus 5.5（max，$12.61）的三分之一，不到 Devin Fusion（$8.75）的一半，同时得分比两者都高 2 分。",
+          "summary_zh": "Artificial Analysis 官方成本图：Copilot Fusion 每任务 $4.13，Opus 5.5 为 $12.61，Devin Fusion 为 $8.75",
+          "relation_zh": "榜单发布方的官方成本—得分帕累托图，给出母帖里“三分之一成本”的具体数字。",
+          "metrics": {
+            "likes": 51,
+            "retweets": 4,
+            "replies": 3,
+            "quotes": 0,
+            "bookmarks": 8,
+            "views": 15498
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2604,
+              "h": 1136,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYtccU-XUAADCfl.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "id": "2128897429600661587",
+          "url": "https://x.com/ArtificialAnlys/status/2128897429600661587",
+          "handle": "ArtificialAnlys",
+          "display_name": "Artificial Analysis",
+          "avatar": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_normal.jpg",
+          "verified": true,
+          "followers": 189123,
+          "created_at": "2026-12-04T17:01:14.000Z",
+          "lang": "en",
+          "text": "Copilot Fusion in GitHub Copilot CLI leads Terminal-Bench 4.1 with 71%, ahead of Claude Opus 5.5 in Claude Code (max, 65%) and Gemini 4 Neon in Antigravity CLI (xhigh, 65%). Copilot Fusion scores 63% on SWE-Atlas-QnA-AA and 46% on FrontierCode 2.0.",
+          "text_zh": "GitHub Copilot CLI 中的 Copilot Fusion 以 71% 领跑 Terminal-Bench 4.1，领先 Claude Code 中的 Claude Opus 5.5（max，65%）和 Antigravity CLI 中的 Gemini 4 Neon（xhigh，65%）。Copilot Fusion 在 SWE-Atlas-QnA-AA 得 63%，在 FrontierCode 2.0 得 46%。",
+          "summary_zh": "Artificial Analysis 分项成绩：Copilot Fusion 在 Terminal-Bench 4.1 拿 71% 居首，FrontierCode 2.0 只有 46%",
+          "relation_zh": "分项成绩显示并非全面领先（FrontierCode 2.0 落后 Claude Fable 5.2），可校准“登顶”的含义。",
+          "metrics": {
+            "likes": 21,
+            "retweets": 2,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 5858
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2668,
+              "h": 936,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYtcezUXMAAApt3.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-05T08:30:00+00:00"
+        }
+      ]
     },
     {
       "id": "2128748022334931399",
@@ -1171,7 +1560,122 @@
         "text": "抖音竟然推出了官方 Cli，刚安装试了下，不赖！\n\n安装后让用抖音扫码登录，然后可以做这些：\n\n1. 上传视频、设封面、加话题、选可见范围，直接投稿\n\n2. 查作品列表、粉丝数，提取作品文字\n\n3. 读评论、回评论\n\n4. 搜视频、图文、用户，还能以图搜图\n\n5. 查自己的观看、评论、搜索历史和收藏\n\n最有意思竟然还有个 AI 分身，可设定人设、克隆音色，在私聊、评论区里替你回复。\n\n输出全是 JSON，完全为 Agent 设计。\n\n发下面链接给你的 Agent 安装就行：\nhttps://t.co/U0DGHkJxkm"
       },
       "x_long": true,
-      "article_summary_zh": "官方安装指南显示，抖音开放 CLI 支持 macOS、Linux 和 Windows（Intel/AMD 与 ARM64），安装脚本会同时装好 CLI 和配套 Agent Skill，默认放在 ~/.agents/skills/douyin-open-cli/，也可指定到 Codex 等 Agent 的 Skill 目录。登录通过 douyin-open-cli auth login 扫码授权，并为 Agent 提供非阻塞的 --begin/--complete 两步流程，二维码以 PNG 路径返回便于 Agent 展示。所有写入操作都需要用户确认并加 --yes，可先用 --dry-run 预览。CLI 每 24 小时自动检查更新并在 macOS/Linux 上自升级，Windows 暂需重新运行安装脚本。"
+      "article_summary_zh": "官方安装指南显示，抖音开放 CLI 支持 macOS、Linux 和 Windows（Intel/AMD 与 ARM64），安装脚本会同时装好 CLI 和配套 Agent Skill，默认放在 ~/.agents/skills/douyin-open-cli/，也可指定到 Codex 等 Agent 的 Skill 目录。登录通过 douyin-open-cli auth login 扫码授权，并为 Agent 提供非阻塞的 --begin/--complete 两步流程，二维码以 PNG 路径返回便于 Agent 展示。所有写入操作都需要用户确认并加 --yes，可先用 --dry-run 预览。CLI 每 24 小时自动检查更新并在 macOS/Linux 上自升级，Windows 暂需重新运行安装脚本。",
+      "attached_posts": [
+        {
+          "id": "2128851859053961292",
+          "url": "https://x.com/Joeynqsc/status/2128851859053961292",
+          "handle": "Joeynqsc",
+          "display_name": "Joey",
+          "avatar": "https://pbs.twimg.com/profile_images/2117038915114647552/3uh8r4oK_normal.jpg",
+          "verified": false,
+          "followers": 3459,
+          "created_at": "2026-12-04T14:00:10.000Z",
+          "lang": "zh",
+          "text": "抖音这两天官宣官方 CLI 安装方式就一句话：把这段话发给你的 AI Agent 🤯\n我第一反应是 这不就是 Karpathy 一年半前在 YC 台上说的那件事吗！！",
+          "text_zh": "抖音这两天官宣官方 CLI 安装方式就一句话：把这段话发给你的 AI Agent 🤯\n我第一反应是 这不就是 Karpathy 一年半前在 YC 台上说的那件事吗！！",
+          "summary_zh": "带视频：抖音官方 CLI 的安装只需把一段话发给 AI Agent，类比 Karpathy 的“文档应该直接给 Agent 读”",
+          "relation_zh": "带安装演示视频，说明官方 CLI 的上手方式；观点部分是作者的类比，不是官方说法。",
+          "metrics": {
+            "likes": 0,
+            "retweets": null,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 34
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/amplify_video_thumb/2128851771229450240/img/YWOM71SzuWTL3uL9.jpg"
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "id": "2129127919461261409",
+          "url": "https://x.com/liyue_ai/status/2129127919461261409",
+          "handle": "liyue_ai",
+          "display_name": "李岳",
+          "avatar": "https://pbs.twimg.com/profile_images/1995020278733443076/PAOgmVtW_normal.jpg",
+          "verified": false,
+          "followers": 63434,
+          "created_at": "2026-12-05T08:17:07.000Z",
+          "lang": "zh",
+          "text": "这反转来的也太快了吧？？？\n\n昨天还说字节够开放，把抖音CLI都放出来了，没想到立马又给“阉割”了😅\n\n12月3日晚，抖音开放平台上线官方命令行工具douyin-open-cli，配一份 Agent Skill，专门给 Claude Code、Codex 这类AI智能体用。\n\n大伙儿还没兴奋完，字节就开始封闭接口了。",
+          "text_zh": "这反转来的也太快了吧？？？\n\n昨天还说字节够开放，把抖音CLI都放出来了，没想到立马又给“阉割”了😅\n\n12月3日晚，抖音开放平台上线官方命令行工具douyin-open-cli，配一份 Agent Skill，专门给 Claude Code、Codex 这类AI智能体用。\n\n大伙儿还没兴奋完，字节就开始封闭接口了。",
+          "summary_zh": "李岳跟进：抖音 CLI 上线不到两天就收回部分接口，被指“阉割”",
+          "relation_zh": "关键后续：母帖说能投稿、回评论，但这条称接口已被收紧；另有网友称新版只剩查数据、提文案、看收藏，需以官方文档为准。",
+          "metrics": {
+            "likes": 0,
+            "retweets": null,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 181
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1024,
+              "h": 1536,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYwuC_daAAARRJQ.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "id": "2128853277018365966",
+          "url": "https://x.com/BruceJia1/status/2128853277018365966",
+          "handle": "BruceJia1",
+          "display_name": "阿强（考雅思版）",
+          "avatar": "https://pbs.twimg.com/profile_images/2022143796864229377/GbY93EkU_normal.jpg",
+          "verified": false,
+          "followers": 587,
+          "created_at": "2026-12-04T14:05:48.000Z",
+          "lang": "zh",
+          "text": "抖音开放平台12月3日上线了官方命令行工具 douyin-open-cli。用抖音扫码授权之后，AI Agent 能读账号的作品列表、观看和搜索历史，能直接投稿发视频、拉评论区并回复，评论列表单页最多50条。\n\n一共9个命令分组，连 AI 分身都能命令行创建和管理。",
+          "text_zh": "抖音开放平台12月3日上线了官方命令行工具 douyin-open-cli。用抖音扫码授权之后，AI Agent 能读账号的作品列表、观看和搜索历史，能直接投稿发视频、拉评论区并回复，评论列表单页最多50条。\n\n一共9个命令分组，连 AI 分身都能命令行创建和管理。",
+          "summary_zh": "douyin-open-cli 能力清单：读作品和历史、投稿、拉评论并回复，共 9 个命令分组，含 AI 分身",
+          "relation_zh": "给出上线时的完整能力范围（9 个命令分组、评论单页 50 条），可与李岳“被收回”的说法对照。",
+          "metrics": {
+            "likes": 0,
+            "retweets": null,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 41
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-05T08:30:00+00:00"
+        }
+      ]
     },
     {
       "id": "2128985771411673205",
@@ -1445,7 +1949,112 @@
         "text": "DEEPSEEK 🔥: As reported by Bloomberg, DeepSeek may not be able to open source all of their models in the future due to growing safety concerns. \n\nThis will likely be true for all open weight models eventually. \n\nIt is also something that can easily drive compute prices up over time.\n\n“We leave in the era of underpriced compute”"
       },
       "x_long": true,
-      "article_summary_zh": "彭博社报道称，DeepSeek 可能因安全问题限制未来的开源发布，并非所有模型都会继续开放权重。testingcatalog 认为这一趋势最终可能波及所有开源权重模型，届时自建推理的需求和算力价格都可能上升。"
+      "article_summary_zh": "彭博社报道称，DeepSeek 可能因安全问题限制未来的开源发布，并非所有模型都会继续开放权重。testingcatalog 认为这一趋势最终可能波及所有开源权重模型，届时自建推理的需求和算力价格都可能上升。",
+      "attached_posts": [
+        {
+          "id": "2128866938021699701",
+          "url": "https://x.com/FegaPierre/status/2128866938021699701",
+          "handle": "FegaPierre",
+          "display_name": "PEF",
+          "avatar": "https://pbs.twimg.com/profile_images/2039936997209366528/Dam-jzdg_normal.jpg",
+          "verified": false,
+          "followers": 989,
+          "created_at": "2026-12-04T15:00:05.000Z",
+          "lang": "en",
+          "text": "On December 3, the two Chinese labs that built the reputation of open weights set the same condition: they will publish, but only after checks.\n\nDeepSeek put online a summary of its systemic risk management policy. According to Reuters, the company sets out the conditions under…",
+          "text_zh": "12 月 3 日，打下开放权重名声的两家中国实验室设定了同一个条件：会发布，但要先过检查。\n\nDeepSeek 在线公布了其系统性风险管理政策摘要。据路透社报道，该公司列出了……（原文截断）",
+          "summary_zh": "PEF 配图：DeepSeek 公布系统性风险管理政策摘要，路透社称其对最强模型设定发布条件",
+          "relation_zh": "政策原文层面的补充：不是“不再开源”，而是越过风险线的模型才会被拦下；注意此帖转述路透社，与母帖的彭博来源互相印证。",
+          "metrics": {
+            "likes": 0,
+            "retweets": null,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 45
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1280,
+              "h": 720,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYrFIT3WoAAlgnJ.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "id": "2128791438104137753",
+          "url": "https://x.com/agravaani/status/2128791438104137753",
+          "handle": "agravaani",
+          "display_name": "Abhishek Puri",
+          "avatar": "https://pbs.twimg.com/profile_images/2125382146147962880/g2YPdzxU_normal.jpg",
+          "verified": false,
+          "followers": 7,
+          "created_at": "2026-12-04T10:00:04.000Z",
+          "lang": "en",
+          "text": "China's most-watched open-weight AI lab has just written down when it might stop releasing weights. India's sovereign-AI plan leans on open weights, so this matters here.\n\nWhat DeepSeek published (a \"Systemic Risk Management Policy Summary\", dated December 2026, reported 3 Dec):",
+          "text_zh": "中国最受关注的开放权重实验室刚把“何时可能停止发布权重”写成了文字。印度的主权 AI 规划依赖开放权重，所以这件事对这里很重要。\n\nDeepSeek 发布的内容（一份 2026 年 12 月的《系统性风险管理政策摘要》，12 月 3 日被报道）：",
+          "summary_zh": "解读 DeepSeek《系统性风险管理政策摘要》：写明了何种情况下会停止发布权重",
+          "relation_zh": "提供政策摘要的名称和日期，并从印度主权 AI 角度讨论影响；账号很小，细节需对照官网摘要核实。",
+          "metrics": {
+            "likes": 4,
+            "retweets": 1,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 151
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-05T08:30:00+00:00"
+        },
+        {
+          "id": "2128855623135805622",
+          "url": "https://x.com/AcornerVJ/status/2128855623135805622",
+          "handle": "AcornerVJ",
+          "display_name": "Acorner-VJ",
+          "avatar": "https://pbs.twimg.com/profile_images/2111107067864043520/rf3IhtS5_normal.jpg",
+          "verified": false,
+          "followers": 14,
+          "created_at": "2026-12-04T14:15:07.000Z",
+          "lang": "en",
+          "text": "155 trillion tokens served daily on a single cluster. 98.5% theoretical hardware peak on Huawei Ascend 950. Four hard \"red lines\" that can now block frontier weights from ever hitting public download.\n\nFull breakdown 👇",
+          "text_zh": "单个集群每天服务 155 万亿 token；在华为昇腾 950 上达到 98.5% 理论硬件峰值；四条硬性“红线”今后可以阻止前沿权重公开下载。\n\n完整拆解见下 👇",
+          "summary_zh": "长文拆解：DeepSeek 一边为前沿权重设“红线”，一边开源昇腾 950 推理",
+          "relation_zh": "把限制开源与昇腾推理开源放在一起看，补充了母帖没提的另一面；数字来自作者长文，未经独立核实。",
+          "metrics": {
+            "likes": 0,
+            "retweets": null,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 192
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-05T08:30:00+00:00"
+        }
+      ]
     },
     {
       "id": "2128879369602867696",
