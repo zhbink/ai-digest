@@ -140,7 +140,99 @@
       "external_url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "note_tweet": null,
       "x_long": false,
-      "article_summary_zh": "声明称，近几个月 Anthropic 和 OpenAI 的研究人员在测试未发布模型时，分别发现了保护互联网的部分密码算法存在弱点；弱点在于底层数学，一直存在，不影响 NIST 后量子标准，也不对公众构成即时威胁。两家已第一时间上报美国政府并就披露内容和时机密切协商，政府在 12 月 2 日的公告中提到了这些发现。声明强烈支持政府加速迁移到后量子密码的呼吁，并强调这些弱点与 Anthropic 近期的格密码论文无关。两家正把自身系统的迁移从数年后提前到 2027 年上半年，关键系统更早完成；同时限制了相关发现的访问、加强最强模型的安全防护，不公开方法和发现时间线，并增加防护以免模型被用来开发针对常用密码的新攻击。"
+      "article_summary_zh": "声明称，近几个月 Anthropic 和 OpenAI 的研究人员在测试未发布模型时，分别发现了保护互联网的部分密码算法存在弱点；弱点在于底层数学，一直存在，不影响 NIST 后量子标准，也不对公众构成即时威胁。两家已第一时间上报美国政府并就披露内容和时机密切协商，政府在 12 月 2 日的公告中提到了这些发现。声明强烈支持政府加速迁移到后量子密码的呼吁，并强调这些弱点与 Anthropic 近期的格密码论文无关。两家正把自身系统的迁移从数年后提前到 2027 年上半年，关键系统更早完成；同时限制了相关发现的访问、加强最强模型的安全防护，不公开方法和发现时间线，并增加防护以免模型被用来开发针对常用密码的新攻击。",
+      "attached_posts": [
+        {
+          "id": "2129275693330784754",
+          "url": "https://x.com/0xchainink/status/2129275693330784754",
+          "handle": "0xchainink",
+          "display_name": "Chain INK",
+          "avatar": "https://pbs.twimg.com/profile_images/2059254530236465152/C1ZKAGni_normal.jpg",
+          "verified": false,
+          "followers": 12742,
+          "created_at": "2026-12-05T18:04:19.000Z",
+          "lang": "en",
+          "text": "🚨 BIG: OpenAI and Anthropic drop a joint statement on quantum cryptography.\n\nBoth labs confirmed they found the cryptography weaknesses.\n\n> Found in unreleased models\n> Flaw is in the math\n> Reported to the government\n> Triggered the Dec 2 warning\n\nBTC has since fallen 31%, to its lowest since Jan 2024.\nBinance and OKX have pledged $20M+ for post-quantum work.\n\nWhat the joint statement says:\n\n• Calling it no immediate threat\n• Confirming NIST's PQC standards hold\n• Moving to PQC by H1 2027\n• Withholding their methods entirely\n\n\"Systems earn trust by surviving repeated attempts to break them.\"\n\nWhat OpenAI and Anthropic didn't say: which algorithms are hit.\nBitcoin isn't mentioned once.\n\nNo list of affected systems yet.\n\nThe AI labs gave themselves until mid-2027.\nBitcoin hasn't committed to a date.",
+          "text_zh": "🚨 重磅：OpenAI 和 Anthropic 发布关于量子密码学的联合声明。\n\n两家实验室确认发现了密码学弱点：\n> 在未发布模型中发现\n> 缺陷在数学层面\n> 已上报政府\n> 触发了 12 月 2 日的预警\n声明内容：称无即时威胁；确认 NIST 的 PQC 标准依然稳固；2027 上半年迁移到 PQC；完全不公开方法。“系统通过反复的破解尝试来赢得信任。”\n\n他们没说的是：具体是哪些算法受影响。声明里一次也没提比特币。",
+          "summary_zh": "0xchainink 梳理联合声明要点：未发布模型发现、数学层面缺陷、H1 2027 迁移 PQC，未说明具体算法",
+          "relation_zh": "要点清单式解读，并补充币圈视角（BTC 跌幅、交易所投入为该帖自述，未核实）。",
+          "metrics": {
+            "likes": 39,
+            "retweets": 7,
+            "replies": 3,
+            "quotes": 0,
+            "bookmarks": 20,
+            "views": 2296
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2474,
+              "h": 2493,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYy09UnbMAAqsnb.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-06T06:29:10.062Z"
+        },
+        {
+          "id": "2129268973112017125",
+          "url": "https://x.com/devops_nk/status/2129268973112017125",
+          "handle": "devops_nk",
+          "display_name": "Nandkishor",
+          "avatar": "https://pbs.twimg.com/profile_images/2124174256594681856/0XnOf5mc_normal.jpg",
+          "verified": false,
+          "followers": 23807,
+          "created_at": "2026-12-05T17:37:37.000Z",
+          "lang": "en",
+          "text": "WTF, how has no one noticed this? The internet is going to collapse sooner or later if this isn't fixed.\n\nOpenAI and Anthropic just released a joint statement.\n\nTheir AI models found weaknesses in some of the cryptography that protects the internet. These flaws were always there in the math. AI found them first.\n\nNo immediate threat, they say. But both are moving their post-quantum migration plans up to H1 2027.\n\nIf your company's PQC plan says \"someday\", it's time to update it.",
+          "text_zh": "这怎么没人注意到？如果不修复，互联网迟早会崩。\n\nOpenAI 和 Anthropic 刚发布联合声明。他们的 AI 模型在保护互联网的部分密码学中发现了弱点，这些缺陷一直存在于数学里，只是 AI 先发现了。\n\n他们称没有即时威胁，但两家都把后量子迁移计划提前到 2027 上半年。如果你公司的 PQC 计划写的是“以后再说”，该更新了。",
+          "summary_zh": "devops_nk 配双图解读：弱点早已存在于数学中，两家都把 PQC 迁移提前到 2027 上半年",
+          "relation_zh": "面向工程团队的行动提示：把 PQC 迁移排期提前（语气偏夸张，事实以官方声明为准）。",
+          "metrics": {
+            "likes": 17,
+            "retweets": 2,
+            "replies": 3,
+            "quotes": 1,
+            "bookmarks": 2,
+            "views": 1556
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1483,
+              "h": 1061,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYyur9WbkAAARZS.jpg"
+            },
+            {
+              "type": "photo",
+              "w": 1440,
+              "h": 436,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYyuuccbYAAtKcv.png"
+            }
+          ],
+          "media_types": [
+            "photo",
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-06T06:29:10.062Z"
+        }
+      ]
     },
     {
       "id": "2129009868380279120",
@@ -274,7 +366,81 @@
         "text": "Seeing amazing momentum since launching Gemini 4 Neon two weeks ago. Neon crossed 100T cumulative tokens on our APIs, 50% faster than any of our prior models, and @Antigravity daily active users are now up over 60%+ and growing!\n\nSince launching Gemini 4, Google AI Ultra paid subs have more than doubled and Gemini app usage is at all time highs. So glad so many of you are enjoying these models, thanks for the feedback, still more to come;)"
       },
       "x_long": true,
-      "article_summary_zh": "Google CEO Sundar Pichai 披露 Gemini 4 Neon 发布两周的关键数据：API 累计处理 token 突破 100 万亿，达到这一量级的速度比以往任何 Google 模型快 50%。编程 Agent 平台 Antigravity 日活用户增长超过 60% 且仍在增长。自 Gemini 4 系列发布以来，Google AI Ultra 付费订阅量增长一倍多，Gemini 应用使用量创历史新高，他还暗示后续还有更多发布。"
+      "article_summary_zh": "Google CEO Sundar Pichai 披露 Gemini 4 Neon 发布两周的关键数据：API 累计处理 token 突破 100 万亿，达到这一量级的速度比以往任何 Google 模型快 50%。编程 Agent 平台 Antigravity 日活用户增长超过 60% 且仍在增长。自 Gemini 4 系列发布以来，Google AI Ultra 付费订阅量增长一倍多，Gemini 应用使用量创历史新高，他还暗示后续还有更多发布。",
+      "attached_posts": [
+        {
+          "id": "2129131160764645781",
+          "url": "https://x.com/moneycontrolcom/status/2129131160764645781",
+          "handle": "moneycontrolcom",
+          "display_name": "Moneycontrol",
+          "avatar": "https://pbs.twimg.com/profile_images/841519699632447488/ea4043nJ_normal.jpg",
+          "verified": true,
+          "followers": 1521084,
+          "created_at": "2026-12-05T08:30:00.000Z",
+          "lang": "en",
+          "text": "Sundar Pichai says Gemini usage has hit 'all time highs' as Gemini 4 Neon crosses 100 trillion tokens\n\nGoogle CEO Sundar Pichai says Gemini app usage has reached all-time highs, with Gemini 4 Neon crossing 100 trillion tokens and Google AI Ultra subscriber numbers having more than doubled.\n\nRead More:\nhttps://t.co/5z5rwX8wBG",
+          "text_zh": "Sundar Pichai 称 Gemini 使用量创历史新高，Gemini 4 Neon 突破 100 万亿 token。\n\nGoogle CEO Sundar Pichai 表示 Gemini 应用使用量创历史新高，Gemini 4 Neon 累计处理 100 万亿 token，Google AI Ultra 订阅用户数增长超过一倍。",
+          "summary_zh": "Moneycontrol 报道：Gemini 使用量创新高，Neon 破 100 万亿 token，Ultra 订阅翻倍以上",
+          "relation_zh": "媒体二次报道，确认母帖中的 100T token 与 Ultra 订阅翻倍两项数字。",
+          "metrics": {
+            "likes": 16,
+            "retweets": 3,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 9828
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-06T06:29:10.062Z"
+        },
+        {
+          "id": "2129193741999292574",
+          "url": "https://x.com/PiyushTechX/status/2129193741999292574",
+          "handle": "PiyushTechX",
+          "display_name": "Piyush",
+          "avatar": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+          "verified": false,
+          "followers": 133,
+          "created_at": "2026-12-05T12:38:41.000Z",
+          "lang": "en",
+          "text": "🚀 Gemini 4 Neon just hit 100 TRILLION tokens in only 2 weeks.\n@sundarpichai drops the numbers:\n• 100T cumulative tokens\n• 50% faster than any previous model\n• @Antigravity DAUs up 60%+\n@elonmusk already called it “super impressive.”\n@Google @Antigravity https://t.co/cLM6pPUk8n",
+          "text_zh": "🚀 Gemini 4 Neon 仅用 2 周就达到 100 万亿 token。\n\n@sundarpichai 给出的数字：\n• 累计 100T token\n• 比此前任何模型快 50%\n• @Antigravity 日活增长 60%+\n@elonmusk 已称其“super impressive”。",
+          "summary_zh": "PiyushTechX 配图汇总 Sundar 数据：100T token、快 50%、Antigravity 日活 +60%",
+          "relation_zh": "对母帖要点的图文整理；“马斯克称 super impressive”为该帖转述，未独立核实。",
+          "metrics": {
+            "likes": 20,
+            "retweets": 2,
+            "replies": 5,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 452
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1672,
+              "h": 941,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYxqZd6a4AEbmLl.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-06T06:29:10.062Z"
+        }
+      ]
     },
     {
       "id": "2129017340528660765",
@@ -818,7 +984,130 @@
         "text": "Ngl, that's fricking awesome: Google DeepMind just dumped nearly 28,000 research papers on GitHub, translated into Lean. All of it done by AI.\n\nThe papers go back to 2008, and more than 5,400 are from 2026 alone. OpenAI's big October release had 722 papers, and less than half came with Lean code.\n\nMathlib only covers a small slice of research math, so anyone formalizing a new paper first has to rebuild all the theory it rests on. Google just did that groundwork for 28,000 papers and put it into one shared library, PaperLib! Next time someone, human or AI, wants to verify a new result, the math it builds on is probably already there. <3 Great move by google"
       },
       "x_long": true,
-      "article_summary_zh": "作者转述被引用帖子：Google DeepMind 开始用 AI 审核已发表的人类数学论文，一次性在 GitHub 上发布了 42 个仓库，时间跨度从 1500 年以前到 2026 年。每篇论文都被改写成 Lean 4，若发现已发表论文的证明有误，AI 会写出明确的反例证明其不成立并修补定理。作者统计其中近 2.8 万篇论文、2026 年就有 5400 多篇，远超 OpenAI 10 月发布的 722 篇（且不到一半带 Lean 代码）。他认为最大价值在于把研究所依赖的理论统一沉淀到共享库 PaperLib，弥补 Mathlib 覆盖面不足的问题。"
+      "article_summary_zh": "作者转述被引用帖子：Google DeepMind 开始用 AI 审核已发表的人类数学论文，一次性在 GitHub 上发布了 42 个仓库，时间跨度从 1500 年以前到 2026 年。每篇论文都被改写成 Lean 4，若发现已发表论文的证明有误，AI 会写出明确的反例证明其不成立并修补定理。作者统计其中近 2.8 万篇论文、2026 年就有 5400 多篇，远超 OpenAI 10 月发布的 722 篇（且不到一半带 Lean 代码）。他认为最大价值在于把研究所依赖的理论统一沉淀到共享库 PaperLib，弥补 Mathlib 覆盖面不足的问题。",
+      "attached_posts": [
+        {
+          "id": "2129254192380514340",
+          "url": "https://x.com/TekonBurns/status/2129254192380514340",
+          "handle": "TekonBurns",
+          "display_name": "Tekon Burns",
+          "avatar": "https://pbs.twimg.com/profile_images/2115219941905625088/mfgFCATS_normal.jpg",
+          "verified": false,
+          "followers": 6381,
+          "created_at": "2026-12-05T16:38:53.000Z",
+          "lang": "en",
+          "text": "🚨Google DeepMind is literally pushing gigabytes of Lean 4 code to GitHub right now without saying a word.\n\nThey just opened 43 Apache-2.0 repositories:\n→ formal-papers: a 1.08 GB shared library called PaperLib built on Mathlib, TauCeti, cslib, and cslib-frontier\n→ 42 period repos spanning pre1500 through 2026, actively populating this morning\n→ 7,800+ formalized papers already live across 2015 to 2026 alone\n→ formalization.yaml stamps every module as autonomous Gemini 4 with zero sorrys\n\n🤯🤯🤯\n\nhttps://t.co/Z5ZHSd4oOR",
+          "text_zh": "🚨 Google DeepMind 正在悄悄往 GitHub 推送海量 Lean 4 代码。\n\n他们刚开放了 43 个 Apache-2.0 仓库：\n→ formal-papers：1.08 GB 的共享库 PaperLib，基于 Mathlib、TauCeti、cslib 和 cslib-frontier\n→ 42 个年代分库，从 pre1500 到 2026，今早仍在持续填充\n→ 仅 2015–2026 就已有 7800+ 篇形式化论文上线\n→ formalization.yaml 把每个模块标注为 Gemini 4 自主完成、零 sorry",
+          "summary_zh": "TekonBurns 拆解仓库结构：43 个 Apache-2.0 仓库、1.08GB PaperLib、42 个年代分库，标注由 Gemini 4 自主完成",
+          "relation_zh": "仓库层面的原始信息补充（仓库数量、体积、归属模型），互动 915 赞。",
+          "metrics": {
+            "likes": 915,
+            "retweets": 84,
+            "replies": 36,
+            "quotes": 21,
+            "bookmarks": 494,
+            "views": 69556
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-06T06:29:10.062Z"
+        },
+        {
+          "id": "2129442393158025316",
+          "url": "https://x.com/TianyaaLee/status/2129442393158025316",
+          "handle": "TianyaaLee",
+          "display_name": "李天涯",
+          "avatar": "https://pbs.twimg.com/profile_images/2125465041243906048/TDVU-amW_normal.jpg",
+          "verified": false,
+          "followers": 469,
+          "created_at": "2026-12-06T05:06:44.000Z",
+          "lang": "zh",
+          "text": "官方 README 写的是 AI 生成的实验性形式化，并写明「我们预期会有错误」；形式化笔记不应读成在给原论文纠错。不是已经「审完 / 批改了约 2.8 万篇」，官方原文也没有写出 28,000 这个数。\n\nGoogle DeepMind 的 formal-papers 仓库创建于 2026-12-04T17:14:54Z。我今天再次打开了根仓库 README，以及 formal-papers-2026 分库 README。根仓库写的是：Lean 形式化、文档和每篇笔记由 AI 系统自主生成，we expect there to be mistakes；证明经 Lean 4 内核检查且没有 sorry，但定义和定理陈述仍可能写错、写简，或偏离原文的非形式数学；各篇形式化笔记记录的是翻译出入，should not be read as claims of errors in the source papers；megatheorem 是由 private Lean axiom 支撑的未证陈述；整套内容请当作 experimental research artifacts；This is not an officially supported Google product。根仓库本身是共享库 PaperLib，does not contain the formalized papers themselves。形式化正文按发表年代拆在「All period repositories」列表里。我把那一栏逐条数过，共 42 个年代分库，另加 PaperLib 这个共享库仓库。两份官方 README 全文都没有 28,000、27,940 或 27,939。我没有对分库里的作品做完整清点，所以不把「约 2.8 万」写成官方口径，也不写成自己数出来的总数。从 12-04 起再查 @GoogleDeepMind、@demishassabis、@GoogleAI，仍未见配套官宣帖；DeepMind 账号 12-04 之后发的是 NeurIPS 行程一类内容。\n\n流传的「审完 / 批改了约 2.8 万篇」从哪来，大致能对上两路。一路是英文媒体和转述标题里的 nearly 28,000，例如 OfficeChai 12 月 5 日那篇把仓库写成 nearly 28,000，并写 roughly 27,940；这个数不在官方 README 原文里。另一路是中文区把形式化笔记读成「审稿」「抓错」「批改」，例如 @NFT_Chen 那条。官方原句却把笔记钉在翻译出入上，并写明不要读成对原论文的纠错声明。\n\n我的判断很窄：现在能对上的，是实验性 AI 形式化，官方自己预期会有错；不是已经审完并给原论文纠错，也不是官方 README 里写出了 2.8 万。我打开过 README，数过 42 个年代分库，但没有逐篇清点分库里的论文，也没有本地编译验证其中任何一篇。",
+          "text_zh": "官方 README 写的是 AI 生成的实验性形式化，并写明「我们预期会有错误」；形式化笔记不应读成在给原论文纠错。不是已经「审完／批改了约 2.8 万篇」，官方原文也没有写出 28,000 这个数。\n\nformal-papers 仓库创建于 2026-12-04T17:14:54Z。根仓库写明：Lean 形式化、文档和每篇笔记由 AI 系统自主生成；证明通过 Lean 4 内核检查且无 sorry，但定义和定理陈述仍可能写错或偏离原文；形式化笔记记录的是翻译出入，不应读成对原论文的错误指控；整套内容为实验性研究产物，不是 Google 官方支持的产品。共 42 个年代分库加 PaperLib 共享库。",
+          "summary_zh": "TianyaaLee 核对官方 README：实验性产物、预期有错误，“2.8 万篇”与“纠错”都是外界说法",
+          "relation_zh": "对母帖热度叙事的纠偏：官方并未宣称纠错或 2.8 万篇，需谨慎看待。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 15
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1600,
+              "h": 900,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HY1MkoYWYAA9jB-.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-06T06:29:10.062Z"
+        },
+        {
+          "id": "2129253042155671816",
+          "url": "https://x.com/offxaii/status/2129253042155671816",
+          "handle": "offxaii",
+          "display_name": "Neeraj Kumar",
+          "avatar": "https://pbs.twimg.com/profile_images/2129136739310817280/aRZFOH7e_normal.jpg",
+          "verified": false,
+          "followers": 645,
+          "created_at": "2026-12-05T16:34:19.000Z",
+          "lang": "en",
+          "text": "🚨 Google DeepMind has open-sourced Formal Papers: thousands of math and computer science papers spanning many centuries, re-written in the programming language Lean 4.\n\nWhere the AI has detected inconsistencies or errors in the proof it has left a note explaining the issue and sometimes giving a counter example. DeepMind also acknowledges that some of the translations may themselves contain errors.",
+          "text_zh": "🚨 Google DeepMind 开源了 Formal Papers：跨越数个世纪的数千篇数学和计算机科学论文，被重写成 Lean 4 代码。\n\nAI 在证明里发现不一致或错误之处，会留下说明笔记，有时还给出反例。DeepMind 也承认部分翻译本身可能有错误。",
+          "summary_zh": "offxaii 配图介绍 Formal Papers：AI 在证明中发现问题时会留下笔记，部分带反例",
+          "relation_zh": "对“能揪出错误”一说的来源补充：AI 在笔记里记录不一致，但官方同时承认翻译可能出错。",
+          "metrics": {
+            "likes": 10,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 2,
+            "views": 462
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1206,
+              "h": 896,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYygWiEa4AAeN7D.jpg"
+            },
+            {
+              "type": "photo",
+              "w": 1206,
+              "h": 737,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYygWiIakAAzI6C.jpg"
+            }
+          ],
+          "media_types": [
+            "photo",
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-06T06:29:10.062Z"
+        }
+      ]
     },
     {
       "id": "2129255038988001593",
@@ -2481,7 +2770,132 @@
       "external_url": null,
       "note_tweet": null,
       "x_long": false,
-      "article_summary_zh": "歸藏此前转发抖音开放官方 CLI、可让 Agent 投稿、评论互动和分析粉丝关系的消息。新帖称，抖音在前一天下午大幅缩减了 CLI 功能：命令从 47 个砍到只剩 9 个，发布内容、查看观看与互动历史、评论互动以及 AI 分身和自建 Agent 等主要能力都被移除。目前只保留用户与社交关系、自己作品的读写与解析，已无法再对第三方或他人数据做分析。"
+      "article_summary_zh": "歸藏此前转发抖音开放官方 CLI、可让 Agent 投稿、评论互动和分析粉丝关系的消息。新帖称，抖音在前一天下午大幅缩减了 CLI 功能：命令从 47 个砍到只剩 9 个，发布内容、查看观看与互动历史、评论互动以及 AI 分身和自建 Agent 等主要能力都被移除。目前只保留用户与社交关系、自己作品的读写与解析，已无法再对第三方或他人数据做分析。",
+      "attached_posts": [
+        {
+          "id": "2129034513124860219",
+          "url": "https://x.com/wquguru/status/2129034513124860219",
+          "handle": "wquguru",
+          "display_name": "WquGuru",
+          "avatar": "https://pbs.twimg.com/profile_images/2127776783462551552/fSAB1trd_normal.jpg",
+          "verified": false,
+          "followers": 29470,
+          "created_at": "2026-12-05T02:05:58.000Z",
+          "lang": "zh",
+          "text": "太震撼了，抖音CLI出来短短一天，46个命令直接砍到只剩下8个，这是坊间传闻的部门倾轧，还是高层震怒呢？\n\n我从官方 CDN 拉下 7 个版本的二进制做了逆向对比，发现昨晚两小时的改动最反常：\n\n21:50 构建的 1.0.9 刚删掉搜索、发评论和投稿\n\n21:58 的 1.0.10 居然又在给 AI 分身新增“分身发评论”和“分身主动推消息” 2 个命令\n\n23:06 的 1.0.11 先砍掉评论读取和观看历史\n\n23:50 的 1.0.12 更是直接在编译期把整个 AI 分身和自建分身两个包连根清空\n\n按这个节奏我更倾向于猜测，团队在 21:58 还在按原计划给分身加功能，随后中途突然接到更高级别的急刹指令，连灰度下线都来不及，直接从源码里抹掉。\n\n妥妥的大老板震怒😡",
+          "text_zh": "太震撼了，抖音 CLI 出来短短一天，46 个命令砍到只剩 8 个，这是坊间传闻的部门倾轧，还是高层震怒？\n\n我从官方 CDN 拉下 7 个版本的二进制做了逆向对比：昨晚 21:50 的 1.0.9 删掉搜索、发评论和投稿；21:58 的 1.0.10 又在给 AI 分身新增命令；23:06 的 1.0.11 砍掉评论读取和观看历史；23:50 的 1.0.12 在编译期把 AI 分身和自建分身两个包整个清空。我倾向猜测团队中途接到更高级别的急刹指令。",
+          "summary_zh": "wquguru 逆向对比 7 个官方 CDN 版本，还原昨晚两小时内抖音 CLI 逐版被砍的时间线",
+          "relation_zh": "时间线佐证：用二进制版本对比还原了砍功能的节奏（21:50→23:50）；“高层震怒”仅是作者猜测。",
+          "metrics": {
+            "likes": 156,
+            "retweets": 12,
+            "replies": 24,
+            "quotes": 2,
+            "bookmarks": 196,
+            "views": 54261
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2160,
+              "h": 2700,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYvVIU5aUAAaAz3.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-06T06:29:10.062Z"
+        },
+        {
+          "id": "2129161101590106209",
+          "url": "https://x.com/DeaglePc/status/2129161101590106209",
+          "handle": "DeaglePc",
+          "display_name": "deaglepc",
+          "avatar": "https://pbs.twimg.com/profile_images/2106045992705617920/kyHQfzHS_normal.jpg",
+          "verified": false,
+          "followers": 6695,
+          "created_at": "2026-12-05T10:28:59.000Z",
+          "lang": "zh",
+          "text": "大家都在传抖音 CLI 一夜砍掉一半接口，其实消息已经落后一拍了。拉了抖音官方 CDN 的发行包逐个比对，真实情况比网传的还狠。\n\n抖音官方的 douyin-open-cli，在昨晚（12 月 4 日）不到 9 个小时里连砍三刀：\n\n→ 14:52（v1.0.4）：47 条命令，投稿发视频、全站搜索、评论读写、观看/搜索历史、AI 分身全都在\n→ 22:02（v1.0.10）：砍到 38 条，下线全站搜索、视频投稿、发/回评论、搜索历史\n→ 23:10（v1.0.11）：砍到 26 条，查看评论、观看历史、个人资料和关注列表全部删光（网传 1.0.11 还能看评论，其实当时已经没了）\n→ 23:52（v1.0.12，当前线上最新版）：42 分钟后第三刀，连 AI 分身（avatar / high-code-avatar）也整组清空，只剩 9 条命令\n\n把登录、退出、更新和帮助这 5 条基础命令去掉，现在真正留下的业务能力只有 3 个：\n1. 查自己的作品列表（video list）\n2. 提取作品文稿（video text / parse，社区实测查别人作品已报错，仅限自己的视频）\n3. 查自己的收藏夹（user favorites）\n\n更有意思的是，这个 CLI 在 macOS/Linux 上默认自动更新，无需确认就会覆盖本地二进制和 Skill。昨天白天还在折腾“AI 全自动运营抖音”的开发者，一觉醒来，手里的工具已经自己升级成了一个“个人作品只读查询器”。\n\n大厂给 AI Agent 开官方接口，口号都喊得挺响。但只要一碰到写操作、全站检索和用户历史数据，风控团队半夜就能把门重新焊死。",
+          "text_zh": "大家都在传抖音 CLI 一夜砍掉一半接口，其实消息已经落后一拍了。拉了官方 CDN 发行包逐个比对，真实情况比网传的还狠。\n\ndouyin-open-cli 昨晚不到 9 小时连砍三刀：v1.0.4 有 47 条命令；v1.0.10 剩 38 条；v1.0.11 剩 26 条；v1.0.12（线上最新）连 AI 分身整组清空，只剩 9 条，真正留下的业务能力只有 3 个：查自己的作品列表、提取自己作品文稿、查自己的收藏夹。该 CLI 在 macOS/Linux 默认自动更新，会无确认覆盖本地二进制和 Skill。",
+          "summary_zh": "DeaglePc 逐版比对：47→38→26→9 条命令，最终只剩 3 项个人只读能力",
+          "relation_zh": "补充了每一刀的具体版本和数字，并指出默认自动更新会让开发者本地工具被静默替换。",
+          "metrics": {
+            "likes": 6,
+            "retweets": 0,
+            "replies": 8,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 152
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1664,
+              "h": 936,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYxMq6cbsAAVQtW.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-06T06:29:10.062Z"
+        },
+        {
+          "id": "2129076768170717502",
+          "url": "https://x.com/XiaAIBuilder/status/2129076768170717502",
+          "handle": "XiaAIBuilder",
+          "display_name": "夏雨",
+          "avatar": "https://pbs.twimg.com/profile_images/2113817683229835264/YLkgLbtH_normal.jpg",
+          "verified": false,
+          "followers": 5783,
+          "created_at": "2026-12-05T04:53:52.000Z",
+          "lang": "zh",
+          "text": "昨天刚夸完抖音官方 CLI 开放 23 个权限有格局，今天直接砍掉 81%\n\n47 个命令剩 9 个，授权缩到 3 个，投稿、评论、搜索和 AI 分身全清空，退回个人只读\n\n给 Agent 开只读叫拥抱生态，放开写入和抓取，矩阵号半天就能冲烂内容池，风控只能拉闸\n\n大厂到底敢不敢给 Agent 放开写权限 https://t.co/FsQKo7TKhq",
+          "text_zh": "昨天刚夸完抖音官方 CLI 开放 23 个权限有格局，今天直接砍掉 81%。\n\n47 个命令剩 9 个，授权缩到 3 个，投稿、评论、搜索和 AI 分身全清空，退回个人只读。给 Agent 开只读叫拥抱生态，放开写入和抓取，矩阵号半天就能冲烂内容池，风控只能拉闸。大厂到底敢不敢给 Agent 放开写权限？",
+          "summary_zh": "XiaAIBuilder 评论：授权从 23 项缩到 3 项，写权限与抓取放开后风控只能拉闸",
+          "relation_zh": "行业视角的解读：把收回权限归因于风控与矩阵号滥用风险（观点，非官方说明）。",
+          "metrics": {
+            "likes": 5,
+            "retweets": 0,
+            "replies": 5,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 147
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 3200,
+              "h": 1800,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYwABrgaAAAt32l.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-06T06:29:10.062Z"
+        }
+      ]
     },
     {
       "id": "2129186948379967840",
