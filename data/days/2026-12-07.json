@@ -113,7 +113,112 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2129672287645270101",
+          "url": "https://x.com/Reuters/status/2129672287645270101",
+          "handle": "Reuters",
+          "display_name": "Reuters",
+          "avatar": "https://pbs.twimg.com/profile_images/1874154135869616128/nJDmubGJ_normal.jpg",
+          "verified": true,
+          "followers": 26452692,
+          "created_at": "2026-12-06T20:20:15.000Z",
+          "lang": "en",
+          "text": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work https://t.co/IOs3iMAJ2X",
+          "text_zh": "独家：美国国家安全局（NSA）正在考虑限制 AI 驱动的密码学工作 https://reut.rs/4D0ekPU\n\n（链接卡片摘要：据两位知情人士透露，NSA 正考虑对 AI 公司的 AI 密码学研究施加大范围限制，背景是外界日益担心 AI 能找出支撑数字经济的加密算法中的弱点。）",
+          "summary_zh": "路透社独家原报道：美国国安局（NSA）正考虑对 AI 驱动的密码学研究施加严格限制，消息来自两位知情人士",
+          "relation_zh": "这是母帖转述的一手来源：路透社原帖，链接卡片说明 NSA 担心 AI 能发现支撑数字经济的加密算法的弱点。",
+          "metrics": {
+            "likes": 155,
+            "retweets": null,
+            "replies": 28,
+            "quotes": 32,
+            "bookmarks": 42,
+            "views": 82712
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-07T02:50:00+00:00"
+        },
+        {
+          "id": "2129683056575619268",
+          "url": "https://x.com/WuBlockchain/status/2129683056575619268",
+          "handle": "WuBlockchain",
+          "display_name": "Wu Blockchain",
+          "avatar": "https://pbs.twimg.com/profile_images/1763570636201615360/fuFapqAI_normal.jpg",
+          "verified": true,
+          "followers": 558624,
+          "created_at": "2026-12-06T21:03:02.000Z",
+          "lang": "en",
+          "text": "Reuters: NSA Weighs Restrictions on AI-Powered Cryptography Research as OpenAI, Google and Anthropic Pause Work\n\nThe US National Security Agency (NSA) is considering restrictions on AI-powered cryptography research, Reuters reported, citing two people familiar with the matter. Proposed measures include requiring government-issued security clearances for sensitive cryptography research, limiting commercial AI users’ ability to identify weaknesses in cryptographic algorithms, and giving the NSA prior access to significant findings in AI-assisted codebreaking. Google, OpenAI and Anthropic have already paused such research at the NSA’s request, with Anthropic effectively on hold since October and Google since November. The legal status, enforcement mechanism and scope of the proposed restrictions remain unclear. If implemented, they could represent the most stringent US restrictions on cryptographic technology since the 1990s. OpenAI and Anthropic previously warned that slowing legitimate research would not prevent adversaries from making similar discoveries.",
+          "text_zh": "路透：NSA 考虑限制 AI 驱动的密码学研究，OpenAI、Google、Anthropic 已暂停相关工作\n\n路透社援引两位知情人士报道，美国国家安全局（NSA）正在考虑限制 AI 驱动的密码学研究。拟议措施包括：要求敏感密码学研究持有政府颁发的安全许可；限制商业 AI 用户发现密码算法弱点的能力；让 NSA 优先获知 AI 辅助密码破解的重要发现。Google、OpenAI 和 Anthropic 已应 NSA 要求暂停此类研究，其中 Anthropic 实际上自 10 月起暂停，Google 自 11 月起。拟议限制的法律地位、执行机制和范围尚不清楚。若实施，可能是自 1990 年代以来美国对密码技术最严格的限制。OpenAI 和 Anthropic 此前曾警告，放慢合法研究并不能阻止对手做出类似发现。",
+          "summary_zh": "吴说区块链转述路透：NSA 拟要求涉密密码学研究持安全许可、限制商业 AI 用户找算法弱点，Anthropic 自 10 月、Google 自 11 月起暂停",
+          "relation_zh": "补充了路透报道里的具体措施（安全许可、NSA 优先获知破解成果）和各公司暂停时间，以及“自 1990 年代以来最严”的评述，属二手转述。",
+          "metrics": {
+            "likes": 43,
+            "retweets": null,
+            "replies": 20,
+            "quotes": 2,
+            "bookmarks": 7,
+            "views": 14362
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1422,
+              "h": 1334,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HY4ncVlbMAA1KwJ.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-07T02:50:00+00:00"
+        },
+        {
+          "id": "2129668589967822890",
+          "url": "https://x.com/Qtumanalysis/status/2129668589967822890",
+          "handle": "Qtumanalysis",
+          "display_name": "QuantumAnalysis",
+          "avatar": "https://pbs.twimg.com/profile_images/2086600281542844416/QqN1FdhI_normal.jpg",
+          "verified": false,
+          "followers": 9687,
+          "created_at": "2026-12-06T20:05:33.000Z",
+          "lang": "en",
+          "text": "THE NSA JUST GOT GOOGLE, OPENAI AND ANTHROPIC TO STOP THEIR AI CRYPTOGRAPHY RESEARCH\n\nPer Reuters, all three have paused AI-powered cryptography work at the NSA's request. Google effectively froze its research in November.\n\nNow the NSA is weighing rules that would:\n• Require US security clearances for AI researchers doing sensitive cryptography work\n• Limit what everyday AI users can do to find weaknesses in encryption\n\nThis comes a day after Anthropic and OpenAI said their unreleased models found weaknesses in some of the cryptography the internet runs on.\n\nThe government is starting to treat AI math the way it treats nuclear secrets.",
+          "text_zh": "NSA 刚刚让 Google、OpenAI 和 Anthropic 停止了 AI 密码学研究\n\n据路透社报道，三家公司都已应 NSA 要求暂停 AI 驱动的密码学工作。Google 实际上在 11 月就冻结了研究。\n\n现在 NSA 正在考虑的规则包括：\n• 要求从事敏感密码学工作的 AI 研究人员持有美国安全许可\n• 限制普通 AI 用户寻找加密弱点的能力\n\n这发生在 Anthropic 和 OpenAI 称其未发布的模型发现了互联网所依赖的部分密码学存在弱点的一天之后。\n\n政府开始像对待核机密一样对待 AI 数学。",
+          "summary_zh": "加密分析账号 Qtumanalysis 梳理路透报道要点：三家公司暂停、NSA 拟要求安全许可，并关联前一天 Anthropic 与 OpenAI 称模型发现了密码学弱点",
+          "relation_zh": "把路透内容整理成要点，并关联了前一天两家公司关于模型发现密码学弱点的说法，但“像对待核机密”属作者评论。",
+          "metrics": {
+            "likes": 55,
+            "retweets": null,
+            "replies": 8,
+            "quotes": 3,
+            "bookmarks": 12,
+            "views": 7123
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-07T02:50:00+00:00"
+        }
+      ]
     },
     {
       "id": "2129601701812592963",
@@ -376,7 +481,122 @@
         "text": "New Microsoft paper finds that frontier agents score higher at lower cost when the harness gives them only a shell and stops deciding for them.\n\nHarnesses like Codex, Claude Code, and Gemini CLI wrap models in long prompts, 20+ tools, fixed timeouts, and automatic memory compaction. These presets fix choices before the model even sees the task.\n\nThey built Freehand: 1 bash tool, a chat history the model can edit, and a meter of tokens, cost, and time. Its prompt is about 200 words and sets no workflow.\n\nAcross 11 settings in 5 domains, Freehand beat each model's own first-party harness every time, by 5.1 points on average at 49% lower cost. With lower-tier models, the first-party harnesses won by 5.1 to 6.7 points.\n\nOn frontier models, strip your agent harness down to a shell, editable memory, and cost feedback, but keep heavier presets for weaker models."
       },
       "x_long": true,
-      "article_summary_zh": "微软研究院的 Freehand 只保留三样东西：一个 bash 工具、模型可自行编辑的上下文，以及 token/成本/时间计量，提示词约 200 词且不预设工作流。论文在 5 个领域 11 种设置中对比，Freehand 在前沿模型上全部胜过 Codex、Claude Code、Gemini CLI 等官方 harness，平均高 5.1 分、成本低 49%。但在较弱模型上结论反转，官方 harness 领先 5.1–6.7 分。作者的建议是：强模型少替它做决定，弱模型才需要重型脚手架。代码已开源在 github.com/microsoft/FreeHand。"
+      "article_summary_zh": "微软研究院的 Freehand 只保留三样东西：一个 bash 工具、模型可自行编辑的上下文，以及 token/成本/时间计量，提示词约 200 词且不预设工作流。论文在 5 个领域 11 种设置中对比，Freehand 在前沿模型上全部胜过 Codex、Claude Code、Gemini CLI 等官方 harness，平均高 5.1 分、成本低 49%。但在较弱模型上结论反转，官方 harness 领先 5.1–6.7 分。作者的建议是：强模型少替它做决定，弱模型才需要重型脚手架。代码已开源在 github.com/microsoft/FreeHand。",
+      "attached_posts": [
+        {
+          "id": "2129429325242114228",
+          "url": "https://x.com/rohanpaul_ai/status/2129429325242114228",
+          "handle": "rohanpaul_ai",
+          "display_name": "Rohan Paul",
+          "avatar": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_normal.jpg",
+          "verified": false,
+          "followers": 162636,
+          "created_at": "2026-12-06T04:14:48.000Z",
+          "lang": "en",
+          "text": "– https://t.co/rEwUyS2VUF\n\nTitle: \"Freehand: The Bitter Lesson Comes to Agent Harnesses\"",
+          "text_zh": "– https://arxiv.org/abs/2612.02442\n\n标题：《Freehand：苦涩的教训来到 Agent 框架》\n\n（链接卡片摘要：“苦涩的教训”认为，我们内置到 AI 系统中的知识起初有帮助，最终会被通用方法超越。我们表明，这一教训如今已来到 agent harness……）",
+          "summary_zh": "Rohan Paul 紧接着贴出论文原文链接：arXiv《Freehand：苦涩的教训来到 Agent 框架》（2612.02442）",
+          "relation_zh": "给出母帖所述微软论文的原始出处与标题，卡片摘要说明核心论点：通用方法最终会超越内置人类知识的 harness。",
+          "metrics": {
+            "likes": 28,
+            "retweets": null,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 23,
+            "views": 3742
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-07T02:50:00+00:00"
+        },
+        {
+          "id": "2129057134822428864",
+          "url": "https://x.com/sketch942001/status/2129057134822428864",
+          "handle": "sketch942001",
+          "display_name": "RanSpeed",
+          "avatar": "https://pbs.twimg.com/profile_images/2123708981613121537/qR_5940v_normal.jpg",
+          "verified": false,
+          "followers": 1871,
+          "created_at": "2026-12-05T03:35:51.000Z",
+          "lang": "en",
+          "text": "Microsoft Research and university collaborators just open-sourced Freehand, a stripped-down agent harness that ditches long workflow prompts and preset tool suites for a ~200-word runtime prompt, a single bash shell, self-editable memory, and a cost meter.\n\nAcross 11 benchmark settings with GPT-6-astra, Claude Opus 5.5, and Gemini 4 Carbon, it beat Codex, Claude Code, and Gemini CLI in every single one by 5.1 points on average at 49% lower cost, though weaker models still relied on vendor scaffolding.\n\nIt's a wild reminder of the Bitter Lesson for anyone building agents—past a certain capability bar, all that clever orchestration we wrap around frontier models starts acting less like training wheels and more like a cage.\n\nSource: Microsoft Research https://t.co/SjCkr9ss44",
+          "text_zh": "微软研究院与高校合作者刚刚开源了 Freehand，一个精简的 agent harness：抛弃冗长的工作流提示和预设工具套件，只保留约 200 词的运行时提示、单一 bash shell、可自行编辑的记忆和成本计量器。\n\n在 11 个基准设置中，搭配 GPT-6-astra、Claude Opus 5.5 和 Gemini 4 Carbon，它在每一个设置里都胜过 Codex、Claude Code 和 Gemini CLI，平均高 5.1 分，成本低 49%；不过较弱的模型仍然依赖厂商自带的脚手架。\n\n对做 agent 的人来说，这是“苦涩的教训”的有力提醒：超过某个能力门槛后，我们给前沿模型套上的各种精巧编排，作用更像笼子而不是辅助轮。\n\n来源：微软研究院 https://microsoft.github.io/FreeHand/",
+          "summary_zh": "技术博主详解 Freehand：约 200 词提示、单一 bash、可自编辑记忆和成本计量，在 11 个设置里用 GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon 全部超过官方 harness，平均高 5.1 分、成本低 49%",
+          "relation_zh": "带图详细转述了微软研究院项目页的结论，还指出较弱模型仍依赖厂商脚手架这一局限，属二手解读。",
+          "metrics": {
+            "likes": 1,
+            "retweets": null,
+            "replies": 1,
+            "quotes": 1,
+            "bookmarks": 0,
+            "views": 123
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1376,
+              "h": 768,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HYm_kN9aAAA8lP6.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-07T02:50:00+00:00"
+        },
+        {
+          "id": "2129606792724488643",
+          "url": "https://x.com/Boazhack/status/2129606792724488643",
+          "handle": "Boazhack",
+          "display_name": "Huzaifa",
+          "avatar": "https://pbs.twimg.com/profile_images/2075271561637171200/wTKlGZLt_normal.jpg",
+          "verified": false,
+          "followers": 8,
+          "created_at": "2026-12-06T16:00:00.000Z",
+          "lang": "en",
+          "text": "Microsoft Research just proved bloated AI agent frameworks are hurting frontier models.\nTheir open-source Freehand harness uses just a 200-word prompt, 1 bash tool, and self-pruned memory  beating Codex, Claude Code, and Gemini CLI in 11/11 tests at 49% lower cost. https://t.co/Q1fblBv2rS",
+          "text_zh": "微软研究院刚刚证明，臃肿的 AI agent 框架正在拖累前沿模型。\n他们开源的 Freehand harness 只用 200 词提示、1 个 bash 工具和自行修剪的记忆，在 11/11 项测试中击败 Codex、Claude Code 和 Gemini CLI，成本低 49%。",
+          "summary_zh": "Boazhack 发图总结：Freehand 只用 200 词提示、1 个 bash 工具和自修剪记忆，11 项测试全部击败 Codex、Claude Code 和 Gemini CLI，成本低 49%",
+          "relation_zh": "带结果图的简明二手总结，便于快速看到“11/11 胜、成本低 49%”这两个核心数字。",
+          "metrics": {
+            "likes": 2,
+            "retweets": null,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 25
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1179,
+              "h": 394,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HY0qQ3lW4AAd0B0.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-07T02:50:00+00:00"
+        }
+      ]
     },
     {
       "id": "2129610622551638385",
@@ -502,7 +722,138 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2129657179875717294",
+          "url": "https://x.com/a16z/status/2129657179875717294",
+          "handle": "a16z",
+          "display_name": "a16z",
+          "avatar": "https://pbs.twimg.com/profile_images/1919488160125616128/QAZXTMEj_normal.png",
+          "verified": true,
+          "followers": 1120008,
+          "created_at": "2026-12-06T19:20:13.000Z",
+          "lang": "en",
+          "text": "Sam Altman on what the singularity looks like, and inventing the impossible as the defining trait of the next generation of AI models:\n\n\"How are we supposed to live through the singularity?... What is our day-to-day life going to be like? What is our experience going to be now that AI can do discovery at this incredible rate? Even the current models are obviously capable of net new discovery.\"\n\n\"The upcoming generation of models, I think one of their defining characteristics is going to be that you can use these models with a ton of compute and a data loop of some sort to invent things that were just impossible to invent or discover before.\"\n\n\"This can be small things. This can be making amazing new video games or medium things like designing a new chip or writing new kernels. And then this can be very big things like maybe space elevators or nanobots or some other sci-fi sounding thing is all of a sudden possible.\"\n\n\"Maybe the order will probably be very unpredictable, but the trend seems certain at this point.\"\n\n@sama",
+          "text_zh": "Sam Altman 谈奇点是什么样子，以及“发明不可能之物”将成为下一代 AI 模型的决定性特征：\n\n“我们该如何度过奇点？……我们的日常生活会是什么样？既然 AI 能以惊人的速度做发现，我们的体验会怎样？即便是当前的模型，显然也能做出全新的发现。”\n\n“我认为下一代模型的决定性特征之一，是你可以给它们大量算力和某种数据闭环，去发明过去不可能发明或发现的东西。”\n\n“这可以是小事，比如做出出色的新电子游戏；也可以是中等的事，比如设计新芯片或编写新内核；还可以是非常大的事，比如太空电梯、纳米机器人或其他听上去像科幻的东西突然变得可能。”\n\n“先后顺序大概很难预测，但趋势在这一刻似乎是确定的。”\n\n@sama",
+          "summary_zh": "a16z 官方剪辑：Altman 谈奇点时代怎么生活——下一代模型配合大量算力和数据闭环，能发明“过去根本不可能发明的东西”，小到游戏、芯片，大到太空电梯、纳米机器人",
+          "relation_zh": "附官方视频，是母帖播客中“奇点是什么样、下一代模型的特征”这一段的原话。",
+          "metrics": {
+            "likes": 738,
+            "retweets": null,
+            "replies": 51,
+            "quotes": 35,
+            "bookmarks": 469,
+            "views": 334427
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2129657126952087554/vid/avc1/1920x1080/BzsB-Qog5_LXRwR9.mp4?tag=16",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2129657126952087554/img/KN2NqkJgG2gsPAW-.jpg",
+              "duration_ms": 71154
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-07T02:50:00+00:00"
+        },
+        {
+          "id": "2129623233410568292",
+          "url": "https://x.com/a16z/status/2129623233410568292",
+          "handle": "a16z",
+          "display_name": "a16z",
+          "avatar": "https://pbs.twimg.com/profile_images/1919488160125616128/QAZXTMEj_normal.png",
+          "verified": true,
+          "followers": 1120008,
+          "created_at": "2026-12-06T17:05:19.000Z",
+          "lang": "en",
+          "text": "Sam Altman's read on the split between Wall Street and San Francisco, and where to look to understand the economy of the future:\n\n\"I think the SF crowd is right that we are on the eve of the singularity.\"\n\n\"It's hard to continue to price things in the traditional way. Like, maybe existing chips are more valuable, or maybe they're less valuable because the superintelligence invents a better kind of compute substrate.\"\n\n\"But I think the thing I have the hardest time with is people who have both a very strong prediction that superintelligence arrives next year and can tell me exactly what's gonna happen with the economy.\"\n\n\"These startups that are kind of the mega users of AI, three founders and a gigantic fleet of agents. I think there's something very interesting to study about the future shape of the economy by studying them.\"\n\n\"Even a year ago, even the most AI-pilled startups weren't quite there, and now some of them really are.\"\n\n@sama @eriktorenberg",
+          "text_zh": "Sam Altman 谈华尔街与旧金山的分歧，以及去哪里理解未来经济：\n\n“我认为旧金山的人是对的，我们正处在奇点前夜。”\n\n“很难继续用传统方式给东西定价。比如，现有芯片可能更值钱，也可能更不值钱，因为超级智能会发明更好的算力底座。”\n\n“但我最难接受的是，有人既强烈预测超级智能明年到来，又能确切告诉我经济会怎样。”\n\n“这些创业公司是 AI 的超级用户，三个创始人加一大群 agent。我觉得研究它们，能看出未来经济的形态，很有意思。”\n\n“一年前，即使最 AI 化的创业公司也还没到这一步，现在有些真的做到了。”\n\n@sama @eriktorenberg",
+          "summary_zh": "a16z 官方剪辑：Altman 谈华尔街与旧金山的分歧——“旧金山说奇点前夜是对的”，传统定价失灵，并称值得研究“三个创始人加一大群 agent”的创业公司",
+          "relation_zh": "附官方视频，给出“eve of the singularity”这句话的原始语境，以及对经济形态与芯片估值的看法。",
+          "metrics": {
+            "likes": 169,
+            "retweets": null,
+            "replies": 18,
+            "quotes": 1,
+            "bookmarks": 69,
+            "views": 47787
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2129623153530032128/vid/avc1/1920x1080/acsiTsHQG8YXzKO3.mp4?tag=16",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2129623153530032128/img/4VMHMb_G5H-pZmDa.jpg",
+              "duration_ms": 115657
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-07T02:50:00+00:00"
+        },
+        {
+          "id": "2129630745102864763",
+          "url": "https://x.com/a16z/status/2129630745102864763",
+          "handle": "a16z",
+          "display_name": "a16z",
+          "avatar": "https://pbs.twimg.com/profile_images/1919488160125616128/QAZXTMEj_normal.png",
+          "verified": true,
+          "followers": 1120008,
+          "created_at": "2026-12-06T17:35:10.000Z",
+          "lang": "en",
+          "text": "Sam Altman's case for the singularity is that it feels less like the Industrial Revolution and more like the Renaissance:\n\n\"It was a reorganizing of society, a lot of scientific progress, a lot of sort of new knowledge, people that were bringing together old ideas and new ones in new ways, explosions of creativity in new directions in many fields all at once.\"\n\n\"I think a lot of people who lived through Industrial Revolution found it interesting and strange and terrifying and were very happy to have the material abundance and quality of life improvements...\"\n\n\"But maybe their day-to-day and working in the factory in the kinda crazy shift doing the mindless thing felt less human, not more.\"\n\n@sama",
+          "text_zh": "Sam Altman 对奇点的论证是：它更像文艺复兴，而不是工业革命：\n\n“那是社会的重组，大量科学进步，许多新知识，人们把旧思想和新思想以新方式结合，许多领域同时在新方向上出现创造力的爆发。”\n\n“我认为许多经历工业革命的人觉得它有趣、陌生又可怕，也很高兴获得物质丰裕和生活质量的提升……”\n\n“但也许他们的日常，在工厂里干那种疯狂的轮班、做机械的事，让人感觉更不像人，而不是更像人。”\n\n@sama",
+          "summary_zh": "a16z 官方剪辑：Altman 称奇点更像文艺复兴而不是工业革命——社会重组、知识爆发，而不是流水线上的“无意识劳动”",
+          "relation_zh": "附官方视频，展示 Altman 对奇点体验的类比与对人性化工作的看法。",
+          "metrics": {
+            "likes": 189,
+            "retweets": null,
+            "replies": 19,
+            "quotes": 7,
+            "bookmarks": 65,
+            "views": 23544
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2129630703046549504/vid/avc1/1920x1080/UwHDhudJLKteLdYx.mp4?tag=16",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2129630703046549504/img/EbEGd95mJcMJvKzd.jpg",
+              "duration_ms": 50884
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-07T02:50:00+00:00"
+        }
+      ]
     },
     {
       "id": "2129458926328639587",
