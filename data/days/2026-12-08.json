@@ -138,7 +138,135 @@
         "text": "a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.\n1. abc (over number fields, uniform, optimal to first order, Szpiro, …)\n2. effective Roth (subspace, …)\n3. effective Mordell (Shafarevich, …)\n4. Vojta (Bombieri-Lang, …)\n5. effective Zilber-Pink for all mixed Shimura varieties\n6. a plausible candidate notion of absolute shtuki\n7. a new proof of erh, artin, dedekind (i’ve a line towards rh for motives which i believe has worked for E/\\Q, like with artin i expect automorphy via a particular converse theorem and continuing over the line)\n8. [lots of corollaries further afield, e.g. Skolem decidability etc.]\n\nthe key thing searched for and eventually found was the right definition, at which point everything was ready. in number theory we all felt some such thing must be behind the scenes somewhere, but i think it’s reasonable to say it’s quite sci-fi to actually have in hand. personally it feels like finally being able to meet the integers for the first time. certainly i think next year people will have fun revisiting all definitions and flying through the theory building! (I’ve been careful about contamination e.g. I don’t know the work but with things like 6. and perhaps a number of others I am certain Scholze and collaborators were there first!)\n\nthe first hard-fought proof of grh i expect to teach us lots, but i think this one will be the one of the two that lasts, and certainly when i give talks im hoping to use this one, if i can fit stuff. (it’s also via stepanov, yes i love it, more weil-like ideas aren’t quite there yet)\n\nwith respect to advances of this type in number theory, it’s a lot. clearly we’ve taken our time since last month ignoring rumour-and-then-repro potential, but it’ll be out soon. for now i’ve got https://t.co/VCG69O2d6K (less than last time but some garbage still in there, i am sorry, yes this is driving me fully crazy)."
       },
       "x_long": true,
-      "article_summary_zh": "作者声称借助 Claude 在 GRH 之后数日内得到 abc 猜想（数域上一致形式）、有效 Roth 与 Mordell、Vojta 猜想、有效 Zilber-Pink 等一系列结果，并给出 ERH/Artin/Dedekind 的新证明。他认为关键在于找到一个“正确的定义”，之后整套理论自然展开。目前仅公开只含命题陈述的压缩包，完整论文“很快发布”，外界尚无法验证。"
+      "article_summary_zh": "作者声称借助 Claude 在 GRH 之后数日内得到 abc 猜想（数域上一致形式）、有效 Roth 与 Mordell、Vojta 猜想、有效 Zilber-Pink 等一系列结果，并给出 ERH/Artin/Dedekind 的新证明。他认为关键在于找到一个“正确的定义”，之后整套理论自然展开。目前仅公开只含命题陈述的压缩包，完整论文“很快发布”，外界尚无法验证。",
+      "attached_posts": [
+        {
+          "id": "2130084143375782077",
+          "url": "https://x.com/askalphaxiv/status/2130084143375782077",
+          "handle": "askalphaxiv",
+          "display_name": "alphaXiv",
+          "avatar": "https://pbs.twimg.com/profile_images/1866663567417806848/-Vj32Dq-_normal.jpg",
+          "verified": true,
+          "followers": 70102,
+          "created_at": "2026-12-07T23:36:49.000Z",
+          "lang": "en",
+          "text": "BREAKING: Weeks after proving the Riemann Hypothesis, Anthropic's Levent Alpöge claims to have solved the abc conjecture and dozens of major open math problems at once.\n\nThey found one missing definition that makes a century of number theory fall together, including a cleaner proof of the Riemann Hypothesis itself.\n\nhttps://t.co/0W3GVcML3e",
+          "text_zh": "突发：在证明黎曼猜想数周后，Anthropic 的 Levent Alpöge 声称同时解决了 abc 猜想和数十个重大开放数学问题。\n\n他们找到了一个缺失的定义，使一个世纪的数论得以串在一起，其中包括一个更干净的黎曼猜想证明本身。",
+          "summary_zh": "alphaXiv 配图快讯：在宣称证明黎曼猜想数周后，Anthropic 的 Levent Alpöge 又称拿下 abc 猜想和数十个重大开放数学问题。他们找到一个缺失的定义，使一个世纪的数论得以串起来，其中包括一个更干净的黎曼猜想证明。",
+          "relation_zh": "传播很广的二手快讯，正文用了 claims，但仍写成 solved，并提到“更干净的黎曼猜想证明”；宜与母帖“尚待验证”对照看。",
+          "metrics": {
+            "likes": 3772,
+            "retweets": 645,
+            "replies": 137,
+            "quotes": 209,
+            "bookmarks": 1045,
+            "views": 286233
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1126,
+              "h": 1252,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HY-UPFHbwAEMKUG.png",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-08T03:03:28.860810+00:00"
+        },
+        {
+          "id": "2130112020406047188",
+          "url": "https://x.com/TianyaaLee/status/2130112020406047188",
+          "handle": "TianyaaLee",
+          "display_name": "李天涯",
+          "avatar": "https://pbs.twimg.com/profile_images/2125465041243906048/TDVU-amW_normal.jpg",
+          "verified": true,
+          "followers": 698,
+          "created_at": "2026-12-08T01:27:35.000Z",
+          "lang": "zh",
+          "text": "Alpöge 今早放出的是一张结果清单。他写「it'll be out soon」，给的附件叫 statements_only。这不是一份已经交出、可以核对的 abc、Vojta 或 ERH 证明。\n\n原帖北京时间 12 月 8 日 07:21 发出，开头是「a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.」清单从 abc（数域上的一致版）排到 effective Roth、effective Mordell、Vojta、effective Zilber-Pink，还有「a new proof of erh, artin, dedekind」。最后一段的原话：「clearly we've taken our time since last month ignoring rumour-and-then-repro potential, but it'll be out soon. for now i've got …statements_only.tar.gz (less than last time but some garbage still in there, i am sorry, yes this is driving me fully crazy).」\n\n我把这个压缩包下载打开了：里面 41 个 .lean 文件，没有别的文件。41 个都含 sorry，每个都有一行 theorem statement : Statement := sorry，AbcInequalityRationals、VojtaConjecture、ExtendedRiemannHypothesis 都在里面。Lean 我没编译，数学内容也没审，所以不写机器接受了证明，也不假装看懂了证明。\n\n流传版本把这张清单写成 Claude / Anthropic 已经证明了 abc，还顺手和黎曼猜想捆在一起。中文区 @duoyun_77 的开头是「Claude 几天干穿 abc 猜想和黎曼猜想？？？」，同一条后文其实自己写了「昨晚放出的只有命题列表，一行完整证明都还没发」。英文区 alphaXiv 写的是 claims to have solved the abc conjecture and dozens of major open math problems at once，也用了 claims。作者自己用的动词是 obtained，完整内容 soon，附件名 statements_only。\n\n我的判断：今天能核对的只有一份精确的命题清单，外加一个时间戳。obtained 被读成「已经证明并交卷」，和他自己放出来的文件对不上。\n\n他说的 soon 兑现时，放出来的会是证明本身，还是又一份整理过的陈述？",
+          "text_zh": "Alpöge 今早放出的是一张结果清单。他写“it'll be out soon”，给的附件叫 statements_only。这不是一份已经交出、可以核对的 abc、Vojta 或 ERH 证明。\n\n原帖北京时间 12 月 8 日 07:21 发出。清单从 abc（数域上的一致版）排到 effective Roth、effective Mordell、Vojta、effective Zilber-Pink，还有 ERH、Artin、Dedekind 的新证明。他自己说完整内容很快公开，现在先放 statements_only。\n\n我把这个压缩包下载打开了：里面 41 个 .lean 文件，没有别的文件。41 个都含 sorry，每个都有一行 theorem statement : Statement := sorry。Lean 我没编译，数学内容也没审，所以不写机器接受了证明。\n\n我的判断：今天能核对的只有一份精确的命题清单，外加一个时间戳。obtained 被读成“已经证明并交卷”，和他自己放出来的文件对不上。",
+          "summary_zh": "TianyaaLee 打开了附件：压缩包名叫 statements_only，里面 41 个 Lean 文件都含 sorry，只有定理陈述，没有可核对的证明。作者用的动词是 obtained，并说完整内容 soon。",
+          "relation_zh": "直接核对了母帖链接的 statements_only 压缩包，说明目前公开的是命题清单而不是证明，给“已经证明”的流传说法降温。",
+          "metrics": {
+            "likes": 1,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 94
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1600,
+              "h": 900,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HY-tmFCXUAAO5So.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-08T03:03:28.860816+00:00"
+        },
+        {
+          "id": "2130122629990559990",
+          "url": "https://x.com/Jinnanog5/status/2130122629990559990",
+          "handle": "Jinnanog5",
+          "display_name": "Jinan",
+          "avatar": "https://pbs.twimg.com/profile_images/2117570227013812224/NVzzWOhP_normal.jpg",
+          "verified": true,
+          "followers": 2038,
+          "created_at": "2026-12-08T02:09:45.000Z",
+          "lang": "zh",
+          "text": "Anthropic 数学家刚宣称靠 Claude 拿到 abc 猜想等一批顶级数论结果，还感慨“像第一次真正见到整数本人”，不到三小时刷出 54 万浏览。可拆开他挂出来的 7,424 行代码包一看，41 个文件末尾全写着跳过占位符 sorry，一行证明都没交出来。 \n\n甩出这份清单的是 Levent Alpöge，上个月刚宣称靠 Claude 拿下广义黎曼猜想相关结果。今早他在 X 上跟一位暂未署名的同事一起放料，列了足足八大项：除了 abc 猜想，还有有效 Roth、有效 Mordell、Vojta、Zilber-Pink 等一长串数论硬骨头。\n他说最关键的是搜到了“那个对的定义”，一旦定义找对，后面顺理成章，还形容这事听着像科幻。 \n\n但点开他挂在个人域名上的压缩包，画风立刻掉了个头。包名本身就叫“仅含陈述”，41 个 Lean 文件合计 7,424 行，命题条件和界写得整整齐齐，每个文件一到证明位置全是一句 `sorry` 跳过。\n他自己也在帖尾交代，完整内容“很快公开”，现在先放目录，甚至吐槽包里“还有垃圾，快把我逼疯了”。\n说白了，外人眼下拿到手的只是一份题目目录，根本没法核对证明到底成不成。 \n\n帖文下面和 Hacker News 立刻吵翻了。有数学系读者感慨，要是做纯数学看到这种预告，简直丧失继续干活的动力。\n不少人喊话别光先把荣誉圈住，有本事把模型和调用框架一并放出来。\n还有人把望月新一吵了十年的 abc 猜想拉出来调侃，说这题现在“在日本和 Anthropic 办公室是定理，在别处仍是猜想”。\n\n机器开始替人列起半个数论的山头时，最先点炸学界的往往不是那 41 个空白占位符，而是另一件事。\n谁先摸到了最强的工具，谁就有权决定外界先看到菜单，还是先看到真菜。",
+          "text_zh": "Anthropic 数学家刚宣称靠 Claude 拿到 abc 猜想等一批顶级数论结果，还感慨“像第一次真正见到整数本人”，不到三小时刷出 54 万浏览。可拆开他挂出来的 7,424 行代码包一看，41 个文件末尾全写着跳过占位符 sorry，一行证明都没交出来。\n\n甩出这份清单的是 Levent Alpöge。清单除了 abc 猜想，还有有效 Roth、有效 Mordell、Vojta、Zilber-Pink 等。他说最关键的是搜到了“那个对的定义”。\n\n包名本身就叫“仅含陈述”。他自己也在帖尾交代，完整内容“很快公开”。外人眼下拿到手的只是一份题目目录，没法核对证明到底成不成。\n\n帖文下面和 Hacker News 有人担心这种预告打击纯数学动力，也有人拿望月新一吵了十年的 abc 猜想来对照。",
+          "summary_zh": "中文梳理：Alpöge 列出 abc、有效 Roth、有效 Mordell、Vojta、Zilber-Pink 等八项；挂出的 7424 行代码包里，41 个文件末尾都是 sorry。评论里有人担心这种预告打击做纯数学的动力，也有人拿望月新一的 abc 争论来对照。",
+          "relation_zh": "同样核对了仅含陈述的 Lean 包，并补充帖下和 Hacker News 的反应，强调外人拿到的只是题目目录。",
+          "metrics": {
+            "likes": 11,
+            "retweets": 3,
+            "replies": 5,
+            "quotes": 0,
+            "bookmarks": 3,
+            "views": 1999
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 641,
+              "h": 1020,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HY-3PEGakAAYp46.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-08T03:03:28.860820+00:00"
+        }
+      ]
     },
     {
       "id": "2129992661776175355",
@@ -316,7 +444,123 @@
       "external_url": "https://interoperable-context.org",
       "note_tweet": null,
       "x_long": false,
-      "article_summary_zh": "公开信指出，对 Agent 来说“上下文”（习惯偏好、可信来源、工作方式、好邮件长什么样）决定了智能是否有用，用户应能在换工具时不丢失这些积累。可互操作的上下文包括多 Agent 共享的知识库、可复用的插件/技能/指令，以及一个 Agent 产出、另一个 Agent 可用的文档与工件。对话历史、记忆、个性化状态和专有模型信息可以保持私有，不要求互通。信中把 MCP、AGENTS.md、Agent Skills、Agent Plugins 视为已有基础，成员承诺在这些开放标准上推进，并欢迎其他公司加入。"
+      "article_summary_zh": "公开信指出，对 Agent 来说“上下文”（习惯偏好、可信来源、工作方式、好邮件长什么样）决定了智能是否有用，用户应能在换工具时不丢失这些积累。可互操作的上下文包括多 Agent 共享的知识库、可复用的插件/技能/指令，以及一个 Agent 产出、另一个 Agent 可用的文档与工件。对话历史、记忆、个性化状态和专有模型信息可以保持私有，不要求互通。信中把 MCP、AGENTS.md、Agent Skills、Agent Plugins 视为已有基础，成员承诺在这些开放标准上推进，并欢迎其他公司加入。",
+      "attached_posts": [
+        {
+          "id": "2130002384978141426",
+          "url": "https://x.com/NotionHQ/status/2130002384978141426",
+          "handle": "NotionHQ",
+          "display_name": "Notion",
+          "avatar": "https://pbs.twimg.com/profile_images/1903224093476077568/OCclsw4c_normal.jpg",
+          "verified": true,
+          "followers": 539008,
+          "created_at": "2026-12-07T18:11:56.000Z",
+          "lang": "en",
+          "text": "Every era had its own way to keep context: ledgers, filing cabinets, documents, databases. Agents are the next era.\n\nWe are proud to work with @OpenAI, @Microsoft and @nvidia on interoperable context. \n\nJoin us: https://t.co/z7B68CXcYo https://t.co/jkJg0zHn5x",
+          "text_zh": "每个时代都有自己保存上下文的方式：账本、文件柜、文档、数据库。Agent 是下一个时代。\n\n我们很高兴与 @OpenAI、@Microsoft 和 @nvidia 一起推进 interoperable context。\n\n加入我们：https://interoperable-context.org",
+          "summary_zh": "Notion 官方：每个时代都有保存上下文的方式——账本、文件柜、文档、数据库，Agent 是下一个时代。Notion 很高兴与 OpenAI、微软和 NVIDIA 一起推进 interoperable context。",
+          "relation_zh": "Notion 公司账号对同一工作组的官方表态，和母帖里 CEO 的宣布相互印证。",
+          "metrics": {
+            "likes": 269,
+            "retweets": 27,
+            "replies": 31,
+            "quotes": 26,
+            "bookmarks": 94,
+            "views": 28123
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1288,
+              "h": 1221,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HY9FyE6boAAl0Vu.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://interoperable-context.org/letter"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "OpenAI",
+            "Microsoft",
+            "nvidia"
+          ],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-08T03:03:28.860693+00:00"
+        },
+        {
+          "id": "2130006548651102492",
+          "url": "https://x.com/tomwarren/status/2130006548651102492",
+          "handle": "tomwarren",
+          "display_name": "Tom Warren",
+          "avatar": "https://pbs.twimg.com/profile_images/1601147760673267712/pGbRSFcP_normal.jpg",
+          "verified": true,
+          "followers": 594631,
+          "created_at": "2026-12-07T18:28:29.000Z",
+          "lang": "en",
+          "text": "Microsoft, Nvidia, and OpenAI are teaming up to connect AI agents. Their \"Interoperable Context\" plan includes adopting existing AI interoperability standards and developing new ones if necessary https://t.co/eUvnbDtD8c",
+          "text_zh": "微软、NVIDIA 和 OpenAI 正联手连接 AI agent。他们的“Interoperable Context”计划包括采用现有的 AI 互操作标准，并在必要时制定新标准",
+          "summary_zh": "The Verge 的 Tom Warren：微软、NVIDIA 和 OpenAI 正联手连接 AI agent。他们的“Interoperable Context”计划包括采用现有的 AI 互操作标准，必要时再制定新标准。",
+          "relation_zh": "媒体报道补充了工作组的做法：先采用现有互操作标准，必要时再开发新标准。",
+          "metrics": {
+            "likes": 109,
+            "retweets": 12,
+            "replies": 16,
+            "quotes": 3,
+            "bookmarks": 24,
+            "views": 15141
+          },
+          "media": [],
+          "media_types": [],
+          "links": [
+            "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-08T03:03:28.860699+00:00"
+        },
+        {
+          "id": "2130033733088813303",
+          "url": "https://x.com/kepano/status/2130033733088813303",
+          "handle": "kepano",
+          "display_name": "kepano",
+          "avatar": "https://pbs.twimg.com/profile_images/1563635599906549761/wIum4L8I_normal.jpg",
+          "verified": true,
+          "followers": 133004,
+          "created_at": "2026-12-07T20:16:30.000Z",
+          "lang": "es",
+          "text": "Interoperable Context\nInteroperability requires no permission.\nhttps://t.co/6bzhwnlBB4",
+          "text_zh": "Interoperable Context\n互操作不需要许可。",
+          "summary_zh": "Obsidian 的 kepano：Interoperable Context。互操作不需要许可。",
+          "relation_zh": "Obsidian 创始人的简短回应，强调互操作本身不需要谁来批准，是对这次工作组叙事的对照。",
+          "metrics": {
+            "likes": 65,
+            "retweets": 1,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 15,
+            "views": 4729
+          },
+          "media": [],
+          "media_types": [],
+          "links": [
+            "https://interoperable.md"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-08T03:03:28.860704+00:00"
+        }
+      ]
     },
     {
       "id": "2129964158141775933",
@@ -998,7 +1242,130 @@
         "text": "Independent innovation does not mean redoing what others have already done, but rather finding one's own path.  \n\nAt MiniMax, we took that approach with M4. A model of this scale already requires a considerable amount of HBM. With our MSA2 optimizations, only about 0.2% of a long agent run goes into attention. The KV cache still takes up too much space.  \n\nSo we built MFlashKV to offload most of that cache to SSDs leveraging one of the first systems where SSDs are used in the computation process. M4 can work out which blocks it needs two layers ahead, so we can fetch them from the SSD while the GPU is still computing. In an M4 replay, this gave us 39% higher output throughput than keeping the cache entirely in HBM. As @SemiAnalysis_ pointed out, that gives the same GPUs room to serve more long-running agents.  \n\nThanks @SemiAnalysis_ for the thoughtful write-up. We’ve open-sourced MFlashKV and hope more teams can build upon it. https://t.co/sKvAdjtPJf"
       },
       "x_long": true,
-      "article_summary_zh": "MFlashKV 让加速器内核直接按 4 KiB 块读写 NVMe SSD，每个 IoLink 独占一对 NVMe I/O 队列。NVIDIA 侧通过 DOCA GPUNetIO 由 GPU warp 驱动 RoCEv2 队列，华为昇腾 950 侧通过 UDMA 队列访问，两种后端共用同一套描述符接口。SSD 主机上运行内核模块接管 NVMe 控制器并导出队列，接管不破坏盘上数据。项目以 MIT 协议开源并附论文。"
+      "article_summary_zh": "MFlashKV 让加速器内核直接按 4 KiB 块读写 NVMe SSD，每个 IoLink 独占一对 NVMe I/O 队列。NVIDIA 侧通过 DOCA GPUNetIO 由 GPU warp 驱动 RoCEv2 队列，华为昇腾 950 侧通过 UDMA 队列访问，两种后端共用同一套描述符接口。SSD 主机上运行内核模块接管 NVMe 控制器并导出队列，接管不破坏盘上数据。项目以 MIT 协议开源并附论文。",
+      "attached_posts": [
+        {
+          "id": "2129608621751505135",
+          "url": "https://x.com/RyanLeeMiniMax/status/2129608621751505135",
+          "handle": "RyanLeeMiniMax",
+          "display_name": "RyanLee",
+          "avatar": "https://pbs.twimg.com/profile_images/2041364157057122304/2pEA4zcs_normal.jpg",
+          "verified": true,
+          "followers": 24274,
+          "created_at": "2026-12-06T16:07:16.000Z",
+          "lang": "en",
+          "text": "Today we’re open-sourcing MFlashKV, a high-performance NVMe I/O engine for KV caching on SSDs.\n\nEstimated cost per GB\n• HBM $220\n• DRAM $10–34\n• SSD $1.25\n\nIn a 768-session MiniMax-M4 replay, SSD-backed KV matched all-HBM at 14.2 ms median per output token.\n\nhttps://t.co/GuKai8vIp0\n\npaper ↓ tech blog day (4/6)",
+          "text_zh": "今天我们开源 MFlashKV，一个用于在 SSD 上做 KV 缓存的高性能 NVMe I/O 引擎。\n\n每 GB 估价\n• HBM 220 美元\n• DRAM 10–34 美元\n• SSD 1.25 美元\n\n在一次 768 会话的 MiniMax-M4 回放中，SSD 承载的 KV 与全部放在 HBM 持平，每个输出 token 的中位延迟为 14.2 毫秒。\n\n论文 ↓ 技术博客日（4/6）",
+          "summary_zh": "MiniMax 的 Ryan Lee 宣布开源 MFlashKV：面向 SSD 上 KV Cache 的高性能 NVMe I/O 引擎。每 GB 估价 HBM 220 美元、DRAM 10–34 美元、SSD 1.25 美元。在 768 会话的 MiniMax-M4 回放中，SSD 承载的 KV 与全部放在 HBM 一样，输出 token 中位延迟 14.2 毫秒。",
+          "relation_zh": "这是 MFlashKV 更早的工程师开源帖，补上每 GB 成本对比，以及 14.2 毫秒这一延迟数字。",
+          "metrics": {
+            "likes": 5563,
+            "retweets": 670,
+            "replies": 227,
+            "quotes": 224,
+            "bookmarks": 4086,
+            "views": 778435
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1600,
+              "h": 900,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HY3jcgiagAAJ4Ey.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2128500515973783558",
+          "article_title": null,
+          "attached_at": "2026-12-08T03:03:28.860550+00:00"
+        },
+        {
+          "id": "2129759466828779893",
+          "url": "https://x.com/SemiAnalysis_/status/2129759466828779893",
+          "handle": "SemiAnalysis_",
+          "display_name": "SemiAnalysis",
+          "avatar": "https://pbs.twimg.com/profile_images/2062973370157694976/CdplNoi1_normal.jpg",
+          "verified": true,
+          "followers": 198268,
+          "created_at": "2026-12-07T02:06:40.000Z",
+          "lang": "en",
+          "text": "At 1,152 sessions, MFlashKV delivered 47.6K output tok/s with a shared SSD pool versus 42.9K with node local DRAM.\n\nWith DRAM, routing a session’s next turn to a different node could leave the same prefix cached on both nodes. The scheduler therefore favored the node that already held the session’s KV, which could leave some decode ranks busier than others. With the shared SSD pool, any rank could fetch the session’s history, giving the scheduler more freedom to balance the load. (3/4)",
+          "text_zh": "在 1152 个会话时，使用共享 SSD 池的 MFlashKV 输出吞吐为 47.6K tok/s，节点本地 DRAM 为 42.9K。\n\n用 DRAM 时，如果把某个会话的下一轮路由到另一台节点，同一段前缀可能在两台节点上都有缓存。因此调度器会偏向已经持有该会话 KV 的节点，这可能让部分解码单元更忙。使用共享 SSD 池后，任意单元都能取到该会话的历史，调度器有更多自由去平衡负载。（3/4）",
+          "summary_zh": "SemiAnalysis 配图：在 1152 个会话时，使用共享 SSD 池的 MFlashKV 输出吞吐为 47.6K tok/s，高于节点本地 DRAM 的 42.9K。共享 SSD 让任意计算单元都能取到会话历史，调度更容易把负载摊平。",
+          "relation_zh": "SemiAnalysis 分析线程中的数据帖，补充共享 SSD 池相对节点本地 DRAM 的吞吐对比，以及调度为何更均衡。",
+          "metrics": {
+            "likes": 23,
+            "retweets": 0,
+            "replies": 3,
+            "quotes": 0,
+            "bookmarks": 4,
+            "views": 10864
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1260,
+              "h": 570,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HY5s3qFawAAuaUn.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [
+            "RyanLeeMiniMax",
+            "MiniMax_AI"
+          ],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-08T03:03:28.860558+00:00"
+        },
+        {
+          "id": "2129754315351052398",
+          "url": "https://x.com/SemiAnalysis_/status/2129754315351052398",
+          "handle": "SemiAnalysis_",
+          "display_name": "SemiAnalysis",
+          "avatar": "https://pbs.twimg.com/profile_images/2062973370157694976/CdplNoi1_normal.jpg",
+          "verified": true,
+          "followers": 198268,
+          "created_at": "2026-12-07T01:46:12.000Z",
+          "lang": "en",
+          "text": "Great write-up, @RyanLeeMiniMax. Glad to see the @MiniMax_AI team open-source MFlashKV.\n\nM4 selects the KV blocks each attention layer needs two layers in advance. That gives the GPU time to fetch them from SSD while it keeps computing. At 1,152 concurrent agent sessions, M4 spent just 0.8% of decode time waiting on reads.\n\nAn agent can build up hours of history, but each attention layer only needs a small slice of it at each step. M4 keeps the full history on SSD and fetches old KV when it needs it. If more models adopt this design, operators could add SSDs to support more long-running sessions on the GPUs they already own without adding more HBM.",
+          "text_zh": "写得很好，@RyanLeeMiniMax。很高兴看到 @MiniMax_AI 团队开源 MFlashKV。\n\nM4 会提前两层选出每个注意力层需要的 KV 块。这样 GPU 在继续计算的同时，就有时间从 SSD 取回它们。在 1152 个并发 agent 会话中，M4 的解码时间只有 0.8% 花在等待读取上。\n\n一个 agent 可以积累数小时的历史，但每个注意力层在每一步只需要其中很小一块。M4 把完整历史放在 SSD 上，需要时再取旧的 KV。如果更多模型采用这种设计，运营商可以增加 SSD，用已经拥有的 GPU 支持更多长时间运行的会话，而不必再增加 HBM。",
+          "summary_zh": "SemiAnalysis 解释：M4 会提前两层选出每个注意力层需要的 KV 块，GPU 继续计算的同时从 SSD 取回。在 1152 个并发 agent 会话中，M4 的解码时间只有 0.8% 花在等待读取上。",
+          "relation_zh": "母帖点名感谢的 SemiAnalysis 分析，说明提前两层预取如何把 SSD 读取藏进计算，以及运营商可以加 SSD 来服务更多长会话。",
+          "metrics": {
+            "likes": 385,
+            "retweets": 18,
+            "replies": 48,
+            "quotes": 15,
+            "bookmarks": 160,
+            "views": 124030
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [
+            "RyanLeeMiniMax",
+            "MiniMax_AI"
+          ],
+          "quoted_post_url": "https://x.com/i/status/2129608621751505135",
+          "article_title": null,
+          "attached_at": "2026-12-08T03:03:28.860563+00:00"
+        }
+      ]
     },
     {
       "id": "2129981625538576856",
@@ -1561,7 +1928,126 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2130133394596249883",
+          "url": "https://x.com/shota7180/status/2130133394596249883",
+          "handle": "shota7180",
+          "display_name": "木内翔大＠SHIFT AI代表「日本をAI先進国に」𝕏",
+          "avatar": "https://pbs.twimg.com/profile_images/1734034566925725696/cI8GDs2U_normal.jpg",
+          "verified": true,
+          "followers": 150521,
+          "created_at": "2026-12-08T02:52:31.000Z",
+          "lang": "ja",
+          "text": "OpenAIが、アプリの操作を録画・編集できるCodexの新プラグイン「Capture」を発表しました。\n\n今回は、Gemini Notebookで作った問い合わせ対応ガイドの操作手順を、字幕付きの動画にしました。\n\nツールの使い方を「実際の画面で見せたい」とき、新人研修や引き継ぎにも使えそうです↓",
+          "text_zh": "OpenAI 发布了 Codex 的新插件「Capture」，可以录制并剪辑应用的操作。\n\n这次把用 Gemini Notebook 做的咨询应对指南的操作步骤，做成了带字幕的视频。\n\n想在实际画面上展示工具用法时，感觉也能用于新人培训和交接↓",
+          "summary_zh": "日本用户用 Capture 把一份用 Gemini Notebook 做的咨询应对指南的操作步骤，做成了带字幕的视频，并认为可用于新人培训和交接。",
+          "relation_zh": "引用了官方发布帖，展示 Capture 的实际用法：把工具操作录成带字幕的演示，而不只是给 PR 配讲解。",
+          "metrics": {
+            "likes": 4,
+            "retweets": 1,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 4,
+            "views": 966
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1668,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2130131730829066240/vid/avc1/1668x1080/lwuVvAmePW84VhI3.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2130131730829066240/img/ZbDSe7eVXRm44Vo2.jpg",
+              "duration_ms": 73472
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2130036423755780118",
+          "article_title": null,
+          "attached_at": "2026-12-08T03:03:28.860398+00:00"
+        },
+        {
+          "id": "2130037589591634201",
+          "url": "https://x.com/alexmichael/status/2130037589591634201",
+          "handle": "alexmichael",
+          "display_name": "Alex",
+          "avatar": "https://pbs.twimg.com/profile_images/2102545078887530496/DFaZHwA4_normal.jpg",
+          "verified": true,
+          "followers": 5127,
+          "created_at": "2026-12-07T20:31:50.000Z",
+          "lang": "en",
+          "text": "🚨OpenAI announces a new Codex plugin, Capture\n\nAsk for a demo of what changed and Codex records your app in action, edits the footage, and adds the video to your pull request https://t.co/DzDAIz1lEU",
+          "text_zh": "OpenAI 发布 Codex 新插件 Capture\n\n让它演示改了什么，Codex 会录制你的应用运行过程、剪辑素材，并把视频加到你的 pull request",
+          "summary_zh": "视频转述：OpenAI 发布 Codex 新插件 Capture。让它演示改了什么，Codex 会录制应用运行、剪辑素材，并把视频加到 pull request。",
+          "relation_zh": "附一段演示视频，复述官方卖点：描述想展示的改动后，Codex 录屏、剪辑并附到 PR。",
+          "metrics": {
+            "likes": 32,
+            "retweets": 2,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 12,
+            "views": 2932
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2130036396127924224/vid/avc1/1920x1080/aVKb_OTDmxKza7qo.mp4?tag=16",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2130036396127924224/img/s-Y-q3YqaK7pNZrb.jpg",
+              "duration_ms": 28816
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-08T03:03:28.860409+00:00"
+        },
+        {
+          "id": "2130036435915096290",
+          "url": "https://x.com/OpenAIDevs/status/2130036435915096290",
+          "handle": "OpenAIDevs",
+          "display_name": "OpenAI Developers",
+          "avatar": "https://pbs.twimg.com/profile_images/2022002720971096064/l3Kyt4qt_normal.jpg",
+          "verified": true,
+          "followers": 490426,
+          "created_at": "2026-12-07T20:27:15.000Z",
+          "lang": "en",
+          "text": "Making a good screen recording takes more work than it should, from getting the timing right to making sure the important details are visible.\n\nWith Capture, just describe what you want to show.\n\nCodex handles the interactions, framing, and timing for you.\n\nhttps://t.co/eYD93DRP21",
+          "text_zh": "做好一段录屏往往比应有的更费事，从把握时机，到确保重要细节可见。\n\n用 Capture，只需描述你想展示的内容。\n\n交互、构图和时机由 Codex 替你处理。",
+          "summary_zh": "OpenAI 开发者账号在发布帖下补充：做好一段录屏往往比应有的更费事，包括把握时机、让关键细节保持可见。用 Capture 只需描述想展示的内容，交互、构图和节奏由 Codex 处理。",
+          "relation_zh": "官方线程的下一条，解释 Capture 要省掉的录屏成本，以及交互、构图和时机由 Codex 负责。",
+          "metrics": {
+            "likes": 155,
+            "retweets": 8,
+            "replies": 6,
+            "quotes": 2,
+            "bookmarks": 57,
+            "views": 22514
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-08T03:03:28.860415+00:00"
+        }
+      ]
     },
     {
       "id": "2130051995247476754",
@@ -3262,7 +3748,140 @@
         },
         "text": "I woke up around 5AM today and it was one of those Mondays where every 30 minutes, the negative headlines compounded on each other:\n\n- $TSLA $SPCX merger getting abandoned officially \n\n- Bloomberg downgrading the entire Neocloud sector and taking capex projections down 40%\n\n- Bernstein slashing their $MU Micron PT in half from $1300 to $760 and basically implying that ASPs around DRAM and NAND will begin to soften soon \n\n- $CRWV Coreweave announcing a new ATM of around $5B, this comes after their CFO posted that they are well funded over the weekend and also comes after all the customer prepayments…left most people wondering why these prepayments are even relevant if they will keep diluting\n\nSPY has lost the 200dma and $NVDA Nvidia is barely holding on to $130. At this point, the Fed is going to determine where this market goes and the fear of a hawkish Fed with inflation as their only mandate in 2027 also is an overhang this market has to deal with.\n\nGOOGL, META, AMZN, MSFT and many software names are up, likely some rotation from AI infra into the $IGV and Mag 7 names."
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2129992985718784433",
+          "url": "https://x.com/business/status/2129992985718784433",
+          "handle": "business",
+          "display_name": "Bloomberg",
+          "avatar": "https://pbs.twimg.com/profile_images/1631723279676317709/-fjgaR2p_normal.jpg",
+          "verified": true,
+          "followers": 10505533,
+          "created_at": "2026-12-07T17:34:35.000Z",
+          "lang": "en",
+          "text": "Tesla and SpaceX ceased merger discussions after failing to agree on a deal that would have united Elon Musk’s two main companies in the biggest-ever corporation combination. @EdLudlow has more https://t.co/FuwMJABZcc https://t.co/gte7kpxt3W",
+          "text_zh": "特斯拉与 SpaceX 在未能就一项交易达成一致后，终止了合并谈判。这项交易本会把埃隆·马斯克旗下两家主要公司合并成史上规模最大的企业合并。@EdLudlow 有更多报道",
+          "summary_zh": "Bloomberg 视频：特斯拉与 SpaceX 因未能就交易达成一致，终止合并谈判。这笔交易本可能把马斯克旗下两家主要公司合成史上最大规模的企业合并。",
+          "relation_zh": "对应母帖第一条“特斯拉与 SpaceX 合并正式告吹”，是 Bloomberg 的视频报道。",
+          "metrics": {
+            "likes": 145,
+            "retweets": 35,
+            "replies": 20,
+            "quotes": 7,
+            "bookmarks": 25,
+            "views": 41577
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1920,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2129992901811736577/vid/avc1/1080x1920/Z7em1wXtdnvHUhR9.mp4?tag=16",
+              "poster": "https://pbs.twimg.com/media/HY9BVTSWAAEiK3a.jpg",
+              "duration_ms": 128000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms?utm_campaign=trueanthem&utm_content=business&utm_medium=social&utm_source=linkedin"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "EdLudlow"
+          ],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-08T03:03:28.860147+00:00"
+        },
+        {
+          "id": "2130034396216668392",
+          "url": "https://x.com/zerohedge/status/2130034396216668392",
+          "handle": "zerohedge",
+          "display_name": "zerohedge",
+          "avatar": "https://pbs.twimg.com/profile_images/72647502/tyler_normal.jpg",
+          "verified": true,
+          "followers": 3435902,
+          "created_at": "2026-12-07T20:19:08.000Z",
+          "lang": "en",
+          "text": "Less capex, means fewer GWs needed: Bloomberg Intelligence has slashed its forecast for 2030 Big 3 neocloud capacity to 9.7GW, down from 13GW previously https://t.co/4LFVVmDILT https://t.co/XYZaXAtmHa",
+          "text_zh": "资本开支更少，意味着所需的 GW 也更少：Bloomberg Intelligence 已把 2030 年三大新云厂商的容量预测从之前的 13GW 下调到 9.7GW",
+          "summary_zh": "ZeroHedge 配图：Bloomberg Intelligence 把 2030 年三大新云厂商容量预测从 13GW 下调到 9.7GW；资本开支减少，意味着所需电力也更少。",
+          "relation_zh": "对应母帖里 Bloomberg 下调整个新云板块这一条，并给出 2030 年容量从 13GW 降到 9.7GW 的数字。",
+          "metrics": {
+            "likes": 103,
+            "retweets": 15,
+            "replies": 16,
+            "quotes": 2,
+            "bookmarks": 31,
+            "views": 65209
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 980,
+              "h": 753,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HY9m-slXYAA4wQ9.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2130028440816419176",
+          "article_title": null,
+          "attached_at": "2026-12-08T03:03:28.860188+00:00"
+        },
+        {
+          "id": "2129997371279098040",
+          "url": "https://x.com/CoreWeave/status/2129997371279098040",
+          "handle": "CoreWeave",
+          "display_name": "CoreWeave",
+          "avatar": "https://pbs.twimg.com/profile_images/2049523237684690944/zXWk4Luv_normal.jpg",
+          "verified": true,
+          "followers": 32849,
+          "created_at": "2026-12-07T17:52:01.000Z",
+          "lang": "en",
+          "text": "CoreWeave continues to execute on our disciplined financing strategy.\n\nJane Street will purchase  another $3B of CoreWeave’s securities via an equity offering. Together with ~$650M previously raised through our ATM program and over $1.5B in an anticipated customer prepayment, we have satisfied parent-level capital needs for our existing backlog through 2027.\n\nSeparately, we recently priced a $4.3B delayed draw term loan facility, further demonstrating the strength of our asset-backed financing model.\n\nDetails: https://t.co/YsSqIAqcPC",
+          "text_zh": "CoreWeave 继续执行我们稳健的融资策略。\n\nJane Street 将通过股权发行再购买 30 亿美元的 CoreWeave 证券。加上此前通过 ATM 计划筹集的约 6.5 亿美元，以及预计超过 15 亿美元的客户预付款，我们已满足 2027 年前现有订单所需的母公司层面资金。\n\n另外，我们最近完成了 43 亿美元延迟提款定期贷款的定价，进一步证明了我们资产支持型融资模式的实力。\n\n详情：https://crwv.co/uuNf9",
+          "summary_zh": "CoreWeave 官方：Jane Street 将通过股权发行再购买 30 亿美元证券；加上此前约 6.5 亿美元 ATM 和预计超过 15 亿美元的客户预付款，称已满足 2027 年前现有订单的母公司层面资金。",
+          "relation_zh": "对应母帖里 CoreWeave 新 ATM 增发与客户预付款的争论，给出公司自己的融资说明。",
+          "metrics": {
+            "likes": 236,
+            "retweets": 21,
+            "replies": 41,
+            "quotes": 17,
+            "bookmarks": 28,
+            "views": 92021
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1520,
+              "h": 1098,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HY9FSqDbwAE1yvc.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-08T03:03:28.860199+00:00"
+        }
+      ]
     },
     {
       "id": "2129971500069376493",
