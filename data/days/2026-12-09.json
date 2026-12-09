@@ -140,7 +140,142 @@
       "note_tweet": {
         "text": "Nano Banana 3 is here. 🍌\n\nOur most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds."
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2130405887844164092",
+          "url": "https://x.com/Intelligence_ai/status/2130405887844164092",
+          "handle": "Intelligence_ai",
+          "display_name": "Intelligence (DesignArena)",
+          "avatar": "https://pbs.twimg.com/profile_images/2128007094620307456/7mKTAqqA_normal.jpg",
+          "verified": true,
+          "followers": 27210,
+          "created_at": "2026-12-08T20:55:19.000Z",
+          "lang": "en",
+          "text": "Nano Banana 3 by @GoogleDeepMind is now on Intelligence!\n\nNano Banana 3 is Google’s newest precise image model meant for step-by-step editing.\n\nIn this example, Nano Banana 3 had a better understanding of the can’s curvature in relation to how the label should look. Nano Banana 3 also gave real transparent PNGs, with three separate layers and exact hex colors. \n\nNano Banana 2.1 created a similar can model, but painted a fake transparent background checkerboard, drew its “layers” in one image and turned most of the can's label red when asked to only change an “accent color.”\n\nCongrats to the @GoogleDeepMind team on the launch!",
+          "text_zh": "Google DeepMind 的 Nano Banana 3 已登陆 Intelligence。\n\nNano Banana 3 是 Google 最新、面向分步编辑的精准图像模型。\n\n在这个例子里，Nano Banana 3 更理解易拉罐的弧度与标签应如何贴合。它还给出了真正的透明 PNG、三个独立图层和准确的 hex 颜色。\n\nNano Banana 2.1 做出了相似的罐子，但画的是假的透明背景棋盘格，把所谓「图层」画在一张图里，并且在只要求修改「强调色」时，把标签的大部分涂成了红色。\n\n祝贺 Google DeepMind 团队发布。",
+          "summary_zh": "DesignArena 演示视频：同一易拉罐例子里，Nano Banana 3 更理解罐身弧度与标签的关系，给出真正的透明 PNG、三个独立图层和准确 hex 色。对比之下，Nano Banana 2.1 画的是假透明棋盘格，把「图层」画在一张图里，并且只要求改强调色时把标签大部分涂红。",
+          "relation_zh": "用对比视频直接展示母帖说的分步编辑、图层和透明背景，并指出上一代的假透明问题。",
+          "metrics": {
+            "likes": 50,
+            "retweets": 6,
+            "replies": 3,
+            "quotes": 1,
+            "bookmarks": 11,
+            "views": 3040
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1384,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2130405238914117632/vid/avc1/1920x1384/QaF8HK8EDcB9__4P.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2130405238914117632/img/1t0jtTM_Fa-ISDcA.jpg",
+              "duration_ms": 15286
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [
+            "GoogleDeepMind"
+          ],
+          "quoted_post_url": "https://x.com/i/status/2130347348953845824",
+          "article_title": null,
+          "attached_at": "2026-12-09T04:19:22.191765+00:00"
+        },
+        {
+          "id": "2130400203446661362",
+          "url": "https://x.com/shimis_88/status/2130400203446661362",
+          "handle": "shimis_88",
+          "display_name": "shimis💎",
+          "avatar": "https://pbs.twimg.com/profile_images/2105758826654056448/82oQH4sk_normal.jpg",
+          "verified": true,
+          "followers": 4119,
+          "created_at": "2026-12-08T20:32:44.000Z",
+          "lang": "zh",
+          "text": "卧槽 🔥 不会 AI 的设计师 这次天塌了\n\n谷歌刚推出迄今最强的图像模型 Nano Banana 3\nGemini App 免费就能用 👇\n\n1️⃣ 点一下就选中任意物体 只改它 其他不动\n2️⃣ 一张图拆成背景 / 物体 / 文字图层\n3️⃣ 看得懂远近 照片能拆成 5 层单独改光、挪位置\n4️⃣ 原生透明背景 PNG 老图主体一键抠\n5️⃣ 导出分层 SVG 文字还能继续改\n6️⃣ 输 hex 色值精准改色 写字体名换字体\n7️⃣ Mask 局部重绘 还能联网搜图再生成\n8️⃣ 多轮编辑人物不走样 能翻译图里的字\n9️⃣ 原生 2K 能放大到 4K、8K\n🔟 一次出 4 张 风格存好 @ 一下就能调用\n\n在哪用：\n· Gemini App：免费号也能用\n· Flow：网页版新编辑器\n· Antigravity：边写代码边生图\n· AI Studio / API：跟上一代同价 Batch 5 折\n· Adobe、Figma、ComfyUI、Unreal 都已接入\n\n入口：https://t.co/ddJbrjJVMg\n\n官方博客演示：https://t.co/pMGe4Xu3LF",
+          "text_zh": "卧槽 🔥 不会 AI 的设计师 这次天塌了\n\n谷歌刚推出迄今最强的图像模型 Nano Banana 3\nGemini App 免费就能用 👇\n\n1️⃣ 点一下就选中任意物体 只改它 其他不动\n2️⃣ 一张图拆成背景 / 物体 / 文字图层\n3️⃣ 看得懂远近 照片能拆成 5 层单独改光、挪位置\n4️⃣ 原生透明背景 PNG 老图主体一键抠\n5️⃣ 导出分层 SVG 文字还能继续改\n6️⃣ 输 hex 色值精准改色 写字体名换字体\n7️⃣ Mask 局部重绘 还能联网搜图再生成\n8️⃣ 多轮编辑人物不走样 能翻译图里的字\n9️⃣ 原生 2K 能放大到 4K、8K\n🔟 一次出 4 张 风格存好 @ 一下就能调用\n\n在哪用：\n· Gemini App：免费号也能用\n· Flow：网页版新编辑器\n· Antigravity：边写代码边生图\n· AI Studio / API：跟上一代同价 Batch 5 折\n· Adobe、Figma、ComfyUI、Unreal 都已接入\n\n入口：https://t.co/ddJbrjJVMg\n\n官方博客演示：https://t.co/pMGe4Xu3LF",
+          "summary_zh": "中文视频清单：Nano Banana 3 可点选单个物体只改它、把图拆成背景/物体/文字图层、按远近拆层改光、原生透明 PNG、导出可改文字的分层 SVG、按 hex 改色和换字体，并提到 Gemini App 免费可用，Adobe、Figma、ComfyUI、Unreal 已接入。",
+          "relation_zh": "中文功能清单视频，对应母帖的单独选中物体、拆图层和透明背景，并补充入口和接入方。",
+          "metrics": {
+            "likes": 5,
+            "retweets": 1,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 634
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2130397822059253760/vid/avc1/1920x1080/my6xHaLx30cm4XYt.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2130397822059253760/img/2t3Mst2XHt3G3WwZ.jpg",
+              "duration_ms": 33733
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2130359160021934543",
+          "article_title": null,
+          "attached_at": "2026-12-09T04:19:22.191765+00:00"
+        },
+        {
+          "id": "2130427067355558372",
+          "url": "https://x.com/davidpham_vh/status/2130427067355558372",
+          "handle": "davidpham_vh",
+          "display_name": "David Pham",
+          "avatar": "https://pbs.twimg.com/profile_images/2110088255886798848/Cf_irFuy_normal.jpg",
+          "verified": true,
+          "followers": 669,
+          "created_at": "2026-12-08T22:19:28.000Z",
+          "lang": "en",
+          "text": "Tried the new Nano Banana 3 parallax skill. Every layer is one transparent image 🚃\n\nmade with Nano Banana 3 by @GeminiApp\nprompt instructions below, save for later 👇 https://t.co/wYjlIIPXnP",
+          "text_zh": "试了新的 Nano Banana 3 视差 skill。每一层都是一张透明图片 🚃\n\n用 Gemini App 里的 Nano Banana 3 制作，提示词说明在下面，可以先存着。",
+          "summary_zh": "David Pham 的视差演示：试用 Nano Banana 3 的 parallax skill，每一层都是一张透明图，用来做分层视差效果。",
+          "relation_zh": "创作者实测视频，展示拆出来的图层本身是透明图，可直接拿去做视差，而不只是功能列表。",
+          "metrics": {
+            "likes": 8,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 9,
+            "views": 580
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2130426882973954049/vid/avc1/1920x1080/r1IJPVaXfDrl2Mr_.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2130426882973954049/img/dRKXIS5mdi40QjAn.jpg",
+              "duration_ms": 18000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [
+            "GeminiApp"
+          ],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-09T04:19:22.191765+00:00"
+        }
+      ]
     },
     {
       "id": "2130332900449001661",
@@ -1437,6 +1572,145 @@
       "external_url": null,
       "note_tweet": null,
       "x_long": false
+    },
+    {
+      "id": "2130377920824877172",
+      "section": "coding",
+      "handle": "ClaudeDevs",
+      "display_name": "ClaudeDevs",
+      "avatar": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_bigger.png",
+      "text": "Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.\n\nhttps://claude.dev/blog/unhobbling-agent-harnesses/",
+      "text_short": "Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.\n\nhttps://claude.dev/blog/unho…",
+      "text_zh": "我们发布了一篇新的博客文章，总结了常见的 Agent harness 反模式，这些做法可能会限制 Claude 的表现。我们还分享了一个 skill，帮助你发现并修复这些问题。\n\nhttps://claude.dev/blog/unhobbling-agent-harnesses/",
+      "summary_zh": "Anthropic 发文总结 Agent harness 常见反模式：多余的校验仪式、逐步评审、强制子 Agent 和过小的 token 预算只增成本不提效果，并提供 prompt-audit / harness-audit 审计命令",
+      "created_at": "2026-12-08T19:04:11.000Z",
+      "metrics": {
+        "likes": 8290,
+        "reposts": 499,
+        "replies": 227,
+        "bookmarks": 15098,
+        "impressions": 1169226
+      },
+      "post_url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+      "entities": {
+        "urls": [
+          {
+            "description": "Common anti-patterns to avoid.",
+            "display_url": "claude.dev/blog/unhobblin…",
+            "end": 174,
+            "expanded_url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+            "images": [
+              {
+                "height": 630,
+                "url": "https://pbs.twimg.com/news_img/2130373442369101824/-RPkDpFn?format=png&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130373442369101824/-RPkDpFn?format=png&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 151,
+            "status": 200,
+            "title": "Unhobbling agent harnesses / claude.dev Blog",
+            "unwound_url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+            "url": "https://t.co/wT8br5yfsr"
+          }
+        ]
+      },
+      "media": [],
+      "media_types": [],
+      "kind": "article",
+      "kinds": [
+        "article"
+      ],
+      "kind_label": "文章",
+      "kind_override": null,
+      "rec_score": 70,
+      "recommended": true,
+      "rec_reason": "做 Claude Code 或自建 Agent 的团队可以直接用官方审计命令清理过时脚手架，基准测试里审计后单票成本约降 23%，是几乎零成本的性能与成本优化",
+      "discussion_summary": "不少人认同“为旧模型补的脚手架如今成了瓶颈”：有人说自己多塞一步校验后 token 翻倍、准确率不动，也有人引用同日研究称同一模型因 harness 不同成本可差 5 倍；有人强调重点不是取消检查，而是保留最终完成检查、删掉中间仪式。也有人吐槽 Opus 5.5 变笨、Claude Code 自己并不遵守这些准则，还有人追问审计 skill 是本地运行还是要调 API。",
+      "top_replies": [
+        {
+          "id": "2130443944441819406",
+          "handle": "SpaceCoinMonkey",
+          "name": "SpaceCoinMonkey",
+          "verified": false,
+          "text": "@ClaudeDevs Opus 5.5 was a fucking genius. Now he's a lobotomized retarded. Waiting for you to release 5.6 so we can say oh. Wow. It's so. Much best now wow.",
+          "lang": "",
+          "like_count": 49,
+          "reply_count": 1,
+          "created_at": "2026-12-08T23:26:32.000Z",
+          "url": "https://x.com/SpaceCoinMonkey/status/2130443944441819406",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2130438667105669256",
+          "handle": "MatthewParrott",
+          "name": "Matt Parrott",
+          "verified": false,
+          "text": "@ClaudeDevs The degree to which Claude Code doesn't abide by these guidelines is criminal.",
+          "lang": "",
+          "like_count": 6,
+          "reply_count": 0,
+          "created_at": "2026-12-08T23:05:34.000Z",
+          "url": "https://x.com/MatthewParrott/status/2130438667105669256",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2130452731873693977",
+          "handle": "SudoQuee",
+          "name": "Sudo apt install",
+          "verified": false,
+          "text": "@ClaudeDevs A fucking skill? Majority of us have much more than just that in place in our home labs and Claude is still fucking up. Why don't you just fix the fucking models you token clipping scum. Literally the most incompetent devs I've ever seen in my professional career of 17 years.",
+          "lang": "en",
+          "like_count": 5,
+          "reply_count": 0,
+          "created_at": "2026-12-09T00:01:27.000Z",
+          "url": "https://x.com/SudoQuee/status/2130452731873693977",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2130451878580199687",
+          "handle": "mlcarldev",
+          "name": "Noonien Soong",
+          "verified": false,
+          "text": "@ClaudeDevs I'll translate it for you guys: what Anthropic actually wants to tell you is that the inability of their models  to follow any of your instructions is suppsoed to be a feature. Not a bug. . Don't even try to put them in a harness, because then they will perform even worse.",
+          "lang": "en",
+          "like_count": 2,
+          "reply_count": 0,
+          "created_at": "2026-12-08T23:58:04.000Z",
+          "url": "https://x.com/mlcarldev/status/2130451878580199687",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2130458592222560697",
+          "handle": "RobbieAb",
+          "name": "Robbie Abed",
+          "verified": false,
+          "text": "@ClaudeDevs @aymanalabdul and one thing that I didn't do was give the agents skills. I gave them direction. so probably need to do that",
+          "lang": "en",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2026-12-09T00:24:45.000Z",
+          "url": "https://x.com/RobbieAb/status/2130458592222560697",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2026-12-09T03:04:32.244364+00:00",
+      "replies_seen": 75,
+      "article_id": null,
+      "is_article": false,
+      "external_url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "note_tweet": null,
+      "x_long": false,
+      "article_summary_zh": "文章指出，Agent harness 要在“加结构”和“给 Claude 让路”之间找平衡：模型变强后，过去为弥补缺陷加上的校验仪式、中间评审和推理脚手架，往往会增加成本却不提升效果。在客服工单基准上，退款或升级后再查一遍订单的校验仪式让每票成本上升约 23%，逐个检查工具调用的评审模型让成本上升约 89%，强制把事实核查交给专家子 Agent 则上升约 55%。另一类问题是规定解题步骤、提供过窄的专用工具，以及隐藏或扭曲资源信号：给 12 张工单只展示 6,000 token 预算时，后半程工单解决率只有 41%，而同样的倒计时从 4 万 token 起则是 100%。官方建议把检查放在任务完成时对照明确标准进行、用 effort 参数控制投入、提供 shell 或 SQL 这类通用工具、向 Claude 展示真实的时间和 token 上限，并提供 /doctor prompt-audit、/claude-api prompt-audit 与 /claude-api harness-audit 三条审计命令；在逐个植入八种反模式的基准上，审计平均让每票成本下降约 23%。"
     },
     {
       "id": "2130405668569944531",
@@ -3221,7 +3495,127 @@
       "note_tweet": {
         "text": "很好的 Gemini Decisions API 应用案例，原推花 1.5 美分，让 AI 看完 160 段视频、做完 1440 次判断，挑出最合适的 7 段。\n\ngemini-decision-1 是 Google 发布的类似于 Jev 的快速决策模型，可以根据输入快速给出一组问题回复（是或否、多选一、按等级打分），Google 的这个能支持多模态，所以除了文本，视频、图片都没问题。\n\n5.8TB 素材，4.6 万多个视频和照片。以前想找一段特定镜头，只能一小时一小时地拖进度条，跳过黑乎乎的房间、晃糊的镜头、台上放幻灯片的演讲。这次按一个具体的选片要求给每段视频设了 9 个检查项，160 段 x 9 项 = 1440 次判断，模型一遍看完，直接选出前 7 名。\n\n按这个价格，全部 11,479 个视频各打约 60 个标签，总共只要 1 到 6 美元，每 TB 不到 1 美元，几年没法搜的素材一夜之间变成能查询的数据库。\n\n如果你用 Google AI Studio 的话，可以免费试用，API 也有免费额度用来做原型。\n\n不想写代码，可以直接让能操作文件的 AI Agent（比如 Claude Code、Codex） 帮你做：\n\"我有一个文件夹的视频（或通话录音、照片、PDF）。用 Gemini Decisions API 对每个文件回答这 10 个是/否问题：【你的问题列表】。把答案放进表格，拿不准的标出来让我核对。先跑 20 个文件，先给我看成本。\"\n\n能做的事很多，凡是那种你需要反复做并且结果只要回答是否或者打分的事都可以试试。\n\n比如：\n手机相册几万张照片，逐张问：是不是糊了、有没有人闭眼、是不是截图等等，一次清掉废片。\n\n公司报销，对每张发票 PDF 问：抬头对不对、金额有没有超标、是不是餐饮类。\n\n客服中心的通话录音，逐条问：客服有没有道歉、客户有没有提退款、挂电话前是不是还不满意。\n\n餐馆后厨监控，按时段问：厨师有没有戴帽子和手套、地上有没有积水。\n\n签合同前，对一摞合同问：有没有自动续约条款、违约金是不是超过合同金额的 20%。"
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2130049568788427189",
+          "url": "https://x.com/timourxyz/status/2130049568788427189",
+          "handle": "timourxyz",
+          "display_name": "timour kosters",
+          "avatar": "https://pbs.twimg.com/profile_images/1859707398924972032/-KolK44n_normal.jpg",
+          "verified": true,
+          "followers": 8722,
+          "created_at": "2026-12-07T21:19:26.000Z",
+          "lang": "en",
+          "text": "Google's new Gemini Decisions API is pretty amazing. I just used it to clean up our whole media archive. \n\nAt @JoinEdgeCity we have 5.8 TB of footage (46,000+ videos and photos) scattered across years of gatherings, projects, incubations, etc., and finding one specific clip usually means scrubbing through hours of dark rooms, blurry pans, and people on stage with slides.\n\nInstead of generating text, gemini-decision-1 watches clips in a single pass and outputs calibrated yes/no scores with 0 output tokens; here it scanned 160 real clips across 9 checks each (1,440 visual decisions) for a specific brief and pulled the top 7 matches for 1.5 cents total.\n\nAt these rates, pre-tagging all 11,479 videos in our 5.8 TB archive with ~60 structured visual tags costs roughly $1 to $6 total (under $1 per terabyte), which basically turns years of unsearchable footage into a live database overnight.\n\nDoing the full archive pass next; curious what else people are throwing at this!",
+          "text_zh": "Google 新的 Gemini Decisions API 相当惊人。我刚用它整理了我们整个媒体资料库。\n\n在 Edge City，我们有 5.8TB 影像（4.6 万多个视频和照片），分散在多年的聚会、项目和孵化活动里。想找某一段特定镜头，通常得拖着进度条刷过几个小时的黑屋子、晃糊的摇镜，还有台上放幻灯片的人。\n\ngemini-decision-1 不生成文字，而是一遍看完片段，输出校准后的是/否分数，输出 token 为 0。这次它针对一份具体选片要求，扫了 160 段真实片段、每段 9 项检查（1440 次视觉判断），挑出最匹配的 7 段，总共只花 1.5 美分。\n\n按这个价格，给 5.8TB 库里全部 11,479 个视频各打约 60 个结构化视觉标签，大约只要 1 到 6 美元（每 TB 不到 1 美元），几年没法搜的素材几乎一夜之间变成能查询的数据库。\n\n下一步会跑完整资料库；也好奇大家还把这个接口用在什么地方。",
+          "summary_zh": "原推视频：timour kosters 用 Gemini Decisions API 整理 Edge City 的 5.8TB 素材库。gemini-decision-1 一遍看片、只输出校准后的是/否分数、输出 token 为 0；160 段视频、每段 9 项检查共 1440 次判断，挑出前 7 名，总共 1.5 美分。",
+          "relation_zh": "宝玉这条引用的原帖，带 13 秒演示视频，是 1.5 美分 / 160 段视频这个案例的出处。",
+          "metrics": {
+            "likes": 3046,
+            "retweets": 168,
+            "replies": 82,
+            "quotes": 31,
+            "bookmarks": 3384,
+            "views": 309387
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2130049505928380416/vid/avc1/1920x1080/zE_CeCEia3O04-uo.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2130049505928380416/img/01lHqQbbjAO7Ta5F.jpg",
+              "duration_ms": 13000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [
+            "JoinEdgeCity"
+          ],
+          "quoted_post_url": "https://x.com/i/status/2120583940247552381",
+          "article_title": null,
+          "attached_at": "2026-12-09T04:19:22.191765+00:00"
+        },
+        {
+          "id": "2130449200538325220",
+          "url": "https://x.com/SuperXiuAI/status/2130449200538325220",
+          "handle": "SuperXiuAI",
+          "display_name": "Super_xiu",
+          "avatar": "https://pbs.twimg.com/profile_images/2123728598834307072/sPkZu_qB_normal.jpg",
+          "verified": true,
+          "followers": 987,
+          "created_at": "2026-12-08T23:47:25.000Z",
+          "lang": "zh",
+          "text": "1.5美分看160段视频、做1440次判断，挑出7段，这账我算了两遍才信。\n\n相册里几万张糊片、合同里藏着的自动续约，都是这种是非题最划算：先跑20个验成本，拿不准的再人工核对。\n\n便宜不是重点，重点是先小步试，别一上来就全量上。\nhttps://t.co/dHhD0Gsq9m https://t.co/U91E015Pbu",
+          "text_zh": "1.5美分看160段视频、做1440次判断，挑出7段，这账我算了两遍才信。\n\n相册里几万张糊片、合同里藏着的自动续约，都是这种是非题最划算：先跑20个验成本，拿不准的再人工核对。\n\n便宜不是重点，重点是先小步试，别一上来就全量上。\nhttps://t.co/dHhD0Gsq9m https://t.co/U91E015Pbu",
+          "summary_zh": "中文配图评论：作者把 1.5 美分看完 160 段视频、1440 次判断、挑出 7 段这笔账算了两遍才信。并提醒相册废片、合同自动续约这类是非题最划算，但应先跑 20 个核对成本，拿不准的再人工看。",
+          "relation_zh": "中文读者视角的补充：便宜之外，强调先小批量试跑再全量，避免只看单价。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 22
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1800,
+              "h": 2400,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZDgP9obgAAA9Xn.png",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2130395451685851206",
+          "article_title": null,
+          "attached_at": "2026-12-09T04:19:56.274223+00:00"
+        },
+        {
+          "id": "2130296613776048313",
+          "url": "https://x.com/gregisenberg/status/2130296613776048313",
+          "handle": "gregisenberg",
+          "display_name": "GREG ISENBERG",
+          "avatar": "https://pbs.twimg.com/profile_images/1577116785656139776/5mi0qgTz_normal.jpg",
+          "verified": true,
+          "followers": 795923,
+          "created_at": "2026-12-08T13:41:06.000Z",
+          "lang": "en",
+          "text": "Not many people know this but Google's new Decisions API is free to try in AI Studio and worth playing with.\n\nGive your AI agent this:\n\n\"I have a folder of [videos, calls, photos or PDFs]. Use the Gemini Decisions API to answer these 10 yes or no questions about every file: [your questions]. Put the answers in a spreadsheet, and flag anything it isn't sure about so I can check it. Start with 20 files and show me the cost first.\"\n\nHere's what's happening. \n\nYou give Google's model a file and a list of questions with fixed answers, and it answers all of them at once.\n\nIts not writing any text, which is why it costs almost nothing. The post I'm quoting ran 1,440 checks on video for 1.5 cents lol.\n\nI think the rise of decisions APIs create new opportuntiies for businesses.\n\nA few business ideas for ya:\n\n1. Highlight reels for youth sports parents\n\nA club films every game, and the model checks each clip for one question: is number 14 on screen???\n\nEvery parent gets a reel of only their kid, and I think they'd pay monthly for it.\n\n2. Card pre-grading for collectors\n\nPeople pay around $25 to have a Pokémon or sports card graded. For a penny, you could check the corners, the centering and the surface from a photo, and tell them which cards are worth sending in.\n\n3. Instant refunds for Shopify stores\n\nA customer uploads a photo of the return, and the model checks whether the tag is attached, whether it's been worn and whether it's the right item. Clean ones get refunded right away.\n\n4. Turnover checks for Airbnb cleaners\n\nThe cleaner uploads photos after each stay, and the model confirms the bed is made, the towels are out and the trash is gone before the next guest arrives.\n\n5. Report cards for dog daycares\n\nThe cameras are already running. Each owner gets a daily note saying whether their dog played, ate and napped.\n\n6. Bid screening for contractors\n\nThis one sounds kinda random but I think would do well.\n\nThousands of government bids are posted as PDFs every week. A roofer only wants the ones that are in their state, need no bond and close in more than 30 days.\n\nNote: more business ideas at https://t.co/QxoITW16zr (literally free to sign up)\n\nIf I were starting one of these, I'd write the 30 questions that one customer asks every day and sell the answers.\n\nI think decision APIs are going to matter a lot. Most AI so far has been about writing things, and these are about checking things, which is what a huge amount of real work is.\n\nOne more prompt before you go.... hand your agent this:\n\n\"Look at the work I do every week. Find 5 tasks where I'm checking the same thing over and over, and show me how the Gemini Decisions API could do each one for me.\"",
+          "text_zh": "很多人不知道，Google 新的 Decisions API 可以在 AI Studio 免费试用，值得玩一下。\n\n把这段交给你的 AI Agent：\n\n「我有一个文件夹的【视频、通话、照片或 PDF】。用 Gemini Decisions API 对每个文件回答这 10 个是/否问题：【你的问题】。把答案放进表格，拿不准的标出来让我核对。先跑 20 个文件，先给我看成本。」\n\n它在做的事是：你给模型一个文件和一组固定答案的问题，它一次全部回答。它不写文字，所以几乎不花钱。我引用的那条帖子，在视频上做了 1440 次检查，只花了 1.5 美分。\n\n我认为决策类 API 会给生意带来新机会。几个点子：青少年体育集锦、收藏卡预评级、Shopify 即时退款、民宿清洁验收、狗狗日托日报、承包商标书筛选。\n\n目前大多数 AI 是在写东西，这类接口是在检查东西，而大量真实工作就是检查。",
+          "summary_zh": "Greg Isenberg 引用原案例：Decisions API 可在 AI Studio 免费试。他给了一段可直接交给 Agent 的提示词——对文件夹里每个视频、录音、照片或 PDF 回答一组是/否问题，结果进表格，拿不准的标出来，先跑 20 个看成本。并列举青少年体育集锦、卡片预评级、Shopify 退货、民宿清洁验收等生意点子。",
+          "relation_zh": "把原案例扩成可复用的 Agent 提示词和一批「检查类」生意场景，和宝玉正文里的用法建议同一方向。",
+          "metrics": {
+            "likes": 1118,
+            "retweets": 75,
+            "replies": 122,
+            "quotes": 13,
+            "bookmarks": 1892,
+            "views": 81757
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2130049568788427189",
+          "article_title": null,
+          "attached_at": "2026-12-09T04:19:22.191765+00:00"
+        }
+      ]
     },
     {
       "id": "2130384418728804386",
@@ -7298,7 +7692,126 @@
       "external_url": "https://osp.fyi/homedroid",
       "note_tweet": null,
       "x_long": false,
-      "article_summary_zh": "介绍文章称 Homedroid 把旧安卓手机变成自托管家庭服务器：安装一个 APK、在应用中启动服务，再通过网页控制台管理。最大卖点是不需要 root 也不需要 Termux。功能包括 Jellyfin 媒体串流、USB 盘和 microSD 的 NAS、照片备份、网页应用托管、本地 AI 和家庭自动化，还有 MQTT 模块、浏览器间加密直传和局域网设备文件发送。配套桌面应用还能把手机当无线摄像头和快捷按键面板，闲时还能当待机时钟。"
+      "article_summary_zh": "介绍文章称 Homedroid 把旧安卓手机变成自托管家庭服务器：安装一个 APK、在应用中启动服务，再通过网页控制台管理。最大卖点是不需要 root 也不需要 Termux。功能包括 Jellyfin 媒体串流、USB 盘和 microSD 的 NAS、照片备份、网页应用托管、本地 AI 和家庭自动化，还有 MQTT 模块、浏览器间加密直传和局域网设备文件发送。配套桌面应用还能把手机当无线摄像头和快捷按键面板，闲时还能当待机时钟。",
+      "attached_posts": [
+        {
+          "id": "2129689301600375110",
+          "url": "https://x.com/elhackernet/status/2129689301600375110",
+          "handle": "elhackernet",
+          "display_name": "elhacker.NET",
+          "avatar": "https://pbs.twimg.com/profile_images/1330969532/e-peq1_normal.png",
+          "verified": true,
+          "followers": 144280,
+          "created_at": "2026-12-06T21:27:51.000Z",
+          "lang": "es",
+          "text": "⚒️ Homedroid convierte un teléfono Android antiguo en un servidor doméstico: SSH, alojamiento web, Jellyfin con transcodificación por hardware, Immich, qBittorrent, Home Assistant y un panel de control web. Sin necesidad de ser root.\nhttps://t.co/nXCVKAvVTF https://t.co/izLnR2Z7e7",
+          "text_zh": "⚒️ Homedroid 能把一部旧安卓手机变成家庭服务器：SSH、网页托管、带硬件转码的 Jellyfin、Immich、qBittorrent、Home Assistant，以及一个网页控制面板。不需要 root。",
+          "summary_zh": "elhacker.NET 配图介绍：Homedroid 把旧安卓手机变成家庭服务器，可跑 SSH、网页托管、带硬件转码的 Jellyfin、Immich、qBittorrent、Home Assistant 和网页面板，无需 root。",
+          "relation_zh": "传播较广的西语配图介绍，补充了母帖没点名的 SSH、Immich、qBittorrent 和 Home Assistant。",
+          "metrics": {
+            "likes": 385,
+            "retweets": 58,
+            "replies": 4,
+            "quotes": 4,
+            "bookmarks": 428,
+            "views": 18463
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1440,
+              "h": 900,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HY4tH33XgAADyh7.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://github.com/sudiptacmd/homedroid"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-09T04:19:22.191765+00:00"
+        },
+        {
+          "id": "2129487112622006484",
+          "url": "https://x.com/midroid5G/status/2129487112622006484",
+          "handle": "midroid5G",
+          "display_name": "Android",
+          "avatar": "https://pbs.twimg.com/profile_images/2054273704994193408/jv1u7LEZ_normal.jpg",
+          "verified": true,
+          "followers": 19535,
+          "created_at": "2026-12-06T08:04:26.000Z",
+          "lang": "ar",
+          "text": "📱 Homedroid | حوّل هاتف Android القديم إلى سيرفر منزلي متكامل\n\nبدلاً من ترك هاتفك القديم في الدرج، يمكنك تحويله إلى Home Server دون Root أو Termux!\n\n⚡ أبرز الإمكانيات\n\n🔹 تشغيل Jellyfin وImmich وHome Assistant\n🔹 إنشاء NAS باستخدام USB أو microSD\n🔹 استضافة المواقع وتشغيل SSH وSFTP\n🔹 تشغيل qBittorrent وSyncthing\n🔹 تشغيل نماذج AI محلياً عبر llama.cpp\n🔹 لوحة تحكم لإدارة الخدمات والملفات\n🔹 الوصول عن بُعد عبر Tailscale وCloudflare Tunnel\n\n🆕 الإصدار 0.9.8.2 Beta\nدعم Android 9، ومشاركة الملفات مباشرة بين الأجهزة، وإضافة خادم Minecraft\n\n🔧 لا يحتاج إلى صلاحيات Root أو Termux\n\n📥 تحميل APK:\nhttps://t.co/eSum5w8CAQ\n\nمشروع مثير للاهتمام لإعادة توظيف الهواتف القديمة وتحويلها إلى خادم منزلي متعدد الاستخدامات",
+          "text_zh": "📱 Homedroid｜把旧安卓手机变成完整的家庭服务器。与其让旧手机躺在抽屉里，不如把它变成家庭服务器，无需 Root 或 Termux。\n\n主要能力：\n🔹 运行 Jellyfin、Immich 和 Home Assistant\n🔹 用 USB 或 microSD 做 NAS\n🔹 托管网站，并运行 SSH 和 SFTP\n🔹 运行 qBittorrent 和 Syncthing\n🔹 通过 llama.cpp 在本地跑 AI 模型\n🔹 用控制面板管理服务和文件\n🔹 通过 Tailscale 和 Cloudflare Tunnel 远程访问\n\n🆕 0.9.8.2 Beta：支持 Android 9、设备间直接共享文件，并加入 Minecraft 服务器。\n\n无需 Root 或 Termux。",
+          "summary_zh": "阿拉伯语配图清单：Homedroid 无需 root 或 Termux，可跑 Jellyfin、Immich、Home Assistant，用 USB/microSD 做 NAS，并支持 SSH/SFTP、qBittorrent、Syncthing、本地 llama.cpp，以及 Tailscale / Cloudflare Tunnel 远程访问。",
+          "relation_zh": "配图功能清单比母帖更全，还写到本地 llama.cpp、Tailscale 和 Cloudflare Tunnel；文中版本号是较早的 0.9.8.2 Beta。",
+          "metrics": {
+            "likes": 149,
+            "retweets": 21,
+            "replies": 5,
+            "quotes": 0,
+            "bookmarks": 123,
+            "views": 7140
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1086,
+              "h": 1448,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HY11PRWbUAAzLdt.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-09T04:19:22.191765+00:00"
+        },
+        {
+          "id": "2129959034774241356",
+          "url": "https://x.com/TianciZhutc/status/2129959034774241356",
+          "handle": "TianciZhutc",
+          "display_name": "天赐",
+          "avatar": "https://pbs.twimg.com/profile_images/1541418754575241217/ZqXxpq3Z_normal.jpg",
+          "verified": true,
+          "followers": 4372,
+          "created_at": "2026-12-07T15:19:41.000Z",
+          "lang": "zh",
+          "text": "抽屉里那部旧安卓，CPU、Wi-Fi 和存储都还在，只是你懒得再用。\n\nHomedroid 刚发布 1.0.0 稳定版，GitHub 已有 1500+ Star。装一个 APK，点 Start server，浏览器打开控制台就行。不用 root，也不用 Termux。\n\n很多人一提自建，就想到买树莓派，或留一台电脑整天开着。它走的是另一条路：把闲置安卓手机，变成家里的小服务器。\n\n✅ 文件和影音：插上 USB 或内存卡就能当 NAS；Jellyfin 管媒体库，编码侧可走手机 MediaCodec（H.264/HEVC），解码和字幕烧录仍是软件，片源要自己试\n✅ 照片备份：可装 Immich，人脸识别和智能搜索是关掉的\n✅ 外出访问：局域网是明文 HTTP，远程建议开 Tailscale 或 Cloudflare Tunnel，不用改路由器端口\n✅ 模块按需开：Home Assistant、SSH/SFTP、本地 llama.cpp 都能装，关掉就不占资源\n\nAndroid 9 起步，64 位更合适。Immich 和本地 AI 必须 64 位，应用和模型要另下。系统省电可能把服务杀掉，注意散热，别用鼓包电池。协议是 GPL-3.0。项目也写了：这替代不了树莓派那种完整 Linux 和 GPIO。\n\n大多数现代手机下 arm64 包即可：\n\nadb install homedroid-1.0.0-arm64-v8a.apk\n\n有旧手机吃灰的，可以按需装几个模块试试。\n\nGitHub：https://t.co/MhZFD89Neu",
+          "text_zh": "抽屉里那部旧安卓，CPU、Wi-Fi 和存储都还在，只是你懒得再用。\n\nHomedroid 刚发布 1.0.0 稳定版，GitHub 已有 1500+ Star。装一个 APK，点 Start server，浏览器打开控制台就行。不用 root，也不用 Termux。\n\n很多人一提自建，就想到买树莓派，或留一台电脑整天开着。它走的是另一条路：把闲置安卓手机，变成家里的小服务器。\n\n✅ 文件和影音：插上 USB 或内存卡就能当 NAS；Jellyfin 管媒体库，编码侧可走手机 MediaCodec（H.264/HEVC），解码和字幕烧录仍是软件，片源要自己试\n✅ 照片备份：可装 Immich，人脸识别和智能搜索是关掉的\n✅ 外出访问：局域网是明文 HTTP，远程建议开 Tailscale 或 Cloudflare Tunnel，不用改路由器端口\n✅ 模块按需开：Home Assistant、SSH/SFTP、本地 llama.cpp 都能装，关掉就不占资源\n\nAndroid 9 起步，64 位更合适。Immich 和本地 AI 必须 64 位，应用和模型要另下。系统省电可能把服务杀掉，注意散热，别用鼓包电池。协议是 GPL-3.0。项目也写了：这替代不了树莓派那种完整 Linux 和 GPIO。\n\n大多数现代手机下 arm64 包即可：\n\nadb install homedroid-1.0.0-arm64-v8a.apk\n\n有旧手机吃灰的，可以按需装几个模块试试。\n\nGitHub：https://t.co/MhZFD89Neu",
+          "summary_zh": "中文上手说明：Homedroid 1.0.0 稳定版，一个 APK、不用 root。补充了限制：局域网是明文 HTTP，远程建议 Tailscale 或 Cloudflare Tunnel；Immich 和本地 AI 需要 64 位；系统省电可能杀服务，注意散热和鼓包电池；替代不了树莓派的完整 Linux 和 GPIO。",
+          "relation_zh": "中文实操补充，重点是安装方式和母帖没写的限制，适合和母帖的演示视频对照看。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 92
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-09T04:19:22.191765+00:00"
+        }
+      ]
     },
     {
       "id": "2130293078938534047",
@@ -8157,13 +8670,13 @@
     }
   ],
   "stats": {
-    "posts": 60,
+    "posts": 61,
     "articles": 1,
     "extract_failures": 21,
     "by_section": {
       "agent": 20,
       "models": 6,
-      "coding": 4,
+      "coding": 5,
       "creative": 3,
       "industry": 5,
       "opensource": 2,
@@ -8174,7 +8687,7 @@
     "translation": {
       "posts_done": 0,
       "posts_cached": 0,
-      "posts_skip": 60,
+      "posts_skip": 61,
       "posts_fail": 0,
       "articles_done": 0,
       "articles_cached": 1,
@@ -8191,23 +8704,23 @@
     },
     "by_kind": {
       "longpost": 9,
-      "article": 25,
+      "article": 26,
       "video": 18,
       "paper": 1,
       "repo": 2,
       "post": 5
     },
-    "recommended": 11,
+    "recommended": 12,
     "rec_missing": [],
     "replies": {
-      "posts": 60,
-      "with_replies": 59,
-      "with_summary": 60,
+      "posts": 61,
+      "with_replies": 60,
+      "with_summary": 61,
       "missing_raw": []
     },
     "editorial": {
       "source": "agent",
-      "posts": 60
+      "posts": 61
     }
   }
 }
