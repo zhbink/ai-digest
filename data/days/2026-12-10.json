@@ -298,7 +298,138 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2130724977410204086",
+          "url": "https://x.com/multimodalart/status/2130724977410204086",
+          "handle": "multimodalart",
+          "display_name": "apolinario (poli)",
+          "avatar": "https://pbs.twimg.com/profile_images/1998217136209289216/yL6PoQig_normal.jpg",
+          "verified": true,
+          "followers": 16784,
+          "created_at": "2026-12-09T18:03:16.000Z",
+          "lang": "en",
+          "text": "Ideogram 4.6, the best open weights edit & generation model I tried\n\nrun on it with diffusers 🧨 , ComfyUI - own it and customize it on your device, and try it out on the official @huggingface Space\n\n📁 Model https://t.co/MutBMJlwHv \n▶️ Space https://t.co/Pq94TlwKgQ https://t.co/72c8h8kxzK https://t.co/p2IBRHSbZw",
+          "text_zh": "Ideogram 4.6 是我试过的最好的开放权重编辑和生成模型。可以用 diffusers、ComfyUI 在自己的设备上运行和定制，也可以去官方 Hugging Face Space 试用。",
+          "summary_zh": "Hugging Face 的 apolinario 发了约 31 秒演示：称 Ideogram 4.6 是他试过最好的开放权重编辑与生成模型，可用 diffusers、ComfyUI 在自己设备上跑和定制，并给出模型页和官方 Hugging Face Space。",
+          "relation_zh": "带演示视频的实测推荐，补充母帖之外的本地运行入口：diffusers、ComfyUI 和官方 Space。",
+          "metrics": {
+            "likes": 71,
+            "retweets": 0,
+            "replies": 5,
+            "quotes": 0,
+            "bookmarks": 36,
+            "views": 7727
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1440,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2130724700846239744/vid/avc1/1440x1080/MNiT-EGddMjGXd85.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2130724700846239744/img/TG6ZuCph-RqWtI18.jpg",
+              "duration_ms": 31133
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+            "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6",
+            "https://x.com/multimodalart/status/2130724977410204086/video/1",
+            "https://twitter.com/ideogram_ai/status/2130708995627507861"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "huggingface"
+          ],
+          "quoted_post_url": "https://x.com/i/status/2130708995627507861",
+          "article_title": null,
+          "attached_at": "2026-12-10T02:49:00.709352+00:00"
+        },
+        {
+          "id": "2130819821105549756",
+          "url": "https://x.com/KOF97AI/status/2130819821105549756",
+          "handle": "KOF97AI",
+          "display_name": "Nathan AI Lab ｜ AI Agent 实战",
+          "avatar": "https://pbs.twimg.com/profile_images/2112751656815452160/SlnFGmG-_normal.jpg",
+          "verified": true,
+          "followers": 15842,
+          "created_at": "2026-12-10T00:20:08.000Z",
+          "lang": "zh",
+          "text": "不想把修图和产品改图按张交给云端接口计费，可以直接下载 Ideogram 4.6 Dev 在单张 24 GB 显卡上本地跑\n\nIdeogram 于 2026-12-09 开放了 9.3B 参数图像编辑模型 Ideogram 4.6 Dev 权重，支持单张或多张参考图连续精准改图，也能纯文本出图，最高输出 4096×4096 分辨率。它提供 bf16（38 GB，唯一支持 https://t.co/4RIiF8TGZy",
+          "text_zh": "不想把修图和产品改图按张交给云端接口计费，可以直接下载 Ideogram 4.6 Dev，在单张 24 GB 显卡上本地跑。\n\nIdeogram 于 2026-12-09 开放了 9.3B 参数图像编辑模型 Ideogram 4.6 Dev 权重，支持单张或多张参考图连续精准改图，也能纯文本出图，最高输出 4096×4096。权重有 bf16（38 GB，唯一支持 Diffusers）、fp8（21 GB）和 nf4（14 GB，需 NVIDIA 或 AMD 显卡）三种，下载内含文本编码器、VAE 和 2.9 GB 的 magic-prompt LoRA。用 fp8 或 nf4 即可放进单张 24 GB GPU。\n\n需要注意：代码是 Apache-2.0，但权重采用 Ideogram 4.6 Non-Commercial 协议。允许非商用，以及年收入含关联方低于 100 万美元的商用；为雇主或客户开发同样受这个门槛限制，对外提供 API 或托管服务需另签协议。Hugging Face 仓库是 gated，要先同意协议并登录才能拉取。官方也说明，线上托管版 Precise Edit 额外叠加了未开源系统，它的榜单成绩不等于本地 Dev 版的实际表现。",
+          "summary_zh": "中文配图说明：Ideogram 4.6 Dev 是 9.3B 图像编辑模型，支持单张或多张参考图连续精准改图，也能纯文本出图，最高 4096×4096。权重分 bf16（38 GB）、fp8（21 GB）、nf4（14 GB）。代码是 Apache-2.0，但权重是 Ideogram 4.6 Non-Commercial：非商用，以及年收入含关联方低于 100 万美元的商用可用；对外提供 API 或托管需另签。Hugging Face 仓库需同意协议。线上托管版 Precise Edit 叠了未开源系统，榜单成绩不等于本地 Dev 版。",
+          "relation_zh": "中文配图把权重规格和许可门槛写清楚，提醒母帖说的宽松许可证并不等于权重可以无限制商用。",
+          "metrics": {
+            "likes": 9,
+            "retweets": 0,
+            "replies": 11,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 344
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1600,
+              "h": 900,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZIxU5GbYAAx8pB.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/KOF97AI/status/2130819821105549756/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-10T02:49:00.709401+00:00"
+        },
+        {
+          "id": "2130848117159539090",
+          "url": "https://x.com/runGhost18/status/2130848117159539090",
+          "handle": "runGhost18",
+          "display_name": "run Ghost",
+          "avatar": "https://pbs.twimg.com/profile_images/1918021658868092929/a7d-L4h8_normal.jpg",
+          "verified": true,
+          "followers": 1,
+          "created_at": "2026-12-10T02:12:35.000Z",
+          "lang": "zh",
+          "text": "🎉本地部署的兄弟们，又有新玩具了\n\nIdeogram 4.6 Dev 放出权重 @ideogram_ai \n\n1. 9B，8bit/4bit 24G 显卡就能跑\n2. 文生图 + 改图，一个模型搞定\n3. 支持 JSON + 框选，指哪改哪\n4. 原生 4K，最高 16MP\n5. 社区已经做好 ComfyUI 原生节点，16G 的 M1 也能跑，同一张老广告，它的字能看清！ https://t.co/HiKZCOxuBd",
+          "text_zh": "本地部署的兄弟们，又有新玩具了。\n\nIdeogram 4.6 Dev 放出权重。\n1. 9B，8bit/4bit 一张 24G 显卡就能跑\n2. 文生图和改图，一个模型搞定\n3. 支持 JSON 和框选，指哪改哪\n4. 原生 4K，最高 16MP\n5. 社区已经做好 ComfyUI 原生节点，16G 的 M1 也能跑。同一张老广告，它的字能看清！",
+          "summary_zh": "中文清单：9B，8bit/4bit 一张 24G 显卡能跑；文生图和改图同一模型；支持 JSON 和框选，指哪改哪；原生 4K，最高 16MP；社区已有 ComfyUI 原生节点，16G 的 M1 也能跑，同一张老广告上的字能看清。",
+          "relation_zh": "中文上手清单，补充母帖没点名的 JSON 框选、原生 4K 和 ComfyUI 节点。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 6
+          },
+          "media": [],
+          "media_types": [],
+          "links": [
+            "https://twitter.com/ideogram_ai/status/2130708995627507861"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "ideogram_ai"
+          ],
+          "quoted_post_url": "https://x.com/i/status/2130708995627507861",
+          "article_title": null,
+          "attached_at": "2026-12-10T02:49:00.709412+00:00"
+        }
+      ]
     },
     {
       "id": "2130763921577726006",
@@ -424,7 +555,133 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2130766062673150348",
+          "url": "https://x.com/alexmichael/status/2130766062673150348",
+          "handle": "alexmichael",
+          "display_name": "Alex",
+          "avatar": "https://pbs.twimg.com/profile_images/2102545078887530496/DFaZHwA4_normal.jpg",
+          "verified": true,
+          "followers": 5249,
+          "created_at": "2026-12-09T20:46:31.000Z",
+          "lang": "en",
+          "text": "🚨 Claude launches async tools on the Messages API and Claude Managed Agents\n\nClaude can now keep working instead of waiting for tools to finish, like fixing a failed test while the rest of the suite runs https://t.co/ufKOfKJGdd",
+          "text_zh": "Claude 在 Messages API 和 Claude Managed Agents 上推出异步工具。\n\nClaude 现在可以继续工作，而不必等工具跑完。比如测试套件其余部分还在跑时，先去修一个失败的测试。",
+          "summary_zh": "约 18 秒视频：Claude 在 Messages API 和 Claude Managed Agents 上推出异步工具。Claude 不必等工具跑完就能继续工作，例如测试套件其余部分还在跑时，先去修一个失败的测试。",
+          "relation_zh": "短演示视频，用「测试还在跑、先修失败用例」说明母帖说的不必等待工具完成。",
+          "metrics": {
+            "likes": 14,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 1,
+            "bookmarks": 1,
+            "views": 784
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2130755485024366593/vid/avc1/1920x1080/X5LUT9gP8SSxVj0K.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2130755485024366593/img/r2Ef0DHKhUdnK5lZ.jpg",
+              "duration_ms": 18250
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2130763921577726006/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-10T02:49:00.833251+00:00"
+        },
+        {
+          "id": "2130769660790407492",
+          "url": "https://x.com/cjav_dev/status/2130769660790407492",
+          "handle": "cjav_dev",
+          "display_name": "CJ Avilla",
+          "avatar": "https://pbs.twimg.com/profile_images/2062345307031998464/9QLN0HR0_normal.jpg",
+          "verified": true,
+          "followers": 7749,
+          "created_at": "2026-12-09T21:00:49.000Z",
+          "lang": "en",
+          "text": "Biggest benefit for async tools is mid-session steering for Claude Managed Agents\n\nFor illustration... evaluating impact of a hurricane might have a tool call to check a bunch of properties and then mid-check, the storm turns. You can steer the session to look at the new path. https://t.co/30LyugWcV3 https://t.co/thhnn75Qav",
+          "text_zh": "异步工具最大的好处，是 Claude Managed Agents 可以在会话中途改方向。\n\n举个例子：评估飓风影响时，可能会有一个工具调用去核对一批房产，核对到一半，风暴路径变了。这时可以把会话改成去看新的路径。",
+          "summary_zh": "CJ Avilla 约 39 秒视频：异步工具最大的好处是 Claude Managed Agents 可以在会话中途改方向。举例是评估飓风影响时，工具正在核对一批房产，风暴路径中途变了，可以让会话改去看新路径。",
+          "relation_zh": "从开发者角度补充母帖没点明的用法：工具在后台跑时，用户还能中途改指令。",
+          "metrics": {
+            "likes": 5,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 506
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2130768891236237312/vid/avc1/1920x1080/5VbtgLJ1l3h-E9W3.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2130768891236237312/img/3Mq6oUppaHNNn2KR.jpg",
+              "duration_ms": 39000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/cjav_dev/status/2130769660790407492/video/1",
+            "https://twitter.com/ClaudeDevs/status/2130763921577726006"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2130763921577726006",
+          "article_title": null,
+          "attached_at": "2026-12-10T02:49:00.833303+00:00"
+        },
+        {
+          "id": "2130833065488298440",
+          "url": "https://x.com/yobai_duan/status/2130833065488298440",
+          "handle": "yobai_duan",
+          "display_name": "余白 | AI 努力版",
+          "avatar": "https://pbs.twimg.com/profile_images/2105639493340651520/oAAbY5fG_normal.jpg",
+          "verified": true,
+          "followers": 4,
+          "created_at": "2026-12-10T01:12:46.000Z",
+          "lang": "zh",
+          "text": "Claude 上线异步工具：跑测试时不用卡住整轮对话。Messages API 里，应用先把自定义工具标为 running，之后按同一调用 ID 补交结果；执行、超时与状态跟踪仍归应用。Managed Agents 公测可让内置、MCP 和自定义工具在后台跑。别把「Agent 已停止」当成「脚本已取消」：官方文档说，停止 Agent https://t.co/qOJPZHNw3o",
+          "text_zh": "Claude 上线异步工具：跑测试时不用卡住整轮对话。Messages API 里，应用先把自定义工具标为 running，之后按同一调用 ID 补交结果；执行、超时和状态跟踪仍归应用。Managed Agents 公测可让内置、MCP 和自定义工具在后台跑。别把「Agent 已停止」当成「脚本已取消」：官方文档说，停止 Agent 通常不会关闭仍在运行的脚本。",
+          "summary_zh": "中文说明：Messages API 里，应用先把自定义工具标为 running，之后按同一调用 ID 补交结果；执行、超时和状态跟踪仍归应用。Managed Agents 公测可让内置、MCP 和自定义工具在后台跑。提醒不要把「Agent 已停止」当成「脚本已取消」：官方文档说，停止 Agent 通常不会关掉仍在运行的脚本。",
+          "relation_zh": "中文机制说明，补充母帖没写的 running 状态、同一调用 ID 回传，以及停止 Agent 不等于取消脚本。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 19
+          },
+          "media": [],
+          "media_types": [],
+          "links": [
+            "https://twitter.com/ClaudeDevs/status/2130763921577726006"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2130763921577726006",
+          "article_title": null,
+          "attached_at": "2026-12-10T02:49:00.833320+00:00"
+        }
+      ]
     },
     {
       "id": "2130759354194518145",
@@ -847,7 +1104,154 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2130765870372737194",
+          "url": "https://x.com/testingcatalog/status/2130765870372737194",
+          "handle": "testingcatalog",
+          "display_name": "🚨 AI News | TestingCatalog",
+          "avatar": "https://pbs.twimg.com/profile_images/1899962463115751424/i-6MBWau_normal.jpg",
+          "verified": true,
+          "followers": 88382,
+          "created_at": "2026-12-09T20:45:45.000Z",
+          "lang": "en",
+          "text": "ANTHROPIC 🔥: Claude now has Explore, a new page where users can browse artifacts shared by others and remix them into their own versions.\n\n> Team and Enterprise companies get their own internal Explore page, while a public one is open to everyone. In beta on web and desktop.",
+          "text_zh": "ANTHROPIC：Claude 现在有了 Explore，一个可以浏览别人分享的 artifacts、并改成自己版本的新页面。\n\nTeam 和 Enterprise 公司有自己的内部 Explore 页面，公开页则对所有人开放。网页和桌面端为测试版。\n\n看起来有点眼熟。",
+          "summary_zh": "TestingCatalog 约 56 秒视频：Claude 新增 Explore 页面，可浏览别人分享的 artifacts 并改成自己的版本。Team 和 Enterprise 有内部 Explore，公开页对所有人开放；网页和桌面端测试版。帖末写了句 Looks familiar。",
+          "relation_zh": "传播较广的演示视频，把母帖的浏览、改成自己的版本，以及团队页和公开页的区别串在一起。",
+          "metrics": {
+            "likes": 135,
+            "retweets": 0,
+            "replies": 15,
+            "quotes": 2,
+            "bookmarks": 23,
+            "views": 8720
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2130734762180399105/vid/avc1/3840x2160/syUrh6tq9ptL9LPp.mp4",
+              "poster": "https://pbs.twimg.com/media/HZHnR-CWQAAh3z-.jpg",
+              "duration_ms": 56458
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2130738235211129256/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-10T02:49:00.757010+00:00"
+        },
+        {
+          "id": "2130745821888991582",
+          "url": "https://x.com/dfeinition/status/2130745821888991582",
+          "handle": "dfeinition",
+          "display_name": "Dan Fein",
+          "avatar": "https://pbs.twimg.com/profile_images/1798571302506373120/nzJYbzd1_normal.jpg",
+          "verified": true,
+          "followers": 7670,
+          "created_at": "2026-12-09T19:26:05.000Z",
+          "lang": "en",
+          "text": "You can now explore artifacts people share in Claude and make your own version.\n\nI put a bunch of mine up, from a full pinball table to a fox hunting under the snow. Play here: https://t.co/FXsZFXoQle https://t.co/2DcgZ2RgcF",
+          "text_zh": "现在可以在 Claude 里逛别人分享的 artifacts，并做成自己的版本。\n\n我把自己的一批作品放上去了，从一整张弹珠台，到雪地里捕猎的狐狸。可以点进去玩。",
+          "summary_zh": "Dan Fein 约 24 秒视频：现在可以在 Claude 里逛别人分享的 artifacts，并做成自己的版本。他把自己的一批作品放上去了，从整张弹珠台到雪地里捕猎的狐狸，并附了可玩链接。",
+          "relation_zh": "创作者把自己的作品放到 Explore 上的演示，展示母帖说的「别人分享的 artifacts」具体长什么样。",
+          "metrics": {
+            "likes": 49,
+            "retweets": 0,
+            "replies": 4,
+            "quotes": 0,
+            "bookmarks": 18,
+            "views": 2193
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2130745421462990849/vid/avc1/1080x1080/E-G2PXUQYXevikfL.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2130745421462990849/img/zwqi-uuQGAHgN6UX.jpg",
+              "duration_ms": 24133
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://claude.ai/u/dfein",
+            "https://x.com/dfeinition/status/2130745821888991582/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-10T02:49:00.757077+00:00"
+        },
+        {
+          "id": "2130833794878091303",
+          "url": "https://x.com/Harry_Atomi/status/2130833794878091303",
+          "handle": "Harry_Atomi",
+          "display_name": "牧之Atomi⚛️",
+          "avatar": "https://pbs.twimg.com/profile_images/2126607338471858176/-59qSK4D_normal.jpg",
+          "verified": true,
+          "followers": 1911,
+          "created_at": "2026-12-10T01:15:40.000Z",
+          "lang": "zh",
+          "text": "Claude 上线 Explore 工具广场🔥！！别人做好的小工具，点一下就能复制过来自己改\n我进去数了一遍，43 个作品里有 14 个是同一个人做的，说四件官方帖没讲细的事\n\n1 现在一共 43 个作品\n首页 20 个，团队工具 9 个，创意工具 7 个，个人工具 7 个\n\n2 作者只有 16 个，其中 14 个作品出自同一个人 https://t.co/DRbHA2LTJf",
+          "text_zh": "Claude 上线 Explore 工具广场！！别人做好的小工具，点一下就能复制过来自己改。\n\n我进去数了一遍，43 个作品里有 14 个是同一个人做的。说四件官方帖没讲细的事：\n\n1. 现在一共 43 个作品。首页 20 个，团队工具 9 个，创意工具 7 个，个人工具 7 个。\n2. 作者只有 16 个，其中 14 个作品出自同一个人。名字都是 felix、tammy 这种短名，官方的说法是来自 Anthropic 和其他创作者。\n3. 逛不用登录，复制要登录。点 Make your own 会先跳去登录页。\n4. 公司内部那一页才是正事。Team 和 Enterprise 各有自己的 Explore，Enterprise 要所有者手动打开。同事复制你的作品时，可能连文件和他看得到的数据一起带走，分享前看一眼。\n\n公开页在欧盟和英国打不开。里面有个 Kudos Garden，同事在 Slack 被夸一次，花园就长一点。",
+          "summary_zh": "中文配图盘点：进去数了一遍，Explore 现有 43 个作品（首页 20、团队工具 9、创意工具 7、个人工具 7），作者只有 16 个，其中 14 个作品出自同一个人。逛不用登录，点 Make your own 会先跳登录。公司内部那一页才是重点：Team 和 Enterprise 各有自己的 Explore，Enterprise 要所有者手动打开；同事复制作品时可能连文件和可见数据一起带走。公开页在欧盟和英国打不开。里面有个 Kudos Garden，同事在 Slack 被夸一次，花园就长一点。",
+          "relation_zh": "中文读者实地盘点，补充母帖没写的作品数量、登录门槛、复制可能带走文件和数据，以及欧盟英国限制。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 27
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1225,
+              "h": 764,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZI9-cha8AArVH1.jpg",
+              "src": null
+            },
+            {
+              "type": "photo",
+              "w": 1236,
+              "h": 770,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZI-B5ta4AE6ok0.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo",
+            "photo"
+          ],
+          "links": [
+            "https://x.com/Harry_Atomi/status/2130833794878091303/photo/1",
+            "https://x.com/Harry_Atomi/status/2130833794878091303/photo/2"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-10T02:49:00.757118+00:00"
+        }
+      ]
     },
     {
       "id": "2130769873542205743",
@@ -1130,7 +1534,130 @@
         "text": "We’ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions.\n\nSo we studied it—and we’ve published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex query: https://t.co/jmkW8X4EaC"
       },
       "x_long": true,
-      "article_summary_zh": "OpenAI 基于 2026 年 7 月的真实请求和数据中心记录，估算回答一次 ChatGPT 或 Codex 查询所用的电、水和碳排放，并称这是业内首个同时报告数据中心用水和发电用水的研究。典型（中位数）查询耗电 0.33 瓦时，平均 2.9 瓦时；数据中心直接用水中位数约 0.002 毫升，发电用水（仅美国站点）中位数约 0.91 毫升；中位数碳排放约 0.15 克二氧化碳当量。报告指出平均值远高于中位数，是因为少数长时间、高难度任务消耗了大量资源。3 月到 7 月，平均每次查询用电下降 27%、数据中心用水下降 49%，主要来自软件优化；但报告不包含训练、API 流量和数据中心建设，且样本只覆盖略多于四分之一的推理容量。"
+      "article_summary_zh": "OpenAI 基于 2026 年 7 月的真实请求和数据中心记录，估算回答一次 ChatGPT 或 Codex 查询所用的电、水和碳排放，并称这是业内首个同时报告数据中心用水和发电用水的研究。典型（中位数）查询耗电 0.33 瓦时，平均 2.9 瓦时；数据中心直接用水中位数约 0.002 毫升，发电用水（仅美国站点）中位数约 0.91 毫升；中位数碳排放约 0.15 克二氧化碳当量。报告指出平均值远高于中位数，是因为少数长时间、高难度任务消耗了大量资源。3 月到 7 月，平均每次查询用电下降 27%、数据中心用水下降 49%，主要来自软件优化；但报告不包含训练、API 流量和数据中心建设，且样本只覆盖略多于四分之一的推理容量。",
+      "attached_posts": [
+        {
+          "id": "2130783249018290456",
+          "url": "https://x.com/DevAdventur3s/status/2130783249018290456",
+          "handle": "DevAdventur3s",
+          "display_name": "Developing Adventures",
+          "avatar": "https://pbs.twimg.com/profile_images/2114041408264781825/8sytjSDC_normal.jpg",
+          "verified": true,
+          "followers": 1717,
+          "created_at": "2026-12-09T21:54:49.000Z",
+          "lang": "en",
+          "text": "Remember \"one bottle of water per AI email\"? OpenAI just measured it 👀\n\nA typical ChatGPT query uses 0.002 mL at the data center. That's a sesame seed. One shower covers about 30 million of them.\n\nThe chart needed 16 images and still couldn't fit the shower 😅 https://t.co/MGNtX6A1yo https://t.co/hDma6yhtNO",
+          "text_zh": "还记得「一封 AI 邮件喝掉一瓶水」吗？OpenAI 刚刚实测了。\n\n典型的一次 ChatGPT 提问，在数据中心只用 0.002 毫升水，大约一颗芝麻。一次淋浴相当于约 3000 万次这样的提问。\n\n图表用了 16 张图，还是放不下那次淋浴。",
+          "summary_zh": "约 59 秒视频，回应「一封 AI 邮件喝掉一瓶水」的说法：典型 ChatGPT 提问在数据中心只用 0.002 毫升水，大约一颗芝麻；一次淋浴相当于约 3000 万次这样的提问。图表用了 16 张图仍放不下那次淋浴。",
+          "relation_zh": "用对比视频把母帖的芝麻大小水滴和「一瓶水」旧说法放在一起，直观看到量级差。",
+          "metrics": {
+            "likes": 3,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 237
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2130783157959958529/vid/avc1/1920x1080/Ri36U2JwSWUvzegg.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2130783157959958529/img/_-g6BM8__qae-_8N.jpg",
+              "duration_ms": 59200
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/DevAdventur3s/status/2130783249018290456/video/1",
+            "https://twitter.com/OpenAI/status/2130769873542205743"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2130769873542205743",
+          "article_title": null,
+          "attached_at": "2026-12-10T02:49:00.784930+00:00"
+        },
+        {
+          "id": "2130772165725204625",
+          "url": "https://x.com/blueemi99/status/2130772165725204625",
+          "handle": "blueemi99",
+          "display_name": "bluedev",
+          "avatar": "https://pbs.twimg.com/profile_images/2046941428840853505/mlwLn3EF_normal.jpg",
+          "verified": true,
+          "followers": 5530,
+          "created_at": "2026-12-09T21:10:46.000Z",
+          "lang": "en",
+          "text": "🚨 OpenAI said a typical ChatGPT prompt uses a drop of water the size of a sesame seed (0.002 mL) and 15 seconds of TV electricity.\n\n> At the data center, 1 water bottle (0.5L) = 250,000 prompts, and 1 shower = 30 MILLION\n\nSome data from their ChatGPT + Codex report:\n- https://t.co/iUcDNAVvbT",
+          "text_zh": "OpenAI 说，一次典型的 ChatGPT 提问，用水大约是一颗芝麻大小的水滴（0.002 毫升），用电大约是电视开 15 秒。\n\n在数据中心，一瓶 0.5 升水相当于 25 万次提问，一次淋浴相当于 3000 万次。\n\n他们这份 ChatGPT + Codex 报告里的一些数据：\n- 用电：典型 0.33 瓦时（电视约 15 秒），平均 2.9 瓦时（电视约 2 分钟，被重度 Codex 任务拉高）。微波炉开 1 分钟，相当于 51 次提问。\n- 规模：10 亿次提问，不到美国电视一天用电的 3%。\n- 排放：典型 0.15 克二氧化碳（开车约 2 英尺），一次日常开车相当于 5.8 万次提问。\n- 效率：短短 4 个月（3 月到 7 月），平均用电下降 27%，数据中心用水下降 49%，尽管提问用的 token 更多了。\n\n这能驳倒所有反 AI 的人吗？",
+          "summary_zh": "配图拆解报告：典型提问 0.33 瓦时（电视约 15 秒）、数据中心用水 0.002 毫升。一瓶 0.5 升水相当于 25 万次提问，一次淋浴约 3000 万次。平均用电 2.9 瓦时，被重度 Codex 任务拉高。10 亿次提问不到美国电视一天用电的 3%。典型排放 0.15 克二氧化碳。3 月到 7 月平均用电降 27%，数据中心用水降 49%。",
+          "relation_zh": "传播较广的配图汇总，把母帖的中位数换成瓶装水、淋浴、电视和开车的对照，并补上四个月的效率变化。",
+          "metrics": {
+            "likes": 61,
+            "retweets": 0,
+            "replies": 6,
+            "quotes": 2,
+            "bookmarks": 10,
+            "views": 3307
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2160,
+              "h": 2534,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZIFsA_XYAAkuiw.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/blueemi99/status/2130772165725204625/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-10T02:49:00.784963+00:00"
+        },
+        {
+          "id": "2130835326180495412",
+          "url": "https://x.com/d6goat9p/status/2130835326180495412",
+          "handle": "d6goat9p",
+          "display_name": "6.g.o.a.t.9",
+          "avatar": "https://pbs.twimg.com/profile_images/2103301971071356928/vYRaiNX9_normal.jpg",
+          "verified": true,
+          "followers": 6,
+          "created_at": "2026-12-10T01:21:45.000Z",
+          "lang": "zh",
+          "text": "问 ChatGPT 一个问题，到底要用多少电和水？OpenAI 今天第一次给出自己的实测数字。\n\n根据 OpenAI 2026 年 7 月的数据（ChatGPT 和 Codex）：\n• 用电：中位数 0.33 瓦时，相当于电视开 15 秒；平均 2.9 瓦时\n• 数据中心用水：中位数 0.002 毫升，大概一颗芝麻大；平均约 0.97 毫升\n•",
+          "text_zh": "问 ChatGPT 一个问题，到底要用多少电和水？OpenAI 今天第一次给出自己的实测数字。\n\n根据 OpenAI 2026 年 7 月的数据（ChatGPT 和 Codex）：\n• 用电：中位数 0.33 瓦时，相当于电视开 15 秒；平均 2.9 瓦时\n• 数据中心用水：中位数 0.002 毫升，大概一颗芝麻大；平均约 0.97 毫升\n• 算上发电用水（仅美国站点）：中位数 0.91 毫升，平均 11 毫升\n• 3 月到 7 月，平均每次提问的耗电降了 27%，数据中心用水降了 49%\n\n不过 OpenAI 也承认：数据只覆盖约四分之一的推理算力，不包括训练、API、建数据中心和造芯片，平均值主要被少数重度任务拉高。\n\n我的看法：单次提问确实很省，但用的人越来越多、任务越来越重，总量才是真问题。\n\n你会因为能耗少用 AI 吗？",
+          "summary_zh": "中文双语梳理：7 月数据里，用电中位数 0.33 瓦时、平均 2.9 瓦时；数据中心用水中位数 0.002 毫升、平均约 0.97 毫升；算上发电用水（仅美国站点）中位数 0.91 毫升、平均 11 毫升。3 月到 7 月平均耗电降 27%，数据中心用水降 49%。并指出数据只覆盖约四分之一推理算力，不含训练、API、建数据中心和造芯片。作者认为单次提问确实省，总量才是问题。",
+          "relation_zh": "中文读者补充了母帖没展开的边界：样本覆盖、训练和发电用水，以及平均值被少数重度任务拉高。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 9
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-10T02:49:00.784973+00:00"
+        }
+      ]
     },
     {
       "id": "2130722471506596181",
