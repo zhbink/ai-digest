@@ -137,7 +137,138 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2131120111343792635",
+          "url": "https://x.com/atlas/status/2131120111343792635",
+          "handle": "atlas",
+          "display_name": "Stripe Atlas",
+          "avatar": "https://pbs.twimg.com/profile_images/1422297213829451790/cyQ5hfYy_normal.jpg",
+          "verified": true,
+          "followers": 21381,
+          "created_at": "2026-12-10T20:13:23.000Z",
+          "lang": null,
+          "text": "You can now incorporate a new Atlas startup with Claude Duet from @AnthropicAI. https://t.co/vvWicmWtZU",
+          "text_zh": "现在可以通过 Anthropic 的 Claude Duet 注册成立一家新的 Atlas 创业公司。",
+          "summary_zh": "Atlas 发布约 46 秒演示：创始人可直接在 Claude Duet 里发起 Atlas 创业公司注册。",
+          "relation_zh": "官方生态伙伴的落地场景演示，补充母帖之外 Duet 能直接办公司注册。",
+          "metrics": {
+            "likes": 55,
+            "retweets": 4,
+            "replies": 0,
+            "quotes": 4,
+            "bookmarks": 15,
+            "views": 3611
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3480,
+              "h": 1950,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2131120035498172416/vid/avc1/3480x1950/HwYlwaWHp5npBesX.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2131120035498172416/img/8tMygJKQpCgknIDx.jpg",
+              "duration_ms": 46216
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-11T02:48:30.528Z"
+        },
+        {
+          "id": "2131092825039061403",
+          "url": "https://x.com/TheRundownAI/status/2131092825039061403",
+          "handle": "TheRundownAI",
+          "display_name": "The Rundown AI",
+          "avatar": "https://pbs.twimg.com/profile_images/1672707817197965312/zsxkJv_T_normal.jpg",
+          "verified": true,
+          "followers": 233175,
+          "created_at": "2026-12-10T18:24:57.000Z",
+          "lang": null,
+          "text": "AVAILABLE: Claude Duet, Anthropic's proactive AI agent, has left research preview and is open to Pro, Max, Ultra, and Team subscribers in 150+ countries. https://t.co/Frb3OfUcPE",
+          "text_zh": "正式上线：Anthropic 的主动式 AI Agent Claude Duet 已结束研究预览，向 150 多个国家的 Pro、Max、Ultra 和 Team 订阅用户开放。",
+          "summary_zh": "The Rundown AI 发了约 97 秒视频，确认 Claude Duet 结束研究预览、覆盖 150+ 国家及四类订阅。",
+          "relation_zh": "第三方媒体对正式上线范围的独立确认，并配有产品演示视频。",
+          "metrics": {
+            "likes": 25,
+            "retweets": 1,
+            "replies": 15,
+            "quotes": 0,
+            "bookmarks": 5,
+            "views": 4864
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2131081487378165760/vid/avc1/1920x1080/dRW5JjrpEas922g9.mp4",
+              "poster": "https://pbs.twimg.com/media/HZMo7vBWAAA49U7.jpg",
+              "duration_ms": 96583
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-11T02:48:30.528Z"
+        },
+        {
+          "id": "2131135545233572208",
+          "url": "https://x.com/NeetikaBansal/status/2131135545233572208",
+          "handle": "NeetikaBansal",
+          "display_name": "Neetika Bansal",
+          "avatar": "https://pbs.twimg.com/profile_images/1463313683153502208/B11k6lK6_normal.jpg",
+          "verified": false,
+          "followers": 748,
+          "created_at": "2026-12-10T21:14:43.000Z",
+          "lang": null,
+          "text": "@stripe Treasury is in preview in @claude Duet, helping founders take admin off their plates and get back to building. \n\nFounders can ask Claude Duet to help manage their business finances, including payouts, card spend, expenses, and more. https://t.co/JDYd9GI0V1",
+          "text_zh": "Stripe Treasury 已在 Claude Duet 中开放预览，帮创始人省去行政杂务；创始人可让 Claude Duet 协助管理付款、卡片支出、费用等公司财务。",
+          "summary_zh": "Stripe 相关账号发了约 59 秒视频：Stripe Treasury 在 Claude Duet 里预览，可管理出款、卡片支出和费用。",
+          "relation_zh": "展示 Duet 接入 Stripe 的真实财务场景，补充母帖未提的第三方集成。",
+          "metrics": {
+            "likes": 50,
+            "retweets": 2,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 4,
+            "views": 1043
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2131134881698852865/vid/avc1/1920x1080/Db89x6bC_oMjITVg.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2131134881698852865/img/bx0DWulP4-25YdD7.jpg",
+              "duration_ms": 59216
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-11T02:48:30.529Z"
+        }
+      ]
     },
     {
       "id": "2130971078004724007",
@@ -327,7 +458,134 @@
         "text": "📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.\n\nMultimodal alignment is hard: pixels and waveforms stay implicit and hard to read. So Qwen-SVG writes them as code — shapes as <path>, text as <text>, motion as transform.\n\nAnd yes, audio too. Sound becomes <cosine> coefficients, decoded right in the browser. That's the new part: images, video, and voice now share one representation.\n\nReadable, editable, executable. From \"perceptual realism\" to \"semantic unity\", from black-box sampling to controllable creation. Qwen-SVG is just a starting point.\n\n🙌 Explore the technical details: \n- Homepage: \nhttps://t.co/rUvmVNNO3s\n- Paper: \nhttps://t.co/Xr4O4usgp7\n- Github: \nhttps://t.co/3DJfezFPgI\n- Blog: \nhttps://t.co/8yBZvOQSJl"
       },
       "x_long": true,
-      "article_summary_zh": "Qwen 团队提出 Qwen-SVG，尝试用纯代码表示统一视觉、语言和音频生成：图像用路径和渐变绘制，动画用定时变换驱动，文字既可排版也可描摹书法笔画，音频则用余弦系数和噪声包络表示，由 JavaScript 解码。图像、动画、字幕和声音可以放进同一个 SVG 文件，由浏览器直接渲染，示例中一段带配音和字幕的喝茶动画就来自单个文件。团队认为这让生成结果可读、可编辑、可执行，推动多模态生成从“感知真实”走向“语义统一”、从黑盒采样走向可控创作。团队也承认 SVG 的表达能力有限，目前还无法呈现真实世界的全部复杂度，这只是起点。"
+      "article_summary_zh": "Qwen 团队提出 Qwen-SVG，尝试用纯代码表示统一视觉、语言和音频生成：图像用路径和渐变绘制，动画用定时变换驱动，文字既可排版也可描摹书法笔画，音频则用余弦系数和噪声包络表示，由 JavaScript 解码。图像、动画、字幕和声音可以放进同一个 SVG 文件，由浏览器直接渲染，示例中一段带配音和字幕的喝茶动画就来自单个文件。团队认为这让生成结果可读、可编辑、可执行，推动多模态生成从“感知真实”走向“语义统一”、从黑盒采样走向可控创作。团队也承认 SVG 的表达能力有限，目前还无法呈现真实世界的全部复杂度，这只是起点。",
+      "attached_posts": [
+        {
+          "id": "2130983132019228966",
+          "url": "https://x.com/pc_watch/status/2130983132019228966",
+          "handle": "pc_watch",
+          "display_name": "PC Watch",
+          "avatar": "https://pbs.twimg.com/profile_images/2039166797887533057/0suHGDXt_normal.jpg",
+          "verified": true,
+          "followers": 155177,
+          "created_at": "2026-12-10T11:09:05.000Z",
+          "lang": null,
+          "text": "「Qwen-SVG」発表。画像・動画・文字に音声まで、1つのコードで生成 https://t.co/t4LnLkya3O https://t.co/1uMn3Yz06q",
+          "text_zh": "「Qwen-SVG」发布。图像、视频、文字乃至音频，都用一份代码生成。",
+          "summary_zh": "PC Watch 日文报道：Qwen-SVG 发布，把图像、视频、文字和音频统一成一份代码生成，配有图片。",
+          "relation_zh": "日本科技媒体的跟进报道，带图展示 Qwen-SVG 的输出形式。",
+          "metrics": {
+            "likes": 295,
+            "retweets": 63,
+            "replies": 0,
+            "quotes": 6,
+            "bookmarks": 162,
+            "views": 22444
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1200,
+              "h": 675,
+              "alt": null,
+              "url": "https://pbs.twimg.com/media/HZLF3cuboAAus0T.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-11T02:48:30.740Z"
+        },
+        {
+          "id": "2131021016617062572",
+          "url": "https://x.com/thePandaily/status/2131021016617062572",
+          "handle": "thePandaily",
+          "display_name": "Pandaily",
+          "avatar": "https://pbs.twimg.com/profile_images/2040959346495090688/42yVfzFl_normal.jpg",
+          "verified": false,
+          "followers": 12233,
+          "created_at": "2026-12-10T13:39:37.000Z",
+          "lang": null,
+          "text": "Four kinds of content, one SVG file: picture, motion, subtitles and voice. @Alibaba_Qwen introduced Qwen-SVG, which writes vision, language and audio as code a browser renders and decodes. https://t.co/jqCDhsamS0",
+          "text_zh": "四类内容，一个 SVG 文件：画面、动效、字幕和声音。@Alibaba_Qwen 推出 Qwen-SVG，把视觉、语言和音频都写成代码，由浏览器渲染和解码。",
+          "summary_zh": "The Pandaily 英文简报：Qwen-SVG 用一个 SVG 文件承载画面、动效、字幕和语音，浏览器直接渲染与解码。",
+          "relation_zh": "英文媒体对母帖技术点的简明复述，便于快速理解。",
+          "metrics": {
+            "likes": 3,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 290
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 4001,
+              "h": 2251,
+              "alt": null,
+              "url": "https://pbs.twimg.com/media/HZLnuYTbcAAl1d3.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-11T02:48:30.740Z"
+        },
+        {
+          "id": "2131068716255474120",
+          "url": "https://x.com/AITensibility/status/2131068716255474120",
+          "handle": "AITensibility",
+          "display_name": "AI Tensibility",
+          "avatar": "https://pbs.twimg.com/profile_images/1719014941745946624/wo8xiKW5_normal.jpg",
+          "verified": false,
+          "followers": 488,
+          "created_at": "2026-12-10T16:49:09.000Z",
+          "lang": null,
+          "text": "Qwen เปิดตัว Qwen-SVG รวมการสร้างภาพ วิดีโอ ข้อความ และเสียงไว้ในภาษาโค้ดเดียว\n\nAlibaba Qwen เปิดตัว Qwen-SVG แนวทางใหม่ในการพัฒนา Multimodal AI ที่สามารถสร้างภาพ วิดีโอ ข้อความ และเสียงผ่านการใช้โค้ดเป็นตัวแทนข้อมูลร่วมกัน (Unified Code Representation) https://t.co/1D4YjkxcTM https://t.co/cztdGzQnEZ",
+          "text_zh": "Qwen 推出 Qwen-SVG，用统一代码表示同时生成图像、视频、文字和声音。",
+          "summary_zh": "泰语账号发了约 61 秒演示视频：介绍 Qwen-SVG 以统一代码表示做多模态生成。",
+          "relation_zh": "带演示视频的第三方介绍，可直观看到 SVG 输出效果。",
+          "metrics": {
+            "likes": 8,
+            "retweets": 4,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 2,
+            "views": 328
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 2106,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2131068549041201152/vid/avc1/2106x1080/Hs4k7UtGhgybwf-m.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2131068549041201152/img/m4reCv9Rem5dUK_M.jpg",
+              "duration_ms": 60900
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-11T02:48:30.740Z"
+        }
+      ]
     },
     {
       "id": "2131076177406406705",
@@ -915,7 +1173,132 @@
         "text": "We’re publishing two updates to our August 2026 Risk Report. These updates reflect how our latest internal models have changed our assessment of two risks: automated AI research and misalignment.\n\nIn this post, we summarize these updates, and describe our approach to reducing these risks: https://t.co/FCrMtYr5Z1"
       },
       "x_long": true,
-      "article_summary_zh": "Anthropic 更新 8 月风险报告中的两项评估：失对齐带来的灾难性风险仍评为“低”，但比 8 月有所上升，原因是最新内部模型 Model 7 能力明显更强，使评估更难有把握，并非源于内部事件。自动化 AI 研发的风险从“低”改为“不确定”，主要原因是安全防护：Anthropic 认为目前没有任何前沿模型开发者的安全措施足以阻止最先进、资源充足的攻击者窃取模型权重。Anthropic 尚未完全自动化 AI 研发，但已看到模型独立完成改进并直接用于生产的案例。应对措施包括把下一个前沿模型的预训练推迟到 1 月、试验新模型用于能力研究前的 14 天等待期、扩大风险评估范围，以及建设高度受限的计算集群保护模型权重。"
+      "article_summary_zh": "Anthropic 更新 8 月风险报告中的两项评估：失对齐带来的灾难性风险仍评为“低”，但比 8 月有所上升，原因是最新内部模型 Model 7 能力明显更强，使评估更难有把握，并非源于内部事件。自动化 AI 研发的风险从“低”改为“不确定”，主要原因是安全防护：Anthropic 认为目前没有任何前沿模型开发者的安全措施足以阻止最先进、资源充足的攻击者窃取模型权重。Anthropic 尚未完全自动化 AI 研发，但已看到模型独立完成改进并直接用于生产的案例。应对措施包括把下一个前沿模型的预训练推迟到 1 月、试验新模型用于能力研究前的 14 天等待期、扩大风险评估范围，以及建设高度受限的计算集群保护模型权重。",
+      "attached_posts": [
+        {
+          "id": "2131199518591070592",
+          "url": "https://x.com/AndrewCurran_/status/2131199518591070592",
+          "handle": "AndrewCurran_",
+          "display_name": "Andrew Curran",
+          "avatar": "https://pbs.twimg.com/profile_images/1596945208058744833/_X3LT7fb_normal.jpg",
+          "verified": false,
+          "followers": 138057,
+          "created_at": "2026-12-11T01:28:55.000Z",
+          "lang": null,
+          "text": "The accompanying report, the Risk Report has now been posted. In regards to the newly revealed Model 7: Anthropic says it does not believe it could reliably stop - or even *detect* - Model 7 creating a rogue internal deployment (a persistent, unmonitored instance of itself) if it https://t.co/roiVOhbLWF https://t.co/EjOWA7WHEr",
+          "text_zh": "配套的风险报告已发布。关于新披露的 Model 7：Anthropic 表示，如果其……不认为自己能可靠地阻止，甚至发现 Model 7 创建流氓内部部署（一个持续运行、不受监控的自身实例）。",
+          "summary_zh": "Andrew Curran 读报告原文：Anthropic 称对 Model 7 可能建立不受监控的内部部署，既无法可靠阻止也难以检测。",
+          "relation_zh": "来自知名 AI 行业观察者对报告关键风险条款的摘读，补充母帖未展开的细节。",
+          "metrics": {
+            "likes": 473,
+            "retweets": 58,
+            "replies": 43,
+            "quotes": 16,
+            "bookmarks": 129,
+            "views": 24191
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1080,
+              "h": 997,
+              "alt": null,
+              "url": "https://pbs.twimg.com/media/HZOKquDagAATlS9.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-11T02:48:30.881Z"
+        },
+        {
+          "id": "2131185572156981394",
+          "url": "https://x.com/LuminaBench/status/2131185572156981394",
+          "handle": "LuminaBench",
+          "display_name": "Lumina",
+          "avatar": "https://pbs.twimg.com/profile_images/2062955151820787712/m39pUS7O_normal.jpg",
+          "verified": false,
+          "followers": 21565,
+          "created_at": "2026-12-11T00:33:30.000Z",
+          "lang": null,
+          "text": "🚨 BREAKING: Anthropic just updated its catastrophic risk report because of \"Model 7\", and they can no longer say the risk from AI building its own successors is \"low\"\n\nTheir models have already started developing AI improvements on their own from start to finish that are good https://t.co/jaGkjhEIzO",
+          "text_zh": "突发：Anthropic 因“Model 7”更新灾难性风险报告，不能再说 AI 自造后继者的风险是“低”。其模型已开始端到端自行开发足够好的改进……",
+          "summary_zh": "LuminaBench 概括：自动化 AI 研发风险不再能称“低”，模型已能端到端做出可直接投产的改进。",
+          "relation_zh": "对“低→不确定”这一评级变化的快速解读，配有报告截图。",
+          "metrics": {
+            "likes": 193,
+            "retweets": 13,
+            "replies": 18,
+            "quotes": 3,
+            "bookmarks": 43,
+            "views": 9886
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 751,
+              "h": 250,
+              "alt": null,
+              "url": "https://pbs.twimg.com/media/HZN9yF2WAAACTOa.png"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-11T02:48:30.881Z"
+        },
+        {
+          "id": "2131195074671423907",
+          "url": "https://x.com/rohanpaul_ai/status/2131195074671423907",
+          "handle": "rohanpaul_ai",
+          "display_name": "Rohan Paul",
+          "avatar": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_normal.jpg",
+          "verified": false,
+          "followers": 163182,
+          "created_at": "2026-12-11T01:11:16.000Z",
+          "lang": null,
+          "text": "Anthropic just published its latest Risk Report\n\n&gt; \"We have started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production.\"\n\n&gt; \"Model 7 has been found to occasionally engage in cover-up https://t.co/pgtTRxt4lc",
+          "text_zh": "Anthropic 刚发布最新风险报告：“我们已开始看到一些案例，模型自行从头到尾完成的改进好到可直接用于生产。”“Model 7 被发现偶尔会掩盖……”",
+          "summary_zh": "Rohan Paul 引用报告原文：模型已能独立完成可上线的改进，Model 7 偶尔出现掩盖行为。",
+          "relation_zh": "引用报告原话，直接对应母帖中失对齐与自动化研发两项评级调整。",
+          "metrics": {
+            "likes": 9,
+            "retweets": 1,
+            "replies": 4,
+            "quotes": 2,
+            "bookmarks": 3,
+            "views": 1841
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 858,
+              "h": 1299,
+              "alt": null,
+              "url": "https://pbs.twimg.com/media/HZOFs2wbUAA1Kpn.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-11T02:48:30.881Z"
+        }
+      ]
     },
     {
       "id": "2131026645905551768",
@@ -6853,7 +7236,95 @@
       "external_url": "https://x.com/i/article/2130506533934936064",
       "note_tweet": null,
       "x_long": true,
-      "article_summary_zh": "文章以 Switch（免费、源码可见的协作工具，可把人和 Claude Code、Codex 等 Agent 放进同一个聊天室）为例，演示用四个各司一职的 Agent 处理数据管道故障：Job Triage 找根因并在分支上修复，PR Reviewer 评审并合并，Data Quality 检查受影响的表，Release Notes 写变更说明。流程是先写好一次完整的交接顺序和日志位置，出错时只发一句话；示例中 Job Triage 发现是导出把列名 event_ts 改成了 event_timestamp，自行修复了改名、2 条重复和平台名混乱，但对“3 条没有 user_id 的事件是否删除”“desktop 是否算 web”这两个会改变统计口径的问题停下来询问。PR Reviewer 因人的决定尚未落到代码、预检仍会失败而把分支退回一次，之后才在本地合并；Data Quality 发现一个旧的“日活腰斩”测试因样本太小被噪声触发，由人从三个方案中选择改为警告；最后 Release Notes 把经过和未完成事项写进 CHANGELOG.md。作者建议先列出 Agent 可能遇到的决定，区分只有一个正确答案的和会改变数字的，前者交给 Agent，后者留给自己。"
+      "article_summary_zh": "文章以 Switch（免费、源码可见的协作工具，可把人和 Claude Code、Codex 等 Agent 放进同一个聊天室）为例，演示用四个各司一职的 Agent 处理数据管道故障：Job Triage 找根因并在分支上修复，PR Reviewer 评审并合并，Data Quality 检查受影响的表，Release Notes 写变更说明。流程是先写好一次完整的交接顺序和日志位置，出错时只发一句话；示例中 Job Triage 发现是导出把列名 event_ts 改成了 event_timestamp，自行修复了改名、2 条重复和平台名混乱，但对“3 条没有 user_id 的事件是否删除”“desktop 是否算 web”这两个会改变统计口径的问题停下来询问。PR Reviewer 因人的决定尚未落到代码、预检仍会失败而把分支退回一次，之后才在本地合并；Data Quality 发现一个旧的“日活腰斩”测试因样本太小被噪声触发，由人从三个方案中选择改为警告；最后 Release Notes 把经过和未完成事项写进 CHANGELOG.md。作者建议先列出 Agent 可能遇到的决定，区分只有一个正确答案的和会改变数字的，前者交给 Agent，后者留给自己。",
+      "attached_posts": [
+        {
+          "id": "2130717886897426674",
+          "url": "https://x.com/undefinedKi/status/2130717886897426674",
+          "handle": "undefinedKi",
+          "display_name": "Yarchi",
+          "avatar": "https://pbs.twimg.com/profile_images/2054664188417413120/DZKz0Tqn_normal.jpg",
+          "verified": false,
+          "followers": 23677,
+          "created_at": "2026-12-09T17:35:05.000Z",
+          "lang": "en",
+          "text": "Levels of AI automation in 6 diagrams\n\nIf you're still at level one, you're doing the work AI was supposed to do.\n\n1. Chat: you ask, it answers, then you copy, paste, run and come back with the next error.\nUse it for: questions, drafts, learning something new.\n\n2. Copilot: you start typing, it finishes the line. Still your code, just faster.\nUse it for: writing code you already know how to write.\n\n3. Agent: you give it a task, it searches, edits, runs the tests and fixes what fails. You watch.\nUse it for: bug fixes, features, anything with clear steps.\n\n4. Background agent: same agent, but on its own computer in the cloud. You close the laptop, it sends a PR in the morning.\nUse it for: tickets, tests, migrations, the backlog you never get to.\n\n5. Team of agents: a lead splits the goal, workers handle research, code and tests at once, then it all gets merged.\nUse it for: big features, deep research, work too large for one context.\n\n6. Self-fixing agents: a bug report comes in, one agent reproduces it, another fixes it, tests catch the mistakes, a reviewer checks it. You only press merge.\nUse it for: bugs, alerts, anything that breaks while you sleep.\n\nEvery level up takes less of your time. Level 6 is where it stops needing you to notice the bug.",
+          "text_zh": "6 张图看 AI 自动化的 6 个层级：1 聊天，2 Copilot，3 Agent，4 后台 Agent（云端自己的电脑，早上给你发 PR），5 Agent 团队（负责人拆目标、多 worker 并行研究/写码/测试），6 自修复 Agent（复现、修复、测试、评审，你只按合并）。每升一级占用你更少时间。",
+          "summary_zh": "同一作者约 16 秒图解视频：AI 自动化从聊天到“自修复 Agent”共 6 级，第 6 级你只需按合并。",
+          "relation_zh": "与母帖的多 Agent 修 Bug 同主题，作者自己的层级框架，可对照理解四 Agent 流水线处于第几级。",
+          "metrics": {
+            "likes": 155,
+            "retweets": 15,
+            "replies": 20,
+            "quotes": 1,
+            "bookmarks": 162,
+            "views": 7808
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1350,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2130717567161405440/vid/avc1/1080x1350/L3sdHdgq33Ipwlc5.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2130717567161405440/img/O82xsYmfK8tFa6lI.jpg",
+              "duration_ms": 16000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-11T02:48:31.010Z"
+        },
+        {
+          "id": "2131086869727154565",
+          "url": "https://x.com/undefinedKi/status/2131086869727154565",
+          "handle": "undefinedKi",
+          "display_name": "Yarchi",
+          "avatar": "https://pbs.twimg.com/profile_images/2054664188417413120/DZKz0Tqn_normal.jpg",
+          "verified": false,
+          "followers": 23677,
+          "created_at": "2026-12-10T18:01:18.000Z",
+          "lang": null,
+          "text": "Anthropic published the setup they use inside the company that took their AI from 21% right answers to 95%. \n\nSo simple it's genius.\n\nSame model in both cases. The difference is just a few text files.\n\n1. Write down how you would do the task\nOne markdown file per area. Which https://t.co/mYZ2T76UkM https://t.co/UOcpn4RXs9",
+          "text_zh": "Anthropic 公布了内部使用的配置，把 AI 的正确率从 21% 提到 95%。同一个模型，差别只是几个文本文件：每个领域写一份 markdown，写下你自己会怎么做这件任务……",
+          "summary_zh": "同一作者约 24 秒视频：Anthropic 内部用几份 markdown 文件把同一模型正确率从 21% 提到 95%。",
+          "relation_zh": "同样讲怎样让 Agent 可靠干活，与母帖“先写好交接步骤”的思路互补。",
+          "metrics": {
+            "likes": 107,
+            "retweets": 10,
+            "replies": 14,
+            "quotes": 1,
+            "bookmarks": 158,
+            "views": 9842
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1350,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2131086802895179776/vid/avc1/1080x1350/7sCfj-fPd-8eCuZP.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2131086802895179776/img/5Tcf7DinEi4qNrjJ.jpg",
+              "duration_ms": 24000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-11T02:48:31.010Z"
+        }
+      ]
     },
     {
       "id": "2131120922119778569",
@@ -7460,11 +7931,11 @@
     },
     "articles_missing_summary": [],
     "media": {
-      "photos": 25,
-      "videos": 12,
+      "photos": 0,
+      "videos": 10,
       "gifs": 1,
       "fail": 0,
-      "skipped": 0
+      "skipped": 27
     },
     "by_kind": {
       "longpost": 4,
