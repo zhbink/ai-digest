@@ -6730,6 +6730,132 @@
       "x_long": false
     },
     {
+      "id": "2130677359804113002",
+      "section": "agent",
+      "handle": "undefinedKi",
+      "display_name": "Yarchi",
+      "avatar": "https://pbs.twimg.com/profile_images/2054664188417413120/DZKz0Tqn_bigger.jpg",
+      "text": "https://x.com/i/article/2130506533934936064",
+      "text_short": "https://x.com/i/article/2130506533934936064",
+      "text_zh": "（X 长文）《如何组建一支替你修 Bug 的 AI Agent 团队（完整指南）》：夜里任务失败，第二天早上你翻日志、找出关键那一行、弄清改了什么。修复本身往往很快，慢的是围绕它的工作：评审、数据检查、给团队写说明。这篇指南展示如何把这条链路交给四个 AI Agent，以及哪些决定要留给自己。（本文由 Switch 赞助）",
+      "summary_zh": "Yarchi 的多 Agent 修 Bug 实操指南：用 Switch 把排障、PR 评审、数据质量检查和发布说明分给四个 Agent，会改变数据含义的决定留给人",
+      "created_at": "2026-12-09T14:54:03.000Z",
+      "metrics": {
+        "likes": 121,
+        "reposts": 9,
+        "replies": 19,
+        "bookmarks": 157,
+        "impressions": 25217
+      },
+      "post_url": "https://x.com/undefinedKi/status/2130677359804113002",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/article/2130…",
+            "end": 23,
+            "expanded_url": "https://x.com/i/article/2130506533934936064",
+            "start": 0,
+            "status": 404,
+            "unwound_url": "https://x.com/i/article/2130506533934936064",
+            "url": "https://t.co/UYt60ZIsKL"
+          }
+        ]
+      },
+      "media": [],
+      "media_types": [],
+      "kind": "article",
+      "kinds": [
+        "article",
+        "longpost"
+      ],
+      "kind_label": "文章",
+      "kind_override": null,
+      "rec_score": 52,
+      "recommended": false,
+      "rec_reason": "把排障、评审、数据检查和写说明拆成可追溯的 Agent 交接，并划清哪些决定必须由人拍板，适合想用 Claude Code、Codex 搭多 Agent 运维流程的团队参考",
+      "discussion_summary": "多数回复是称赞和收藏，有人推荐所有 AI 开发者都读一遍，也有人说喜欢每次交接都是一条看得懂的消息；较有内容的讨论集中在验证环节：有人认为多 Agent 只有在每个 Agent 职责清楚、能自检时才有用，否则只是更快地自动化混乱，也有人指出真正慢的是评审、数据检查和写说明，验证不严密就只是自动化了快的那部分；还有人追问把数据质量检查从失败改成警告后，如何记录这个决定，并确保以后真正的事故仍会被发现。",
+      "top_replies": [
+        {
+          "id": "2130678772911460382",
+          "handle": "ridark_eth",
+          "name": "Ridark",
+          "verified": false,
+          "text": "@undefinedKi good article",
+          "lang": "en",
+          "like_count": 2,
+          "reply_count": 1,
+          "created_at": "2026-12-09T14:59:40.000Z",
+          "url": "https://x.com/ridark_eth/status/2130678772911460382",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2130678513871249866",
+          "handle": "RohOnChain",
+          "name": "Roan",
+          "verified": false,
+          "text": "@undefinedKi excellent guide and i recommend every AI dev should read this once",
+          "lang": "en",
+          "like_count": 2,
+          "reply_count": 1,
+          "created_at": "2026-12-09T14:58:38.000Z",
+          "url": "https://x.com/RohOnChain/status/2130678513871249866",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2130678129286865184",
+          "handle": "adiix_official",
+          "name": "AdiiX",
+          "verified": false,
+          "text": "@undefinedKi Yarchi love that every handoff is a message you can actually read",
+          "lang": "en",
+          "like_count": 2,
+          "reply_count": 0,
+          "created_at": "2026-12-09T14:57:06.000Z",
+          "url": "https://x.com/adiix_official/status/2130678129286865184",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2130706584690938206",
+          "handle": "kaddisdeployed",
+          "name": "kadd",
+          "verified": false,
+          "text": "@undefinedKi Great article Yarchi",
+          "lang": "en",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2026-12-09T16:50:11.000Z",
+          "url": "https://x.com/kaddisdeployed/status/2130706584690938206",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2130679213195919787",
+          "handle": "Av1dlive",
+          "name": "Avid",
+          "verified": false,
+          "text": "@undefinedKi i see yarchi and i read it and put it into claude",
+          "lang": "en",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2026-12-09T15:01:25.000Z",
+          "url": "https://x.com/Av1dlive/status/2130679213195919787",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2026-12-11T02:42:48.618497+00:00",
+      "replies_seen": 24,
+      "article_id": null,
+      "is_article": true,
+      "external_url": "https://x.com/i/article/2130506533934936064",
+      "note_tweet": null,
+      "x_long": true,
+      "article_summary_zh": "文章以 Switch（免费、源码可见的协作工具，可把人和 Claude Code、Codex 等 Agent 放进同一个聊天室）为例，演示用四个各司一职的 Agent 处理数据管道故障：Job Triage 找根因并在分支上修复，PR Reviewer 评审并合并，Data Quality 检查受影响的表，Release Notes 写变更说明。流程是先写好一次完整的交接顺序和日志位置，出错时只发一句话；示例中 Job Triage 发现是导出把列名 event_ts 改成了 event_timestamp，自行修复了改名、2 条重复和平台名混乱，但对“3 条没有 user_id 的事件是否删除”“desktop 是否算 web”这两个会改变统计口径的问题停下来询问。PR Reviewer 因人的决定尚未落到代码、预检仍会失败而把分支退回一次，之后才在本地合并；Data Quality 发现一个旧的“日活腰斩”测试因样本太小被噪声触发，由人从三个方案中选择改为警告；最后 Release Notes 把经过和未完成事项写进 CHANGELOG.md。作者建议先列出 Agent 可能遇到的决定，区分只有一个正确答案的和会改变数字的，前者交给 Agent，后者留给自己。"
+    },
+    {
       "id": "2131120922119778569",
       "section": "video",
       "handle": "omidaziz",
@@ -7308,11 +7434,11 @@
     }
   ],
   "stats": {
-    "posts": 55,
+    "posts": 56,
     "articles": 2,
     "extract_failures": 17,
     "by_section": {
-      "agent": 16,
+      "agent": 17,
       "models": 7,
       "coding": 6,
       "creative": 4,
@@ -7343,21 +7469,21 @@
     "by_kind": {
       "longpost": 4,
       "video": 12,
-      "article": 29,
+      "article": 30,
       "repo": 2,
       "post": 8
     },
     "recommended": 12,
     "rec_missing": [],
     "replies": {
-      "posts": 55,
-      "with_replies": 54,
-      "with_summary": 55,
+      "posts": 56,
+      "with_replies": 55,
+      "with_summary": 56,
       "missing_raw": []
     },
     "editorial": {
       "source": "agent",
-      "posts": 55
+      "posts": 56
     }
   }
 }
