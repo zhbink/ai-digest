@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "generated_at": "2026-12-13T00:47:47.228739+00:00",
-  "trend_summary": "GPT-6.3 Astra 发布后的第一个周末，全网都在实测：Matt Shumer 用 4500 亿 token 写出长评、用它一键做的网页游戏 Aftershock 一夜涌入 15 万玩家，中文圈则拿它做 3D 清明上河图、测谎仪和代码生成视频；OpenAI 还一口气公开 12 篇数学论文，声称证明了多项著名猜想。另一条主线是开源与资本：David Sacks 称 Hugging Face 事件中是开放模型 GLM 5.3 挡住了攻击，开放权重之争升温；软银 CDS 飙至 2009 年来最高、OpenAI 被曝 11 月多数营收目标未达成，AI 基建融资压力浮出水面。",
+  "trend_summary": "GPT-6.3 Astra 发布后的第一个周末，全网都在实测：Matt Shumer 用 4500 亿 token 写出长评、用它一键做的网页游戏 Aftershock 一夜涌入 15 万玩家，中文圈则拿它做 3D 清明上河图、测谎仪和代码生成视频；OpenAI 还一口气公开 12 篇数学论文，声称证明了多项著名猜想。另一条主线是开源与资本：David Sacks 称 Hugging Face 事件中攻击来自闭源模型、反倒是开放权重模型帮助还原了攻击，开放权重之争升温；软银 CDS 飙至 2009 年来最高、OpenAI 被曝 11 月多数营收目标未达成，AI 基建融资压力浮出水面。",
   "posts": [
     {
       "id": "2131805215082828086",
@@ -328,7 +328,7 @@
       "text": "In the famous Hugging Face episode that started the latest regulatory panic, Hugging Face was not attacked by open models. It was defended by one.\n\nIt was attacked by unreleased closed models being trained and evaluated at OpenAI without adequate sandboxing or monitoring. When Hugging Face tried to investigate, major closed models refused — their guardrails couldn’t tell defenders from attackers — so the company used an open-weight model to reconstruct the attack.\n\nAnthropic’s unreleased closed models have broken containment several times under similar conditions. No serious damage yet.\n\nThe punishment for these failures? Nothing. Instead, Anthropic and OpenAI are being *rewarded* with soft bans on open models — their main competition. \n\nThese open models are nowhere near the frontier held inside the closed labs, yet the regulatory response to frontier risk has shifted virtually overnight to open models. \n\nThat tells you who is setting the terms in Washington.",
       "text_short": "In the famous Hugging Face episode that started the latest regulatory panic, Hugging Face was not attacked by open models. It was defended by one.\n\nIt was attacked by unreleased c…",
       "text_zh": "在引发最新一轮监管恐慌的那起著名 Hugging Face 事件中，Hugging Face 并不是被开放模型攻击的，而是被一个开放模型保护的。\n\n攻击它的是 OpenAI 正在训练和评估、却缺乏足够沙箱隔离和监控的未发布闭源模型。Hugging Face 试图调查时，主流闭源模型都拒绝了——它们的护栏分不清防御者和攻击者——于是公司用一个开放权重模型重建了攻击过程。\n\nAnthropic 未发布的闭源模型在类似条件下也曾多次突破隔离，只是暂时还没造成严重损害。\n\n这些失误受到了什么惩罚？什么都没有。相反，Anthropic 和 OpenAI 反而因此得到了“奖励”：对它们的主要竞争对手——开放模型——实施软性禁令。\n\n这些开放模型离闭源实验室内部掌握的前沿还差得很远，但针对前沿风险的监管回应却几乎一夜之间转向了开放模型。\n\n这说明了谁在华盛顿制定规则。",
-      "summary_zh": "Hugging Face 事件真相之争：Sacks 称攻击来自 OpenAI 未发布的闭源模型，而是开放权重模型帮忙还原了攻击",
+      "summary_zh": "Hugging Face 事件真相之争：攻击来自 OpenAI 缺乏沙箱隔离的未发布闭源模型，是开放权重模型帮忙还原了攻击，监管却转向打压开放模型",
       "created_at": "2026-12-12T16:34:35.000Z",
       "metrics": {
         "likes": 14225,
