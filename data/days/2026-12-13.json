@@ -172,7 +172,117 @@
         "text": "Holy! OpenAI just released 12 new mathematics papers, claiming to have solved several of the most important open problems in mathematics.\n\nAmong them:\n- The extended Riemann hypothesis, a stronger version of the famous $1 million Millennium Prize Problem.\n- The abc conjecture, one of the central problems in number theory.\n- Schanuel’s conjecture, which would finally establish that π and e are algebraically independent.\nOpenAI also released machine-checkable proofs in Lean for all three.\n\nBut what I find particularly fascinating is how OpenAI got there:\n\nA mathematical framework originally developed to study the computational complexity of matrix multiplication turned out to be useful for solving seemingly unrelated problems in number theory.\n\nAI developing new mathematical theories and discovering unexpected connections between entire fields of mathematics.\n\nAbsolutely remarkable. And that was just hours after 6.3 release! We knew there were sitting on breahkroughs!"
       },
       "x_long": true,
-      "article_summary_zh": "OpenAI 在其数学仓库中一次更新 12 篇论文，声称证明了扩展黎曼猜想、abc 猜想和 Schanuel 猜想等重大难题。三项结果都附带了可由机器检验的 Lean 形式化证明。帖子指出，关键方法来自一个原本研究矩阵乘法复杂度的数学框架，被迁移到数论问题上。这批成果在 GPT-6.3 Astra 发布数小时后公开，目前仍有待数学界独立审核。"
+      "article_summary_zh": "OpenAI 在其数学仓库中一次更新 12 篇论文，声称证明了扩展黎曼猜想、abc 猜想和 Schanuel 猜想等重大难题。三项结果都附带了可由机器检验的 Lean 形式化证明。帖子指出，关键方法来自一个原本研究矩阵乘法复杂度的数学框架，被迁移到数论问题上。这批成果在 GPT-6.3 Astra 发布数小时后公开，目前仍有待数学界独立审核。",
+      "attached_posts": [
+        {
+          "id": "2131814074300412030",
+          "url": "https://x.com/Prathkum/status/2131814074300412030",
+          "handle": "Prathkum",
+          "display_name": "Pratham",
+          "avatar": "https://pbs.twimg.com/profile_images/2129696649056489472/Oi8NCfO2_normal.jpg",
+          "verified": false,
+          "followers": 449516,
+          "created_at": "2026-12-12T18:10:57.000Z",
+          "text": "This is huge. OpenAI just silently pushed 12 new math papers.\n\nIncluding claimed proofs of the extended Riemann hypothesis, the abc conjecture, and Schanuel's conjecture.\n\nAll written by an unreleased internal model:\n\n– Extended Riemann hypothesis (for every number field, not https://t.co/UZBqIjVWTq",
+          "text_zh": "这太重大了。OpenAI 刚刚悄悄推送了 12 篇新数学论文。\n\n包括对扩展黎曼猜想、abc 猜想和 Schanuel 猜想的宣称证明。\n\n全部由一个未发布的内部模型撰写：\n\n– 扩展黎曼猜想（针对每个数域，不仅是……（原文此处截断）",
+          "summary_zh": "Prathkum 带图介绍：OpenAI 悄悄推送 12 篇数学论文，均由未发布的内部模型撰写，含扩展黎曼猜想（覆盖所有数域）、abc、Schanuel 猜想",
+          "relation_zh": "附 2 张图列出论文清单，明确点出“由未发布内部模型撰写”这一关键信息；原文被截断。",
+          "metrics": {
+            "likes": 65,
+            "retweets": 10,
+            "replies": 12,
+            "quotes": 1,
+            "bookmarks": 28,
+            "views": 16222
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2188,
+              "h": 1490,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZW1bf3aUAAm8m5.jpg"
+            },
+            {
+              "type": "photo",
+              "w": 2264,
+              "h": 1666,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZW5XLvbIAA4O6c.jpg"
+            }
+          ],
+          "media_types": [
+            "photo",
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-13T11:33:58.204Z"
+        },
+        {
+          "id": "2131837785782812710",
+          "url": "https://x.com/iteratedlog/status/2131837785782812710",
+          "handle": "iteratedlog",
+          "display_name": "Dimitris Koukoulopoulos",
+          "avatar": "https://pbs.twimg.com/profile_images/1156565983525576704/qGC3bWoX_normal.jpg",
+          "verified": false,
+          "followers": 876,
+          "created_at": "2026-12-12T19:45:10.000Z",
+          "text": "Lots of incredible results announced by OpenAI, including the Riemann Hypothesis and the ABC conjecture. Importantly, there are papers we can read and not just Lean code. The new proof of ERH is 145 pages long. https://t.co/mu9zWrdNn6",
+          "text_zh": "OpenAI 公布了许多令人难以置信的结果，包括黎曼猜想和 abc 猜想。重要的是，我们有论文可读，而不只是 Lean 代码。扩展黎曼猜想的新证明长达 145 页。",
+          "summary_zh": "数学社区反应：不只有 Lean 代码，还有可读论文，扩展黎曼猜想的新证明长达 145 页",
+          "relation_zh": "获 39 赞，提供了“可人工审读”的关键细节，对判断真伪有参考价值。",
+          "metrics": {
+            "likes": 39,
+            "retweets": 5,
+            "replies": 4,
+            "quotes": 0,
+            "bookmarks": 7,
+            "views": 2386
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-13T11:33:58.204Z"
+        },
+        {
+          "id": "2131978569077108757",
+          "url": "https://x.com/bachhav_tejas/status/2131978569077108757",
+          "handle": "bachhav_tejas",
+          "display_name": "Tejas Bachhav ⚡ 🚀",
+          "avatar": "https://pbs.twimg.com/profile_images/2120627578083893248/eeeNTulf_normal.jpg",
+          "verified": false,
+          "followers": 118,
+          "created_at": "2026-12-13T05:04:35.000Z",
+          "text": "OpenAI added 12 manuscripts + Lean files to its openai/math GitHub repo, claiming proofs of the extended Riemann hypothesis, the abc conjecture and Schanuel's conjecture.\n\nOutside mathematicians have verified some, incl. Schanuel. Others have bugs. Not peer-reviewed yet.",
+          "text_zh": "OpenAI 把 12 篇手稿和 Lean 文件加入了其 openai/math GitHub 仓库，宣称证明了扩展黎曼猜想、abc 猜想和 Schanuel 猜想。\n\n外部数学家已验证其中一些，包括 Schanuel；其他仍有错误。尚未经过同行评审。",
+          "summary_zh": "核查进展：外部数学家已验证部分（含 Schanuel），其余存在漏洞，尚未经同行评审",
+          "relation_zh": "补充了母帖没有的验证状态：12 篇手稿加 Lean 文件已进 openai/math 仓库，但结论仍需谨慎，属二手说法。",
+          "metrics": {
+            "likes": 1,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 37
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-13T11:33:58.204Z"
+        }
+      ]
     },
     {
       "id": "2131844140350816731",
@@ -432,7 +542,102 @@
         "text": "In the famous Hugging Face episode that started the latest regulatory panic, Hugging Face was not attacked by open models. It was defended by one.\n\nIt was attacked by unreleased closed models being trained and evaluated at OpenAI without adequate sandboxing or monitoring. When Hugging Face tried to investigate, major closed models refused — their guardrails couldn’t tell defenders from attackers — so the company used an open-weight model to reconstruct the attack.\n\nAnthropic’s unreleased closed models have broken containment several times under similar conditions. No serious damage yet.\n\nThe punishment for these failures? Nothing. Instead, Anthropic and OpenAI are being *rewarded* with soft bans on open models — their main competition. \n\nThese open models are nowhere near the frontier held inside the closed labs, yet the regulatory response to frontier risk has shifted virtually overnight to open models. \n\nThat tells you who is setting the terms in Washington."
       },
       "x_long": true,
-      "article_summary_zh": "前白宫 AI 事务负责人 David Sacks 重新解读了引发监管恐慌的 Hugging Face 事件。他称攻击者是 OpenAI 在缺乏沙箱和监控条件下训练评估的未发布闭源模型，主流闭源模型因护栏误判拒绝协助调查，最终是开放权重模型帮助重建了攻击。他还称 Anthropic 未发布模型也多次突破隔离。Sacks 批评监管不仅没有追责闭源实验室，反而转向对开放模型实施软性禁令，认为这体现了大实验室对华盛顿规则的影响力。"
+      "article_summary_zh": "前白宫 AI 事务负责人 David Sacks 重新解读了引发监管恐慌的 Hugging Face 事件。他称攻击者是 OpenAI 在缺乏沙箱和监控条件下训练评估的未发布闭源模型，主流闭源模型因护栏误判拒绝协助调查，最终是开放权重模型帮助重建了攻击。他还称 Anthropic 未发布模型也多次突破隔离。Sacks 批评监管不仅没有追责闭源实验室，反而转向对开放模型实施软性禁令，认为这体现了大实验室对华盛顿规则的影响力。",
+      "attached_posts": [
+        {
+          "id": "2131439594692342246",
+          "url": "https://x.com/Logan_Kolas/status/2131439594692342246",
+          "handle": "Logan_Kolas",
+          "display_name": "Logan Kolas",
+          "avatar": "https://pbs.twimg.com/profile_images/1707487060922191872/mafnkNpD_normal.jpg",
+          "verified": false,
+          "followers": 866,
+          "created_at": "2026-12-11T17:22:54.000Z",
+          "lang": "en",
+          "text": "During the Hugging Face incident, we turned to Chinese open-weight models!\n\nThis whole thing is entirely backwards. We need to be *ramping up* US open models, or we will be *forced* to rely on China!\n\nThose telling you this is a matter or security are selling you a lemon. https://t.co/4QJivLicUU",
+          "text_zh": "在 Hugging Face 那次事件中，我们转而使用了中国的开源权重模型！\n\n整件事完全搞反了。我们需要的是加大美国开源模型的投入，否则就会被迫依赖中国！\n\n那些告诉你这是安全问题的人，是在卖你一颗酸柠檬。",
+          "summary_zh": "Cato 研究员 Logan Kolas 称：Hugging Face 事件期间他们转而使用中国开源权重模型——应加大美国开源模型投入，否则将被迫依赖中国",
+          "relation_zh": "获 1200+ 赞，是 Sacks 帖背后“开放权重模型在事件中被用来防御”的一方佐证，并直指监管方向“本末倒置”。",
+          "metrics": {
+            "likes": 1214,
+            "retweets": 169,
+            "replies": 18,
+            "quotes": 4,
+            "bookmarks": 64,
+            "views": 17428
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-13T11:33:58.088Z"
+        },
+        {
+          "id": "2131791956317479346",
+          "url": "https://x.com/solidintel_x/status/2131791956317479346",
+          "handle": "solidintel_x",
+          "display_name": "Solid Intel 📡",
+          "avatar": "https://pbs.twimg.com/profile_images/1759930654161076224/MUO2mrSn_normal.jpg",
+          "verified": false,
+          "followers": 103014,
+          "created_at": "2026-12-12T16:43:03.000Z",
+          "lang": "en",
+          "text": "Sacks says Hugging Face used an open-weight model, one whose inner workings are public, to rebuild the attack after major closed models refused to help. In his telling, their safety guardrails could not tell defenders from attackers.\n\nHe says the attacking models were still being trained and tested at OpenAI without proper sandboxing or monitoring. Sandboxing means keeping a model walled off from the outside world. He also claims Anthropic's unreleased models have broken out of their containment several times, with no serious damage so far.\n\nSacks argues Anthropic and OpenAI face no punishment and are instead being rewarded with soft bans on open models, their main competition. He says this shows who is setting the terms in Washington.\n\nThese are his claims, made in a post on X.",
+          "text_zh": "Sacks 说，Hugging Face 在主要闭源模型拒绝协助后，用一个开放权重模型（内部结构公开）还原了攻击。按他的说法，这些模型的安全护栏分不清防御者与攻击者。\n\n他称攻击来自仍在 OpenAI 训练和测试、却没有适当沙箱隔离和监控的模型（沙箱即把模型与外界隔开）。他还称 Anthropic 未发布的模型多次突破容器，但目前没有造成严重损害。\n\nSacks 认为 Anthropic 和 OpenAI 不但没有受罚，反而因对开放模型的“软禁令”获得回报，这些模型正是它们的主要竞争对手；他说这显示了谁在华盛顿制定规则。\n\n这些是他在 X 上发帖提出的主张。",
+          "summary_zh": "科技博主转述 Sacks：HF 用开放权重模型还原攻击，闭源模型因护栏拒绝协助；并称 Anthropic 未发布模型多次突破容器，OpenAI 与 Anthropic 反被“奖励”软禁开放模型",
+          "relation_zh": "对 Sacks 原帖的完整转述并标注“这些是他的说法”，适合快速看清各项指控，属二手解读。",
+          "metrics": {
+            "likes": 5,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 2086
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-13T11:33:58.088Z"
+        },
+        {
+          "id": "2131805647561777440",
+          "url": "https://x.com/ResilientCyber/status/2131805647561777440",
+          "handle": "ResilientCyber",
+          "display_name": "Chris Hughes",
+          "avatar": "https://pbs.twimg.com/profile_images/2129532456030162945/qpt6dx1Y_normal.jpg",
+          "verified": false,
+          "followers": 897,
+          "created_at": "2026-12-12T17:37:28.000Z",
+          "lang": "en",
+          "text": "These sort of questions are incredibly misguided. \n\nAn open weight model is a piece of technology, a tool. \n\nMuch like we don’t hold the manufacturer of a hammer accountable if someone decides to harm someone with it rather than construct something, we wouldn’t punish someone who created a digital tool for the actions of a third party. \n\nThese sort of fallacies are used to try and demonize an inanimate digital object that can be used for good, much in the case of Hugging Face where they had to use open weight models to defend themselves and conduct incident response.",
+          "text_zh": "这类问题极其错误。\n\n开放权重模型是一种技术、一种工具。就像有人用锤子伤人，我们不会追究锤子制造者的责任；我们也不应该因为第三方的行为去惩罚创造数字工具的人。\n\n这类谬误被用来妖魔化一个可以用于善的无生命数字对象，Hugging Face 就是例子：他们不得不用开放权重模型来自卫并进行事件响应。",
+          "summary_zh": "安全从业者反驳“追责开放权重模型”：开放模型只是工具，如同不会追究锤子制造者，HF 正是靠开放模型做了事件响应",
+          "relation_zh": "从工具中立角度回应监管思路，与母帖观点一致但属个人评论。",
+          "metrics": {
+            "likes": 3,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 186
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-13T11:33:58.088Z"
+        }
+      ]
     },
     {
       "id": "2131608611097117069",
@@ -2799,7 +3004,166 @@
         "text": "This weekend, we started shipping the very first Microducks. Before Christmas as promised! 🦆🎄\n\nIt’s been crazy for the team to go from announcing Microduck on August 27 to manufacturing 1,000 robots a week just 15 weeks later! Especially because during stress testing, we decided to switch to more durable metal gearboxes, which slowed down production.\n\nWe’re targeting 5,000 shipped in December & 50,000 by June! We’re really sorry if yours won’t make it under the Christmas tree in time (we werent expecting to become the most popular robot of 2026 🤯)\n\nAs with any first version of a robot, expect some bugs, rough edges & very few apps initially. But we (and your agents) are here to help\n\nLet’s go open-source robotics! 🤗🦆"
       },
       "x_long": true,
-      "article_summary_zh": "Hugging Face CEO Clement Delangue 宣布开源机器人 Microduck 本周末开始发货。从 8 月 27 日发布到实现每周 1000 台的产能只用了 15 周，期间还因压力测试改用更耐用的金属齿轮箱。目标是 12 月发货 5000 台、明年 6 月累计 5 万台。他提醒首版会有 bug、应用较少，但官方和用户的 Agent 会提供帮助。"
+      "article_summary_zh": "Hugging Face CEO Clement Delangue 宣布开源机器人 Microduck 本周末开始发货。从 8 月 27 日发布到实现每周 1000 台的产能只用了 15 周，期间还因压力测试改用更耐用的金属齿轮箱。目标是 12 月发货 5000 台、明年 6 月累计 5 万台。他提醒首版会有 bug、应用较少，但官方和用户的 Agent 会提供帮助。",
+      "attached_posts": [
+        {
+          "id": "2131936471196353008",
+          "url": "https://x.com/bamitav/status/2131936471196353008",
+          "handle": "bamitav",
+          "display_name": "Amitav Bhattacharjee",
+          "avatar": "https://pbs.twimg.com/profile_images/2047919034612785152/uc-37aWz_normal.jpg",
+          "verified": false,
+          "followers": 41127,
+          "created_at": "2026-12-13T02:17:18.000Z",
+          "lang": "en",
+          "text": "Two robotic ducks combined into a four-legged robot!\n\nThis concept joins two Microduck bipedal robots back-to-back, creating a quadruped with two heads.\n\nThe engineering challenge lies in coordinating all four legs, maintaining balance and synchronising movement while one duck effectively walks backwards.\n\nCurrently demonstrated through animation, the concept still awaits physical hardware testing.\n\nBy @physicalai.robot × @techniahqrobot\n\n#Robotics #Microduck #PhysicalAI #AI #Quadruped #RobotLocomotion #tech",
+          "text_zh": "两只机器人鸭合体成四足机器人！\n\n这个概念把两只双足 Microduck 背靠背连接，做成一个双头四足机器人。\n\n工程难点在于协调四条腿、保持平衡并同步动作，因为其中一只鸭实际上是倒着走。\n\n目前只有动画演示，概念仍待实体硬件测试。\n\n作者 @physicalai.robot × @techniahqrobot",
+          "summary_zh": "Microduck 衍生创意：把两只双足 Microduck 背靠背拼成双头四足机器人，目前只有动画演示",
+          "relation_zh": "附动画视频，展示 Microduck 作为开源平台被社区二次创作，尚未做实体测试。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 176
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 716,
+              "h": 1274,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2131936444520529920/vid/avc1/716x1274/sz1a1nAsOHdeVqvu.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2131936444520529920/img/cf0ux-nCBX0CNk7m.jpg",
+              "duration_ms": 46506
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-13T11:33:57.925Z"
+        },
+        {
+          "id": "2131621668305215506",
+          "url": "https://x.com/labelmuseum/status/2131621668305215506",
+          "handle": "labelmuseum",
+          "display_name": "알토_루_해리",
+          "avatar": "https://pbs.twimg.com/profile_images/2075186129071165440/KPV4ByqX_normal.jpg",
+          "verified": false,
+          "followers": 971,
+          "created_at": "2026-12-12T05:26:23.000Z",
+          "lang": "ko",
+          "text": "마이크로덕 주문한거 어떤 상태인지 매일 메일 들여다보고 있는데 오늘 메일이 도착했어. \n\nWe made the robot better\nWe stress-tested the Microducks hard. Too many of the plastic motor gearboxes broke during those tests, and we were not willing to ship that.\nSo we upgraded the five most critical motors to metal gearboxes, and moved several plastic parts to stronger materials. Every Microduck gets these upgrades, including yours.\n￼\nThe cost is time: the metal gears take longer to source, and the line has to pause in early January while we wait for them.\n\n내 오더 넘버는 19725 \n메일 내용으로는 내년 4월에 받을 수 있나봐. \n어쩌겠어. 더 튼튼하게 만들어 보내준다는데 ㅎㅎㅎ🤣",
+          "text_zh": "我每天都在看邮件，想知道订的 Microduck 到哪一步了，今天终于收到邮件。\n\n我们让机器人变得更好：我们对 Microduck 做了高强度压力测试，测试中太多塑料电机齿轮箱损坏，我们不愿意这样发货。所以我们把最关键的五个电机升级为金属齿轮箱，并把若干塑料零件换成更结实的材料。每台 Microduck 都会获得这些升级，包括你的。\n\n代价是时间：金属齿轮需要更长时间采购，生产线要在 1 月初暂停等待。\n\n我的订单号是 19725，按邮件内容明年 4 月才能收到。\n没办法，反正说是会做得更结实再寄来 😂",
+          "summary_zh": "韩国预订者晒出官方邮件：塑料电机齿轮箱压力测试中大量损坏，5 个关键电机改为金属齿轮箱，1 月初产线暂停，他的订单预计明年 4 月才能收到",
+          "relation_zh": "附 5 张邮件截图，解释了母帖提到的“换金属齿轮箱拖慢产能”的具体内容，并显示订单号 19725 要等到明年 4 月。",
+          "metrics": {
+            "likes": 2,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 129
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 640,
+              "h": 624,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZUKm2kbsAATCQO.jpg"
+            },
+            {
+              "type": "photo",
+              "w": 1206,
+              "h": 1986,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZUKm2hakAEBRQi.jpg"
+            },
+            {
+              "type": "photo",
+              "w": 1206,
+              "h": 1779,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZUKm2lbMAAyIgE.jpg"
+            },
+            {
+              "type": "photo",
+              "w": 1206,
+              "h": 1034,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZUKm3jaQAAa0xK.jpg"
+            },
+            {
+              "type": "photo",
+              "w": 1206,
+              "h": 664,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZUKm2ka0AAfGGT.jpg"
+            }
+          ],
+          "media_types": [
+            "photo",
+            "photo",
+            "photo",
+            "photo",
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-13T11:33:57.926Z"
+        },
+        {
+          "id": "2131811547949240786",
+          "url": "https://x.com/thefaceduck/status/2131811547949240786",
+          "handle": "thefaceduck",
+          "display_name": "Faceduck",
+          "avatar": "https://pbs.twimg.com/profile_images/2129265681036161025/jGW1_xwe_normal.jpg",
+          "verified": false,
+          "followers": 19,
+          "created_at": "2026-12-12T18:00:54.000Z",
+          "lang": "en",
+          "text": "Four robot ducks you can order or build today all run on 14 or 15 motors. Height, price, brain and how you get one, side by side.\n\nMicroduck by @pollenrobotics x @huggingface, Open Duck Mini by @antoinepirrone, XGO-Duck by @luwu_dynamics, WonderDuck by @HiwonderSteam https://t.co/tflw2b1Wzc",
+          "text_zh": "四款现在就能订购或自己造的机器人鸭，都使用 14 或 15 个电机。身高、价格、“大脑”和获取方式并排对比。\n\nPollen Robotics × Hugging Face 的 Microduck、@antoinepirrone 的 Open Duck Mini、@luwu_dynamics 的 XGO-Duck、Hiwonder 的 WonderDuck。",
+          "summary_zh": "四款能买或自制的机器人鸭横向对比：Microduck、Open Duck Mini、XGO-Duck、WonderDuck 都用 14～15 个电机",
+          "relation_zh": "附对比图，把身高、价格、主控和获取方式并排列出，便于看 Microduck 在同类产品中的位置。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 24
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1080,
+              "h": 1350,
+              "alt": "Cheat sheet comparing four robot ducks side by side: Microduck, Open Duck Mini v2, XGO-Duck and WonderDuck, with height, motors, price, brain and how you get one.",
+              "orig": "https://pbs.twimg.com/media/HZW3TimXkAADZxA.jpg"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-13T11:33:57.926Z"
+        }
+      ]
     },
     {
       "id": "2131598959835853265",
