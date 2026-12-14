@@ -375,7 +375,146 @@
       "note_tweet": {
         "text": "Pushed my Astra 6.3 guitar experiment further. Upgraded the 3D augmented reality annotations and plugged in Suno so Astra can now jam with me - generating drums & bass around my riffs, isolating the stems and mixing it all down into my original performance.\n\nKinda cool having a backing track that plays along with you vs. you playing along with it.\n\nOh and when the drums kick in, it engages killswitch mode lol\n\nHaving way too much fun with it! Calling this FretSight."
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2131997960657633788",
+          "url": "https://x.com/jdpeterson/status/2131997960657633788",
+          "handle": "jdpeterson",
+          "display_name": "Josh Peterson",
+          "avatar": "https://pbs.twimg.com/profile_images/2123221239062024192/TT2ooPVH_normal.jpg",
+          "verified": false,
+          "followers": 4852,
+          "created_at": "2026-12-13T06:21:39.000Z",
+          "lang": "en",
+          "text": "When GPT 6.3 Astra dropped, I asked Codex if it could make music.\n\nWith GPT 6.3 Astra as the orchestrator, we built the arrangement in Python and turned seven samples from five of my old demos into percussion and little melodies.\n\nI liked the vocals on one Suno take and the https://t.co/ZS6Fuavmjz",
+          "text_zh": "GPT 6.3 Astra 发布时，我问 Codex 能不能做音乐。\n\n以 GPT 6.3 Astra 为编排者，我们用 Python 搭好编曲，把我五首旧 demo 里的七个采样做成打击乐和小旋律。\n\n我喜欢一个 Suno 版本的人声和另一个版本的吉他，于是从两个版本中提取并混合了 19 条分轨，在 Codex 里完成混音和母带。\n\n视频部分：用 Midjourney 生成种子图，Grok Imagine 做动画，Codex 剪辑。（原文较长，此处为开头部分译文）",
+          "summary_zh": "jdpeterson 用 GPT 6.3 Astra 编排、Codex 混音：从旧 demo 取 7 个采样，混合两个 Suno 版本共 19 条分轨，MV 由 Midjourney+Grok Imagine+Codex 完成",
+          "relation_zh": "同样是 Astra 做音乐的实验，流程更完整（编曲、分轨混合、母带、视频全由 Codex 完成），附 221 秒视频。",
+          "metrics": {
+            "likes": 5,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 1,
+            "bookmarks": 4,
+            "views": 573
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1280,
+              "h": 720,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2131997354601639936/vid/avc1/1280x720/r9z1mJsWJ5paRCfr.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2131997354601639936/img/9Wh7LiYm4lsEI339.jpg",
+              "duration_ms": 221416
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/jdpeterson/status/2131997960657633788/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-14T05:59:57.182790+00:00"
+        },
+        {
+          "id": "2131946326715953485",
+          "url": "https://x.com/iambenslater/status/2131946326715953485",
+          "handle": "iambenslater",
+          "display_name": "iambenslater",
+          "avatar": "https://pbs.twimg.com/profile_images/1593024956039766016/p-sYcnSK_normal.jpg",
+          "verified": false,
+          "followers": 674,
+          "created_at": "2026-12-13T02:56:28.000Z",
+          "lang": "en",
+          "text": "Holy shit. @OpenAI Astra 6.3 just took a song I have been sitting on for four years as a home musician and brought it to life. This is NOT Suno style music - these are my lyrics, my vocals, my guitar - my song. Just mixed under direction by Astra with some backing added... https://t.co/IIxX5P44At",
+          "text_zh": "我的天。@OpenAI 的 Astra 6.3 刚把我搁置了四年的一首歌——作为家庭音乐人写的——变成了现实。这不是 Suno 风格的音乐，是我的歌词、我的人声、我的吉他——我的歌。只是在 Astra 指导下做了混音并补上一些伴奏……",
+          "summary_zh": "家庭音乐人 iambenslater：Astra 6.3 把他搁置四年的原创歌曲（自己的词、人声与吉他）在其指导下混音并补上伴奏，强调“不是 Suno 风格”",
+          "relation_zh": "与母帖同为用 Astra 处理自己吉他演奏的案例，附 137 秒竖屏视频，区别在于保留本人人声。",
+          "metrics": {
+            "likes": 3,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 1,
+            "bookmarks": 0,
+            "views": 192
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1008,
+              "h": 1792,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2131945732362186752/vid/avc1/1008x1792/Q-asp9ZfUpzVD91l.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2131945732362186752/img/ByCQ1yk1zkXcGrf_.jpg",
+              "duration_ms": 137208
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/iambenslater/status/2131946326715953485/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "OpenAI"
+          ],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-14T05:59:57.182896+00:00"
+        },
+        {
+          "id": "2132268865258160282",
+          "url": "https://x.com/entropyhertz/status/2132268865258160282",
+          "handle": "entropyhertz",
+          "display_name": "Entropy Hertz",
+          "avatar": "https://pbs.twimg.com/profile_images/2125817666778632192/QLWx1s5h_normal.jpg",
+          "verified": false,
+          "followers": 136,
+          "created_at": "2026-12-14T00:18:07.000Z",
+          "lang": "en",
+          "text": "GPT 6.3 Astra is a beautiful creation!\n\nIn about 20 minutes, GPT 6.3 (on the $20 a month plan) took a original song I wrote and fed to Suno to iterate and refine and then ideated a freeform vision of what I wanted to hear and it outperformed my expectations.\n\nI play to learn this https://t.co/prSdEjMzKX",
+          "text_zh": "GPT 6.3 Astra 太美妙了！\n\n大约 20 分钟内，GPT 6.3（$20/月档）拿着我写的、喂给 Suno 迭代打磨的原创歌曲，再根据我想听的自由构想，做出了超出我预期的效果。\n\n我打算学会这段独奏。还没到奇点——等 AI 模型能完全通过“吉他手”基准时才算——但我们终于看到山顶了。",
+          "summary_zh": "entropyhertz：Astra 6.3 在 $20 档约 20 分钟内，把他喂给 Suno 的原创歌曲迭代出超预期的版本，并调侃“吉他手部基准”尚未通过",
+          "relation_zh": "又一个吉他+Suno+Astra 的用户案例，附 202 秒视频，强调低价档也能做到。",
+          "metrics": {
+            "likes": 2,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 2,
+            "bookmarks": 0,
+            "views": 200
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1280,
+              "h": 720,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132268712866508800/vid/avc1/1280x720/p95i8uVYUbwnBoAT.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2132268712866508800/img/3U4XaBJaQhjYMiXY.jpg",
+              "duration_ms": 202416
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/entropyhertz/status/2132268865258160282/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-14T05:59:57.182914+00:00"
+        }
+      ]
     },
     {
       "id": "2132077646934888751",
@@ -627,7 +766,132 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2132018119594119608",
+          "url": "https://x.com/gaoyy9/status/2132018119594119608",
+          "handle": "gaoyy9",
+          "display_name": "加西",
+          "avatar": "https://pbs.twimg.com/profile_images/2099820321683759104/ofG3Hqqv_normal.jpg",
+          "verified": false,
+          "followers": 13444,
+          "created_at": "2026-12-13T07:41:45.000Z",
+          "lang": "zh",
+          "text": "GPT-6.3 Astra 能根据打字的声音判断正在打什么字？\n\n太炸裂了，这不是AGI是什么 https://t.co/ZzjGbfKjyh",
+          "text_zh": "GPT-6.3 Astra 能根据打字的声音判断正在打什么字？\n\n太炸裂了，这不是 AGI 是什么",
+          "summary_zh": "gaoyy9 转发同一段演示视频：Astra 能听打字声判断打了什么字，“这不是 AGI 是什么”",
+          "relation_zh": "同一段 20 秒演示视频的转发评论，反映中文圈的反应。",
+          "metrics": {
+            "likes": 7,
+            "retweets": 0,
+            "replies": 3,
+            "quotes": 0,
+            "bookmarks": 4,
+            "views": 2728
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132000435322179584/vid/avc1/1920x1080/OQ3Cnuzr436_lx56.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2132000435322179584/img/rIgqNVAnFsIEjd7A.jpg",
+              "duration_ms": 19766
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/op7418/status/2132000510773432730/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-14T05:59:57.232820+00:00"
+        },
+        {
+          "id": "2132060495137882565",
+          "url": "https://x.com/Terry79747623/status/2132060495137882565",
+          "handle": "Terry79747623",
+          "display_name": "Terry的AI公司日记",
+          "avatar": "https://pbs.twimg.com/profile_images/2116058737647689728/yMwKtKMF_normal.jpg",
+          "verified": false,
+          "followers": 2208,
+          "created_at": "2026-12-13T10:30:08.000Z",
+          "lang": "zh",
+          "text": "卧槽！！GPT-6.3 Astra 光听打字的声音，就能判断正在打什么字 🤯\n\n归藏晒了一段演示，说 GPT-6.3 Astra 能根据打字的声音判断正在打什么字。他还特意说，这段字是自己随便打的，不是任何典籍里的内容。\n\n以前：键盘敲出来的声音 → 听完就过去了 → 光靠耳朵听不出打了什么 😵 https://t.co/44dtqdSFUn",
+          "text_zh": "卧槽！！GPT-6.3 Astra 光听打字的声音，就能判断正在打什么字 🤯\n\n归藏晒了一段演示，说 GPT-6.3 Astra 能根据打字的声音判断正在打什么字。他还特意说，这段字是自己随便打的，不是任何典籍里的内容。\n\n以前：键盘敲出来的声音 → 听完就过去了 → 光靠耳朵听不出打了什么 😵\n\n现在：把打字的声音交给模型 → 他说它能按声音来判断 → 给出正在打的是什么字 ✅\n\n它到底强在哪 🔥\n\n1️⃣ 靠声音判断：他说模型根据打字的声音，判断正在打什么字\n2️⃣ 不是背课文：他说这段字是随便打的，不是任何典籍的内容\n3️⃣ 演示能对照：画面里一边是声音波形，一边是敲键盘的手\n\n对 AI 能不能从声音里还原文字好奇的人，可以看看这段演示 🔥",
+          "summary_zh": "Terry79747623 中文解读：画面左侧声音波形、右侧敲键盘的手，说明演示的对照方式",
+          "relation_zh": "带视频的中文转述，逐条说明演示内容；属二手转述。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 15
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/ext_tw_video/2132060477463130112/pu/vid/avc1/1280x720/xJl3V30Mky5fG60A.mp4?tag=12",
+              "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132060477463130112/pu/img/yAPygiXNZTXeSd3Q.jpg",
+              "duration_ms": 19766
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/Terry79747623/status/2132060495137882565/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-14T05:59:57.232878+00:00"
+        },
+        {
+          "id": "2132041485960847366",
+          "url": "https://x.com/0xPascual/status/2132041485960847366",
+          "handle": "0xPascual",
+          "display_name": "Pascual ⚡",
+          "avatar": "https://pbs.twimg.com/profile_images/2013868866254843905/bL1l5Fjp_normal.jpg",
+          "verified": false,
+          "followers": 6045,
+          "created_at": "2026-12-13T09:14:36.000Z",
+          "lang": "en",
+          "text": "GPT-6.3 Astra can infer typed text purely from the sound of keystrokes\n\nA demo from creator op7418 hit 44734 views in 2.5 hours, 21.4x above his 2090 median across 192100 followers\nThe test used completely random, non-dictionary words rather than recognizable quotes\n\nMost audio https://t.co/5I1PanAUee",
+          "text_zh": "GPT-6.3 Astra 仅凭键盘声就能推断出打的文字。\n\n创作者 op7418 的演示在 2.5 小时内获得 44734 次浏览，是其 2090 的中位数（19.21 万粉丝）的 21.4 倍。测试用的是完全随机的非词典词，而不是可识别的名句。\n\n多数音频转写依赖可预测的文本模式猜下一个词；用随机输入就去掉了语境线索，说明模型能直接解码孤立的打字音频。",
+          "summary_zh": "0xPascual 汇总：该演示 2.5 小时 4.4 万浏览，为作者中位数的 21.4 倍；测试用的是随机非词典词，排除语境猜测",
+          "relation_zh": "补充了传播数据，并解释为何随机输入能说明模型是直接解码键盘声；属二手解读。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 43
+          },
+          "media": [],
+          "media_types": [],
+          "links": [
+            "https://x.com/op7418/status/2132000510773432730"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2132000510773432730",
+          "article_title": null,
+          "attached_at": "2026-12-14T05:59:57.232864+00:00"
+        }
+      ]
     },
     {
       "id": "2131968742959833277",
@@ -983,7 +1247,119 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2132052919306588617",
+          "url": "https://x.com/iRandeepRana/status/2132052919306588617",
+          "handle": "iRandeepRana",
+          "display_name": "Rana",
+          "avatar": "https://pbs.twimg.com/profile_images/2116587674903674880/d9GY_7Lk_normal.jpg",
+          "verified": false,
+          "followers": 188,
+          "created_at": "2026-12-13T10:00:02.000Z",
+          "lang": "en",
+          "text": "openai just made the 3x astra limits permanent.\n\nasked if the generous gpt-6.3 astra limits would last, codex lead tibo sottiaux replied: \"the 3X is permanent on GPT-6.3 Astra.\"\n\n5.2k likes and 160k views in about 3 hours.\n\n3x the 6.2 usage on the same plan isn't a launch promo https://t.co/W1WpefTa68",
+          "text_zh": "openai 刚刚让 astra 的 3 倍额度永久化。\n\n有人问慷慨的 gpt-6.3 astra 额度会不会持续，codex 负责人 tibo sottiaux 回复：“GPT-6.3 Astra 的 3X 是永久的。”\n\n约 3 小时内 5.2k 赞、16 万浏览。\n\n同档位用量是 6.2 的 3 倍，不再是发布促销。anthropic，轮到你了。",
+          "summary_zh": "iRandeepRana 附图转述：Tibo 回复“3X 永久”，称该回复约 3 小时 5.2k 赞、16 万浏览，同档位用量是 6.2 的 3 倍",
+          "relation_zh": "带截图的二手总结，点出对 Anthropic 的竞争含义。",
+          "metrics": {
+            "likes": 1,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 111
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1200,
+              "h": 580,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZZ-UdLWEAA2P-K.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/iRandeepRana/status/2132052919306588617/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-14T05:59:57.267061+00:00"
+        },
+        {
+          "id": "2131981965352116608",
+          "url": "https://x.com/thsottiaux/status/2131981965352116608",
+          "handle": "thsottiaux",
+          "display_name": "Tibo",
+          "avatar": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_normal.jpg",
+          "verified": false,
+          "followers": 1122118,
+          "created_at": "2026-12-13T05:18:05.000Z",
+          "lang": "en",
+          "text": "@kimmonismus The 3X is permanent on GPT-6.3 Astra.",
+          "text_zh": "@kimmonismus GPT-6.3 Astra 的 3 倍用量是永久的。",
+          "summary_zh": "OpenAI Codex 负责人 Tibo（thsottiaux）原话回复 kimmonismus：“GPT-6.3 Astra 的 3 倍用量是永久的”，该回复约 109 万浏览、1.4 万赞",
+          "relation_zh": "这是母帖引用的一手来源，原话仅一句。",
+          "metrics": {
+            "likes": 14243,
+            "retweets": 0,
+            "replies": 707,
+            "quotes": 444,
+            "bookmarks": 597,
+            "views": 1086100
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [
+            "kimmonismus"
+          ],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-14T05:59:57.266992+00:00"
+        },
+        {
+          "id": "2132008667054547075",
+          "url": "https://x.com/StatsWire/status/2132008667054547075",
+          "handle": "StatsWire",
+          "display_name": "Stats Wire",
+          "avatar": "https://pbs.twimg.com/profile_images/1739307409783631872/-vcmtbTP_normal.jpg",
+          "verified": false,
+          "followers": 4925,
+          "created_at": "2026-12-13T07:04:11.000Z",
+          "lang": "en",
+          "text": "HUGE news for GPT-6.3 Astra users!\n\nTibo just confirmed that the 3x usage increase is PERMANENT.\n\nIt's not a temporary launch promotion. We're getting 3x more Astra usage going forward.\n\nGoogle and Anthropic, your turn. https://t.co/roFAhFwnMY",
+          "text_zh": "GPT-6.3 Astra 用户的重大消息！\n\nTibo 刚刚确认，3 倍用量提升是永久的。\n\n这不是限时的发布促销。今后 Astra 的用量都是 3 倍。\n\nGoogle 和 Anthropic，该你们了。",
+          "summary_zh": "StatsWire 转述 Tibo 确认：3 倍用量不是限时促销，而是长期有效，并喊话 Google 和 Anthropic",
+          "relation_zh": "二手转述，附上对竞争对手的评论，属传播层信息。",
+          "metrics": {
+            "likes": 137,
+            "retweets": 0,
+            "replies": 3,
+            "quotes": 1,
+            "bookmarks": 8,
+            "views": 3070
+          },
+          "media": [],
+          "media_types": [],
+          "links": [
+            "https://twitter.com/i/status/2131981965352116608"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2131981965352116608",
+          "article_title": null,
+          "attached_at": "2026-12-14T05:59:57.267048+00:00"
+        }
+      ]
     },
     {
       "id": "2132187122912354581",
@@ -7308,11 +7684,11 @@
     },
     "articles_missing_summary": [],
     "media": {
-      "photos": 24,
-      "videos": 23,
+      "photos": 0,
+      "videos": 17,
       "gifs": 0,
       "fail": 0,
-      "skipped": 0
+      "skipped": 30
     },
     "by_kind": {
       "post": 10,
