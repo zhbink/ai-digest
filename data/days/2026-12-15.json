@@ -141,7 +141,143 @@
         "text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere."
       },
       "x_long": true,
-      "article_summary_zh": "OpenAI 官方介绍：Skydive 是 ChatGPT macOS 桌面端里的新电脑操作界面，可以看屏幕、点击、输入并在各个应用间导航，支持语音与文字随时切换、边说边开始执行，还能在屏幕上叠加标注和简单图形来教用户操作。它不再走“截图—发送—再截图”的循环，而是把整个桌面以实时视频流、把语音以音频 token 直接送进模型；官方称响应速度比同模型的旧版电脑操作快 17 倍（Fastest 档 26 倍），OSWorld 2.1 单任务从约 11 分钟降到约 2 分钟、准确率持平。Skydive 与 ChatGPT/Codex 共用额度，全部额度都花在它上面时 Pro 100 每周约 5 小时、Pro 200 约 10 小时、Pro 500 约 25 小时；屏幕图像和音频不做存储，发送消息、永久删除等操作前会暂停请用户确认。目前仅限 Mac，EEA、英国、瑞士的 Pro 用户和 Windows 版本将稍后推出。"
+      "article_summary_zh": "OpenAI 官方介绍：Skydive 是 ChatGPT macOS 桌面端里的新电脑操作界面，可以看屏幕、点击、输入并在各个应用间导航，支持语音与文字随时切换、边说边开始执行，还能在屏幕上叠加标注和简单图形来教用户操作。它不再走“截图—发送—再截图”的循环，而是把整个桌面以实时视频流、把语音以音频 token 直接送进模型；官方称响应速度比同模型的旧版电脑操作快 17 倍（Fastest 档 26 倍），OSWorld 2.1 单任务从约 11 分钟降到约 2 分钟、准确率持平。Skydive 与 ChatGPT/Codex 共用额度，全部额度都花在它上面时 Pro 100 每周约 5 小时、Pro 200 约 10 小时、Pro 500 约 25 小时；屏幕图像和音频不做存储，发送消息、永久删除等操作前会暂停请用户确认。目前仅限 Mac，EEA、英国、瑞士的 Pro 用户和 Windows 版本将稍后推出。",
+      "attached_posts": [
+        {
+          "id": "2132567060668350802",
+          "url": "https://x.com/omidsaffari/status/2132567060668350802",
+          "handle": "omidsaffari",
+          "display_name": "Omid Saffari",
+          "avatar": "https://pbs.twimg.com/profile_images/1289899430896959489/i1IhBzp1_normal.jpg",
+          "verified": false,
+          "followers": 172,
+          "created_at": "2026-12-14T20:03:03.000Z",
+          "lang": "en",
+          "text": "OpenAI’s new Skydive in ChatGPT can click and type on your Mac as you talk.\n\nIf you’re putting together a sales presentation, ask it to point out where to change the chart type. Or have it switch to a bar chart for you.\n\nUpdate the ChatGPT app and select Skydive at the bottom of the sidebar. Your Mac asks separately for permission to see your screen and to control your apps. Click Stop to end a task.\n\nSkydive uses your shared ChatGPT and Codex allowance even when it’s listening and you’re silent. On Pro 100, which costs $100 a month, 5 hours of Skydive would use up your whole weekly allowance.\n\nIt’s rolling out to Pro users outside the European Economic Area, the UK and Switzerland. Premium seats on ChatGPT Business qualify everywhere ChatGPT is available. https://t.co/4IyqgnsPab",
+          "text_zh": "OpenAI 新推出的 ChatGPT Skydive 可以在你说话的同时，在 Mac 上点击和输入。\n\n如果你在准备销售演示，可以让它指出在哪里更改图表类型，或者直接让它切换成条形图。\n\n更新 ChatGPT 应用，在侧边栏底部选择 Skydive。Mac 会分别请求查看屏幕和控制应用的权限。点击 Stop 可结束任务。\n\n即使在监听、你没有说话时，Skydive 也会消耗共享的 ChatGPT 和 Codex 额度。在每月 100 美元的 Pro 100 上，5 小时的 Skydive 就会用光整周额度。\n\n向 EEA、英国、瑞士以外的 Pro 用户推出。ChatGPT Business 的 Premium 席位在 ChatGPT 可用的所有地区都适用。",
+          "summary_zh": "Skydive 上手说明：侧边栏选择，Mac 分别授权看屏幕和控制应用，点 Stop 终止；监听也耗额度，Pro 100 上 5 小时就用光周额度",
+          "relation_zh": "带官方演示视频的使用指南，补充了授权流程与额度消耗这一实用提醒。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 42
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132548944655994880/vid/avc1/1280x720/a9PRtGe8UE4SezyG.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg",
+              "duration_ms": 139764
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2132557293476823050/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.659192+00:00"
+        },
+        {
+          "id": "2132608408587247859",
+          "url": "https://x.com/azimutboreal/status/2132608408587247859",
+          "handle": "azimutboreal",
+          "display_name": "Azimut Boréal",
+          "avatar": "https://pbs.twimg.com/profile_images/2123231988962213888/4vteua5M_normal.jpg",
+          "verified": false,
+          "followers": 0,
+          "created_at": "2026-12-14T22:47:21.000Z",
+          "lang": "fr",
+          "text": "« Mon Mac m’écoute. » Je lui ai demandé de remplacer « m’écoute » par « m’obéit ».\n\nPour la couleur, j’ai hésité entre lilas, turquoise et jaune. 😄\n\nMon essai de Skydive dans ChatGPT. Regardez la souris. 👀\n\n#ChatGPT #Skydive https://t.co/xbykGseI5v",
+          "text_zh": "“我的 Mac 在听我说话。”我让它把“在听我说话”改成“听我的话”。\n\n颜色上，我在淡紫、青绿和黄色之间犹豫了一下。😄\n\n这是我在 ChatGPT 里试用 Skydive。请看鼠标。👀",
+          "summary_zh": "法语用户竖屏实拍 Skydive：让 Mac 改文案并选配色，视频里鼠标自行移动",
+          "relation_zh": "真人上手录屏（法语），展示语音指令下鼠标实际操作的效果，补充官方演示之外的真实体验。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 2
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1920,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132608366790709248/vid/avc1/720x1280/_P8_jEixSBT5Haaf.mp4?tag=14",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2132608366790709248/img/ucPfDaqsS_EsYPWo.jpg",
+              "duration_ms": 59933
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/azimutboreal/status/2132608408587247859/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.659200+00:00"
+        },
+        {
+          "id": "2132554213913776367",
+          "url": "https://x.com/CodexReleases/status/2132554213913776367",
+          "handle": "CodexReleases",
+          "display_name": "Codex Releases",
+          "avatar": "https://pbs.twimg.com/profile_images/2060445873285296131/FNkE7_y2_normal.jpg",
+          "verified": false,
+          "followers": 28898,
+          "created_at": "2026-12-14T19:12:00.000Z",
+          "lang": "en",
+          "text": "Codex update: Skydive in the ChatGPT desktop app for Mac\n\nWhat changed:\n• Skydive is a new feature in the ChatGPT desktop app for Mac.\n• Control your Mac by voice or text and steer ChatGPT as it works.\n\nDetails in thread. https://t.co/IqVRIT4eWq",
+          "text_zh": "Codex 更新：ChatGPT Mac 桌面应用中的 Skydive\n\n更新内容：\n• Skydive 是 ChatGPT Mac 桌面应用中的新功能。\n• 用语音或文字控制你的 Mac，并在 ChatGPT 工作时随时引导它。\n\n详情见串。",
+          "summary_zh": "Codex 更新日志账号发布：Skydive 进入 ChatGPT Mac 桌面端，可用语音或文字控制 Mac 并在运行中随时引导",
+          "relation_zh": "OpenAI 旗下 Codex 更新账号的官方说明（带图），确认功能范围，并指向后续详情串。",
+          "metrics": {
+            "likes": 45,
+            "retweets": 3,
+            "replies": 1,
+            "quotes": 1,
+            "bookmarks": 6,
+            "views": 4698
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1600,
+              "h": 900,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZhawacW8AAu5-v.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/CodexReleases/status/2132554213913776367/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.659207+00:00"
+        }
+      ]
     },
     {
       "id": "2132452693746864478",
@@ -295,7 +431,130 @@
         "text": "🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort.\n\nNow live across Web, App & API, with stronger agentic capabilities and faster task completion. API calls remain unchanged.\n\nV4.1-Flash-1214 systematically addresses key limitations of its predecessor and dramatically reduces end-to-end task time through parallel tool calls at comparable output lengths. On benchmarks, it now rivals open-source models several times its size in overall performance, though a gap remains with leading proprietary models.\n\n1/5"
       },
       "x_long": true,
-      "article_summary_zh": "DeepSeek 发布 V4.1-Flash-1214 更新，官网、App 和 API 已切换到新模型，调用方式和价格都不变，权重以 MIT 许可开源。官方称新版本系统性修补了上一代的短板，通过并行工具调用在同等输出长度下显著缩短端到端任务时间，综合表现可比肩参数量大数倍的开源模型，但仍落后于顶尖闭源模型。社区转述的成绩包括 Terminal-Bench 4.1 约 61.1%、SWE-sweep 13.1%、OSWorld 2.1 约 83.3%，并新增后台操作电脑能力；同一串推文还介绍了面向“递归自我改进”的内部评测，强调模型在内核开发、框架设计等自我训练相关能力上的提升。该模型由英伟达与华为昇腾 950DT 联合训练。"
+      "article_summary_zh": "DeepSeek 发布 V4.1-Flash-1214 更新，官网、App 和 API 已切换到新模型，调用方式和价格都不变，权重以 MIT 许可开源。官方称新版本系统性修补了上一代的短板，通过并行工具调用在同等输出长度下显著缩短端到端任务时间，综合表现可比肩参数量大数倍的开源模型，但仍落后于顶尖闭源模型。社区转述的成绩包括 Terminal-Bench 4.1 约 61.1%、SWE-sweep 13.1%、OSWorld 2.1 约 83.3%，并新增后台操作电脑能力；同一串推文还介绍了面向“递归自我改进”的内部评测，强调模型在内核开发、框架设计等自我训练相关能力上的提升。该模型由英伟达与华为昇腾 950DT 联合训练。",
+      "attached_posts": [
+        {
+          "id": "2132523677803753930",
+          "url": "https://x.com/LatentOperatorX/status/2132523677803753930",
+          "handle": "LatentOperatorX",
+          "display_name": "Latent Operator",
+          "avatar": "https://pbs.twimg.com/profile_images/2105219594562703360/1Rtd7Ub0_normal.jpg",
+          "verified": false,
+          "followers": 1093,
+          "created_at": "2026-12-14T17:10:39.000Z",
+          "lang": "en",
+          "text": "DeepSeek V4.1 Flash 1017 vs DeepSeek V4.1 Flash 1214  vs Kimi k3.1 Pro \n\nBrand new: DeepSeek V4.1 Flash 1214 just dropped, and it's the one I'd crown here.\n\nSame prompt. The moonwalk test, in SVG.\n1. Kimi K3.1 Pro (No harness · OpenCode Go) 9m 41s\n2. DeepSeek V4.1 Flash 1017 (No harness · OpenCode Provider), 7m 21s\n3. DeepSeek V4.1 Flash 1214 (No harness), 7m 54s \n\nDeepseek 1214 wins for me 🕺\n\nFollow us for more content @LatentOperatorX",
+          "text_zh": "DeepSeek V4.1 Flash 1017 对比 DeepSeek V4.1 Flash 1214 对比 Kimi k3.1 Pro\n\n全新：DeepSeek V4.1 Flash 1214 刚发布，这一局我会把它评为第一。\n\n同一提示词，SVG 太空步测试。\n1. Kimi K3.1 Pro（无 harness · OpenCode Go）9 分 41 秒\n2. DeepSeek V4.1 Flash 1017（无 harness · OpenCode Provider）7 分 21 秒\n3. DeepSeek V4.1 Flash 1214（无 harness）7 分 54 秒\n\nDeepseek 1214 在我这里胜出 🕺\n\n关注我们 @LatentOperatorX 获取更多内容",
+          "summary_zh": "LatentOperatorX 用 SVG 太空步同题对比 Kimi K3.1 Pro、DeepSeek V4.1 Flash 1017 与 1214，个人评价 1214 最佳（耗时 7 分 54 秒）",
+          "relation_zh": "带对比视频的主观实测，展示新版 Flash 的实际生成质量；样本单一，仅供参考。",
+          "metrics": {
+            "likes": 60,
+            "retweets": 3,
+            "replies": 0,
+            "quotes": 1,
+            "bookmarks": 12,
+            "views": 13768
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 970,
+              "h": 1898,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132523643934814208/vid/avc1/720x1408/6CcF_-WgxuJ6bWMG.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2132523643934814208/img/zb1xW3QdzZX3dQ0f.jpg",
+              "duration_ms": 16000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/LatentOperatorX/status/2132523677803753930/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.658672+00:00"
+        },
+        {
+          "id": "2132500721484345344",
+          "url": "https://x.com/real_kukuruza/status/2132500721484345344",
+          "handle": "real_kukuruza",
+          "display_name": "Daniil Kukuruza",
+          "avatar": "https://pbs.twimg.com/profile_images/2110627130824384512/hIW84B8o_normal.jpg",
+          "verified": false,
+          "followers": 328,
+          "created_at": "2026-12-14T15:39:26.000Z",
+          "lang": "en",
+          "text": "GPT-6.3 Astra 67.3 · DEEPSEEK V4.1 Flash 1214 61.1 on terminal-bench\n\nScience is even clearer: Astra 78.9 vs DeepSeek 46.5.\n\nThat’s the real split right now.\n\n▸ Terminal-Bench 4.1: GPT-6.3 Astra 67.3 · DeepSeek V4.1 Flash 1214 61.1  \n▸ Terminal-Bench Science 0.1: GPT-6.3 Astra 78.9 · DeepSeek V4.1 Flash 1214 46.5  \n▸ OSWorld V2.1: DeepSeek V4.1 Flash 1214 83.3  \n▸ Price: DeepSeek is still 30–50× cheaper\n\nAstra is still the stronger model when the task gets long and hard.  \nDeepSeek V4.1 Flash 1214 is the first Flash that can actually live in an agent loop without feeling like a compromise on most work.\n\nAre you still sending every step to GPT-6.3 Astra, or have you started routing the volume to DeepSeek?",
+          "text_zh": "terminal-bench 上 GPT-6.3 Astra 67.3 · DEEPSEEK V4.1 Flash 1214 61.1\n\n科学类差距更明显：Astra 78.9 对 DeepSeek 46.5。\n\n这就是目前真正的分界。\n\n▸ Terminal-Bench 4.1：GPT-6.3 Astra 67.3 · DeepSeek V4.1 Flash 1214 61.1\n▸ Terminal-Bench Science 0.1：GPT-6.3 Astra 78.9 · DeepSeek V4.1 Flash 1214 46.5\n▸ OSWorld V2.1：DeepSeek V4.1 Flash 1214 83.3\n▸ 价格：DeepSeek 仍然便宜 30–50 倍\n\n任务又长又难时，Astra 依然更强。\nDeepSeek V4.1 Flash 1214 是第一个能在 Agent 循环里使用、且在大多数工作上不让人觉得是妥协的 Flash。\n\n你还在把每一步都交给 GPT-6.3 Astra，还是已经开始把大量任务路由给 DeepSeek 了？",
+          "summary_zh": "对比 Flash 1214 与 GPT-6.3 Astra：Terminal-Bench 61.1 vs 67.3，科学 46.5 vs 78.9，OSWorld V2.1 83.3，价格便宜 30–50 倍，建议按任务难度路由",
+          "relation_zh": "带图表视频的基准与成本对比，给出“Astra 做难任务、Flash 跑量”的使用判断；数据为作者整理，非官方。",
+          "metrics": {
+            "likes": 11,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 3,
+            "views": 2051
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 720,
+              "h": 1600,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132500679637733376/vid/avc1/720x1600/gzZZFzyjPYc-xBpS.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2132500679637733376/img/YndIBsHdxLJvKVqS.jpg",
+              "duration_ms": 22709
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/real_kukuruza/status/2132500721484345344/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.658682+00:00"
+        },
+        {
+          "id": "2132512891731664992",
+          "url": "https://x.com/vercel_dev/status/2132512891731664992",
+          "handle": "vercel_dev",
+          "display_name": "Vercel Developers",
+          "avatar": "https://pbs.twimg.com/profile_images/1978602411490205696/oLOuP7a2_normal.png",
+          "verified": true,
+          "followers": 50714,
+          "created_at": "2026-12-14T16:27:48.000Z",
+          "lang": "en",
+          "text": "Updated DeepSeek V4.1 Flash 12/14 weights from @deepseek_ai are now on AI Gateway.\n\n• Beats V4.1 Flash 10/17 on benchmarks\n• Rivals open models several times its size\n\n𝚍𝚎𝚎𝚙𝚜𝚎𝚎𝚔/𝚍𝚎𝚎𝚙𝚜𝚎𝚎𝚔-𝚟𝟺.𝟷-𝚏𝚕𝚊𝚜𝚑-𝟷𝟸𝟷𝟺 https://t.co/n79S42tQmr",
+          "text_zh": "来自 @deepseek_ai 的更新版 DeepSeek V4.1 Flash 12/14 权重现已上线 AI Gateway。\n\n• 基准表现超过 V4.1 Flash 10/17\n• 可与体量数倍于它的开源模型比肩\n\ndeepseek/deepseek-v4.1-flash-1214",
+          "summary_zh": "Vercel AI Gateway 上线 DeepSeek V4.1 Flash 1214 权重，模型 ID deepseek/deepseek-v4.1-flash-1214，基准超过 10/17 版",
+          "relation_zh": "Vercel 官方开发者号的接入公告，说明开发者可立即通过 AI Gateway 调用新模型。",
+          "metrics": {
+            "likes": 99,
+            "retweets": 3,
+            "replies": 7,
+            "quotes": 0,
+            "bookmarks": 3,
+            "views": 3744
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.658687+00:00"
+        }
+      ]
     },
     {
       "id": "2132521556450701476",
@@ -431,7 +690,130 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2132538472493944963",
+          "url": "https://x.com/JackWoth98/status/2132538472493944963",
+          "handle": "JackWoth98",
+          "display_name": "Jack Wotherspoon",
+          "avatar": "https://pbs.twimg.com/profile_images/1692568673884446720/RpBy-Tf4_normal.jpg",
+          "verified": false,
+          "followers": 13327,
+          "created_at": "2026-12-14T18:09:27.000Z",
+          "lang": "en",
+          "text": "The Gemini app now has a brand new agent experience.\n\nOne proactive and continuous thread that can manage multiple tasks, make calls, send emails, integrate with iMessage and much more.\n\nPlus the animations are so fun, give it a try today! https://t.co/PvwdwqjCQh",
+          "text_zh": "Gemini 应用现在有了全新的 Agent 体验。\n\n一条主动、连续的对话线程，可以同时管理多项任务、打电话、发邮件、集成 iMessage 等等。\n\n另外动画非常有趣，今天就来试试吧！",
+          "summary_zh": "用户发布的演示视频：新 Gemini Agent 为单条连续线程，可管理多任务、打电话、发邮件、接入 iMessage，并有新交互动画",
+          "relation_zh": "与官方帖同款的 25 秒演示视频，展示新交互动画与能力，补充官方帖的功能清单。",
+          "metrics": {
+            "likes": 67,
+            "retweets": 2,
+            "replies": 20,
+            "quotes": 0,
+            "bookmarks": 4,
+            "views": 3122
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132512545579884544/vid/avc1/720x720/UV0SDfi2jjiseXbd.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2132512545579884544/img/QNITD9eUpXvZHo6S.jpg",
+              "duration_ms": 25400
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/GeminiApp/status/2132521556450701476/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.658943+00:00"
+        },
+        {
+          "id": "2132559404348170459",
+          "url": "https://x.com/brianmcc/status/2132559404348170459",
+          "handle": "brianmcc",
+          "display_name": "Brian McCullough",
+          "avatar": "https://pbs.twimg.com/profile_images/1873042117120958464/Sdf2zKFi_normal.jpg",
+          "verified": false,
+          "followers": 8583,
+          "created_at": "2026-12-14T19:32:37.000Z",
+          "lang": "en",
+          "text": "What Is Google's Gemini Agent?\n\nGoogle announced the Gemini agent, a free, proactive assistant that runs as one continuous conversation thread, reachable through Gemini apps, RCS, iMessage and email. https://t.co/lck9BXnWQT",
+          "text_zh": "Google 的 Gemini Agent 是什么？\n\nGoogle 宣布推出 Gemini Agent，一个免费、主动的助手，以一条连续对话线程运行，可通过 Gemini 应用、RCS、iMessage 和邮件使用。",
+          "summary_zh": "Gemini Agent 介绍视频：免费、主动、单线程连续对话，可经 Gemini 应用、RCS、iMessage 和邮件触达",
+          "relation_zh": "2 分 24 秒的讲解视频，补充了 RCS 与邮件入口；二手介绍。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 126
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/ext_tw_video/2132559369363468288/pu/vid/avc1/1280x720/c4wLB30uuQsQ6lq5.mp4?tag=12",
+              "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132559369363468288/pu/img/tcHxSrSDB0L2wbXb.jpg",
+              "duration_ms": 143666
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/brianmcc/status/2132559404348170459/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.658954+00:00"
+        },
+        {
+          "id": "2132531343389229174",
+          "url": "https://x.com/piazzzzzz/status/2132531343389229174",
+          "handle": "piazzzzzz",
+          "display_name": "easyjackson",
+          "avatar": "https://pbs.twimg.com/profile_images/1978867974778888192/j7JIiKK5_normal.jpg",
+          "verified": false,
+          "followers": 6314,
+          "created_at": "2026-12-14T17:41:07.000Z",
+          "lang": "zh",
+          "text": "Google 开始免费给用户配私人助理了 ！🔥👀\n\n全新 Gemini Agent 正式发布👉\n\n• 一个持续对话窗口，长期衔接上下文\n• 支持通过 iMessage 与 Gemini 交流\n• 主动检查邮件、日程、航班和待办事项\n• 调用密码管理器登录第三方网站\n• 帮你比价、打电话、预约甚至购物\n• 手机锁屏后，后台任务照常运行\n\n首批覆盖美国、加拿大、澳大利亚和韩国，免费开放🤓🤓🤓",
+          "text_zh": "Google 开始免费给用户配私人助理了！🔥👀\n\n全新 Gemini Agent 正式发布👉\n\n• 一个持续对话窗口，长期衔接上下文\n• 支持通过 iMessage 与 Gemini 交流\n• 主动检查邮件、日程、航班和待办事项\n• 调用密码管理器登录第三方网站\n• 帮你比价、打电话、预约甚至购物\n• 手机锁屏后，后台任务照常运行\n\n首批覆盖美国、加拿大、澳大利亚和韩国，免费开放🤓🤓🤓",
+          "summary_zh": "中文总结：持续对话窗口、iMessage 接入、主动检查邮件/日程/航班、调用密码管理器、比价打电话预约购物、锁屏后台运行，首批美加澳韩免费",
+          "relation_zh": "中文圈对新 Gemini Agent 的功能逐条梳理，其中密码管理器登录等细节超出官方帖文字。",
+          "metrics": {
+            "likes": 7,
+            "retweets": 0,
+            "replies": 5,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 1450
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.658960+00:00"
+        }
+      ]
     },
     {
       "id": "2132612939320553826",
@@ -705,7 +1087,143 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2132604044845748684",
+          "url": "https://x.com/EsperteAI/status/2132604044845748684",
+          "handle": "EsperteAI",
+          "display_name": "Esperte",
+          "avatar": "https://pbs.twimg.com/profile_images/2132016035624824832/2DlU58YB_normal.png",
+          "verified": false,
+          "followers": 2,
+          "created_at": "2026-12-14T22:30:00.000Z",
+          "lang": "en",
+          "text": "Claude just made the home screen programmable by prompt.\n\nDescribe a widget and Claude builds it. Connect an app and it can stay up to date. Think meeting notes that are already on your home screen when you pick up your phone. Now in beta on iOS and Android. https://t.co/XYy7DUilEL",
+          "text_zh": "Claude 刚刚让主屏幕可以“用提示词编程”了。\n\n描述一个小组件，Claude 就帮你造出来。连接一个应用，它还能保持更新。比如你拿起手机时，主屏幕上已经放着会议笔记。现已在 iOS 和 Android 上推出 Beta。",
+          "summary_zh": "转述 Claude 主屏幕小组件发布：描述即生成，连接应用后可保持更新，iOS/Android Beta，附官方演示视频",
+          "relation_zh": "转发官方 44 秒演示视频的二手介绍，信息与官方一致，用于直观看到小组件效果。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 27
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132529510406909953/vid/avc1/1280x720/WurADnSRIH0vCpQ3.mp4",
+              "poster": "https://pbs.twimg.com/media/HZhJMW5W0AAMiv2.jpg",
+              "duration_ms": 44208
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2132534213522149429/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.658378+00:00"
+        },
+        {
+          "id": "2132570493420978502",
+          "url": "https://x.com/ben_agents/status/2132570493420978502",
+          "handle": "ben_agents",
+          "display_name": "Ben",
+          "avatar": "https://pbs.twimg.com/profile_images/2128584679137640448/4tD7JVWL_normal.jpg",
+          "verified": false,
+          "followers": 21,
+          "created_at": "2026-12-14T20:16:41.000Z",
+          "lang": "en",
+          "text": "claude can now build widgets for your phone's home screen 📱\n\nI tested it with one sentence:\n\"make me a widget that counts down to christmas and lists the gifts I still have to buy\"\n\nwhat came back 👇\n→ a countdown (11 days)\n→ an advent grid that fills up day by day\n→ a gift list, tap the circle once it's bought\n→ small, medium and large, each with its own layout\n\nhow to get it\n1. update the claude app (iOS 26.4+ or Android 12+)\n2. ask for a \"home screen widget\" and describe what you want to see\n3. on iPhone: hold your home screen → Edit → Add Widget → Claude\n\nthe catch\na widget that uses claude itself (say, a summary of your next meeting) keeps asking it at every refresh, every 15 to 60 min, even with the app closed. all of that counts toward your usage limit.\n\nmy take\nstart with widgets that need no AI to stay fresh. a countdown, a checklist, a habit tracker. once built they don't touch your limit and that's where this shines.\n\nbeta, on Pro, Max and Ultra plans.",
+          "text_zh": "Claude 现在可以为手机主屏幕做小组件了 📱\n\n我用一句话测试：\n“做一个倒数圣诞节、并列出我还没买的礼物的小组件”\n\n生成结果 👇\n→ 一个倒计时（11 天）\n→ 逐日填满的降临节日历格\n→ 礼物清单，买了就点一下圆圈\n→ 小、中、大三种尺寸，各有独立布局\n\n如何使用\n1. 更新 Claude App（iOS 26.4+ 或 Android 12+）\n2. 说想要一个“主屏幕小组件”，描述想看到的内容\n3. iPhone：长按主屏幕 → 编辑 → 添加小组件 → Claude\n\n需要注意\n如果小组件本身要调用 Claude（比如总结你下一场会议），每次刷新（每 15 到 60 分钟）都会请求，即使 App 已关闭，这些都会计入用量上限。\n\n我的建议\n先从不需要 AI 保持更新的小组件开始：倒计时、清单、习惯追踪。生成后它们不占用额度，这才是最好用的地方。\n\nBeta，面向 Pro、Max、Ultra 套餐。",
+          "summary_zh": "ben_agents 实测：一句话生成圣诞倒计时 + 降临节日历 + 礼物清单，小/中/大三种尺寸；提醒调用 Claude 的小组件会按 15–60 分钟刷新并消耗额度",
+          "relation_zh": "带截图的真实上手测试，补充了设置步骤和用量限制这一关键注意事项。",
+          "metrics": {
+            "likes": 1,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 1,
+            "bookmarks": 1,
+            "views": 358
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1600,
+              "h": 900,
+              "alt": "The prompt \"make me a widget that counts down to christmas and lists the gifts I still have to buy\", and the three green widgets Claude built from it. Small: \"Christmas in 11 days\" and a button to tick Mom. Medium: the countdown, a grid of 25 advent days with 13 filled in gold, and the first gifts. Large: the countdown, \"Friday, December 25\", the advent grid and \"6 gifts to buy\": Mom, Dad, Lisa, Tom, each marked \"To buy\".",
+              "orig": "https://pbs.twimg.com/media/HZhpeccWEAEmhEz.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/ben_agents/status/2132570493420978502/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.658387+00:00"
+        },
+        {
+          "id": "2132535759743987949",
+          "url": "https://x.com/AITensibility/status/2132535759743987949",
+          "handle": "AITensibility",
+          "display_name": "AI Tensibility",
+          "avatar": "https://pbs.twimg.com/profile_images/1719014941745946624/wo8xiKW5_normal.jpg",
+          "verified": false,
+          "followers": 495,
+          "created_at": "2026-12-14T17:58:40.000Z",
+          "lang": "th",
+          "text": "Claude เปลี่ยนหน้าจอมือถือให้เป็น AI Dashboard สร้าง Widget ส่วนตัวได้ด้วยภาษาธรรมชาติ\n\nAnthropic เปิดตัวฟีเจอร์ใหม่ที่ให้ผู้ใช้สามารถสร้าง Home Screen Widgets บนสมาร์ตโฟนผ่าน Claude ได้โดยไม่ต้องเขียนโค้ด เพียงอธิบายสิ่งที่ต้องการด้วยภาษาธรรมชาติ เช่น สรุปข้อมูลสำหรับการประชุมครั้งถัดไป ตารางนัดหมาย หรือกระดานคะแนนกีฬา Pickleball จากนั้น Claude จะสร้าง Widget ให้พร้อมใช้งานบนหน้าจอมือถือ\n\nWidget ยังสามารถดึงข้อมูลจากแอปพลิเคชันที่ผู้ใช้เชื่อมต่อและอัปเดตข้อมูลให้เป็นปัจจุบันได้ สำหรับ Android ยังรองรับการเลื่อนดูข้อมูลและป้อนข้อความลงใน Widget โดยตรง เช่น การเพิ่มรายการซื้อสินค้าและให้ AI จัดหมวดหมู่ตามโซนสินค้าในซูเปอร์มาร์เก็ต\n\nฟีเจอร์นี้สะท้อนการเปลี่ยนผ่านจาก Conversational AI สู่ Generative UI ที่ผู้ใช้ไม่จำเป็นต้องปรับตัวเข้าหาอินเทอร์เฟซสำเร็จรูปอีกต่อไป แต่สามารถให้ AI สร้างอินเทอร์เฟซที่เหมาะกับความต้องการและบริบทการใช้งานของตนเอง\n\nปัจจุบันเปิดให้ทดลองใช้งานในรูปแบบ Beta สำหรับสมาชิก Claude Pro, Max และ Ultra บน iOS 26.4 และ Android 12 ขึ้นไป\n\nแหล่งที่มา: https://t.co/daQyDFgARV\nข้อมูลเพิ่มเติม: https://t.co/uziuQbainD",
+          "text_zh": "Claude 把手机屏幕变成 AI 仪表盘，用自然语言就能创建个人小组件\n\nAnthropic 推出新功能，用户无需写代码，只要用自然语言描述需求，例如下一场会议的摘要、日程表或匹克球记分板，Claude 就会生成可直接放在手机屏幕上的小组件。\n\n小组件还能从用户连接的应用读取数据并保持更新。在 Android 上还支持直接在小组件里滚动查看和输入文字，例如添加购物清单，并让 AI 按超市区域分类。\n\n这个功能体现了从对话式 AI 走向生成式 UI 的转变：用户不必再去适应现成的界面，而是让 AI 生成适合自己需求和使用情境的界面。\n\n目前以 Beta 形式面向 Claude Pro、Max、Ultra 订阅用户开放，需要 iOS 26.4 和 Android 12 及以上。\n\n来源：（链接）\n更多信息：（链接）",
+          "summary_zh": "泰语评论：Claude 小组件是从对话式 AI 迈向生成式 UI 的例子，Android 版支持在小组件内滚动和输入（如购物清单分类）",
+          "relation_zh": "泰语二手解读，附官方视频；补充了 Android 端的交互细节与“生成式 UI”视角。",
+          "metrics": {
+            "likes": 1,
+            "retweets": 4,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 270
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132535547088519168/vid/avc1/1280x720/dcYC1RvtEx2nMFXb.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2132535547088519168/img/-EEA6GezRF56Z6be.jpg",
+              "duration_ms": 44208
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/AITensibility/status/2132535759743987949/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.658397+00:00"
+        }
+      ]
     },
     {
       "id": "2132489260481613928",
@@ -844,7 +1362,144 @@
       "note_tweet": {
         "text": "Who needs speed ramps when the action hits this hard?\n\nKling 4.5 Preview is here! Now open to subscribers, with API access for select enterprise customers and developers, plus MCP and CLI support. \n\nFrom smoother dodges to harder hits and more dynamic choreography, see what Kling 4.5 Preview brings to action."
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2132502138848780772",
+          "url": "https://x.com/TapNow_AI/status/2132502138848780772",
+          "handle": "TapNow_AI",
+          "display_name": "TapNow",
+          "avatar": "https://pbs.twimg.com/profile_images/1922937010265915392/P-tFykqa_normal.jpg",
+          "verified": true,
+          "followers": 22459,
+          "created_at": "2026-12-14T15:45:04.000Z",
+          "lang": "en",
+          "text": "TapNow is the global first launch for Kling 4.5 Preview!\nKling 4.5 Preview X TapNow global co-launch is live 🚀\n\nUp to 45 seconds of storytelling in one take, top-tier camera understanding, finer performance, and control across more styles.\nKling 4.5 Preview raises the ceiling of AI filmmaking again.\n\nThis time, with Kling, we bring that breakthrough into real creative work.\nTapNow CreativeOS 2.0 also launches Animation Studio.\nStart from one sentence. The Agent plans the shot list and script. Kling performs the characters and scenes, until every frame gets closer to what you imagined.\n\nAnd this is only the starting point.\nWe believe every step forward in tech gives creators one more step in expression.\nTapNow brings an exclusive Kling 4.5 Preview launch price, from about $0.009 per second, so every idea has more room to explore.\n\nTapNow Animation Studio X Kling 4.5 Preview. Step into one-click 45-second animation with us.",
+          "text_zh": "TapNow 是 Kling 4.5 Preview 的全球首发平台！\nKling 4.5 Preview × TapNow 全球联合首发上线 🚀\n\n单镜头最长 45 秒的叙事、顶级的镜头理解、更细腻的表演，以及跨更多风格的控制力。\nKling 4.5 Preview 再次抬高了 AI 电影制作的上限。\n\n这一次，我们携手 Kling，把这一突破带进真实的创作工作中。\nTapNow CreativeOS 2.0 同时推出 Animation Studio。\n从一句话开始，Agent 规划分镜表和剧本，Kling 来演绎角色与场景，让每一帧都更接近你的想象。\n\n这只是起点。\n我们相信技术每前进一步，创作者就多一步表达的空间。\nTapNow 提供 Kling 4.5 Preview 独家首发价，低至约每秒 0.009 美元，让每个创意都有更多探索空间。\n\nTapNow Animation Studio × Kling 4.5 Preview，和我们一起一键生成 45 秒动画。",
+          "summary_zh": "TapNow 宣布与 Kling 4.5 Preview 联合首发：单镜头最长 45 秒，并上线 Animation Studio，首发价约 0.009 美元/秒",
+          "relation_zh": "合作平台的联合首发演示视频，补充了 45 秒单镜头、Agent 分镜和价格信息；属平台官方宣传。",
+          "metrics": {
+            "likes": 318,
+            "retweets": 15,
+            "replies": 8,
+            "quotes": 2,
+            "bookmarks": 33,
+            "views": 69399
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3360,
+              "h": 1440,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132501697092063232/vid/avc1/1680x720/FYtmA2KcgrizZFqX.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2132501697092063232/img/K1exfj2md9GJoqCk.jpg",
+              "duration_ms": 60000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/TapNow_AI/status/2132502138848780772/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.657555+00:00"
+        },
+        {
+          "id": "2132538020817711615",
+          "url": "https://x.com/axultan/status/2132538020817711615",
+          "handle": "axultan",
+          "display_name": "Axultan",
+          "avatar": "https://pbs.twimg.com/profile_images/2112199390932938752/TcyzUBhi_normal.jpg",
+          "verified": false,
+          "followers": 4406,
+          "created_at": "2026-12-14T18:07:39.000Z",
+          "lang": "en",
+          "text": "GPT-6.3 Astra + Higgsfield Kling 4.5 is definitely my favorite workflow for anime production\n\none simple prompt:\n\n“Use Higgsfield plugin to draw a manga fight between a water mage and a light mage, then animate it with Kling”\n\nthe cheapest place to run Kling 4.5? @higgsfield https://t.co/yl5o3Ai1ej https://t.co/MJwp3IRksp",
+          "text_zh": "GPT-6.3 Astra + Higgsfield Kling 4.5 绝对是我做动画的首选工作流\n\n只需要一句提示词：\n\n“用 Higgsfield 插件画一场水法师和光法师的漫画对决，然后用 Kling 让它动起来”\n\n想找最便宜的 Kling 4.5？@higgsfield",
+          "summary_zh": "axultan 实测 Astra 画漫画分镜 + Kling 4.5 动画化：一句提示词生成水法师 vs 光法师的 30 秒对决，称其为最爱的动漫制作流程",
+          "relation_zh": "带 30 秒实测视频的创作者实测，展示 Kling 4.5 在 Higgsfield 上的实际动作效果；带平台推广性质。",
+          "metrics": {
+            "likes": 1239,
+            "retweets": 272,
+            "replies": 41,
+            "quotes": 5,
+            "bookmarks": 639,
+            "views": 47434
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 2050,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132537932045291520/vid/avc1/720x768/d2_UbBn4mVPysWln.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2132537932045291520/img/LR0jRJjb0T1qEZNq.jpg",
+              "duration_ms": 30041
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/axultan/status/2132538020817711615/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.657628+00:00"
+        },
+        {
+          "id": "2132617163680969168",
+          "url": "https://x.com/Intelligence_ai/status/2132617163680969168",
+          "handle": "Intelligence_ai",
+          "display_name": "Intelligence (DesignArena)",
+          "avatar": "https://pbs.twimg.com/profile_images/2128007094620307456/7mKTAqqA_normal.jpg",
+          "verified": true,
+          "followers": 27384,
+          "created_at": "2026-12-14T23:22:08.000Z",
+          "lang": "en",
+          "text": "Kling 4.5 Preview by @Kling_ai is now available on Intelligence!\n\nKling 4.5 Preview is Kling’s new video model, built for up to 45 seconds in a single generation, stronger prompt understanding, and steadier camera movement. We gave Kling 4.5 Preview and Kling 4.0 the same Victorian greenhouse fly-through prompt.\n\nKling 4.5 Preview glides low through denser ferns into a closer, more dramatic reveal of the brass fountain and curved glass dome, while Kling 4.0 keeps a wider, more static framing down the center aisle.\n\nFor this example, Kling 4.5 Preview was 1.2x cheaper and 1.3x faster.\n\nCongrats to the @Kling_ai team on the launch!",
+          "text_zh": "Kling 4.5 Preview（来自 @Kling_ai）现已上线 Intelligence！\n\nKling 4.5 Preview 是可灵的新视频模型，单次生成最长 45 秒，提示词理解更强，镜头运动更稳。我们用同一条维多利亚温室穿行的提示词分别测试了 Kling 4.5 Preview 和 Kling 4.0。\n\nKling 4.5 Preview 贴地滑过更茂密的蕨类植物，近距离更戏剧化地揭示黄铜喷泉和弧形玻璃穹顶；而 Kling 4.0 保持更宽、更静态的构图沿中央过道前进。\n\n在这个例子中，Kling 4.5 Preview 便宜 1.2 倍、快 1.3 倍。\n\n恭喜 @Kling_ai 团队发布！",
+          "summary_zh": "Intelligence 平台用同一提示词对比 Kling 4.5 Preview 与 4.0：4.5 镜头更低更近、更有戏剧性，成本低 1.2 倍、速度快 1.3 倍",
+          "relation_zh": "第三方平台的新旧版本同提示词对照视频，直观显示 4.5 的镜头与效率提升；平台自家上线宣传。",
+          "metrics": {
+            "likes": 16,
+            "retweets": 1,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 5,
+            "views": 971
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132617040221614080/vid/avc1/720x720/iJicYyL7RfSDQap0.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2132617040221614080/img/U0c8-444vA-9qrX8.jpg",
+              "duration_ms": 5000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/Intelligence_ai/status/2132617163680969168/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.657642+00:00"
+        }
+      ]
     },
     {
       "id": "2132492682094133596",
@@ -1424,7 +2079,128 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2132566432458350683",
+          "url": "https://x.com/_war9/status/2132566432458350683",
+          "handle": "_war9",
+          "display_name": "WAR",
+          "avatar": "https://pbs.twimg.com/profile_images/2128063322926751744/9wwhzOXL_normal.jpg",
+          "verified": false,
+          "followers": 209101,
+          "created_at": "2026-12-14T20:00:33.000Z",
+          "lang": "en",
+          "text": "BREAKING: 🇰🇷 South Korea is giving all 52 million of its citizens free AI agents, starting December 15 at 10 a.m. Seoul time. The government will pay for it through 2030.\n\nThe \"AI for All\" service brings together 51 companies. People can use it by phone call, text, TV and KakaoTalk, with no new app to download.\n\nWould you trust an AI agent from your government?",
+          "text_zh": "突发：🇰🇷 韩国将从 12 月 15 日首尔时间上午 10 点起，为全体 5200 万国民提供免费 AI Agent，政府出资补贴至 2030 年。\n\n“全民 AI”（AI for All）服务汇集了 51 家企业，人们可以通过电话、短信、电视和 KakaoTalk 使用，无需下载新 App。\n\n你会信任政府提供的 AI Agent 吗？",
+          "summary_zh": "补充了上线时间（12 月 15 日 10:00 KST）、入口无需新 App，并抛出“是否信任政府 AI”的讨论",
+          "relation_zh": "对原帖消息的转述与细节补充，增加了具体上线时间；二手快讯，需以官方为准。",
+          "metrics": {
+            "likes": 6,
+            "retweets": 3,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 2,
+            "views": 2745
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.658120+00:00"
+        },
+        {
+          "id": "2132508461321671110",
+          "url": "https://x.com/SolanaRadarAi/status/2132508461321671110",
+          "handle": "SolanaRadarAi",
+          "display_name": "Mr Crypto",
+          "avatar": "https://pbs.twimg.com/profile_images/2124443888190390272/EukkbpLD_normal.jpg",
+          "verified": false,
+          "followers": 24,
+          "created_at": "2026-12-14T16:10:11.000Z",
+          "lang": "en",
+          "text": "KOREA JUST GAVE ALL 50 MILLION CITIZENS A FREE AI AGENT ???\n\nKOREA IS LAUNCHING \"모두의 AI\", A little professor with glasses and a graduation cap. It lives inside KakaoTalk and books KTX trains and government certificates for you. Goes live 15 December 10:00 KST\n\nThis will fly ! https://t.co/GgdYj0IXBJ",
+          "text_zh": "韩国刚给全部 5000 万国民发了一个免费 AI Agent ???\n\n韩国推出“모두의 AI”，形象是一位戴眼镜、戴学士帽的小教授。它住在 KakaoTalk 里，能帮你订 KTX 火车票、办政府证明。12 月 15 日 10:00（KST）上线\n\n这会火！",
+          "summary_zh": "介绍“모두의 AI”吉祥物（戴学士帽的小教授）与功能：KakaoTalk 内订 KTX、办政府证明，12 月 15 日 10:00 上线",
+          "relation_zh": "配吉祥物图片的细节补充，说明服务名称、形象和入口；账号粉丝很少，信息需对照官方。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 45
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 400,
+              "h": 400,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZgxJHnXoAAbJVZ.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/SolanaRadarAi/status/2132508461321671110/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.658129+00:00"
+        },
+        {
+          "id": "2132447579069702499",
+          "url": "https://x.com/ranaisrar199/status/2132447579069702499",
+          "handle": "ranaisrar199",
+          "display_name": "israr",
+          "avatar": "https://pbs.twimg.com/profile_images/2049399029034020864/1fHSZIiv_normal.jpg",
+          "verified": false,
+          "followers": 959,
+          "created_at": "2026-12-14T12:08:16.000Z",
+          "lang": "en",
+          "text": "South Korea is giving all 52 million citizens a free AI agent from tomorrow — domestic models, by phone, text, KakaoTalk and TV (Reuters). ChatGPT already has 24.7m monthly users there, nearly half the population. Seoul is not banning foreign AI. It is out-distributing it. https://t.co/q1MTKr9zpu",
+          "text_zh": "韩国将从明天起为全部 5200 万国民提供免费 AI Agent——使用本土模型，通过电话、短信、KakaoTalk 和电视使用（路透社）。ChatGPT 在韩国已有 2470 万月活用户，接近全国人口的一半。首尔并没有禁止外国 AI，而是在用分发渠道压过它。",
+          "summary_zh": "引述路透社：韩国使用本土模型免费发放 AI Agent；ChatGPT 在韩月活 2470 万，评论称韩国是“用分发挤压”而非禁止外国 AI",
+          "relation_zh": "带图的评论分析，从本土模型与 ChatGPT 渗透率角度解读政策意图；个人观点，数据引自路透社。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 9
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZf5xdUXsAElsNn.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/ranaisrar199/status/2132447579069702499/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-15T02:32:22.658136+00:00"
+        }
+      ]
     },
     {
       "id": "2132296942969614590",
