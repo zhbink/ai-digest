@@ -262,7 +262,147 @@
       "external_url": null,
       "note_tweet": null,
       "x_long": false,
-      "article_summary_zh": "Gemini Decision 2 定位为在给定选项中做判断的“决策模型”，直接输出选择而不是长篇回答。它原生支持图像、音频、视频、PDF 和文本输入，上下文窗口 256K。定价为输入每百万 token 0.10 美元、输出免费，并提供免费层，端到端延迟约 120–170 毫秒，已上架 OpenRouter。适用场景包括内容审核、请求路由、工单分类等高频判断任务。"
+      "article_summary_zh": "Gemini Decision 2 定位为在给定选项中做判断的“决策模型”，直接输出选择而不是长篇回答。它原生支持图像、音频、视频、PDF 和文本输入，上下文窗口 256K。定价为输入每百万 token 0.10 美元、输出免费，并提供免费层，端到端延迟约 120–170 毫秒，已上架 OpenRouter。适用场景包括内容审核、请求路由、工单分类等高频判断任务。",
+      "attached_posts": [
+        {
+          "id": "2133020100869423557",
+          "url": "https://x.com/adamm285/status/2133020100869423557",
+          "handle": "adamm285",
+          "display_name": "Mr. Adamms",
+          "avatar": "https://pbs.twimg.com/profile_images/2131355115953045504/yc6hmTi1_normal.jpg",
+          "verified": true,
+          "followers": 355,
+          "created_at": "2026-12-16T02:03:16.000Z",
+          "lang": "en",
+          "text": "Gemini Decision 2 matched Gemini 3.8 Flash thinking on completed calls (96.0% vs. 95.7%) at 38.8x the speed, with zero output tokens and zero JSON truncations.\n\nI benchmarked it on launch day on a 100-case synthetic policy stress test, then wired it into my daily coding hook. Isolated suites hit 100%, then real workspace traffic slammed into the 50,000 input TPM Free Tier cap in two minutes until I fixed four bugs in my own harness:\n\n1. Reuse a persistent HTTPS connection in long-lived loops (cold TLS added 95.8 ms per call, erasing over half of Decision 2's 155 ms speed).\n2. Cap rules and reference short IDs from the shared prefix (80 to 35 rules + dedup cut my payload 61.5% to 7,009 billed input tokens).\n3. Fail closed on HTTP 429s instead of falling back to keyword matchers.\n4. Score criteria expect a plain list of strings instead of a nested object.",
+          "text_zh": "在已完成的调用中，Gemini Decision 2 与 Gemini 3.8 Flash thinking 打平（96.0% 对 95.7%），速度快 38.8 倍，输出 token 为零，也没有 JSON 被截断。\n\n我在发布当天用一个 100 个用例的合成策略压力测试给它做了基准测试，然后把它接入了我每天使用的编程 hook。隔离的测试套件达到了 100%，但真实工作区流量在两分钟内就撞上了免费层每分钟 50,000 输入 token 的上限，直到我修好了自己框架里的四个 bug：\n\n1. 在长时间运行的循环中复用持久 HTTPS 连接（冷启动 TLS 每次调用多花 95.8 毫秒，抵消了 Decision 2 那 155 毫秒速度优势的一半以上）。\n2. 限制规则数量，并从共享前缀中引用简短 ID（规则从 80 条减到 35 条并去重，使我的请求负载减少 61.5%，降到 7,009 个计费输入 token）。\n3. 遇到 HTTP 429 时直接失败关闭，而不是回退到关键词匹配。\n4. 评分标准（score criteria）需要的是字符串的普通列表，而不是嵌套对象。",
+          "summary_zh": "开发者在发布当天测试 Gemini Decision 2：与 Gemini 3.8 Flash thinking 准确率相当（96.0% 对 95.7%）、快 38.8 倍，并分享接入日常编程 hook 时遇到免费层限流后修掉的四个问题",
+          "relation_zh": "带视频的上手实测，给出准确率、速度对比与接入踩坑经验；为个人测试，样本有限",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 12
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1920,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133019536425115648/vid/avc1/1080x1920/H60ZOEZlzGH4MNVd.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133019536425115648/img/M1kG0q-P5hRTaZLc.jpg",
+              "duration_ms": 36200
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/adamm285/status/2133020100869423557/video/1",
+            "https://twitter.com/OfficialLoganK/status/2132955991616741488"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2132955991616741488",
+          "article_title": null,
+          "attached_at": "2026-12-16T02:45:42.233622+00:00"
+        },
+        {
+          "id": "2132973210945925589",
+          "url": "https://x.com/OkazakiJo/status/2132973210945925589",
+          "handle": "OkazakiJo",
+          "display_name": "岡﨑 丈 | AI活用推進・事業開発",
+          "avatar": "https://pbs.twimg.com/profile_images/2120866719799582720/NS_pmcjz_normal.jpg",
+          "verified": true,
+          "followers": 447,
+          "created_at": "2026-12-15T22:56:56.000Z",
+          "lang": "ja",
+          "text": "Googleが意思決定モデル「Gemini Decision 2」を出した。\n\n意思決定モデルは、文章を一語ずつ書くんじゃなくて、決めた質問に対して選択肢ごとの確率を一気に返す仕組み。\n今回のGemini Decision 2は、\n\n・画像、音声、動画、PDF、テキストをそのまま判定できる\n・応答までの時間が120〜170ミリ秒\n・一度に256Kまでの長い入力を扱える\n\n自分は前から、意思決定モデルで商談中のカンペを出してる（動画）。\nGoogle Meetの字幕を読み取って、相手の発言から「次に聞くこと」をその場で出して、話すかどうかは自分が選ぶ。\n\nこの使い方で大事なのは、相手が話し終わる前にカンペが出てること。返事が遅いと、もう次の話題に進んでしまう。\n\n今回は音声もそのまま判定できる。商談の音声から「予算の話が出たか」「導入時期に触れたか」みたいな確認を、文字起こしを待たずにすぐ出せる。\nもっとユースケース広がりそう",
+          "text_zh": "Google 发布了决策模型“Gemini Decision 2”。\n\n决策模型不是一个词一个词地写文章，而是针对事先定好的问题，一次性返回每个选项的概率。\n这次的 Gemini Decision 2：\n\n・可以直接判断图像、音频、视频、PDF 和文本\n・响应时间为 120～170 毫秒\n・一次最多能处理 256K 的长输入\n\n我以前就在用决策模型，在商务会谈中给我出提示（见视频）。\n它读取 Google Meet 的字幕，根据对方的发言当场给出“接下来该问什么”，至于要不要说出来由我自己决定。\n\n这种用法的关键在于，提示要在对方说完之前就出现。回答慢了，话题就已经进入下一个了。\n\n这次连音频也能直接判断。不用等语音转文字，就能立刻从会谈音频中确认“是否谈到了预算”“是否提到了导入时间”之类的问题。\n应用场景应该会更广",
+          "summary_zh": "日本开发者介绍 Gemini Decision 2 的特点，并展示自己用决策模型读取 Google Meet 字幕、在商务会谈中实时给出“接下来该问什么”提示的用法，认为能直接判断音频会拓展更多场景",
+          "relation_zh": "带演示视频的实际用例分享，说明低延迟决策模型在实时会谈辅助中的价值",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 40
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132973191882829824/vid/avc1/1920x1080/rrMtllYHNJU0o2vy.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2132973191882829824/img/LJC2UFPCIlevGhgK.jpg",
+              "duration_ms": 28600
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/OkazakiJo/status/2132973210945925589/video/1",
+            "https://twitter.com/OfficialLoganK/status/2132955991616741488"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2132955991616741488",
+          "article_title": null,
+          "attached_at": "2026-12-16T02:45:42.233701+00:00"
+        },
+        {
+          "id": "2132957138096152716",
+          "url": "https://x.com/ArtificialAnlys/status/2132957138096152716",
+          "handle": "ArtificialAnlys",
+          "display_name": "Artificial Analysis",
+          "avatar": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_normal.jpg",
+          "verified": true,
+          "followers": 196094,
+          "created_at": "2026-12-15T21:53:04.000Z",
+          "lang": "en",
+          "text": "Google has released a new decision model, Gemini Decision 2. It ties for #1 on the Artificial Analysis Decision Index and sits on the Pareto frontier for capability vs. Time per Task\n\nGemini Decision 2 from @GoogleDeepMind scores 79 on the Artificial Analysis Decision Index v2.1, level with GLiDE v1.3 from @fastinoAI and 13 points above Gemini Decision 1. It costs $341 per 1M Tasks, ~2.4x the cost of GLiDE v1.3 ($142)\n\nKey takeaways:\n\n➤ 13 point improvement over Gemini Decision 1: Gemini Decision 2 scores 79 on the Decision Index, up from 66. The largest gain is on AA-Paperclip, our private document classification and extraction benchmark, where it scores 80, up from 57. It also improves on function calling benchmark When2Call (80 to 96), AA-Omniscience-Decision (66 to 79) and AA-Symmetry (70 to 81)\n\n➤ Leads AA-Omniscience-Decision by 13 points: Gemini Decision 2 scores 79 on our knowledge and hallucination benchmark, ahead of Gemini Decision 1 and d1.3-ultra (both 66). Unlike other leading decision models, the improvement comes from accuracy, rather than abstaining where it doesn’t know the answer. It answers 71% of questions correctly, 45 points ahead of GLiDE v1.3 (26%)\n\n➤ ~40% lower Time per Task than its predecessor: Gemini Decision 2 has a Time per Task of 123 ms, down from 211 ms for Gemini Decision 1. GLiDE v1.3, the other leading decision model, takes 351 ms, ~2.8x as long\n\n➤ Higher Cost per Task than most leading models: Gemini Decision 2 costs $341 per 1M Tasks, ~2.5x other leading models such as GLiDE v1.3 ($142) and SubQ Snap 1.3 ($137). This is due to its higher token price of $0.10 per 1M input tokens, compared with $0.04 for these other leading models\n\nAdditional model details:\n\n➤ Context window: 256K tokens\n\n➤ Pricing: $0.10 per 1M input tokens, with no charge for output\n\n➤ Multimodality: Text, image, audio, video and PDF input\n\n➤ Availability: Gemini Decision 2 is a proprietary model available through Google AI Studio and the Gemini API, and in public preview on Vertex AI",
+          "text_zh": "Google 发布了新的决策模型 Gemini Decision 2。它在 Artificial Analysis Decision Index 上并列第 1，并处于“能力 vs. 每任务耗时”的帕累托前沿。\n\n来自 @GoogleDeepMind 的 Gemini Decision 2 在 Artificial Analysis Decision Index v2.1 上得分为 79，与 @fastinoAI 的 GLiDE v1.3 持平，比 Gemini Decision 1 高 13 分。它每 100 万个任务的成本为 341 美元，约为 GLiDE v1.3（142 美元）的 2.4 倍。\n\n主要结论：\n\n➤ 比 Gemini Decision 1 提升 13 分：Gemini Decision 2 在 Decision Index 上得 79 分，而此前为 66 分。提升最大的是 AA-Paperclip，我们的私有文档分类与抽取基准，它在上面得 80 分，此前为 57 分。它在函数调用基准 When2Call（80 到 96）、AA-Omniscience-Decision（66 到 79）和 AA-Symmetry（70 到 81）上也有提升\n\n➤ 在 AA-Omniscience-Decision 上领先 13 分：Gemini Decision 2 在我们的知识与幻觉基准上得 79 分，领先于 Gemini Decision 1 和 d1.3-ultra（均为 66 分）。与其他领先的决策模型不同，这一提升来自准确率本身，而不是在不知道答案时选择不作答。它正确回答了 71% 的问题，领先 GLiDE v1.3（26%）45 个百分点\n\n➤ 每任务耗时比上一代低约 40%：Gemini Decision 2 的每任务耗时为 123 毫秒，而 Gemini Decision 1 为 211 毫秒。另一个领先的决策模型 GLiDE v1.3 需要 351 毫秒，约为其 2.8 倍\n\n➤ 每任务成本高于大多数领先模型：Gemini Decision 2 每 100 万个任务的成本为 341 美元，约为 GLiDE v1.3（142 美元）和 SubQ Snap 1.3（137 美元）等其他领先模型的 2.5 倍。原因是它的 token 价格更高：每百万输入 token 0.10 美元，而其他这些领先模型为 0.04 美元\n\n其他模型信息：\n\n➤ 上下文窗口：256K token\n\n➤ 价格：每百万输入 token 0.10 美元，输出不收费\n\n➤ 多模态：支持文本、图像、音频、视频和 PDF 输入\n\n➤ 可用性：Gemini Decision 2 是专有模型，可通过 Google AI Studio 和 Gemini API 使用，并在 Vertex AI 上公开预览",
+          "summary_zh": "Artificial Analysis 评测：Gemini Decision 2 在其 Decision Index v2.1 得 79 分并列第 1，比上一代高 13 分，每任务耗时 123 毫秒（低约 40%），但每百万任务成本约 341 美元，约为 GLiDE v1.3 的 2.4 倍",
+          "relation_zh": "第三方基准机构的独立评测（配图），验证其性能与速度提升，同时指出成本偏高",
+          "metrics": {
+            "likes": 525,
+            "retweets": 34,
+            "replies": 27,
+            "quotes": 21,
+            "bookmarks": 88,
+            "views": 57084
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2464,
+              "h": 2088,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZnDYFxagAAlkQ5.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/ArtificialAnlys/status/2132957138096152716/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "GoogleDeepMind"
+          ],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-16T02:45:42.233734+00:00"
+        }
+      ]
     },
     {
       "id": "2132951643415367772",
@@ -1123,7 +1263,130 @@
         "text": "BREAKING: An internal OpenAI model just solved Beal’s Conjecture, a 33-year-old problem in number theory carrying a $1 million prize.\n\nThe conjecture is a generalization of Fermat’s Last Theorem, which famously took mathematicians over 350 years to prove. Beal asked what happens when you allow the three exponents to be different.\n\nIf correct, OpenAI’s proof would also give an entirely new proof of Fermat’s Last Theorem.\n\nhttps://t.co/8sSEnWVie0"
       },
       "x_long": true,
-      "article_summary_zh": "论文通过对两类覆盖曲线做高度估计来证明 Beal 猜想：在至多一个指数为 3 时，把最大项限制在 2^57 以下，再结合穷举搜索排除剩余情况。两个指数均为 3 的情形单独处理，并借助了 Bruin 关于指数 4 和 5 的已有结果。同一批材料还包括费马大定理的新证明以及 Nagell–Ljunggren 方程、带符号 Catalan 问题的结果。项目说明称这些手稿属于原始研究数据，并未全部用 Lean 形式化，仍有待数学界审核。"
+      "article_summary_zh": "论文通过对两类覆盖曲线做高度估计来证明 Beal 猜想：在至多一个指数为 3 时，把最大项限制在 2^57 以下，再结合穷举搜索排除剩余情况。两个指数均为 3 的情形单独处理，并借助了 Bruin 关于指数 4 和 5 的已有结果。同一批材料还包括费马大定理的新证明以及 Nagell–Ljunggren 方程、带符号 Catalan 问题的结果。项目说明称这些手稿属于原始研究数据，并未全部用 Lean 形式化，仍有待数学界审核。",
+      "attached_posts": [
+        {
+          "id": "2133027225746514033",
+          "url": "https://x.com/Minsi_AI/status/2133027225746514033",
+          "handle": "Minsi_AI",
+          "display_name": "Minsi.AI",
+          "avatar": "https://pbs.twimg.com/profile_images/2075751699902574592/09jod5oY_normal.png",
+          "verified": true,
+          "followers": 481,
+          "created_at": "2026-12-16T02:31:35.000Z",
+          "lang": "zh",
+          "text": "OpenAI 三天内连发 16 篇数学论文，\n其中一篇声称证明了悬赏 100 万美元的 Beal 猜想。\nBeal 猜想是费马大定理的推广，人类研究了 33 年。\n\nOpenAI 说，是一个未公开的内部模型完成的（不是你能用的 GPT-6.3 Astra）。\n\n同一仓库还声称：\n\nabc 猜想\n\n扩展黎曼猜想\n费马大定理的新证明\n没有博客、没有发布会，只有 PDF 和 Lean 形式化文件。\nMIT 数学家 Andrew Sutherland 跑了黎曼相关的 Lean 文件，23 分钟全部通过检查。\n\nBeal 猜想的 Lean 证明也已有独立验证通过。\n\n但论文本身还没开始同行评审，奖金也需要期刊正式发表。\n\n那个真正干这事的模型，目前仍锁在 OpenAI 内部。\n\n#OpenAI #数学证明 #Beal猜想 #费马大定理 #abc猜想 #黎曼猜想 #Lean #形式化证明 #AI数学\n\n https://t.co/A6Y2qmBbxo",
+          "text_zh": "OpenAI 三天内连发 16 篇数学论文，\n其中一篇声称证明了悬赏 100 万美元的 Beal 猜想。\nBeal 猜想是费马大定理的推广，人类研究了 33 年。\n\nOpenAI 说，是一个未公开的内部模型完成的（不是你能用的 GPT-6.3 Astra）。\n\n同一仓库还声称：\n\nabc 猜想\n\n扩展黎曼猜想\n费马大定理的新证明\n没有博客、没有发布会，只有 PDF 和 Lean 形式化文件。\nMIT 数学家 Andrew Sutherland 跑了黎曼相关的 Lean 文件，23 分钟全部通过检查。\n\nBeal 猜想的 Lean 证明也已有独立验证通过。\n\n但论文本身还没开始同行评审，奖金也需要期刊正式发表。\n\n那个真正干这事的模型，目前仍锁在 OpenAI 内部。\n\n#OpenAI #数学证明 #Beal猜想 #费马大定理 #abc猜想 #黎曼猜想 #Lean #形式化证明 #AI数学\n\n https://t.co/A6Y2qmBbxo",
+          "summary_zh": "Minsi.AI 视频介绍 OpenAI 三天内连发 16 篇数学论文，其中一篇声称由未公开内部模型证明 Beal 猜想；称 MIT 的 Andrew Sutherland 验证通过了黎曼相关 Lean 文件，Beal 的 Lean 证明也已有独立验证通过，但论文尚未同行评审，奖金需期刊正式发表",
+          "relation_zh": "带视频的中文梳理，补充了验证进展：据称 Lean 形式化已有独立验证通过，但论文本身仍待同行评审，结论尚未最终确认",
+          "metrics": {
+            "likes": 1,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 16
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1350,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132858059479285760/vid/avc1/1080x1350/KXCIK8NWSbDQOGOA.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2132858059479285760/img/kya9UHqODYuNqMWf.jpg",
+              "duration_ms": 42000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/slash1sol/status/2132859434267226264/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-16T02:45:42.184089+00:00"
+        },
+        {
+          "id": "2132887913092313344",
+          "url": "https://x.com/alanchen/status/2132887913092313344",
+          "handle": "alanchen",
+          "display_name": "Alan Chen",
+          "avatar": "https://pbs.twimg.com/profile_images/1512481328175976452/tnWxzAqy_normal.jpg",
+          "verified": true,
+          "followers": 62151,
+          "created_at": "2026-12-15T17:18:00.000Z",
+          "lang": "zh",
+          "text": "悬赏100万美元的Beal猜想，OpenAI说它没发布的模型证明了，发出来只说了句「我们对数学仓库做了个小更新」。\n\n这道题1993年提出，是费马大定理的推广。OpenAI仓库里的新手稿写着「Theorem 1.1 proves Beal's conjecture」，还附了Lean形式化，顺带给出费马大定理的一个新证明。\n\n33年没人解开的题，被当成一次小更新扔上GitHub，这口气我服。",
+          "text_zh": "悬赏100万美元的Beal猜想，OpenAI说它没发布的模型证明了，发出来只说了句「我们对数学仓库做了个小更新」。\n\n这道题1993年提出，是费马大定理的推广。OpenAI仓库里的新手稿写着「Theorem 1.1 proves Beal's conjecture」，还附了Lean形式化，顺带给出费马大定理的一个新证明。\n\n33年没人解开的题，被当成一次小更新扔上GitHub，这口气我服。",
+          "summary_zh": "Alan Chen 介绍悬赏 100 万美元的 Beal 猜想被 OpenAI 称由其未发布模型证明，OpenAI 只说“对数学仓库做了个小更新”；手稿写明证明了 Beal 猜想并附 Lean 形式化，顺带给出费马大定理新证明",
+          "relation_zh": "配图的中文解读，转述 OpenAI 的宣称与仓库内容；未涉及外部验证结果",
+          "metrics": {
+            "likes": 10,
+            "retweets": 0,
+            "replies": 5,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 2829
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1200,
+              "h": 469,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZl4gKva0AEJGxX.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/alanchen/status/2132887913092313344/photo/1",
+            "https://twitter.com/danintheory/status/2132744117432033454"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2132744117432033454",
+          "article_title": null,
+          "attached_at": "2026-12-16T02:45:42.184164+00:00"
+        },
+        {
+          "id": "2132894918301700330",
+          "url": "https://x.com/its_binary01/status/2132894918301700330",
+          "handle": "its_binary01",
+          "display_name": "mr_box",
+          "avatar": "https://pbs.twimg.com/profile_images/2097727235247800325/9Y-RaQ5p_normal.jpg",
+          "verified": true,
+          "followers": 6,
+          "created_at": "2026-12-15T17:45:50.000Z",
+          "lang": "en",
+          "text": "OpenAI pushed 155,503 lines to openai/math today claiming a proof of the $1M Beal conjecture, Fermat's Last Theorem, and the Erdos-Mollin-Walsh conjecture. I read the Lean files.\n\n-> The Comparator config adapts Google DeepMind's formal-conjectures statement and restricts axioms to propext, Quot.sound, and Classical.choice\n-> Zero sorrys in Beal/Main.lean, GCD.lean, and FermatLastTheorem.lean, plus 36.3B pairs brute-checked in C++ with zero coprime hits\n-> The catch in lean/docs/385.md: the Lean proof of Beal's conjecture differs from the PDF paper, and skips the main results of the other three papers\n-> lean/formalization.yaml still marks the whole repo review: unchecked\n\nMathematicians now have to referee an AI PDF proof and a separate AI Lean proof that do not match each other.",
+          "text_zh": "OpenAI 今天向 openai/math 推送了 155,503 行内容，声称证明了悬赏 100 万美元的 Beal 猜想、费马大定理以及 Erdős–Mollin–Walsh 猜想。我读了其中的 Lean 文件。\n\n-> Comparator 配置沿用了 Google DeepMind 的 formal-conjectures 命题表述，并把公理限制为 propext、Quot.sound 和 Classical.choice\n-> Beal/Main.lean、GCD.lean 和 FermatLastTheorem.lean 中没有任何 sorry，另外用 C++ 暴力检查了 363 亿对组合，没有发现互素的解\n-> 问题出在 lean/docs/385.md：Beal 猜想的 Lean 证明与 PDF 论文不同，并且跳过了另外三篇论文的主要结果\n-> lean/formalization.yaml 仍把整个仓库标记为 review: unchecked（未审核）\n\n数学家们现在不得不同时评审一份 AI 写的 PDF 证明和一份与之不一致的 AI 写的 Lean 证明。",
+          "summary_zh": "mr_box 阅读了 OpenAI 的 Lean 文件：公理受限、关键文件无 sorry，并暴力检查 363 亿对无互素解；但 Lean 证明与 PDF 论文不同且跳过另外三篇的主要结果，仓库仍标记为未审核",
+          "relation_zh": "对 Lean 形式化的技术检视，指出 Lean 证明与论文不一致、仓库审核状态仍为 unchecked，提示结论仍需数学家审查",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 24
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-16T02:45:42.184193+00:00"
+        }
+      ]
     },
     {
       "id": "2132898781733761348",
@@ -1259,7 +1522,159 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2133010418822164568",
+          "url": "https://x.com/levelma100/status/2133010418822164568",
+          "handle": "levelma100",
+          "display_name": "レベルマ【生成AI情報発信】",
+          "avatar": "https://pbs.twimg.com/profile_images/2062322838447796224/bsD43OTC_normal.jpg",
+          "verified": true,
+          "followers": 275,
+          "created_at": "2026-12-16T01:24:47.000Z",
+          "lang": "ja",
+          "text": "音楽生成AIのLyria 4が登場！\n\nLyria 4でダンスミュージックとロックの曲作ってみたけど、音質がめちゃくちゃクリアでAI感がないのすごい！\n\nSunoより「これ本当にAI？」ってなるレベルで自然に聴こえる。\n\n気になる人はGoogle Flow Musicで試してみて🎧👇\nhttps://t.co/RKZPdYEXPw\n\n#Lyria4 #AI音楽 https://t.co/n3JFrPV0MB",
+          "text_zh": "音乐生成 AI Lyria 4 来了！\n\n我用 Lyria 4 试着做了舞曲和摇滚，音质非常清晰，完全没有 AI 味，太厉害了！\n\n听起来比 Suno 还自然，自然到让人怀疑“这真的是 AI 吗？”\n\n感兴趣的话可以去 Google Flow Music 试试🎧👇\nhttps://t.co/RKZPdYEXPw\n\n#Lyria4 #AI音乐",
+          "summary_zh": "日本用户用 Lyria 4 制作了舞曲和摇滚两首曲子并附视频，称音质非常清晰、几乎没有 AI 感，听起来比 Suno 更自然",
+          "relation_zh": "带生成作品视频的用户实测，展示 Lyria 4 的实际音质；属于个人主观评价",
+          "metrics": {
+            "likes": 1,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 83
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133010153826025472/vid/avc1/1280x720/2LspQX8SKnxkKqyU.mp4?tag=14",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133010153826025472/img/B5LAB0TZLfNSDGS1.jpg",
+              "duration_ms": 197133
+            },
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133010183572037632/vid/avc1/1280x720/y-i1biACRxX5X1Az.mp4?tag=14",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133010183572037632/img/YX37oOgp4bjEZbXx.jpg",
+              "duration_ms": 239333
+            }
+          ],
+          "media_types": [
+            "video",
+            "video"
+          ],
+          "links": [
+            "https://www.flowmusic.app/",
+            "https://x.com/levelma100/status/2133010418822164568/video/1",
+            "https://x.com/levelma100/status/2133010418822164568/video/2"
+          ],
+          "hashtags": [
+            "Lyria4",
+            "AI音楽"
+          ],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-16T02:45:42.139959+00:00"
+        },
+        {
+          "id": "2132899564579393575",
+          "url": "https://x.com/Google/status/2132899564579393575",
+          "handle": "Google",
+          "display_name": "Google",
+          "avatar": "https://pbs.twimg.com/profile_images/2042749771337564160/AgOFPEL3_normal.jpg",
+          "verified": true,
+          "followers": 31843483,
+          "created_at": "2026-12-15T18:04:18.000Z",
+          "lang": "en",
+          "text": "Meet Lyria 4, our newest music model 🎶\n\nBuilt to work alongside you like a collaborator in the studio, Lyria 4 uses deep musical understanding so you can make specific edits without regenerating the whole track. Think Nano Banana, but for music.",
+          "text_zh": "认识一下 Lyria 4，我们最新的音乐模型 🎶\n\nLyria 4 像录音室里的合作伙伴一样与你并肩工作，凭借对音乐的深入理解，让你无需重新生成整首曲子就能做精确的修改。可以把它看作音乐界的 Nano Banana。",
+          "summary_zh": "Google 官方账号发布 Lyria 4：像录音室合作伙伴一样与创作者协作，可做精确修改而无需重新生成整首曲子，并称之为“音乐界的 Nano Banana”",
+          "relation_zh": "Google 官方同步发布的介绍（带视频），强调可编辑、不必整首重生成",
+          "metrics": {
+            "likes": 5457,
+            "retweets": 511,
+            "replies": 172,
+            "quotes": 183,
+            "bookmarks": 1715,
+            "views": 503648
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132898645288624128/vid/avc1/1080x1080/xfYSiS0jqfKXHu5t.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2132898645288624128/img/Iqmg8ya-CNQIrGSu.jpg",
+              "duration_ms": 51133
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/Google/status/2132899564579393575/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-16T02:45:42.140041+00:00"
+        },
+        {
+          "id": "2132901999905505585",
+          "url": "https://x.com/0xm0reyu/status/2132901999905505585",
+          "handle": "0xm0reyu",
+          "display_name": "怀瓦特秋(互关版)",
+          "avatar": "https://pbs.twimg.com/profile_images/2119468110059298816/hqjyJ6d6_normal.jpg",
+          "verified": true,
+          "followers": 2411,
+          "created_at": "2026-12-15T18:13:58.000Z",
+          "lang": "zh",
+          "text": "Google DeepMind刚发布Lyria 4，AI音乐终于从“抽卡生成”往“能改的工程文件”走了。\n\n先规划再生成：最长5分钟的曲子，可以先定速度、风格和歌词，再让它演奏。\n\n拿自己的录音当骨架：它会先把整首歌的结构画出来，段落、曲风、分轨都能单独重做，不用推倒重来。\n\n哼一段也能用：音频参考可以给片段加层，哼出来的旋律能直接变成乐器声部。\n\n换语言不换味道：歌词可以全球翻译，官方称会保留原曲的语气和氛围；所有输出都带SynthID水印。\n\n上线路径也分好了：Flow Music先滚动上线，Gemini API在Google AI Studio可用，Gemini应用里先给Google AI Ultra订阅者预览。\n\n以后拼的不是谁一次生成得好听，是谁改得动。Suno那套抽卡玩法，压力来了吧？\n\n#Lyria4 #GoogleDeepMind #AI音乐 #Gemini #FlowMusic #AIGC",
+          "text_zh": "Google DeepMind刚发布Lyria 4，AI音乐终于从“抽卡生成”往“能改的工程文件”走了。\n\n先规划再生成：最长5分钟的曲子，可以先定速度、风格和歌词，再让它演奏。\n\n拿自己的录音当骨架：它会先把整首歌的结构画出来，段落、曲风、分轨都能单独重做，不用推倒重来。\n\n哼一段也能用：音频参考可以给片段加层，哼出来的旋律能直接变成乐器声部。\n\n换语言不换味道：歌词可以全球翻译，官方称会保留原曲的语气和氛围；所有输出都带SynthID水印。\n\n上线路径也分好了：Flow Music先滚动上线，Gemini API在Google AI Studio可用，Gemini应用里先给Google AI Ultra订阅者预览。\n\n以后拼的不是谁一次生成得好听，是谁改得动。Suno那套抽卡玩法，压力来了吧？\n\n#Lyria4 #GoogleDeepMind #AI音乐 #Gemini #FlowMusic #AIGC",
+          "summary_zh": "中文用户介绍 Lyria 4：先规划再生成、以自己的录音为骨架、哼唱旋律可变成乐器声部、歌词翻译保留原曲氛围、输出带 SynthID 水印，并列出 Flow Music、AI Studio、Gemini 应用 Ultra 预览等上线渠道",
+          "relation_zh": "带视频的中文解读，补充了功能细节与上线渠道",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 59
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1280,
+              "h": 720,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132901691611561984/vid/avc1/1280x720/JRoa8dnx_h97cyPd.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2132901691611561984/img/fCiiwL_CPMBiI-dR.jpg",
+              "duration_ms": 51133
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/0xm0reyu/status/2132901999905505585/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-16T02:45:42.140073+00:00"
+        }
+      ]
     },
     {
       "id": "2132935810953728406",
@@ -3867,7 +4282,142 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2132929717196214771",
+          "url": "https://x.com/LoopOpss_/status/2132929717196214771",
+          "handle": "LoopOpss_",
+          "display_name": "LoopOps",
+          "avatar": "https://pbs.twimg.com/profile_images/2131876103392251904/P2VAkBj3_normal.jpg",
+          "verified": true,
+          "followers": 4,
+          "created_at": "2026-12-15T20:04:07.000Z",
+          "lang": "en",
+          "text": "STOP TUNING YOUR PROMPTS BY VIBES WHEN YOU CAN HILL-CLIMB THEM.\n\nYou tweak two sentences, test three chats by hand, and ship a change that quietly breaks edge cases in production.\n\nClaude Code now ships a two-command eval loop inside the claude-api skill that replaces guessing with real metrics:\n\n1. Build a baseline you can trust with /claude-api build-eval\nThe command interviews you and collects test cases in priority order: production transcripts (after privacy checks), bug reports, support tickets, and hand-written edge cases. It picks the cheapest grader that works (deterministic code checks first, LLM-as-judge rubric only when needed), tests grader variance across repeat runs, and prints a baseline score with a confidence interval.\n\n2. Hold out a test split before editing a single word\nMost teams tune their prompt against every example they have. The score climbs because the prompt memorized those exact cases. Split your suite first (in Anthropic's support benchmark: 44 tickets split into 30 training cases and 14 held-out test cases the loop never sees).\n\n3. Run /claude-api hillclimb one edit at a time\nEach round makes one targeted change to the system prompt, tool description, effort setting, or wrapper code. If the training score rises while the held-out test score stays flat or drops, the edit gets reverted automatically. You keep only changes that generalize to fresh inputs.\n\nOn Anthropic's 44-ticket customer support benchmark, stripping contradictory rules lifted unseen held-out accuracy from 78.6% to 90.5% while cutting token cost to roughly one-fifth of the baseline. (Some screenshots today say 74% to 99%, which misses the held-out reality. 78.6% to 90.5% on unseen tickets is the real win.)\n\nI dropped a minimal Python revert-on-regression gate plus both Claude Code commands in the first reply so you can run the same loop on any repo.\n\nHow many unseen test cases do you run before shipping a prompt change?",
+          "text_zh": "别再凭感觉调提示词了，你可以让它“爬山”（hill-climb）。\n\n你改两句话，手动试三轮对话，然后上线一个悄悄弄坏了生产环境边界情况的改动。\n\nClaude Code 现在在 claude-api 技能里提供了两步命令的评测循环，用真实指标取代猜测：\n\n1. 用 /claude-api build-eval 建立可信的基线\n这个命令会先访谈你，并按优先级收集测试用例：生产环境对话记录（经过隐私检查后）、Bug 报告、支持工单，以及手写的边界情况。它会选择能用的最便宜评分器（优先用确定性的代码检查，只有必要时才用 LLM 评审量表），在重复运行中测试评分器的波动，并输出带置信区间的基线分数。\n\n2. 在改动任何一个字之前，先留出测试集\n大多数团队会用手上所有的例子来调提示词。分数上升，是因为提示词记住了这些具体用例。先把用例集拆开（在 Anthropic 的客服基准中：44 张工单分成 30 个训练用例和 14 个循环从未见过的留出测试用例）。\n\n3. 运行 /claude-api hillclimb，一次只改一处\n每一轮只对系统提示词、工具描述、effort 设置或外层代码做一处有针对性的修改。如果训练分数上升，而留出测试分数持平或下降，这次修改会被自动回滚。你只保留能泛化到新输入的改动。\n\n在 Anthropic 的 44 张工单客服基准上，删除相互矛盾的规则后，未见过的留出集准确率从 78.6% 提升到 90.5%，同时 token 成本降到基线的约五分之一。（今天有些截图写的是 74% 到 99%，这忽略了留出集的真实情况。未见过工单上从 78.6% 到 90.5% 才是真正的提升。）\n\n我在第一条回复里放了一个最小化的 Python “退化即回滚”检查，以及这两个 Claude Code 命令，方便你在任何仓库里跑同样的循环。\n\n在上线一次提示词改动之前，你会跑多少个未见过的测试用例？",
+          "summary_zh": "LoopOps 用视频讲解 Claude Code 的两步评测循环：先用 build-eval 建基线并留出测试集，再用 hillclimb 一次改一处，并指出官方留出集上的真实提升是 78.6%→90.5%（而非流传的 74%→99%）",
+          "relation_zh": "带讲解视频的流程梳理，补充了留出测试集与防止过拟合的做法；文中数据引自官方基准，作者账号较小",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 15
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1440,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2132929672266563584/vid/avc1/1080x1440/db3meHWGFOLc53Xj.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2132929672266563584/img/UT7lnb1h29Lz8-Mv.jpg",
+              "duration_ms": 29500
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/LoopOpss_/status/2132929717196214771/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-16T02:45:42.091494+00:00"
+        },
+        {
+          "id": "2132986670219731254",
+          "url": "https://x.com/xltheg/status/2132986670219731254",
+          "handle": "xltheg",
+          "display_name": "Alex⚡",
+          "avatar": "https://pbs.twimg.com/profile_images/2075506136397086720/38IkUnvO_normal.jpg",
+          "verified": true,
+          "followers": 1553,
+          "created_at": "2026-12-15T23:50:25.000Z",
+          "lang": "en",
+          "text": "your eval score can go up while your AI app gets worse\n\nhill climbing: Claude reads the replies that failed a check, edits your prompt, reruns the eval and keeps the change if the score goes up\n\nthen a customer asks for their delivery date\nbefore, it was in the first sentence\nafter a few rounds, it's buried in the third paragraph\nthe eval took longer replies for better ones\n\nthe fixes that make the score worth trusting:\n\n→ vague checks: \"is it thorough and helpful\" lets the AI grader decide, and long looks thorough\nread some replies, find grades you disagree with, then make it specific: \"does it lead with what the customer needs\"\n\n→ made-up inputs: questions written from your FAQ cover the happy path and miss stuff like changing the address on an order that already shipped\nuse real questions from past support chats, personal details removed\n\n→ noise: your app and the grader are both AI, so the score moves every run even when nothing changed\nrun the eval a few times and only keep a change that beats the gap between the lowest and highest score\n\n→ overfitting: the loop sees the same questions every round\nif it keeps failing a question about smashed mugs, an example reply in the prompt lifts the score but may not help real customers\nsplit your inputs into train and test at random, let Claude read only train, keep a change only if both scores rise by more than the noise\n\n→ trade-offs: optimize only for cost and every cheaper change wins, even when the replies get worse\npick one goal and set a floor for everything else, the worst result you'll accept\na cheaper model stays while quality holds above it, a change that drops below gets undone\n\nClaude Code ships with a skill for this: /claude-api build-eval and /claude-api hillclimb\nmade for Claude API apps, but you can ask Claude Code to adapt it to your project",
+          "text_zh": "你的评测分数可能在上升，而你的 AI 应用却在变差\n\n爬坡优化（hill climbing）：Claude 读取没通过检查的回复，修改你的提示词，重新跑评测，如果分数上升就保留这次改动\n\n然后一位客户来问快递的送达日期\n之前，日期在第一句话里\n几轮之后，它被埋在了第三段\n因为评测把更长的回复当成了更好的回复\n\n让分数值得信赖的修正方法：\n\n→ 检查项模糊：“是否全面且有帮助”把决定权交给了 AI 评分器，而长看起来就显得全面\n读一些回复，找出你不同意的评分，然后把标准写具体：“是否一开头就给出客户需要的信息”\n\n→ 编造的输入：根据 FAQ 写出来的问题只覆盖顺利的情况，漏掉了诸如修改已发货订单地址这类情况\n使用过去客服聊天中的真实问题，并去掉个人信息\n\n→ 噪声：你的应用和评分器都是 AI，所以即使什么都没改，每次运行的分数也会波动\n把评测多跑几次，只保留超过最低分与最高分之间差距的改动\n\n→ 过拟合：循环每一轮看到的都是同样的问题\n如果它总在一个关于摔碎杯子的问题上失败，在提示词里加一个示例回复能提高分数，但未必对真实客户有帮助\n把输入随机分成训练集和测试集，只让 Claude 读训练集，只有两个分数的提升都超过噪声时才保留改动\n\n→ 权衡取舍：只优化成本时，每个更便宜的改动都会胜出，即使回复变差了\n选定一个目标，并给其他所有指标设一个下限，也就是你能接受的最差结果\n只要质量保持在下限之上，更便宜的模型就保留；低于下限的改动会被撤销\n\nClaude Code 自带做这件事的技能：/claude-api build-eval 和 /claude-api hillclimb\n它们是为 Claude API 应用设计的，但你可以让 Claude Code 把它改造成适合你项目的版本",
+          "summary_zh": "xltheg 说明评测分数上升时应用反而可能变差（如送达日期被埋到第三段），并逐条给出模糊检查、编造输入、噪声、过拟合、忽视权衡这五个常见问题的修正方法",
+          "relation_zh": "配图梳理官方指南中的五个常见问题及对策，与父帖“解决五个常见问题”直接对应",
+          "metrics": {
+            "likes": 4,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 94
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2400,
+              "h": 3000,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZnkESsXYAAW3IZ.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/xltheg/status/2132986670219731254/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-16T02:45:42.091627+00:00"
+        },
+        {
+          "id": "2132887158176587901",
+          "url": "https://x.com/Bengz168/status/2132887158176587901",
+          "handle": "Bengz168",
+          "display_name": "Ben",
+          "avatar": "https://pbs.twimg.com/profile_images/2048785338357923840/qsoBVPcB_normal.jpg",
+          "verified": true,
+          "followers": 10772,
+          "created_at": "2026-12-15T17:15:00.000Z",
+          "lang": "zh",
+          "text": "过去藏在 Anthropic 内部的那套做法，如今被一次性摊开：怎么调提示词、怎么给 Agent 打分、怎么让系统自己迭代，全讲清楚了。与此同时，Claude Code 那边也上新了两个官方指令。其中 build-eval 管搭建评测，hillclimb 负责自动调优。这俩凑一块儿想干什么？让 AI 对着项目真实代码搭出一套验收题库，接着自己动手改、自己评分、自己拦住过拟合，一路把准确率推上去，把 Token 开销压到原先的五分之一。\n\n一、什么才算能打的评测\n什么样的评测才算合格？官方列出四条标准，条条戳中常见误区：\n1. 出题别盯着眼下模型的短板。要是专挑它现在答不上来的题，量到的其实是这个版本的毛病，而非任务本身有多难，模型一升级，这套题也就没了意义。\n2. 难度要留足余量。哪怕拿最强的模型、开到最费脑子的档位，也不能让它接近满分；一旦轻松考满，说明题目太水，改动的优劣根本分辨不出。\n3. 评分能自动化就别靠模型。凡是能用代码验对错的场景，比如跑个单元测试、核对 JSON 结构，直接交给程序；非用模型不可时，打分请改成能一条条核对的事实描述，或者把两版答案放一起匿名比。\n4. 要把真实进步和运气波动分开看。如果同一套题每次跑出来分数都跳，多半是题目本身有歧义，或是环境里留着上轮的旧文件，让 AI 钻了空子。\n\n二、两个指令怎么用\n1. `/claude-api build-eval`：在终端敲下这行，Claude 会先采访你的需求，然后在代码库里现场搭评测系统：先抽生产环境的真实对话记录，再翻 Bug 报告和工单，最后补少量合成数据，生成一个极简可视化网页，用例、评分理由、调用链路摆在眼前，确认后基线就立住了。\n2. `/claude-api hillclimb`：设定目标是提性能还是降成本后，它自动把数据切成训练集和测试集开始迭代。每次只改一个最小补丁；训练集涨了测试集没动，判定过拟合立即回滚；有退步立刻撤销；只有两边双双上涨，改动才会被保留。跑分卡住时，它不会瞎猜，而是拉出失败用例清单做归因分析。\n\n三、官方实测数据\n1. 客服 Agent 降本：一开始拿 Opus 开高思考档跑，正确率只有 74.4%，每次要花 4.6 美分。hillclimb 接手后把啰嗦的思考链和互相打架的规则删掉，改用低思考档模型，在没见过的测试集上正确率反而从 78.6% 涨到 90.5%，单次只花 1 美分，账单省下近八成。\n2. 修复旧时代记忆：优化官方 claude-api 技能时评分卡在 77 分，AI 复盘发现是预训练习惯让模型总写废弃的 API 格式，自动补上新旧 API 对照表后，准确率冲到 88%。\n\n过去做 AI 应用，九成精力耗在当人肉测试员和提示词缝补上；现在的思路是把玄学变成工程：用真实业务数据立住标尺，剩下的调优和降本，让 AI 自己坐着工位爬坡。这套工具已集成在 Claude Code 官方技能库，装上 claude-api 就能跑。",
+          "text_zh": "过去藏在 Anthropic 内部的那套做法，如今被一次性摊开：怎么调提示词、怎么给 Agent 打分、怎么让系统自己迭代，全讲清楚了。与此同时，Claude Code 那边也上新了两个官方指令。其中 build-eval 管搭建评测，hillclimb 负责自动调优。这俩凑一块儿想干什么？让 AI 对着项目真实代码搭出一套验收题库，接着自己动手改、自己评分、自己拦住过拟合，一路把准确率推上去，把 Token 开销压到原先的五分之一。\n\n一、什么才算能打的评测\n什么样的评测才算合格？官方列出四条标准，条条戳中常见误区：\n1. 出题别盯着眼下模型的短板。要是专挑它现在答不上来的题，量到的其实是这个版本的毛病，而非任务本身有多难，模型一升级，这套题也就没了意义。\n2. 难度要留足余量。哪怕拿最强的模型、开到最费脑子的档位，也不能让它接近满分；一旦轻松考满，说明题目太水，改动的优劣根本分辨不出。\n3. 评分能自动化就别靠模型。凡是能用代码验对错的场景，比如跑个单元测试、核对 JSON 结构，直接交给程序；非用模型不可时，打分请改成能一条条核对的事实描述，或者把两版答案放一起匿名比。\n4. 要把真实进步和运气波动分开看。如果同一套题每次跑出来分数都跳，多半是题目本身有歧义，或是环境里留着上轮的旧文件，让 AI 钻了空子。\n\n二、两个指令怎么用\n1. `/claude-api build-eval`：在终端敲下这行，Claude 会先采访你的需求，然后在代码库里现场搭评测系统：先抽生产环境的真实对话记录，再翻 Bug 报告和工单，最后补少量合成数据，生成一个极简可视化网页，用例、评分理由、调用链路摆在眼前，确认后基线就立住了。\n2. `/claude-api hillclimb`：设定目标是提性能还是降成本后，它自动把数据切成训练集和测试集开始迭代。每次只改一个最小补丁；训练集涨了测试集没动，判定过拟合立即回滚；有退步立刻撤销；只有两边双双上涨，改动才会被保留。跑分卡住时，它不会瞎猜，而是拉出失败用例清单做归因分析。\n\n三、官方实测数据\n1. 客服 Agent 降本：一开始拿 Opus 开高思考档跑，正确率只有 74.4%，每次要花 4.6 美分。hillclimb 接手后把啰嗦的思考链和互相打架的规则删掉，改用低思考档模型，在没见过的测试集上正确率反而从 78.6% 涨到 90.5%，单次只花 1 美分，账单省下近八成。\n2. 修复旧时代记忆：优化官方 claude-api 技能时评分卡在 77 分，AI 复盘发现是预训练习惯让模型总写废弃的 API 格式，自动补上新旧 API 对照表后，准确率冲到 88%。\n\n过去做 AI 应用，九成精力耗在当人肉测试员和提示词缝补上；现在的思路是把玄学变成工程：用真实业务数据立住标尺，剩下的调优和降本，让 AI 自己坐着工位爬坡。这套工具已集成在 Claude Code 官方技能库，装上 claude-api 就能跑。",
+          "summary_zh": "Bengz168 中文长文解读 Anthropic 公开的评测与爬坡优化做法：好评测的四条标准、build-eval 与 hillclimb 的用法，以及客服 Agent 在未见工单上 78.6%→90.5%、成本降至约五分之一的官方数据",
+          "relation_zh": "中文解读，系统整理官方指南要点与实测数据",
+          "metrics": {
+            "likes": 1,
+            "retweets": 0,
+            "replies": 6,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 239
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2016,
+              "h": 1152,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZlLGq7bIAA54hS.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/Bengz168/status/2132887158176587901/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-16T02:45:42.091660+00:00"
+        }
+      ]
     },
     {
       "id": "2132939876123525275",
