@@ -135,7 +135,144 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2133231118652473750",
+          "url": "https://x.com/Google/status/2133231118652473750",
+          "handle": "Google",
+          "display_name": "Google",
+          "avatar": "https://pbs.twimg.com/profile_images/2042749771337564160/AgOFPEL3_normal.jpg",
+          "verified": true,
+          "followers": 31846201,
+          "created_at": "2026-12-16T16:01:46.000Z",
+          "lang": "en",
+          "text": "Introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense 🛡️\n\nIt's available to approved partners through Fairwind Beacon, a new tier of our Fairwind Program with additional vetting and our strongest security controls.",
+          "text_zh": "隆重介绍 Gemini Titanium，我们的前沿网络安全模型，在网络防御方面达到业界领先水平 🛡️\n\n它通过 Fairwind Beacon 向获批合作伙伴开放。Fairwind Beacon 是我们 Fairwind 计划下的新层级，审核更严格，并采用我们最强的安全管控。",
+          "summary_zh": "Google 官方账号发布前沿网络安全模型 Gemini Titanium，称其在网络防御上达到业界领先水平，并通过新设的 Fairwind Beacon 层级向经过额外审核的获批合作伙伴开放",
+          "relation_zh": "Google 官方的发布视频，与 DeepMind 同日发布的父帖内容一致，补充了访问范围限于 Fairwind Beacon 获批伙伴这一点",
+          "metrics": {
+            "likes": 6688,
+            "retweets": 0,
+            "replies": 180,
+            "quotes": 314,
+            "bookmarks": 1410,
+            "views": 983285
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133229169509081088/vid/avc1/3840x2160/Ynr8tf6dkInwTFH5.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133229169509081088/img/crUG7E1rnkxoMcRa.jpg",
+              "duration_ms": 8000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/Google/status/2133231118652473750/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.413380+00:00"
+        },
+        {
+          "id": "2133358805643825293",
+          "url": "https://x.com/MTSlive/status/2133358805643825293",
+          "handle": "MTSlive",
+          "display_name": "MTS",
+          "avatar": "https://pbs.twimg.com/profile_images/2127840251896885248/qS9AVguQ_normal.jpg",
+          "verified": true,
+          "followers": 612883,
+          "created_at": "2026-12-17T00:29:09.000Z",
+          "lang": "en",
+          "text": "SITUATION EXPLAINED: Google's Gemini Titanium found a critical security flaw in 15 minutes that other AI agents missed in over 370 hours.\n\n• Titanium outperformed GPT-6.2 Astra, Gemini 4 Neon and Claude Mythos 5.2 on nearly every cybersecurity benchmark.\n\n• On ExploitBench PLUS, Titanium scored 63.5% compared to 36.5% for Mythos 5.2.\n\n• Five independent research groups found over 100 zero-day vulnerabilities in just 48 hours.\n\n• Google's own Chrome security team found another 140 previously unknown vulnerabilities.\n\n• Titanium costs $6 per million input tokens and $30 per million output tokens, twice the price of Gemini 4 Neon.\n\n• Only approved partners can access the cybersecurity model through Fairwind Beacon, a new tier of Google's cyber defense program.\n\n• Early tester Ian Carroll of Seats .aero said its capabilities are \"far beyond what other labs offer security researchers today.\"\n\n@theojaffee: I think we're seeing the same jump in cybersecurity that we saw in mathematics over the past few months.\n\nAI is now doing things in minutes that previous generations of models couldn't do at all.\n\n\"I think this and other models like it are going to become a big source of revenue for the labs because it's going to be like insurance almost. Everyone is going to pay it as a bill to prevent themselves from getting hacked.\"",
+          "text_zh": "局势解读：Google 的 Gemini Titanium 用 15 分钟发现了一个关键安全漏洞，而其他 AI 智能体找了 370 多个小时都没找到。\n\n• 在几乎所有网络安全基准上，Titanium 都胜过 GPT-6.2 Astra、Gemini 4 Neon 和 Claude Mythos 5.2。\n\n• 在 ExploitBench PLUS 上，Titanium 得分 63.5%，Mythos 5.2 为 36.5%。\n\n• 五个独立研究团队在短短 48 小时内发现了 100 多个零日漏洞。\n\n• Google 自己的 Chrome 安全团队又发现了另外 140 个此前未知的漏洞。\n\n• Titanium 价格为每百万输入 token 6 美元、每百万输出 token 30 美元，是 Gemini 4 Neon 的两倍。\n\n• 只有获批合作伙伴才能通过 Fairwind Beacon 使用这款网络安全模型。Fairwind Beacon 是 Google 网络防御计划下的新层级。\n\n• 早期测试者、Seats.aero 的 Ian Carroll 表示，它的能力“远超其他实验室今天向安全研究人员提供的水平”。\n\n@theojaffee：我认为我们正在网络安全领域看到过去几个月在数学领域看到的那种跃升。\n\nAI 现在几分钟就能做到前几代模型根本做不到的事。\n\n“我认为这个模型以及其他类似模型会成为实验室的一大收入来源，因为这几乎就像买保险。每个人都会把它当作一笔账单来付，以防自己被黑客攻击。”",
+          "summary_zh": "MTS 视频解读 Gemini Titanium：称它 15 分钟找到其他 AI 智能体 370 多小时未发现的关键漏洞；ExploitBench PLUS 得分 63.5% 对 Mythos 5.2 的 36.5%；5 个研究团队 48 小时发现 100 多个零日，Chrome 团队另发现 140 个；定价为每百万输入/输出 token 6/30 美元，仅为 Fairwind Beacon 获批伙伴开放",
+          "relation_zh": "带视频并引用父帖的详细解读，补充了与其他模型的对比、定价和早期测试者评价；节目评论认为网络安全模型可能成为实验室的重要收入来源",
+          "metrics": {
+            "likes": 55,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 11,
+            "views": 4930
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1280,
+              "h": 720,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133358618951233536/vid/avc1/1280x720/Htrq9gVPt-ozrIy_.mp4?tag=16",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133358618951233536/img/NDRURgD-QRnguAiz.jpg",
+              "duration_ms": 341708
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/MTSlive/status/2133358805643825293/video/1",
+            "https://twitter.com/4783690002/status/2133231054593167371"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2133231054593167371",
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.413478+00:00"
+        },
+        {
+          "id": "2133392747755192692",
+          "url": "https://x.com/Henryyyyyy81/status/2133392747755192692",
+          "handle": "Henryyyyyy81",
+          "display_name": "Henry（AI搞钱版）",
+          "avatar": "https://pbs.twimg.com/profile_images/2117230956465790976/8mRQvIAb_normal.jpg",
+          "verified": true,
+          "followers": 1850,
+          "created_at": "2026-12-17T02:44:02.000Z",
+          "lang": "zh",
+          "text": "Google 发布了专门做网络安全的模型 Gemini Titanium，但不对所有人开放。\n\n它能找软件漏洞、测试漏洞能不能被利用，再写补丁修复。\nCNBC 报道，Google 旗下的 Wiz 用它 10 小时，找出了通用模型扫描 400 多个小时都没发现的漏洞。\n直接使用只给少数经过审核的合作伙伴，更多企业要通过 Wiz 的产品用到它。\n图：Google",
+          "text_zh": "Google 发布了专门做网络安全的模型 Gemini Titanium，但不对所有人开放。\n\n它能找软件漏洞、测试漏洞能不能被利用，再写补丁修复。\nCNBC 报道，Google 旗下的 Wiz 用它 10 小时，找出了通用模型扫描 400 多个小时都没发现的漏洞。\n直接使用只给少数经过审核的合作伙伴，更多企业要通过 Wiz 的产品用到它。\n图：Google",
+          "summary_zh": "中文博主介绍 Gemini Titanium 能找漏洞、测试可利用性并写补丁，但不对所有人开放；援引 CNBC 报道称 Google 旗下 Wiz 用它 10 小时找出通用模型扫描 400 多小时未发现的漏洞，更多企业需通过 Wiz 产品使用",
+          "relation_zh": "配图的中文梳理，补充了通过 Wiz 向企业提供能力的访问渠道；Wiz 测试时长的说法来自转述的 CNBC 报道",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 7
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1300,
+              "h": 731,
+              "alt": "Google 官方：Gemini Titanium 博客封面",
+              "orig": "https://pbs.twimg.com/media/HZtVZhlWcAAhpaw.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/Henryyyyyy81/status/2133392747755192692/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.413514+00:00"
+        }
+      ]
     },
     {
       "id": "2133291819282886742",
@@ -322,7 +459,145 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2133291624889458987",
+          "url": "https://x.com/sundarpichai/status/2133291624889458987",
+          "handle": "sundarpichai",
+          "display_name": "Sundar Pichai",
+          "avatar": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_normal.jpg",
+          "verified": true,
+          "followers": 11892747,
+          "created_at": "2026-12-16T20:02:12.000Z",
+          "lang": "en",
+          "text": "Some more major upgrades with two new live models out today: Gemini Live Duplex 1 and Gemini Live 1.\n\nThese models are advancing both the frontier of natural, real-time conversation and the production voice agents developers build at scale. Together they take #1 and #3 on the @ArtificialAnlys Speech-to-Speech Index.\n\nGemini Live 1 for production voice agents has better voice naturalness and higher multilingual task completion (88% on Tau-Bench 3.0 Voice), and we're bringing it to Gemini Live in the @GeminiApp so it can handle tasks while you talk and finish them after you hang up.\n\nGemini Live Duplex 1 is our new full-duplex model that can see, listen, and talk at the same time. Think out loud, interrupt naturally, and share your live camera or screen while it watches and responds - see the demo below!",
+          "text_zh": "今天还有更多重大升级：两款新的实时模型 Gemini Live Duplex 1 和 Gemini Live 1。\n\n这些模型既在推动自然、实时对话的前沿，也在推动开发者大规模构建的生产级语音智能体。两者在 @ArtificialAnlys 语音对话指数上分别位列第 1 和第 3。\n\n面向生产级语音智能体的 Gemini Live 1 语音更自然，多语言任务完成率更高（在 Tau-Bench 3.0 Voice 上达到 88%）；我们正把它引入 @GeminiApp 中的 Gemini Live，让它能在你说话时处理任务，并在你挂断后继续完成。\n\nGemini Live Duplex 1 是我们新的全双工模型，能同时看、听、说。你可以边想边说、自然地打断它，并分享实时摄像头画面或屏幕，它会一边观看一边回应——请看下面的演示！",
+          "summary_zh": "Sundar Pichai 发布 Gemini Live Duplex 1 和 Gemini Live 1：两者在 Artificial Analysis 语音对话指数上分列第 1 和第 3；Live 1 在 Tau-Bench 3.0 Voice 上多语言任务完成率 88%，将进入 Gemini App 的 Gemini Live；Duplex 1 能同时看、听、说",
+          "relation_zh": "Google CEO 的官方发布视频，与父帖同一时间发布，补充了基准排名和 Live 1 进入 Gemini App 的信息",
+          "metrics": {
+            "likes": 2594,
+            "retweets": 0,
+            "replies": 183,
+            "quotes": 89,
+            "bookmarks": 602,
+            "views": 292659
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133286611920314368/vid/avc1/1920x1080/yTEuGHajsD9HxsFE.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133286611920314368/img/sCrOEQ-QAuiqfRBb.jpg",
+              "duration_ms": 46671
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/sundarpichai/status/2133291624889458987/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.603345+00:00"
+        },
+        {
+          "id": "2133304653571924140",
+          "url": "https://x.com/dotey/status/2133304653571924140",
+          "handle": "dotey",
+          "display_name": "宝玉",
+          "avatar": "https://pbs.twimg.com/profile_images/561086911561736192/6_g58vEs_normal.jpeg",
+          "verified": true,
+          "followers": 276776,
+          "created_at": "2026-12-16T20:53:58.000Z",
+          "lang": "zh",
+          "text": "Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemini Live，免费用。Gemini Live Duplex 1 只在 AI Studio 和 API 里给开发者用，主要针对英语优化。\n\n【Duplex 1 能边听边说边看】\n\n现在的语音助手大多像对讲机：你说完它再说，你插一句“嗯”，它就停下来。Duplex 1 是 Google 的“全双工”模型，你边想边说、随口应一声，它会接着讲；你说话时它会回“嗯嗯”，发现你说错了会主动插话。\n\n开着摄像头时它边说边看，Google 演示里它看着人画海盗船，一路改猜测。OpenAI 的全双工模型 GPT-Live-1 9 月就开放了 API，但只收声音和文字，不看视频。\n\n【跑分领先，差距很小】\n\n第三方评测机构 Artificial Analysis 的语音对话综合榜上，Duplex 1 以 90.9 分第一，Live 1 以 89.6 分第三，第二是创业公司 Phonic 的 Phonic 1.1（90.2），GPT-Live-1 是 83.6。\n\nLive 1 在多语言客服任务测试 Tau-Bench 3.0 Voice 上完成 88.0%，上一代是 79.2%，比第二名只高 0.7 个百分点。\n\n【多少钱】\n\n两款在 Gemini API 都有免费层。Duplex 1 按连线时长收费，纯语音每分钟 0.09 美元，开视频 0.105 美元，后台思考另算，没人说话也照常计费。OpenAI 的 GPT-Live-1.1 每分钟 0.05 美元，Duplex 1 贵将近一倍。\n\nLive 1 单价和上一代 Gemini 4 Live 相同，新加了缓存，重复的上下文只收 5% 的钱。\n\n【普通用户】\n\n12 月 14 日 Google 宣布 Gemini Live 能边聊边办事、挂了电话接着干，当时说用的是 Gemini 4 Live，今天改称由 Live 1 驱动，正在 Android 和 iOS 推送。这些办事功能暂不含英国和欧洲经济区。\n\nOpenAI 两天前推出的 Skydive 也是“边说边看屏幕”，但它看到屏幕后会直接替你点鼠标、敲键盘操作 Mac，只给 Pro 和 Business Premium 用户。Duplex 1 能看你的屏幕和你讨论，不会动你的电脑；Gemini Live 办事则是通过 Gmail、日历、Docs 这些连接好的 Google 应用。\n\nTau-Bench 3.0 分数出自 Google 自己的图表，对比的还是 OpenAI 9 月的 GPT-Live-1。AA 的“对话节奏”分项上，Duplex 1（95.2%）反倒低于 Live 1 和搭配 Sol 的 GPT-Live-1。\n\n官方博客：https://t.co/wIsXhbkjQo\n\nhttps://t.co/lOA4Yjqk9V",
+          "text_zh": "Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemini Live，免费用。Gemini Live Duplex 1 只在 AI Studio 和 API 里给开发者用，主要针对英语优化。\n\n【Duplex 1 能边听边说边看】\n\n现在的语音助手大多像对讲机：你说完它再说，你插一句“嗯”，它就停下来。Duplex 1 是 Google 的“全双工”模型，你边想边说、随口应一声，它会接着讲；你说话时它会回“嗯嗯”，发现你说错了会主动插话。\n\n开着摄像头时它边说边看，Google 演示里它看着人画海盗船，一路改猜测。OpenAI 的全双工模型 GPT-Live-1 9 月就开放了 API，但只收声音和文字，不看视频。\n\n【跑分领先，差距很小】\n\n第三方评测机构 Artificial Analysis 的语音对话综合榜上，Duplex 1 以 90.9 分第一，Live 1 以 89.6 分第三，第二是创业公司 Phonic 的 Phonic 1.1（90.2），GPT-Live-1 是 83.6。\n\nLive 1 在多语言客服任务测试 Tau-Bench 3.0 Voice 上完成 88.0%，上一代是 79.2%，比第二名只高 0.7 个百分点。\n\n【多少钱】\n\n两款在 Gemini API 都有免费层。Duplex 1 按连线时长收费，纯语音每分钟 0.09 美元，开视频 0.105 美元，后台思考另算，没人说话也照常计费。OpenAI 的 GPT-Live-1.1 每分钟 0.05 美元，Duplex 1 贵将近一倍。\n\nLive 1 单价和上一代 Gemini 4 Live 相同，新加了缓存，重复的上下文只收 5% 的钱。\n\n【普通用户】\n\n12 月 14 日 Google 宣布 Gemini Live 能边聊边办事、挂了电话接着干，当时说用的是 Gemini 4 Live，今天改称由 Live 1 驱动，正在 Android 和 iOS 推送。这些办事功能暂不含英国和欧洲经济区。\n\nOpenAI 两天前推出的 Skydive 也是“边说边看屏幕”，但它看到屏幕后会直接替你点鼠标、敲键盘操作 Mac，只给 Pro 和 Business Premium 用户。Duplex 1 能看你的屏幕和你讨论，不会动你的电脑；Gemini Live 办事则是通过 Gmail、日历、Docs 这些连接好的 Google 应用。\n\nTau-Bench 3.0 分数出自 Google 自己的图表，对比的还是 OpenAI 9 月的 GPT-Live-1。AA 的“对话节奏”分项上，Duplex 1（95.2%）反倒低于 Live 1 和搭配 Sol 的 GPT-Live-1。\n\n官方博客：https://t.co/wIsXhbkjQo\n\nhttps://t.co/lOA4Yjqk9V",
+          "summary_zh": "宝玉详解两款模型：Live 1 面向语音 Agent、支持 70 多种语言、已进入 Gemini App 手机版；Duplex 1 只在 AI Studio 和 API 提供，能边听边说边看；列出 AA 语音对话榜 Duplex 1 第 1、Live 1 第 3，Duplex 1 纯语音每分钟 0.09 美元，并对比 OpenAI GPT-Live-1 和 Skydive",
+          "relation_zh": "带视频的中文深度梳理，补充了价格、可用范围、与竞品的对比，也指出部分跑分来自 Google 自家图表",
+          "metrics": {
+            "likes": 53,
+            "retweets": 0,
+            "replies": 28,
+            "quotes": 5,
+            "bookmarks": 41,
+            "views": 10689
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133289685992755200/vid/avc1/1920x1080/-kMBaKIH6Rse-foL.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133289685992755200/img/AITlI1OT4He3FWpu.jpg",
+              "duration_ms": 32933
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/OfficialLoganK/status/2133291819282886742/video/1",
+            "https://twitter.com/sundarpichai/status/2133291624889458987"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2133291624889458987",
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.603412+00:00"
+        },
+        {
+          "id": "2133342827539308708",
+          "url": "https://x.com/minchoi/status/2133342827539308708",
+          "handle": "minchoi",
+          "display_name": "Min Choi",
+          "avatar": "https://pbs.twimg.com/profile_images/1638359113221517312/CBZaJFyA_normal.jpg",
+          "verified": true,
+          "followers": 393726,
+          "created_at": "2026-12-16T23:25:40.000Z",
+          "lang": "en",
+          "text": "AI can now see, listen, and talk at the same time 🤯\n\nGemini Live Duplex 1 watched a pirate ship sketch take shape and kept updating its guesses while it talked. https://t.co/t8ENxdNPnB",
+          "text_zh": "AI 现在能同时看、听、说了 🤯\n\nGemini Live Duplex 1 看着一幅海盗船素描逐渐成形，一边说话一边不断更新自己的猜测。",
+          "summary_zh": "Min Choi 分享演示：Gemini Live Duplex 1 看着一幅海盗船素描逐渐成形，一边说话一边不断更新自己的猜测",
+          "relation_zh": "带演示视频，直观展示 Duplex 1 同时看、听、说的能力",
+          "metrics": {
+            "likes": 29,
+            "retweets": 0,
+            "replies": 18,
+            "quotes": 0,
+            "bookmarks": 5,
+            "views": 3536
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133342648911990784/vid/avc1/1920x1080/Y0yBvTzyWrzlHCtL.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133342648911990784/img/nD5CTcUY_lups3m-.jpg",
+              "duration_ms": 23105
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/minchoi/status/2133342827539308708/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.603445+00:00"
+        }
+      ]
     },
     {
       "id": "2133323393197887676",
@@ -1392,7 +1667,145 @@
       "is_article": false,
       "external_url": "https://twitter.com/i/status/2133244707798941904",
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2133331439680700451",
+          "url": "https://x.com/theinformation/status/2133331439680700451",
+          "handle": "theinformation",
+          "display_name": "The Information",
+          "avatar": "https://pbs.twimg.com/profile_images/1747484907163516928/d_K3Z_hH_normal.jpg",
+          "verified": true,
+          "followers": 1651828,
+          "created_at": "2026-12-16T22:40:25.000Z",
+          "lang": "en",
+          "text": "Exclusive: OpenAI's IPO could come sooner than you think. \n\nSome OpenAI executives have discussed making the company's IPO filing public as early as February, which could set up a listing this spring.\n\nFull story from @validapau: https://t.co/70JOixOjLy https://t.co/2B2FWV0BRH",
+          "text_zh": "独家：OpenAI 的 IPO 可能比你想象的来得更早。\n\n一些 OpenAI 高管讨论过最早在 2 月公开公司的 IPO 申报文件，这可能为今年春季上市做好铺垫。\n\n@validapau 的完整报道：https://t.co/70JOixOjLy https://t.co/2B2FWV0BRH",
+          "summary_zh": "The Information 发布视频称 OpenAI 的 IPO 可能比想象中更早：一些高管讨论过最早在 2 月公开 IPO 申报文件，可能为今年春季上市铺路",
+          "relation_zh": "报道方 The Information 自己发布的视频，是父帖所引报道的来源",
+          "metrics": {
+            "likes": 10,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 2,
+            "views": 5159
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1920,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133331386584985600/vid/avc1/1080x1920/Oha2RKuHF0VhrTZj.mp4?tag=16",
+              "poster": "https://pbs.twimg.com/media/HZsdo3RWAAArrVu.jpg",
+              "duration_ms": 80700
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo",
+            "https://x.com/theinformation/status/2133331439680700451/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "validapau"
+          ],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.565806+00:00"
+        },
+        {
+          "id": "2133325043144831151",
+          "url": "https://x.com/rohanpaul_ai/status/2133325043144831151",
+          "handle": "rohanpaul_ai",
+          "display_name": "Rohan Paul",
+          "avatar": "https://pbs.twimg.com/profile_images/1816185267037859840/Fd18CH0v_normal.jpg",
+          "verified": true,
+          "followers": 162983,
+          "created_at": "2026-12-16T22:15:00.000Z",
+          "lang": "en",
+          "text": "OpenAI executives have discussed filing publicly for an IPO as early as late February, which could put its shares on the market by spring.\n\nper The Information https://t.co/6Ory1OPr1Z",
+          "text_zh": "OpenAI 高管讨论过最早在 2 月下旬公开提交 IPO 申报文件，这可能让其股票在春季上市。\n\n据 The Information https://t.co/6Ory1OPr1Z",
+          "summary_zh": "Rohan Paul 转述 The Information：OpenAI 高管讨论过最早在 2 月下旬公开提交 IPO 申报文件，可能让其股票在春季上市",
+          "relation_zh": "配图转述同一报道，与父帖所述时间线一致",
+          "metrics": {
+            "likes": 9,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 2047
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 695,
+              "h": 694,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZsT31Ha8AAZ9CU.png",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/rohanpaul_ai/status/2133325043144831151/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.565868+00:00"
+        },
+        {
+          "id": "2133385441621524785",
+          "url": "https://x.com/leo114119/status/2133385441621524785",
+          "handle": "leo114119",
+          "display_name": "LeoChenX",
+          "avatar": "https://pbs.twimg.com/profile_images/2097524411033100288/TICgviAl_normal.jpg",
+          "verified": true,
+          "followers": 15851,
+          "created_at": "2026-12-17T02:15:00.000Z",
+          "lang": "zh",
+          "text": "OpenAI 终于坐不住要重启 IPO 了，还要按 1.25 万亿美元估值再融 200 亿！\n\n今年 6 月 OpenAI 和 Anthropic 都秘密递了上市申请，结果 Anthropic 11 月先敲钟，OpenAI 看到市场反应热烈，也决定重新推进上市。\n\n不过上市前账面压力不小，据《华尔街日报》和彭博社报道，受 GPT-6.2 Astra 反响平淡拖累，OpenAI 11 月几乎全线没完成营收目标，年化收入横盘在约 500 亿美元，比内部预期低了 20%。\n\n为了把上市前的财报做漂亮，公司内部已经要求全员从拉新转向冲短期收入，既指望新发的 GPT-6.3 Astra 拉动增长，又在猛推企业编程工具、网络安全定制模型和 ChatGPT 广告。\n\n怪不得最近动作这么密，全是为了冲刺 IPO 啊。。",
+          "text_zh": "OpenAI 终于坐不住要重启 IPO 了，还要按 1.25 万亿美元估值再融 200 亿！\n\n今年 6 月 OpenAI 和 Anthropic 都秘密递了上市申请，结果 Anthropic 11 月先敲钟，OpenAI 看到市场反应热烈，也决定重新推进上市。\n\n不过上市前账面压力不小，据《华尔街日报》和彭博社报道，受 GPT-6.2 Astra 反响平淡拖累，OpenAI 11 月几乎全线没完成营收目标，年化收入横盘在约 500 亿美元，比内部预期低了 20%。\n\n为了把上市前的财报做漂亮，公司内部已经要求全员从拉新转向冲短期收入，既指望新发的 GPT-6.3 Astra 拉动增长，又在猛推企业编程工具、网络安全定制模型和 ChatGPT 广告。\n\n怪不得最近动作这么密，全是为了冲刺 IPO 啊。。",
+          "summary_zh": "LeoChenX 称 OpenAI 要重启 IPO，并按 1.25 万亿美元估值再融 200 亿；回顾今年 6 月两家秘密递交申请、Anthropic 11 月上市；援引 WSJ 和彭博称 OpenAI 11 月几乎全线未完成营收目标、年化收入约 500 亿美元，内部要求转向冲短期收入",
+          "relation_zh": "配图的中文背景分析，补充了上市前的营收压力与内部调整；其中营收数据来自其转述的报道，未经独立核实",
+          "metrics": {
+            "likes": 13,
+            "retweets": 0,
+            "replies": 8,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 688
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 871,
+              "h": 670,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZs7xp3bQAA772F.png",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/leo114119/status/2133385441621524785/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.565900+00:00"
+        }
+      ]
     },
     {
       "id": "2133158949096665401",
@@ -1803,7 +2216,156 @@
       "note_tweet": {
         "text": "Kling 4.5 Preview is now officially available to all creators worldwide!\n\nJump into Kling on the web or desktop and explore what's possible. You can also connect via MCP, CLI or plugins to take your creative workflow even further.\n\nComing soon to the Kling mobile app. Stay tuned! \n\nPlus, enjoy up to 50% off Kling 4.5 Preview for subscribers during the launch offer, through Dec 21, 2026 (UTC−8). Starting at just $0.014/s.\n\nStart creating today!"
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2133343944448860565",
+          "url": "https://x.com/tetumemo/status/2133343944448860565",
+          "handle": "tetumemo",
+          "display_name": "テツメモ｜AI図解×検証｜Newsletter",
+          "avatar": "https://pbs.twimg.com/profile_images/1740572915685584896/7nsuwNFv_normal.jpg",
+          "verified": true,
+          "followers": 53977,
+          "created_at": "2026-12-16T23:30:06.000Z",
+          "lang": "ja",
+          "text": "📝Kling 4.5 Previewが、全クリエイター向けに正式公開された\nhttps://t.co/7qZuIrH1Ii\n\n短いカットをつないで1本に仕上げる手間にうんざりしていた人へ。1回の生成で最長45秒まで作れる動画モデルが、誰でも触れる場所に出てきた\n\n入口はWebとデスクトップ。MCPやCLI、プラグインからもつなげる。モバイルアプリは近日公開になる\n・1回の生成は3〜45秒で、前の版の上限は30秒だった\n・台詞と音楽、効果音まで同じ生成で付く。台詞は26言語に対応\n・下書きモードは1秒0.014ドルから試せる\n\n加入者向けの最大50%オフは12月21日まで。加入者だけの先行公開から、2日での全員開放になった\n\nhttps://t.co/E32O38DUhk",
+          "text_zh": "📝Kling 4.5 Preview 已正式面向所有创作者开放\nhttps://t.co/7qZuIrH1Ii\n\n如果你已经厌倦了把短片段拼接成一条完整视频的麻烦：一个单次生成最长可达 45 秒的视频模型，现在来到了任何人都能使用的地方\n\n入口是网页端和桌面端。也可以通过 MCP、CLI、插件接入。移动应用将于近日推出\n・单次生成时长为 3～45 秒，上一版的上限是 30 秒\n・台词、音乐、音效都在同一次生成中附带。台词支持 26 种语言\n・草稿模式最低每秒 0.014 美元即可试用\n\n面向订阅用户的最高五折优惠持续到 12 月 21 日。从仅面向订阅用户的抢先发布，到向所有人开放，只用了 2 天",
+          "summary_zh": "日本博主介绍 Kling 4.5 Preview 正式向所有创作者开放：网页和桌面端可用，支持 MCP、CLI、插件，移动应用近日推出；单次 3～45 秒（上一版上限 30 秒），台词支持 26 种语言，草稿模式每秒 0.014 美元起，订阅用户最高五折到 12 月 21 日",
+          "relation_zh": "带图片和视频并引用父帖的日文梳理，补充了与上一版时长上限的对比和台词语言数",
+          "metrics": {
+            "likes": 3,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 4,
+            "views": 1217
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 900,
+              "h": 1600,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZspAy6bcAAwmE4.jpg",
+              "src": null
+            },
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133124082765799424/vid/avc1/2560x1440/XcisVfBHvV-Oes5t.mp4",
+              "poster": "https://pbs.twimg.com/media/HZpjGo-WIAA14MS.jpg",
+              "duration_ms": 49133
+            }
+          ],
+          "media_types": [
+            "photo",
+            "video"
+          ],
+          "links": [
+            "https://x.com/Kling_ai/status/2133128956073120079/video/1",
+            "https://x.com/Kling_ai/status/2133128956073120079/video/1",
+            "https://x.com/tetumemo/status/2133343944448860565/photo/1",
+            "https://twitter.com/1799294856822673408/status/2133128956073120079"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2133128956073120079",
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.527355+00:00"
+        },
+        {
+          "id": "2133381666521395454",
+          "url": "https://x.com/KalinJunYAI/status/2133381666521395454",
+          "handle": "KalinJunYAI",
+          "display_name": "Kalin | AI builds & gotchas",
+          "avatar": "https://pbs.twimg.com/profile_images/2093660551486517248/uglSLEXN_normal.jpg",
+          "verified": true,
+          "followers": 2623,
+          "created_at": "2026-12-17T02:00:00.000Z",
+          "lang": "zh",
+          "text": "可灵 4.5 Preview 从 12 月 16 日起对所有创作者开放了。\n\n12 月 14 日刚发布时只有订阅用户能用，现在网页和桌面端都行，手机 App 官方说稍后上线。\n\n没订阅的话可以免费生成 480p 的草稿版，不过每次生成还是会扣账户里的积分，生成前最好看一眼余额。\n\n网页里这个模型目前只能用关键帧模式，可以只写文字，也可以给首帧，或者同时给首帧和尾帧。\n\n订阅用户到 12 月 21 日美西时间之前，用 4.5 Preview 最多能打五折。",
+          "text_zh": "可灵 4.5 Preview 从 12 月 16 日起对所有创作者开放了。\n\n12 月 14 日刚发布时只有订阅用户能用，现在网页和桌面端都行，手机 App 官方说稍后上线。\n\n没订阅的话可以免费生成 480p 的草稿版，不过每次生成还是会扣账户里的积分，生成前最好看一眼余额。\n\n网页里这个模型目前只能用关键帧模式，可以只写文字，也可以给首帧，或者同时给首帧和尾帧。\n\n订阅用户到 12 月 21 日美西时间之前，用 4.5 Preview 最多能打五折。",
+          "summary_zh": "中文博主介绍可灵 4.5 Preview 自 12 月 16 日起对所有创作者开放；非订阅用户可免费生成 480p 草稿但会扣积分；网页端目前只能用关键帧模式，可只写文字、给首帧或同时给首尾帧；订阅用户五折优惠到 12 月 21 日美西时间",
+          "relation_zh": "带视频的中文上手说明，补充了非订阅用户的积分消耗和网页端可用的生成模式",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 13
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133221665198755840/vid/avc1/1920x1080/nIkyxQ-huLbtiYsA.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133221665198755840/img/HOADd_RZGs_PaYmH.jpg",
+              "duration_ms": 49152
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/KalinJunYAI/status/2133381666521395454/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.527424+00:00"
+        },
+        {
+          "id": "2133165696431374419",
+          "url": "https://x.com/aiwithleo1/status/2133165696431374419",
+          "handle": "aiwithleo1",
+          "display_name": "Leo Ai",
+          "avatar": "https://pbs.twimg.com/profile_images/2121959569488478208/ZKTNAnf4_normal.jpg",
+          "verified": true,
+          "followers": 13652,
+          "created_at": "2026-12-16T11:41:48.000Z",
+          "lang": "en",
+          "text": "Kling 4.5 Preview DID NOT COME HERE TO PLAY.\nThe combination is what makes it interesting: more convincing character performances, dynamic camera work, and action sequences that don't lose their momentum.\nWhat's exciting is how these capabilities work together. Longer generations give stories more room to develop, improved performances make characters more believable, and intentional camera movements help tie everything together. It's starting to feel like a more complete filmmaking workflow rather than just another AI video generator.\nAnd the pricing makes it even more attractive. During the promotional period, Kling AI starts at just $0.014/s for 480p and $0.072/s for 1080p, compared to Seedance 2.5's $0.076/s and $0.407/s respectively.\nSeedance 2.5 has some real competition on its hands now.\nAnd this is still Preview. The full version release could be a whole different story.",
+          "text_zh": "Kling 4.5 Preview 可不是来走过场的。\n让它有意思的是这些能力的组合：更有说服力的角色表演、动态的镜头运动，以及不会失去冲劲的动作场面。\n令人兴奋的是这些能力如何协同发挥作用。更长的生成让故事有更多展开空间，更好的表演让角色更可信，有意图的镜头运动则帮助把一切串联起来。它开始让人感觉像一套更完整的电影制作流程，而不只是又一个 AI 视频生成器。\n价格也让它更具吸引力。促销期间，Kling AI 480p 低至每秒 0.014 美元、1080p 每秒 0.072 美元，而 Seedance 2.5 分别为每秒 0.076 美元和 0.407 美元。\nSeedance 2.5 现在遇到了真正的竞争对手。\n而且这还只是 Preview。正式版发布可能会完全是另一番景象。",
+          "summary_zh": "Leo Ai 展示 Kling 4.5 Preview 的生成效果，称其角色表演更可信、镜头更动态、动作场面更连贯；并比较促销价：Kling 480p/1080p 每秒 0.014/0.072 美元，Seedance 2.5 为 0.076/0.407 美元",
+          "relation_zh": "带视频的效果展示与价格对比，说明全面开放后 Kling 4.5 Preview 的创作表现和促销定价；价格为其帖中所述",
+          "metrics": {
+            "likes": 202,
+            "retweets": 0,
+            "replies": 75,
+            "quotes": 1,
+            "bookmarks": 55,
+            "views": 49469
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1440,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133165595671896064/vid/avc1/1080x1440/BQfnPSaDvPTTMBaZ.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133165595671896064/img/lLdDXW7s1xwPCXgi.jpg",
+              "duration_ms": 20085
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/aiwithleo1/status/2133165696431374419/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.527458+00:00"
+        }
+      ]
     },
     {
       "id": "2133234946948960475",
@@ -1944,7 +2506,146 @@
       "is_article": false,
       "external_url": "https://twitter.com/physical_int/status/2133217799464165405",
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2133217799464165405",
+          "url": "https://x.com/physical_int/status/2133217799464165405",
+          "handle": "physical_int",
+          "display_name": "Physical Intelligence",
+          "avatar": "https://pbs.twimg.com/profile_images/1851742218887008256/gpCSC4VP_normal.png",
+          "verified": true,
+          "followers": 63575,
+          "created_at": "2026-12-16T15:08:51.000Z",
+          "lang": "en",
+          "text": "Introducing π₁: an action-native multi-modal model that follows complex prompts with dexterity and precision!\n\nπ₁ completes tasks that are longer and much more complex, while reasoning at multiple levels.\n\nWatch it cook a dish, unload groceries, and make wire harnesses! https://t.co/ltqngT0FiB",
+          "text_zh": "隆重介绍 π₁：一个动作原生的多模态模型，能灵巧、精准地执行复杂提示！\n\nπ₁ 能完成更长、复杂得多的任务，同时进行多层次推理。\n\n看它做一道菜、卸下采购的食杂、制作线束！",
+          "summary_zh": "Physical Intelligence 官方发布动作原生多模态模型 π₁，称它能灵巧、精准地执行复杂提示，完成更长、更复杂的任务并做多层次推理，演示了做菜、卸食杂和制作线束",
+          "relation_zh": "父帖引用的正是这条官方发布视频，提供 π₁ 的原始演示",
+          "metrics": {
+            "likes": 9876,
+            "retweets": 0,
+            "replies": 287,
+            "quotes": 643,
+            "bookmarks": 4138,
+            "views": 1164428
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 607,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133217722565820416/vid/avc1/2560x1440/1a66wsQDYlJ2mQVp.mp4",
+              "poster": "https://pbs.twimg.com/media/HZq3flpbUAA7dY5.jpg",
+              "duration_ms": 201910
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/physical_int/status/2133217799464165405/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.490493+00:00"
+        },
+        {
+          "id": "2133386549220040799",
+          "url": "https://x.com/real404world/status/2133386549220040799",
+          "handle": "real404world",
+          "display_name": "Real404",
+          "avatar": "https://pbs.twimg.com/profile_images/2102216136435924992/YtVz03KI_normal.jpg",
+          "verified": true,
+          "followers": 7125,
+          "created_at": "2026-12-17T02:19:24.000Z",
+          "lang": "zh",
+          "text": "机器人AI的进化速度也开始离谱了！\n\n12月16日，出现了新一代机器人AI模型 π₁\n\n机器人在复杂任务测试中的作业时长，从39秒提升到了6分53秒，是之前的10.6倍\n\n这次官方演示的场景很牛：\n\n在一个从未见过的厨房里，用陌生的食材完成烹饪\n\n自己调整咖啡研磨机，制作意式浓缩咖啡\n\n甚至能拿着电烙铁焊接、组装线束\n\n以前的机器人擅长执行单个动作\n\n现在的机器人，已经开始尝试按照指令，自己把一整件复杂的事情从头做到尾\n\n这才过了8个月啊！ https://t.co/skwvZPVgj6",
+          "text_zh": "机器人AI的进化速度也开始离谱了！\n\n12月16日，出现了新一代机器人AI模型 π₁\n\n机器人在复杂任务测试中的作业时长，从39秒提升到了6分53秒，是之前的10.6倍\n\n这次官方演示的场景很牛：\n\n在一个从未见过的厨房里，用陌生的食材完成烹饪\n\n自己调整咖啡研磨机，制作意式浓缩咖啡\n\n甚至能拿着电烙铁焊接、组装线束\n\n以前的机器人擅长执行单个动作\n\n现在的机器人，已经开始尝试按照指令，自己把一整件复杂的事情从头做到尾\n\n这才过了8个月啊！ https://t.co/skwvZPVgj6",
+          "summary_zh": "中文视频梳理 π₁：复杂任务测试中的作业时长从 39 秒提升到 6 分 53 秒（10.6 倍）；演示包括在陌生厨房用陌生食材烹饪、自己调整咖啡研磨机制作浓缩咖啡、用电烙铁焊接组装线束，认为机器人开始能按指令把一整件复杂事情从头做到尾",
+          "relation_zh": "带官方演示视频的中文解读，概括了任务时长提升和演示场景",
+          "metrics": {
+            "likes": 5,
+            "retweets": 0,
+            "replies": 9,
+            "quotes": 0,
+            "bookmarks": 2,
+            "views": 113
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 607,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133217722565820416/vid/avc1/2560x1440/1a66wsQDYlJ2mQVp.mp4",
+              "poster": "https://pbs.twimg.com/media/HZq3flpbUAA7dY5.jpg",
+              "duration_ms": 201910
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/physical_int/status/2133217799464165405/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.490561+00:00"
+        },
+        {
+          "id": "2133288139401900231",
+          "url": "https://x.com/XRoboHub/status/2133288139401900231",
+          "handle": "XRoboHub",
+          "display_name": "RoboHub🤖",
+          "avatar": "https://pbs.twimg.com/profile_images/1933947994971500544/E5k65Qu__normal.jpg",
+          "verified": true,
+          "followers": 24645,
+          "created_at": "2026-12-16T19:48:21.000Z",
+          "lang": "en",
+          "text": "Physical Intelligence just unveiled π₁, a robot foundation model with an 8B backbone that beat GPT-6.2 Astra and Fable 5.2 by more than 10x on PI’s physical task horizon benchmark.\n\nWith its earlier models, @physical_int started with a vision-language model and taught it to control robots. With π₁, robot actions are part of pretraining alongside images, video, and language from day one.\n\nIn tests covering more than 300 prompts, π₁ reached a physical task horizon of 6 minutes and 53 seconds, up from 39 seconds for π₀.₇ just eight months ago.\n\nGPT-6.2 Astra came in at 32 seconds. Fable 5.2 managed 20.\n\nPI timed expert operators performing each task remotely, then estimated the task length at which each model could complete 50% of the steps. Both frontier models understood the instructions well, but small errors in fine motor control quickly added up.\n\nπ₁ can even control robots it never saw during training.\n\nOn a FANUC industrial arm and a Dexmate mobile manipulator, average task progress jumped from 31% with π₀.₇ to 95% with π₁, with no additional training on either platform.\n\nEarly demos include assembling custom wire harnesses and dialing in espresso grinders. In an apartment it had never seen, π₁ also tackled household tasks lasting up to 30 minutes, from unpacking groceries to preparing dinner and putting away laundry.",
+          "text_zh": "Physical Intelligence 刚刚发布 π₁，这是一个以 8B 为骨干的机器人基础模型，在 PI 的物理任务时域（physical task horizon）基准上，以超过 10 倍的优势胜过 GPT-6.2 Astra 和 Fable 5.2。\n\n在早期模型中，@physical_int 从一个视觉语言模型出发，再教它控制机器人。而在 π₁ 中，机器人动作从第一天起就和图像、视频、语言一起参与预训练。\n\n在覆盖 300 多条提示的测试中，π₁ 的物理任务时域达到 6 分 53 秒，而仅仅 8 个月前的 π₀.₇ 为 39 秒。\n\nGPT-6.2 Astra 为 32 秒，Fable 5.2 为 20 秒。\n\nPI 先给专家操作员遥操作完成每项任务计时，再估算各模型能完成 50% 步骤时所对应的任务长度。两个前沿模型都能很好地理解指令，但精细动作控制上的小错误很快就会累积。\n\nπ₁ 甚至能控制训练期间从未见过的机器人。\n\n在一台 FANUC 工业机械臂和一台 Dexmate 移动操作机器人上，无需在任一平台上额外训练，平均任务进度就从 π₀.₇ 的 31% 跃升到 π₁ 的 95%。\n\n早期演示包括组装定制线束和调校意式咖啡研磨机。在一间它从未见过的公寓里，π₁ 还完成了长达 30 分钟的家务任务，从拆放采购的食品杂货，到准备晚餐、收纳衣物。",
+          "summary_zh": "RoboHub 视频介绍 π₁：8B 骨干，物理任务时域 6 分 53 秒，π₀.₇ 为 39 秒，GPT-6.2 Astra 32 秒、Fable 5.2 20 秒；在未见过的 FANUC 机械臂和 Dexmate 移动操作机器人上零额外训练，平均任务进度从 31% 升至 95%；陌生公寓中完成最长 30 分钟的家务",
+          "relation_zh": "带视频的英文分析，补充了跨本体零样本泛化数据和任务时域的计算方式",
+          "metrics": {
+            "likes": 59,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 1,
+            "bookmarks": 7,
+            "views": 1801
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133286575543083009/vid/avc1/1920x1080/8J8PwTCUv8L6wuxH.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133286575543083009/img/XlCoI_LdlA6856eV.jpg",
+              "duration_ms": 57223
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/XRoboHub/status/2133288139401900231/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "physical_int"
+          ],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.490592+00:00"
+        }
+      ]
     },
     {
       "id": "2133268232807358505",
@@ -7011,7 +7712,118 @@
       "is_article": false,
       "external_url": "https://twitter.com/gaocegege/status/2133105251935007214",
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2133166109977370763",
+          "url": "https://x.com/seekskyworld/status/2133166109977370763",
+          "handle": "seekskyworld",
+          "display_name": "seeksky",
+          "avatar": "https://pbs.twimg.com/profile_images/2023248285734232064/CnMLJe8r_normal.jpg",
+          "verified": true,
+          "followers": 74,
+          "created_at": "2026-12-16T11:43:27.000Z",
+          "lang": "zh",
+          "text": "ChatGPT的Skydive与传统Computer Use究竟有何不同？每秒30帧，却还是会点错？从截图式循环到实时交互，深度拆解桌面画面、服务端推理与动作执行。 https://t.co/DrfMoyVOAN",
+          "text_zh": "ChatGPT的Skydive与传统Computer Use究竟有何不同？每秒30帧，却还是会点错？从截图式循环到实时交互，深度拆解桌面画面、服务端推理与动作执行。 https://t.co/DrfMoyVOAN",
+          "summary_zh": "seeksky 发布约 11 分钟的视频，对比 ChatGPT 的 Skydive 与传统 Computer Use 的不同：从截图式循环到实时交互，拆解桌面画面、服务端推理与动作执行，并提出每秒 30 帧却仍会点错的问题",
+          "relation_zh": "带长视频的中文技术拆解，与父帖推荐的文章同属 Skydive 实现原理的讨论",
+          "metrics": {
+            "likes": 3,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 289
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133165831781785600/vid/avc1/1920x1080/CgG2pbJ71R4_H6PZ.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133165831781785600/img/C5Urfr7HDe-ljEH3.jpg",
+              "duration_ms": 686400
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/seekskyworld/status/2133166109977370763/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.452425+00:00"
+        },
+        {
+          "id": "2133238222394163326",
+          "url": "https://x.com/laopai1990/status/2133238222394163326",
+          "handle": "laopai1990",
+          "display_name": "Patrick 老派",
+          "avatar": "https://pbs.twimg.com/profile_images/2095124535431573504/BB6w8pY1_normal.jpg",
+          "verified": true,
+          "followers": 7575,
+          "created_at": "2026-12-16T16:30:00.000Z",
+          "lang": "zh",
+          "text": "卧槽，终于有人说清楚为什么 Skydive 能比传统 Computer Use 快这么多了！！！\n\n有开发者直接逆向拆解了 OpenAI 的本地程序。\n\n传统方案：\n\n截图 → 上传 → 推理 → 执行 → 再截图。\n\nSkydive 则持续向模型传输桌面画面，结合实时音频、无障碍树和流式操作指令，\n\n甚至连人类突然抢回鼠标、AI 点击坐标过期这些问题，都有专门的处理机制。\n\n同一个模型，操作响应速度最高提升26倍！\n\n又一个证明 Harness Engineering 有多重要的案例了。\n\nhttps://t.co/1ilT3JjrX7",
+          "text_zh": "卧槽，终于有人说清楚为什么 Skydive 能比传统 Computer Use 快这么多了！！！\n\n有开发者直接逆向拆解了 OpenAI 的本地程序。\n\n传统方案：\n\n截图 → 上传 → 推理 → 执行 → 再截图。\n\nSkydive 则持续向模型传输桌面画面，结合实时音频、无障碍树和流式操作指令，\n\n甚至连人类突然抢回鼠标、AI 点击坐标过期这些问题，都有专门的处理机制。\n\n同一个模型，操作响应速度最高提升26倍！\n\n又一个证明 Harness Engineering 有多重要的案例了。\n\nhttps://t.co/1ilT3JjrX7",
+          "summary_zh": "老派推荐 gaocegege 对 OpenAI 本地程序的逆向拆解：传统方案是截图→上传→推理→执行→再截图，Skydive 则持续传输桌面画面，结合实时音频、无障碍树和流式操作指令，并专门处理人类抢回鼠标、点击坐标过期等问题，同一模型下操作响应最高提升 26 倍",
+          "relation_zh": "直接链接父帖推荐的同一篇文章（gaocegege 的《Codex 里的 Skydive 是如何实现桌面端 Computer Use 的》），概述了文中的核心技术点",
+          "metrics": {
+            "likes": 15,
+            "retweets": 5,
+            "replies": 7,
+            "quotes": 0,
+            "bookmarks": 8,
+            "views": 1690
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.452489+00:00"
+        },
+        {
+          "id": "2133105251935007214",
+          "url": "https://x.com/gaocegege/status/2133105251935007214",
+          "handle": "gaocegege",
+          "display_name": "Ce Gao",
+          "avatar": "https://pbs.twimg.com/profile_images/750222290780983297/ij6IW73y_normal.jpg",
+          "verified": true,
+          "followers": 8272,
+          "created_at": "2026-12-16T07:41:37.000Z",
+          "lang": "zxx",
+          "text": "https://t.co/X71xzXTQUT",
+          "text_zh": "https://t.co/X71xzXTQUT",
+          "summary_zh": "gaocegege 发布博客《Codex 里的 Skydive 是如何实现桌面端 Computer Use 的》，链接简介称文章基于对 Codex 桌面端内置 Skydive 的静态逆向分析，梳理其三进程架构、realtime/sd WebRTC 链路、多屏拼接与 AX 树、共享控制以及本地 SQLite 存储实现",
+          "relation_zh": "父帖推荐阅读的正是这篇原文，是父帖所讨论内容的来源",
+          "metrics": {
+            "likes": 267,
+            "retweets": 42,
+            "replies": 9,
+            "quotes": 6,
+            "bookmarks": 492,
+            "views": 48896
+          },
+          "media": [],
+          "media_types": [],
+          "links": [
+            "https://gaocegege.com/Blog/genai/codex-skydive"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-17T03:01:06.452518+00:00"
+        }
+      ]
     },
     {
       "id": "2133214464950321630",
