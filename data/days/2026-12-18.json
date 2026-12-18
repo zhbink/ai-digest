@@ -127,7 +127,147 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2133603274955628700",
+          "url": "https://x.com/victormustar/status/2133603274955628700",
+          "handle": "victormustar",
+          "display_name": "Victor M",
+          "avatar": "https://pbs.twimg.com/profile_images/1099983311101984768/p7dZK4S__normal.jpg",
+          "verified": true,
+          "followers": 34061,
+          "created_at": "2026-12-17T16:40:35.000Z",
+          "lang": "en",
+          "text": "🚨 Mistral 5 Nano is available on Hugging Face!\n\nScores 35.7 on the AA Intelligence Index with just 6.7B active parameters...\n\nFor comparison 👇\n> Amazon Ergo (AA: 38) but 1.1T / 55B active\n> Tencent Hy4 (35) but 770B / 49B active\n> Claude Haiku 5.5 Max (37) but ???\n\n...Nano is just 95B/7B active 👀 Local intelligence achieved? are we back?",
+          "text_zh": "🚨 Mistral 5 Nano 已在 Hugging Face 上线！\n\n仅用 67 亿激活参数，就在 AA 智能指数上拿到 35.7 分……\n\n对比一下 👇\n> Amazon Ergo（AA：38），但总参 1.1 万亿 / 激活 550 亿\n> 腾讯 Hy4（35），但总参 7700 亿 / 激活 490 亿\n> Claude Haiku 5.5 Max（37），但 ???\n\n……Nano 只有 950 亿 / 70 亿激活 👀 本地智能实现了？我们回来了吗？",
+          "summary_zh": "Mistral 的 Victor M 宣布 Mistral 5 Nano 已上 Hugging Face：仅 67 亿激活参数在 AA 智能指数得 35.7 分，并对比 Amazon Ergo（38 分，1.1 万亿总参/550 亿激活）、腾讯 Hy4（35 分，7700 亿/490 亿激活）和 Claude Haiku 5.5 Max（37 分）",
+          "relation_zh": "带视频的官方团队成员后续发布，用激活参数规模对比说明 Nano 以小体量接近更大模型的分数",
+          "metrics": {
+            "likes": 3480,
+            "retweets": 287,
+            "replies": 107,
+            "quotes": 83,
+            "bookmarks": 1024,
+            "views": 288286
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1440,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133603253287878656/vid/avc1/1440x1080/IwBTqOwwYansaIMG.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133603253287878656/img/tjvw25hhz9BL8dmg.jpg",
+              "duration_ms": 8000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/victormustar/status/2133603274955628700/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-18T02:50:02.704287+00:00"
+        },
+        {
+          "id": "2133607292570341882",
+          "url": "https://x.com/SPAC89/status/2133607292570341882",
+          "handle": "SPAC89",
+          "display_name": "Iam_",
+          "avatar": "https://pbs.twimg.com/profile_images/2075480978852597760/7qNcruws_normal.jpg",
+          "verified": true,
+          "followers": 3951,
+          "created_at": "2026-12-17T16:56:33.000Z",
+          "lang": "en",
+          "text": "🚨 Mistral 5 Flash just beat Claude Fable 5.2, Opus 5.5 and Sonnet 5.5 on GDP.pdf, a benchmark that tests how well AI can reason through complex professional documents. All three Claude models were running at maximum reasoning effort 👀\n\nwith just 24.1B active parameters, Flash scored 27% against Opus at 26.2%, Sonnet at 25.8% and Fable at 24.2%. It also outscored Opus on AutomationBench and beat the latest DeepSeek V4.1 Flash 1214 by 11.5 percentage points on research level physics problems, while coming within 0.2 points of its overall Artificial Analysis Intelligence Index score\n\nbut Nano might actually be the more interesting release here. Just 6.7B active parameters, a 1M context window, vision support and it runs on a single H100. It even outscored Opus 5.5 on AutomationBench and Qwen4 35B across every benchmark in Mistral’s Intelligence Index comparison. Both models were jointly pretrained with NVIDIA and released with open weights",
+          "text_zh": "🚨 Mistral 5 Flash 在 GDP.pdf 上刚刚击败了 Claude Fable 5.2、Opus 5.5 和 Sonnet 5.5，这个基准测试 AI 在复杂专业文档中的推理能力。三个 Claude 模型都运行在最高推理强度下 👀\n\nFlash 仅用 241 亿激活参数就拿到 27%，而 Opus 为 26.2%、Sonnet 为 25.8%、Fable 为 24.2%。它在 AutomationBench 上的得分也超过了 Opus，在研究级物理问题上比最新的 DeepSeek V4.1 Flash 1214 高出 11.5 个百分点，同时在 Artificial Analysis 智能指数总分上与其只差 0.2 分\n\n但 Nano 可能才是这次更有意思的发布。只有 67 亿激活参数，100 万 token 上下文窗口，支持视觉，而且能在单张 H100 上运行。它甚至在 AutomationBench 上超过了 Opus 5.5，并在 Mistral 的智能指数对比中每一项基准都胜过 Qwen4 35B。两个模型都与 NVIDIA 联合预训练，并以开放权重发布",
+          "summary_zh": "Iam_ 介绍 Mistral 5 Flash 在 GDP.pdf 专业文档推理基准上以 27% 超过 Claude Fable 5.2（24.2%）、Opus 5.5（26.2%）和 Sonnet 5.5（25.8%），并在研究级物理问题上比 DeepSeek V4.1 Flash 1214 高 11.5 个百分点；Nano 仅 67 亿激活参数、100 万上下文、支持视觉、单张 H100 可跑，在 AutomationBench 上超过 Opus 5.5",
+          "relation_zh": "带视频的基准对比，补充了 Flash 和 Nano 在 GDP.pdf、AutomationBench 等测试中的具体成绩；成绩为其帖中所述",
+          "metrics": {
+            "likes": 664,
+            "retweets": 81,
+            "replies": 21,
+            "quotes": 21,
+            "bookmarks": 154,
+            "views": 44863
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133607238002421760/vid/avc1/1080x1080/SICWH5MmifWMM0oQ.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133607238002421760/img/f6rlrmc8CCu3S2Sn.jpg",
+              "duration_ms": 30000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/SPAC89/status/2133607292570341882/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-18T02:50:02.704356+00:00"
+        },
+        {
+          "id": "2133745365933490290",
+          "url": "https://x.com/wngxiochun41015/status/2133745365933490290",
+          "handle": "wngxiochun41015",
+          "display_name": "Edward",
+          "avatar": "https://pbs.twimg.com/profile_images/1909622611174473728/0odW-G1G_normal.jpg",
+          "verified": true,
+          "followers": 2809,
+          "created_at": "2026-12-18T02:05:12.000Z",
+          "lang": "zh",
+          "text": "🚨 欧洲开源杀回来了\n\nMistral 发布 Mistral 5 Nano 和 Flash（NemoChonks），权重直接上 HuggingFace。\n\n🔹 Nano：95B 总参/7B 激活，单张 Hopper 卡能跑\n🔹 Flash：422B/24B 激活，AA 智能指数 40.4\n🔹 联手英伟达 Nemotron 阵营预训练\n\n名字抽象，东西真有料。\nvia @MistralAI https://t.co/JoadiAc5AS https://t.co/LXhIVp5d89",
+          "text_zh": "🚨 欧洲开源杀回来了\n\nMistral 发布 Mistral 5 Nano 和 Flash（NemoChonks），权重直接上 HuggingFace。\n\n🔹 Nano：95B 总参/7B 激活，单张 Hopper 卡能跑\n🔹 Flash：422B/24B 激活，AA 智能指数 40.4\n🔹 联手英伟达 Nemotron 阵营预训练\n\n名字抽象，东西真有料。\nvia @MistralAI https://t.co/JoadiAc5AS https://t.co/LXhIVp5d89",
+          "summary_zh": "中文博主 Edward 引用父帖介绍 Mistral 发布 Mistral 5 Nano 和 Flash（NemoChonks），权重已上 Hugging Face：Nano 为 950 亿总参/70 亿激活，单张 Hopper 卡能跑；Flash 为 4220 亿/240 亿激活，AA 智能指数 40.4；与英伟达 Nemotron 阵营联合预训练",
+          "relation_zh": "带视频并引用父帖的中文速览，概括两款模型的参数规模、运行硬件和 AA 智能指数得分",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 26
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133745311348862976/vid/avc1/1920x1080/Qte0LQhayJqNVyGd.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133745311348862976/img/DCkYy3Xu8kAOTrjQ.jpg",
+              "duration_ms": 12736
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/wngxiochun41015/status/2133745365933490290/video/1",
+            "https://twitter.com/MistralAI/status/2133629913743663493"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "MistralAI"
+          ],
+          "quoted_post_url": "https://x.com/i/status/2133629913743663493",
+          "article_title": null,
+          "attached_at": "2026-12-18T02:50:02.704391+00:00"
+        }
+      ]
     },
     {
       "id": "2133649998873292857",
@@ -565,7 +705,146 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2133564132884713865",
+          "url": "https://x.com/Lovable/status/2133564132884713865",
+          "handle": "Lovable",
+          "display_name": "Lovable",
+          "avatar": "https://pbs.twimg.com/profile_images/1915780454092779520/PIxdzAvI_normal.jpg",
+          "verified": true,
+          "followers": 160765,
+          "created_at": "2026-12-17T14:05:03.000Z",
+          "lang": "en",
+          "text": "You can now build native mobile apps with Lovable.\n\nConvert an existing web app or start a new one. Lovable prepares your listing, checks against app store guidelines, and helps you iterate to get it approved. https://t.co/sk7FneU3Bx",
+          "text_zh": "现在你可以用 Lovable 构建原生移动应用了。\n\n可以把现有的网页应用转换过来，也可以从头新建一个。Lovable 会准备你的商店页面，对照应用商店准则进行检查，并帮助你反复修改直到通过审核。 https://t.co/sk7FneU3Bx",
+          "summary_zh": "Lovable 官方账号宣布可以用 Lovable 构建原生移动应用：可把现有网页应用转换过来，也可从头新建；Lovable 会准备商店页面、对照应用商店准则检查，并帮助反复修改直到通过审核",
+          "relation_zh": "Lovable 官方的发布视频，补充了网页应用转原生、准备商店页面和对照审核准则检查等细节",
+          "metrics": {
+            "likes": 685,
+            "retweets": 80,
+            "replies": 91,
+            "quotes": 73,
+            "bookmarks": 251,
+            "views": 77712
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133562095983820800/vid/avc1/3840x2160/0pBVoIAa6s5Dre8L.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133562095983820800/img/Oxr5TISt3_B9w0nx.jpg",
+              "duration_ms": 161000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/Lovable/status/2133564132884713865/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-18T02:50:02.664320+00:00"
+        },
+        {
+          "id": "2133732026352382088",
+          "url": "https://x.com/665162/status/2133732026352382088",
+          "handle": "665162",
+          "display_name": "Lucky",
+          "avatar": "https://pbs.twimg.com/profile_images/583873025751130112/NCK4n8mQ_normal.jpg",
+          "verified": true,
+          "followers": 10608,
+          "created_at": "2026-12-18T01:12:12.000Z",
+          "lang": "zh",
+          "text": "📱 脑子里有 App 点子、却不会写代码的人：AI 做应用的 Lovable 12月17日上线原生移动版，一句话同时做 iPhone 和安卓 App，12月31日前加首个移动 App 免 20 积分。\n\n✅ 一份工程出 iOS＋安卓，不用写两遍；已有 Lovable 网页应用也能加移动版，共用后台和登录\n✅ 云端预览 iPhone／安卓效果，安卓还能扫码装到自己手机上试\n✅ 上架材料它陪你备：图标、截图、描述、隐私说明和审核测试账号\n✅ 免费版每天 5 构建积分、每月封顶 30；这次首个移动 App 另免最高 20 积分，每账号一次\n\n3 步上手：\n1️⃣ 注册 Lovable，新建项目，把点子说清：给谁用、解决什么、第一版只做哪一个功能\n2️⃣ 在对话里让它加上移动 App，先在云端预览里点一遍，安卓扫码装机试\n3️⃣ 真要上架再备开发者账号，按它列的清单补齐材料、提交审核\n\n📌 以前做 App 先雇程序员，现在先把点子说清楚——说不清，才是第一道门槛。\n\n你心里那个 App 点子是什么？只做一个功能，你会先做哪个？\n#Lovable #AI做App #无代码",
+          "text_zh": "📱 脑子里有 App 点子、却不会写代码的人：AI 做应用的 Lovable 12月17日上线原生移动版，一句话同时做 iPhone 和安卓 App，12月31日前加首个移动 App 免 20 积分。\n\n✅ 一份工程出 iOS＋安卓，不用写两遍；已有 Lovable 网页应用也能加移动版，共用后台和登录\n✅ 云端预览 iPhone／安卓效果，安卓还能扫码装到自己手机上试\n✅ 上架材料它陪你备：图标、截图、描述、隐私说明和审核测试账号\n✅ 免费版每天 5 构建积分、每月封顶 30；这次首个移动 App 另免最高 20 积分，每账号一次\n\n3 步上手：\n1️⃣ 注册 Lovable，新建项目，把点子说清：给谁用、解决什么、第一版只做哪一个功能\n2️⃣ 在对话里让它加上移动 App，先在云端预览里点一遍，安卓扫码装机试\n3️⃣ 真要上架再备开发者账号，按它列的清单补齐材料、提交审核\n\n📌 以前做 App 先雇程序员，现在先把点子说清楚——说不清，才是第一道门槛。\n\n你心里那个 App 点子是什么？只做一个功能，你会先做哪个？\n#Lovable #AI做App #无代码",
+          "summary_zh": "中文博主 Lucky 介绍 Lovable 12 月 17 日上线原生移动版：一份工程同时出 iOS 和安卓 App，已有网页应用也能加移动版并共用后台和登录；可云端预览，安卓可扫码装到手机试；上架材料包括图标、截图、描述、隐私说明和审核测试账号；12 月 31 日前首个移动 App 免最高 20 积分，每账号一次；并给出注册、预览测试、准备开发者账号提交审核的三步上手流程",
+          "relation_zh": "带视频的中文上手指南，补充了免费积分额度、测试方式和上架所需材料",
+          "metrics": {
+            "likes": 1,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 1,
+            "bookmarks": 0,
+            "views": 89
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133731634696650752/vid/avc1/1920x1080/uxb4798FIlU6QukY.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133731634696650752/img/QA5CiGkIudW7XzXm.jpg",
+              "duration_ms": 161007
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/665162/status/2133732026352382088/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-18T02:50:02.664389+00:00"
+        },
+        {
+          "id": "2133567259649949950",
+          "url": "https://x.com/MyCreativeOwls/status/2133567259649949950",
+          "handle": "MyCreativeOwls",
+          "display_name": "Creative Owls 🫟",
+          "avatar": "https://pbs.twimg.com/profile_images/2115446822487445504/FLQZhsEL_normal.jpg",
+          "verified": true,
+          "followers": 12777,
+          "created_at": "2026-12-17T14:17:29.000Z",
+          "lang": "en",
+          "text": "🚨 BREAKING NEWS: @Lovable can now build native iOS and Android apps!\n\nThe wait is officially over. You can now go from an idea to a native mobile app and get guided through publishing it to the Apple App Store and Google Play.\n\nHere's what you can do:\n\n📱 Build native mobile apps directly from a prompt.\n🔄 Add a mobile app to your existing web application with the same backend and authentication.\n🧪 Test your app using cloud device previews.\n📲 Install and test your app on your own phone.\n🚀 Generate store listings and prepare your app for submission.\n\nEven better: Your first mobile app build prompt is FREE until December 31, 2026 (excluding Enterprise).\n\nA few things to know:\n10 free cloud device preview credits every week.\nApple Developer account: $99/year.\n\nGoogle Play Developer account: $25 one-time.\n\nExisting projects must use the new TanStack tech stack.\nYou still submit your app for store approval.\n\n🔗 Learn more: https://t.co/37WUgn35yo\n\nCommunity question: What's the first mobile app you're going to build with Lovable?\n\nLet me know in the comments! 👇",
+          "text_zh": "🚨 突发新闻：@Lovable 现在可以构建原生 iOS 和 Android 应用了！\n\n等待终于结束。现在你可以从一个想法出发做出原生移动应用，并获得引导把它发布到 Apple App Store 和 Google Play。\n\n你可以做这些事：\n\n📱 直接用提示词构建原生移动应用。\n🔄 为现有的网页应用添加移动应用，共用同一套后端和登录认证。\n🧪 用云端设备预览测试你的应用。\n📲 把应用安装到自己的手机上测试。\n🚀 生成商店页面，为提交应用做好准备。\n\n更棒的是：在 2026 年 12 月 31 日之前，你的第一次移动应用构建提示免费（Enterprise 除外）。\n\n几点须知：\n每周有 10 个免费的云端设备预览额度。\nApple 开发者账号：每年 99 美元。\n\nGoogle Play 开发者账号：一次性 25 美元。\n\n现有项目必须使用新的 TanStack 技术栈。\n你仍然需要自己提交应用等待商店审核。\n\n🔗 了解更多：https://t.co/37WUgn35yo\n\n社区提问：你打算用 Lovable 做的第一个移动应用是什么？\n\n在评论里告诉我！👇",
+          "summary_zh": "Creative Owls 介绍 Lovable 可构建原生 iOS 和 Android 应用：从提示词构建、给现有网页应用加移动版、云端设备预览、装到自己手机测试、生成商店页面；12 月 31 日前首次移动应用构建提示免费（Enterprise 除外）；每周 10 个免费云端预览额度；Apple 开发者账号每年 99 美元、Google Play 一次性 25 美元；现有项目须用新的 TanStack 技术栈，仍需自行提交商店审核",
+          "relation_zh": "带视频的功能清单，补充了开发者账号费用、每周预览额度和现有项目需用 TanStack 技术栈等限制",
+          "metrics": {
+            "likes": 6,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 352
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133567084193792001/vid/avc1/3840x2160/wZwCicm9Z92k8zLc.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133567084193792001/img/o6hJJ6S1wlQRkBGc.jpg",
+              "duration_ms": 161000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/MyCreativeOwls/status/2133567259649949950/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "Lovable"
+          ],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-18T02:50:02.664424+00:00"
+        }
+      ]
     },
     {
       "id": "2133626130967965841",
@@ -867,7 +1146,145 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2133713972595421609",
+          "url": "https://x.com/testingcatalog/status/2133713972595421609",
+          "handle": "testingcatalog",
+          "display_name": "🚨 AI News | TestingCatalog",
+          "avatar": "https://pbs.twimg.com/profile_images/1899962463115751424/i-6MBWau_normal.jpg",
+          "verified": true,
+          "followers": 89888,
+          "created_at": "2026-12-18T00:00:28.000Z",
+          "lang": "en",
+          "text": "ANTHROPIC 🔥: Claude added \"quick write\" to its desktop app, letting users dictate into nearly any app on their computer.\n\n> Users can press and hold a shortcut to speak text straight in, or tell Claude to compose a response. It's in beta for Free, Pro, Max and Ultra plans.\n\n> On iOS and Android, Claude also rolled out a live spoken translation beta for Pro, Max and Ultra, plus dictation in 60 languages and voice mode in 50 on every plan. https://t.co/FqFzQFo2BW",
+          "text_zh": "ANTHROPIC 🔥：Claude 在桌面应用中加入了“quick write”，让用户可以在电脑上几乎任何应用里进行语音输入。\n\n> 用户可以按住快捷键直接说出文字，或者让 Claude 撰写回复。目前在 Free、Pro、Max 和 Ultra 方案中以 beta 形式提供。\n\n> 在 iOS 和 Android 上，Claude 还为 Pro、Max 和 Ultra 推出了实时口语翻译 beta，并在所有方案上将听写扩展到 60 种语言、语音模式扩展到 50 种语言。 https://t.co/FqFzQFo2BW",
+          "summary_zh": "TestingCatalog 介绍 Claude 桌面应用新增 quick write：按住快捷键可直接说出文字，或让 Claude 撰写回复，Free、Pro、Max、Ultra 方案可用 beta；同时 iOS 和 Android 为 Pro 及以上推出实时口语翻译 beta，所有方案的听写扩到 60 种语言、语音模式扩到 50 种",
+          "relation_zh": "带视频的功能速报，除 quick write 本身外还补充了同期上线的手机实时翻译和语言扩展",
+          "metrics": {
+            "likes": 123,
+            "retweets": 7,
+            "replies": 23,
+            "quotes": 0,
+            "bookmarks": 24,
+            "views": 8260
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133621360421113856/vid/avc1/1920x1080/YL7jpblpZG5R-Z-m.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133621360421113856/img/TxoQzerUuZf50vhV.jpg",
+              "duration_ms": 19666
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2133624240683589660/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-18T02:50:02.613968+00:00"
+        },
+        {
+          "id": "2133704015787569435",
+          "url": "https://x.com/minchoi/status/2133704015787569435",
+          "handle": "minchoi",
+          "display_name": "Min Choi",
+          "avatar": "https://pbs.twimg.com/profile_images/1638359113221517312/CBZaJFyA_normal.jpg",
+          "verified": true,
+          "followers": 393763,
+          "created_at": "2026-12-17T23:20:54.000Z",
+          "lang": "en",
+          "text": "You can now talk instead of type in almost any app with Claude Quick Write.\n\nHold one key to dictate at your cursor, or hold two so Claude uses your selected text and app context to draft replies on the spot.\n\nIn beta on Mac, Windows & Linux. https://t.co/A3b2y3miRi https://t.co/Ku1Fbpre9B",
+          "text_zh": "现在你可以用 Claude Quick Write 在几乎任何应用里开口说话，而不用手打字。\n\n按住一个键，即可在光标处听写；按住两个键，Claude 会结合你选中的文字和应用上下文当场起草回复。\n\n目前在 Mac、Windows 和 Linux 上以 beta 形式提供。 https://t.co/A3b2y3miRi https://t.co/Ku1Fbpre9B",
+          "summary_zh": "Min Choi 引用官方帖介绍 Claude Quick Write：按住一个键在光标处听写，按住两个键则让 Claude 结合选中的文字和应用上下文当场起草回复；目前在 Mac、Windows 和 Linux 上以 beta 形式提供",
+          "relation_zh": "带视频并引用父帖的演示说明，区分了单键听写和双键起草回复两种用法",
+          "metrics": {
+            "likes": 24,
+            "retweets": 2,
+            "replies": 16,
+            "quotes": 0,
+            "bookmarks": 8,
+            "views": 5715
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133703936255094784/vid/avc1/1920x1080/TRygq-vEDxu3WbOn.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133703936255094784/img/3PaciZNz02kzCZrl.jpg",
+              "duration_ms": 19666
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/minchoi/status/2133704015787569435/video/1",
+            "https://twitter.com/claudeai/status/2133624240683589660"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2133624240683589660",
+          "article_title": null,
+          "attached_at": "2026-12-18T02:50:02.614040+00:00"
+        },
+        {
+          "id": "2133632649545851125",
+          "url": "https://x.com/QuinnBuild/status/2133632649545851125",
+          "handle": "QuinnBuild",
+          "display_name": "Quinn",
+          "avatar": "https://pbs.twimg.com/profile_images/2127000810500345856/NyodLSTG_normal.jpg",
+          "verified": true,
+          "followers": 1913,
+          "created_at": "2026-12-17T18:37:19.000Z",
+          "lang": "zh",
+          "text": "第一段我倒回去看了两遍：\n\n对着电脑说出口的那句，和最后插进邮件里的那句，根本不是一个口气。\n\n我本来以为 Claude 的 quick write 就是个语音输入法。 https://t.co/8XMSg31fBi",
+          "text_zh": "第一段我倒回去看了两遍：\n\n对着电脑说出口的那句，和最后插进邮件里的那句，根本不是一个口气。\n\n我本来以为 Claude 的 quick write 就是个语音输入法。 https://t.co/8XMSg31fBi",
+          "summary_zh": "中文博主 Quinn 分享 quick write 的视频体验：第一段让他倒回去看了两遍，因为对着电脑说出口的话和最后插进邮件里的文字口气完全不同，他原本以为 quick write 只是个语音输入法",
+          "relation_zh": "带视频的中文上手体验，观察到口述内容会被整理成更适合邮件的书面语气，而不只是逐字转写",
+          "metrics": {
+            "likes": 2,
+            "retweets": 0,
+            "replies": 3,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 228
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133621360421113856/vid/avc1/1920x1080/YL7jpblpZG5R-Z-m.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133621360421113856/img/TxoQzerUuZf50vhV.jpg",
+              "duration_ms": 19666
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2133624240683589660/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-18T02:50:02.614073+00:00"
+        }
+      ]
     },
     {
       "id": "2133640163351777650",
@@ -1106,7 +1523,132 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2133749411096519026",
+          "url": "https://x.com/leo114119/status/2133749411096519026",
+          "handle": "leo114119",
+          "display_name": "LeoChenX",
+          "avatar": "https://pbs.twimg.com/profile_images/2097524411033100288/TICgviAl_normal.jpg",
+          "verified": true,
+          "followers": 15977,
+          "created_at": "2026-12-18T02:21:17.000Z",
+          "lang": "zh",
+          "text": "Claude Code 桌面版推了个很实用的小更新：任务正在跑的时候，现在可以直接给它发消息了。\n\n随时问它改到哪一步了，或者顺手补一句新需求，Claude 会立刻回你，不会强行打断手头正在干的活。\n\n重度用 Claude Code 跑长任务的都懂，以前要么干等、要么一插嘴节奏全乱，这下省心多了。\n\n https://t.co/EwJjw1QhqH",
+          "text_zh": "Claude Code 桌面版推了个很实用的小更新：任务正在跑的时候，现在可以直接给它发消息了。\n\n随时问它改到哪一步了，或者顺手补一句新需求，Claude 会立刻回你，不会强行打断手头正在干的活。\n\n重度用 Claude Code 跑长任务的都懂，以前要么干等、要么一插嘴节奏全乱，这下省心多了。\n\n https://t.co/EwJjw1QhqH",
+          "summary_zh": "中文博主 LeoChenX 介绍 Claude Code 桌面版更新：任务运行中可以直接发消息，询问改到哪一步或补充新需求，Claude 会立刻回复且不打断手头的工作；以前要么干等，要么插话打乱节奏",
+          "relation_zh": "带视频的中文介绍，复述了任务进行中提问和追加需求都不打断任务的用法",
+          "metrics": {
+            "likes": 7,
+            "retweets": 1,
+            "replies": 5,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 371
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133656234612199424/vid/avc1/3840x2160/-d_HCP8K1bgu3QT_.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133656234612199424/img/qe7rXnef7-pb1Adz.jpg",
+              "duration_ms": 14600
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2133656801111679125/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-18T02:50:02.572421+00:00"
+        },
+        {
+          "id": "2133660450504032265",
+          "url": "https://x.com/Rakel076/status/2133660450504032265",
+          "handle": "Rakel076",
+          "display_name": "越川",
+          "avatar": "https://pbs.twimg.com/profile_images/2114382879300161536/ZGu2W_98_normal.png",
+          "verified": true,
+          "followers": 5699,
+          "created_at": "2026-12-17T20:27:47.000Z",
+          "lang": "zh",
+          "text": "桌面版 Claude Code 终于不用在干活时“装死”了！\n\n刚放出来的更新，现在它在后台跑任务的时候，也能顺手回你消息。中途想问问进度，或者临时插个新要求，直接发过去就行，它会快速搭理你，手头正在干的活也不会被打断。\n\n以前让 AI 跑长任务最煎熬的就是只能干看着，生怕一开口就把好不容易跑一半的思路给掐断。现在能边干边聊，总算有点随时对接的搭档感了。\n\n目前已经开始陆续推送，以后盯进度条的时候总算不用干瞪眼了。",
+          "text_zh": "桌面版 Claude Code 终于不用在干活时“装死”了！\n\n刚放出来的更新，现在它在后台跑任务的时候，也能顺手回你消息。中途想问问进度，或者临时插个新要求，直接发过去就行，它会快速搭理你，手头正在干的活也不会被打断。\n\n以前让 AI 跑长任务最煎熬的就是只能干看着，生怕一开口就把好不容易跑一半的思路给掐断。现在能边干边聊，总算有点随时对接的搭档感了。\n\n目前已经开始陆续推送，以后盯进度条的时候总算不用干瞪眼了。",
+          "summary_zh": "中文博主越川介绍桌面版 Claude Code 更新：后台跑任务时也能回复消息，中途问进度或临时插入新要求都会快速回应且不打断手头的活；以前跑长任务只能干看着，怕一开口就掐断思路；功能已开始陆续推送",
+          "relation_zh": "带视频的中文介绍，从长任务中途不能插话的痛点说明这次更新的意义",
+          "metrics": {
+            "likes": 1,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 246
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/ext_tw_video/2133660432120381440/pu/vid/avc1/1280x720/z2WfoM7bkadoIJRv.mp4?tag=12",
+              "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2133660432120381440/pu/img/zeyNhpT0KsnsIvc1.jpg",
+              "duration_ms": 14600
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/Rakel076/status/2133660450504032265/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-18T02:50:02.572493+00:00"
+        },
+        {
+          "id": "2133726305367498969",
+          "url": "https://x.com/SeanInAI111/status/2133726305367498969",
+          "handle": "SeanInAI111",
+          "display_name": "Sean（薄肌版）",
+          "avatar": "https://pbs.twimg.com/profile_images/2099352662361927680/IZk5Mlau_normal.jpg",
+          "verified": true,
+          "followers": 1107,
+          "created_at": "2026-12-18T00:49:28.000Z",
+          "lang": "zh",
+          "text": "这个功能表面上是\"能中途插话\"，实际改的是协作模型：从「等它跑完再看结果」，变成「跑的时候就能问它在干嘛」。\n\n以前跑一个 40 分钟的会话，你只有两个选择：等着，或者 Ctrl+C 打断重来。现在多了一档：不打断地问。\n\n但有个坑值得提前知道：中途加需求会污染任务上下文。原来那条路它已经在走，你插进去一句\"顺便把 X 也改了\"，它很可能把两件事搅在一起，最后两件都没干净。\n\n我的用法是：中途只用提问（\"现在进展到哪一步\"\"你打算怎么处理这个用例\"），不当场加需求。真想加需求就开新会话，让它带着原来的结果重新规划。这样你能看见、又能保证一次会话只干一件事。",
+          "text_zh": "这个功能表面上是\"能中途插话\"，实际改的是协作模型：从「等它跑完再看结果」，变成「跑的时候就能问它在干嘛」。\n\n以前跑一个 40 分钟的会话，你只有两个选择：等着，或者 Ctrl+C 打断重来。现在多了一档：不打断地问。\n\n但有个坑值得提前知道：中途加需求会污染任务上下文。原来那条路它已经在走，你插进去一句\"顺便把 X 也改了\"，它很可能把两件事搅在一起，最后两件都没干净。\n\n我的用法是：中途只用提问（\"现在进展到哪一步\"\"你打算怎么处理这个用例\"），不当场加需求。真想加需求就开新会话，让它带着原来的结果重新规划。这样你能看见、又能保证一次会话只干一件事。",
+          "summary_zh": "Sean 引用父帖分析：这个功能把协作方式从“等它跑完再看结果”变成“跑的时候就能问它在干嘛”；但提醒中途加需求可能污染任务上下文，把两件事搅在一起，他的做法是中途只提问、不临时加需求，要加需求就开新会话",
+          "relation_zh": "引用父帖的中文使用建议与提醒，指出中途追加需求可能污染上下文的风险，并给出只提问、另开会话的用法",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 10
+          },
+          "media": [],
+          "media_types": [],
+          "links": [
+            "https://twitter.com/i/status/2133656801111679125"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2133656801111679125",
+          "article_title": null,
+          "attached_at": "2026-12-18T02:50:02.572525+00:00"
+        }
+      ]
     },
     {
       "id": "2133598182601072837",
@@ -1726,7 +2268,156 @@
       "external_url": null,
       "note_tweet": null,
       "x_long": false,
-      "article_summary_zh": "文章指出，Claude Code 的最佳实践已从“写好提示词、给足上下文”转向“配置好环境”：模型已经能理解意图并连续运行数小时，开发者不再能在每一步盯着、审批和检查。建议删掉不再必要的指令，让自动模式审批命令，同时为不可撤销的操作设置拒绝规则，并在沙箱中运行命令。长时间会话适合放到云端运行，并加入 Claude 必须通过的检查，把检查放进钩子里执行，对每个 PR 跑同样的 CI。文章还建议让 Claude 先审查每个 PR，让一个会话启动其他会话，并交给 Claude 更大的任务；文末提供可直接粘贴给 Claude、一次性完成配置的提示词。"
+      "article_summary_zh": "文章指出，Claude Code 的最佳实践已从“写好提示词、给足上下文”转向“配置好环境”：模型已经能理解意图并连续运行数小时，开发者不再能在每一步盯着、审批和检查。建议删掉不再必要的指令，让自动模式审批命令，同时为不可撤销的操作设置拒绝规则，并在沙箱中运行命令。长时间会话适合放到云端运行，并加入 Claude 必须通过的检查，把检查放进钩子里执行，对每个 PR 跑同样的 CI。文章还建议让 Claude 先审查每个 PR，让一个会话启动其他会话，并交给 Claude 更大的任务；文末提供可直接粘贴给 Claude、一次性完成配置的提示词。",
+      "attached_posts": [
+        {
+          "id": "2133741391067168919",
+          "url": "https://x.com/aigclink/status/2133741391067168919",
+          "handle": "aigclink",
+          "display_name": "AIGCLINK",
+          "avatar": "https://pbs.twimg.com/profile_images/1729450995850027008/gllXr6bh_normal.jpg",
+          "verified": true,
+          "followers": 38378,
+          "created_at": "2026-12-18T01:49:25.000Z",
+          "lang": "zh",
+          "text": "你以前写的CLAUDE.md最佳实践，现在可能正在帮倒忙，Anthropic给了重构方法：重点从写Prompt转向搭运行机制\n\n以前模型能力有限，需要不断给AI写提示词、规定执行步骤、审批命令、检查代码\n\n现在Claude已经具备长时间自主执行任务、协调多个Agent并行工作的能力，如果还在事无巨细地指导它、监督它，那么人的注意力和管理能力就可能成为AI生产力的瓶颈\n\n所以，你得从“全程盯”升级成搭工位、画红线、设验收的工程主管\n\n把工作重心从Prompt转向Setup，改变控制AI的方式，从过程控制转向目标、边界、结果控制\n\n具体体现在四个方面：\n1、引导：清理过时、冗余的指令，减少对模型自主判断的干扰\n\n2、安全：通过Auto Mode、Deny Rules、Sandbox等机制，减少人工逐次审批\n\n3、质量：通过验收测试、Hooks、CI、独立Agent代码审查等机制，保障交付质量\n\n4、编排：给Agent更大粒度的任务，让一个主Agent统一协调和管理其他Agent，而不是由人充当多个Agent之间的调度器\n\n#claude实践",
+          "text_zh": "你以前写的CLAUDE.md最佳实践，现在可能正在帮倒忙，Anthropic给了重构方法：重点从写Prompt转向搭运行机制\n\n以前模型能力有限，需要不断给AI写提示词、规定执行步骤、审批命令、检查代码\n\n现在Claude已经具备长时间自主执行任务、协调多个Agent并行工作的能力，如果还在事无巨细地指导它、监督它，那么人的注意力和管理能力就可能成为AI生产力的瓶颈\n\n所以，你得从“全程盯”升级成搭工位、画红线、设验收的工程主管\n\n把工作重心从Prompt转向Setup，改变控制AI的方式，从过程控制转向目标、边界、结果控制\n\n具体体现在四个方面：\n1、引导：清理过时、冗余的指令，减少对模型自主判断的干扰\n\n2、安全：通过Auto Mode、Deny Rules、Sandbox等机制，减少人工逐次审批\n\n3、质量：通过验收测试、Hooks、CI、独立Agent代码审查等机制，保障交付质量\n\n4、编排：给Agent更大粒度的任务，让一个主Agent统一协调和管理其他Agent，而不是由人充当多个Agent之间的调度器\n\n#claude实践",
+          "summary_zh": "AIGCLINK 用中文梳理 Claude Code 团队的新最佳实践：重点从写 Prompt 转向搭运行机制，分为引导（清理过时冗余指令）、安全（Auto Mode、Deny Rules、沙盒减少逐次审批）、质量（验收测试、Hooks、CI、独立 Agent 审查）和编排（由主 Agent 协调多个 Agent）四个方面",
+          "relation_zh": "带视频并引用父帖的中文解读，把原文归纳为引导、安全、质量、编排四层，说明为什么人不必再全程盯着",
+          "metrics": {
+            "likes": 3,
+            "retweets": 0,
+            "replies": 4,
+            "quotes": 0,
+            "bookmarks": 2,
+            "views": 746
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1312,
+              "h": 798,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133740457129914368/vid/avc1/1312x798/-VvFPbPThRXT0h6Q.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133740457129914368/img/gTMSPNRrwUb9S4PM.jpg",
+              "duration_ms": 15600
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/aigclink/status/2133741391067168919/video/1",
+            "https://twitter.com/i/status/2133677663692947473"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2133677663692947473",
+          "article_title": null,
+          "attached_at": "2026-12-18T02:50:02.534527+00:00"
+        },
+        {
+          "id": "2133713341260366019",
+          "url": "https://x.com/whatislovv_/status/2133713341260366019",
+          "handle": "whatislovv_",
+          "display_name": "WHATISLOVV",
+          "avatar": "https://pbs.twimg.com/profile_images/1947304801277992960/XILTjhJl_normal.jpg",
+          "verified": true,
+          "followers": 1203,
+          "created_at": "2026-12-17T23:57:57.000Z",
+          "lang": "en",
+          "text": "Anthropic slipped a dangerous command in front of 1,053 testers\n\nonly 14% of humans caught it, but auto mode blocked 89%\n\nthat's the whole idea behind their new claude code best practices: stop being the safety layer and build the layers instead\n\n1. CLAUDE.md\nrun /doctor prompt-audit. today's models don't need shouty IMPORTANT rules, \"think hard\" or folder maps. keep what claude can't see in the code, like your exact test command, and add the why\n\n2. Deny rules\nfor anything you can't undo. .env reads, git reset --hard, git clean, gh pr merge. a deny match fires before auto mode even sees the call\n\n3. Auto mode\nit's the default now, a second model reviews risky calls. open /permissions and kill old allow rules. Bash(git push *) also matches git push --force and skips the review\n\n4. Sandbox\n/sandbox limits reads, writes and network for everything a command spawns. a deny rule only sees \"npm test\". the sandbox catches the dependency that tries to read your .env\n\n5. Stop hook\nrun your tests when claude tries to finish. a failing check must exit 2. exit 1 and claude assumes the hook broke and just finishes\n6. CI + review\nsame checks on every pr, protected main, a fresh agent reviews the diff\n\nthe test for every rule, straight from the guide: \"if claude gets this wrong once, can you take it back?\"\n\napproving every prompt by hand is cooked..",
+          "text_zh": "Anthropic 在 1,053 名测试者面前悄悄塞进了一条危险命令\n\n只有 14% 的人发现了它，而 auto mode 拦下了 89%\n\n这正是他们新版 Claude Code 最佳实践背后的核心思路：别再自己充当安全层，而是把各层防护搭起来\n\n1. CLAUDE.md\n运行 /doctor prompt-audit。如今的模型不需要大喊大叫的 IMPORTANT 规则、“think hard”或目录结构图。保留代码里看不到的信息，比如你确切的测试命令，并写明原因\n\n2. Deny 规则\n用于一切无法撤销的操作：读取 .env、git reset --hard、git clean、gh pr merge。命中 deny 规则会在 auto mode 看到这次调用之前就生效\n\n3. Auto mode\n现在它是默认模式，由第二个模型审查有风险的调用。打开 /permissions，清理旧的 allow 规则。Bash(git push *) 也会匹配 git push --force，并跳过审查\n\n4. 沙盒\n/sandbox 会限制命令所启动的一切进程的读写和网络访问。deny 规则只能看到“npm test”，而沙盒能拦住试图读取你 .env 的依赖\n\n5. Stop hook\n在 Claude 试图结束时运行你的测试。检查失败必须返回 exit 2。如果是 exit 1，Claude 会以为 hook 坏了，然后直接结束\n\n6. CI + 审查\n每个 PR 都跑同样的检查，保护 main 分支，让一个全新的 agent 审查 diff\n\n判断每条规则的标准，直接引自指南：“如果 Claude 在这里错一次，你能把它收回来吗？”\n\n逐条手动批准每个提示的时代已经结束了……",
+          "summary_zh": "WHATISLOVV 引用父帖逐条列出新最佳实践：用 /doctor prompt-audit 精简 CLAUDE.md；为 .env 读取、git reset --hard 等不可撤销操作设 deny 规则；auto mode 已成为默认，需清理旧 allow 规则；用 /sandbox 限制读写和网络；Stop hook 检查失败须返回 exit 2；CI 与独立 agent 审查 PR。并提到 1,053 名测试者中只有 14% 发现了植入的危险命令，auto mode 拦下 89%",
+          "relation_zh": "带视频的英文要点清单，补充了 14% 对 89% 的审批实验和 Stop hook 返回码这类具体细节",
+          "metrics": {
+            "likes": 1,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 182
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1600,
+              "h": 900,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2133713227972304896/vid/avc1/1600x900/oExKwZgSNtutnU-p.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2133713227972304896/img/7AvovR9rDZ8ngBVg.jpg",
+              "duration_ms": 20500
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/whatislovv_/status/2133713341260366019/video/1",
+            "https://twitter.com/ClaudeDevs/status/2133677663692947473"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2133677663692947473",
+          "article_title": null,
+          "attached_at": "2026-12-18T02:50:02.534626+00:00"
+        },
+        {
+          "id": "2133679032244019255",
+          "url": "https://x.com/alexmichael/status/2133679032244019255",
+          "handle": "alexmichael",
+          "display_name": "Alex",
+          "avatar": "https://pbs.twimg.com/profile_images/2102545078887530496/DFaZHwA4_normal.jpg",
+          "verified": true,
+          "followers": 8682,
+          "created_at": "2026-12-17T21:41:37.000Z",
+          "lang": "en",
+          "text": "🚨 Anthropic have rewritten their Claude Code best practices for long sessions\n\n> Cut the IMPORTANT and NEVER lines from your CLAUDE.md since newer models take them too far > Run /doctor prompt-audit to find the instructions your model no longer needs https://t.co/G9CSDvGHtC https://t.co/tSUVj0VkJN",
+          "text_zh": "🚨 Anthropic 为长时间会话重写了 Claude Code 最佳实践\n\n> 删掉 CLAUDE.md 里的 IMPORTANT 和 NEVER 这类句子，因为新模型会把它们执行得过头\n> 运行 /doctor prompt-audit，找出你的模型已经不再需要的指令 https://t.co/G9CSDvGHtC https://t.co/tSUVj0VkJN",
+          "summary_zh": "Alex 引用父帖介绍 Anthropic 为长时间会话重写 Claude Code 最佳实践：删掉 CLAUDE.md 里的 IMPORTANT、NEVER 这类句子，因为新模型会执行过头；运行 /doctor prompt-audit 找出模型已不再需要的指令",
+          "relation_zh": "带两张图片、引用父帖的高互动摘要（约 334 赞），点出删减 CLAUDE.md 强语气规则和 prompt-audit 两个要点",
+          "metrics": {
+            "likes": 334,
+            "retweets": 10,
+            "replies": 12,
+            "quotes": 0,
+            "bookmarks": 428,
+            "views": 49878
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1536,
+              "h": 1536,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZxZxWBXIAAeEn1.jpg",
+              "src": null
+            },
+            {
+              "type": "photo",
+              "w": 1536,
+              "h": 1536,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZxZxV_WIAAjYjb.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo",
+            "photo"
+          ],
+          "links": [
+            "https://x.com/alexmichael/status/2133679032244019255/photo/1",
+            "https://x.com/alexmichael/status/2133679032244019255/photo/2",
+            "https://twitter.com/claudedevs/status/2133677663692947473"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2133677663692947473",
+          "article_title": null,
+          "attached_at": "2026-12-18T02:50:02.534662+00:00"
+        }
+      ]
     },
     {
       "id": "2133636012090028214",
