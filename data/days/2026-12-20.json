@@ -138,7 +138,127 @@
         "text": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\n\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\n\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\n\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\n\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\n\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\n\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\n\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\n\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://t.co/ywj7R3N8Be"
       },
       "x_long": true,
-      "article_summary_zh": "Anthropic 联合创始人、负责扩展政策的 Sam McCandlish 发文说明，从下一代 Opus 模型起，Claude 将拦截大模型预训练相关研究，范围包括预训练数据、分词器、模型架构、优化器和扩展方法，且适用于所有规模的模型；拦截对用户可见，被拦截的工作会回退到较早的 Claude 模型，API 开发者可选择启用回退。自 Fable 5.2 起，Anthropic 还通过训练调整限制公开发布模型掌握的 AI 研发知识，两项措施都为了让这些模型在该领域不超过 Opus 5.5 太多。文章认为模型越来越擅长发现“算力倍增器”，这类算法想法一旦扩散就无法收回，可能让危险模型扩散、让进步超出人类控制，或帮助中国实验室追赶。日常编程和非大模型机器学习不受影响，但作者承认会误伤部分正当研究；Anthropic 内部研究模型不受这些限制，理由是内部发现可以被保护、测试并在必要时放慢。Anthropic 还把下一次大规模预训练推迟至少六周，测试新前沿模型用于能力研究前的 14 天等待期，并表示支持适用于所有前沿开发者的法律。"
+      "article_summary_zh": "Anthropic 联合创始人、负责扩展政策的 Sam McCandlish 发文说明，从下一代 Opus 模型起，Claude 将拦截大模型预训练相关研究，范围包括预训练数据、分词器、模型架构、优化器和扩展方法，且适用于所有规模的模型；拦截对用户可见，被拦截的工作会回退到较早的 Claude 模型，API 开发者可选择启用回退。自 Fable 5.2 起，Anthropic 还通过训练调整限制公开发布模型掌握的 AI 研发知识，两项措施都为了让这些模型在该领域不超过 Opus 5.5 太多。文章认为模型越来越擅长发现“算力倍增器”，这类算法想法一旦扩散就无法收回，可能让危险模型扩散、让进步超出人类控制，或帮助中国实验室追赶。日常编程和非大模型机器学习不受影响，但作者承认会误伤部分正当研究；Anthropic 内部研究模型不受这些限制，理由是内部发现可以被保护、测试并在必要时放慢。Anthropic 还把下一次大规模预训练推迟至少六周，测试新前沿模型用于能力研究前的 14 天等待期，并表示支持适用于所有前沿开发者的法律。",
+      "attached_posts": [
+        {
+          "id": "2134381391278125504",
+          "url": "https://x.com/SofiaTachExpert/status/2134381391278125504",
+          "handle": "SofiaTachExpert",
+          "display_name": "SOFIA",
+          "avatar": "https://pbs.twimg.com/profile_images/2106490860787372032/KlhsXLWg_normal.jpg",
+          "verified": false,
+          "followers": 118253,
+          "created_at": "2026-12-19T20:12:33.000Z",
+          "lang": "en",
+          "text": "Anthropic says the next Opus won't help anyone with LLM pretraining research. Its own research models keep no such limit. Two days earlier, Dario Amodei was explaining in an interview why the company keeps slowing itself down on purpose.\n\nHe compares it to a thermostat. When you're ahead, \"the other companies feel more pressure to do it because you're a more significant actor.\" Then he gave his example, the Mythos model: \"We could have just put that out commercially to everyone, and that thing would have been minting money and we could have crushed our competitors with it.\"\n\nThey held that one back over cyber risk. This week's block is about compute multipliers, the tricks that get a stronger model out of the same chips. Sam McCandlish wrote he doesn't want Claude to \"feed an intelligence explosion that humans can't control.\"\n\nElon's answer: the blast radius of these safeguards already reached people outside AI, and Tim Sweeney had his account suspended over math research.\n\nIs giving up a lead a safety call, or the best moat a company can build?",
+          "text_zh": "Anthropic 说，下一代 Opus 不会帮任何人做大模型预训练研究，但它自己的研究模型没有这种限制。两天前，Dario Amodei 在采访中解释了公司为什么一直有意放慢自己。\n\n他把它比作恒温器。当你领先时，“其他公司会感到更大的压力去这么做，因为你是更重要的参与者。”随后他举了 Mythos 模型的例子：“我们本可以直接把它商业化提供给所有人，那东西会不停赚钱，我们本可以以此压垮竞争对手。”\n\n他们因为网络安全风险没有放出那个模型。本周的拦截针对的是算力倍增器，也就是用同样的芯片做出更强模型的技巧。Sam McCandlish 写道，他不希望 Claude “助长人类无法控制的智能爆炸”。\n\n马斯克的回应是：这些防护的波及范围已经影响到 AI 圈以外的人，Tim Sweeney 因数学研究被暂停了账号。\n\n放弃领先是出于安全，还是公司能筑起的最好护城河？",
+          "summary_zh": "SOFIA 用视频梳理 Anthropic 拦截预训练研究的争议：对照 Dario 关于主动放慢的说法，并提到马斯克称防护已波及圈外、Tim Sweeney 因数学研究被停号",
+          "relation_zh": "评论视频，把这次预训练研究拦截放到 Dario 谈主动放慢和算力倍增器的背景里，并带出马斯克对误伤的批评",
+          "metrics": {
+            "likes": 17,
+            "retweets": 2,
+            "replies": 7,
+            "quotes": 0,
+            "bookmarks": 5,
+            "views": 3060
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2134381351939772416/vid/avc1/1920x1080/Qj0m1l9rYNJ2yEmD.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2134381351939772416/img/Lbk4tHoKJur6N_SB.jpg",
+              "duration_ms": 82323
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/SofiaTachExpert/status/2134381391278125504/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-20T09:15:57.500795+00:00"
+        },
+        {
+          "id": "2134154906886172984",
+          "url": "https://x.com/alexmichael/status/2134154906886172984",
+          "handle": "alexmichael",
+          "display_name": "Alex",
+          "avatar": "https://pbs.twimg.com/profile_images/2102545078887530496/DFaZHwA4_normal.jpg",
+          "verified": false,
+          "followers": 9125,
+          "created_at": "2026-12-19T05:12:35.000Z",
+          "lang": "en",
+          "text": "🚨 Elon Musk calls out Anthropic's new AI research blocks\n\n> Anthropic's next Opus model will block help with LLM pretraining research\n> Elon says the \"safeguards\" have hit work that doesn't even compete with Anthropic",
+          "text_zh": "马斯克点名批评 Anthropic 新的 AI 研究拦截\n\n> Anthropic 的下一代 Opus 模型将拦截对大模型预训练研究的帮助\n> 马斯克说，这些“防护”已经打到了并不与 Anthropic 竞争的工作",
+          "summary_zh": "Alex 汇总马斯克对 Anthropic 新拦截的批评：下一代 Opus 将不再协助大模型预训练研究，马斯克认为防护已误伤并不与 Anthropic 竞争的工作",
+          "relation_zh": "配图说明外界对拦截的反对意见，焦点是马斯克称这些防护误伤了与 Anthropic 并无竞争关系的研究",
+          "metrics": {
+            "likes": 40,
+            "retweets": 7,
+            "replies": 5,
+            "quotes": 1,
+            "bookmarks": 3,
+            "views": 6299
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1978,
+              "h": 1456,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZ4Kj24XQAA25-x.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-20T09:15:57.500795+00:00"
+        },
+        {
+          "id": "2134132627342868947",
+          "url": "https://x.com/dotey/status/2134132627342868947",
+          "handle": "dotey",
+          "display_name": "宝玉",
+          "avatar": "https://pbs.twimg.com/profile_images/561086911561736192/6_g58vEs_normal.jpeg",
+          "verified": false,
+          "followers": 277561,
+          "created_at": "2026-12-19T03:44:03.000Z",
+          "lang": "zh",
+          "text": "Anthropic：下一代 Opus 起拦截大模型预训练研究，公开发布的 Claude 在 AI 研发能力上压在 Opus 5.5 附近，普通编程和非大模型的机器学习不受影响\n\nAnthropic 联合创始人、负责公司安全扩展政策的 Sam McCandlish 12 月 18 日发文说，从下一代 Opus 开始，Claude 会拦截大模型预训练相关的研究请求。另外，从 11 月的 Fable 5.2 起，Anthropic 已经在训练时有意放慢每代新模型在大模型研发上的进步。",
+          "text_zh": "Anthropic：下一代 Opus 起拦截大模型预训练研究，公开发布的 Claude 在 AI 研发能力上压在 Opus 5.5 附近，普通编程和非大模型的机器学习不受影响\n\nAnthropic 联合创始人、负责公司安全扩展政策的 Sam McCandlish 12 月 18 日发文说，从下一代 Opus 开始，Claude 会拦截大模型预训练相关的研究请求。另外，从 11 月的 Fable 5.2 起，Anthropic 已经在训练时有意放慢每代新模型在大模型研发上的进步。",
+          "summary_zh": "宝玉详解 Anthropic 从下一代 Opus 起拦截大模型预训练研究：范围覆盖预训练数据、分词器、架构、优化器和扩展规律，普通编程和非大模型机器学习不受影响，并说明拦截后的回退与“算力倍增器”理由",
+          "relation_zh": "中文长帖梳理原文：拦截的五类预训练研究、可见回退、误拦可能，以及 McCandlish 用算力倍增器解释为何限制公开模型",
+          "metrics": {
+            "likes": 122,
+            "retweets": 9,
+            "replies": 86,
+            "quotes": 9,
+            "bookmarks": 78,
+            "views": 43927
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+          "article_title": null,
+          "attached_at": "2026-12-20T09:15:57.500795+00:00"
+        }
+      ]
     },
     {
       "id": "2134288526623588441",
@@ -277,7 +397,144 @@
       "note_tweet": {
         "text": "Introducing Anime Studio.\n\nBuild your anime world: design characters, shape the story, direct each scene.\n\n> Up to 45 sec in 1080p, up to 10 references\n> 30+ original anime styles\n> Customize your cast\n> Built to fix AI anime artifacts\n\nTry it now on Higgsfield and in Claude via Higgsfield MCP."
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2134314270544580924",
+          "url": "https://x.com/qavhel/status/2134314270544580924",
+          "handle": "qavhel",
+          "display_name": "qav",
+          "avatar": "https://pbs.twimg.com/profile_images/2132249615340621824/f6aBH3c__normal.jpg",
+          "verified": false,
+          "followers": 195,
+          "created_at": "2026-12-19T15:45:50.000Z",
+          "lang": "en",
+          "text": "a one-person anime studio is the new era\n\nI made this 90s style anime in one click for $0 in Higgsfield Anime Studio",
+          "text_zh": "一个人的动漫工作室就是新时代。\n\n我在 Higgsfield Anime Studio 里一键、零成本做了这段 90 年代风格的动漫。",
+          "summary_zh": "qavhel 展示用 Higgsfield Anime Studio 一键、零成本生成的 90 年代风格动漫短片",
+          "relation_zh": "用户实测成片视频，展示 Anime Studio 一键生成 90 年代画风动漫的效果",
+          "metrics": {
+            "likes": 518,
+            "retweets": 207,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 154,
+            "views": 75678
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2134311566044491777/vid/avc1/1920x1080/XATR59HRmj401gdD.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2134311566044491777/img/d3OgFO6FghYifeIC.jpg",
+              "duration_ms": 57321
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/qavhel/status/2134314270544580924/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-20T09:15:57.500795+00:00"
+        },
+        {
+          "id": "2134352808958964097",
+          "url": "https://x.com/axultan/status/2134352808958964097",
+          "handle": "axultan",
+          "display_name": "Axultan",
+          "avatar": "https://pbs.twimg.com/profile_images/2112199390932938752/TcyzUBhi_normal.jpg",
+          "verified": false,
+          "followers": 5012,
+          "created_at": "2026-12-19T18:18:58.000Z",
+          "lang": "en",
+          "text": "I made this entire anime for free in 5 minutes with Higgsfield Anime Studio\n\nhere's how:\n\n1. connect Higgsfield MCP to Claude\n2. type /anime-studio and describe your idea\n3. let Claude write the script and break it down into shots\n4. choose your art style and design your characters\n5. ask Claude to generate the scene prompts and animate them with Higgsfield Anime Studio",
+          "text_zh": "我用 Higgsfield Anime Studio 在 5 分钟内免费做完了整部动漫。\n\n做法是：\n\n1. 把 Higgsfield MCP 接到 Claude\n2. 输入 /anime-studio 并描述你的想法\n3. 让 Claude 写剧本并拆成分镜\n4. 选择画风并设计角色\n5. 让 Claude 生成场景提示词，并用 Higgsfield Anime Studio 做成动画",
+          "summary_zh": "Axultan 演示：把 Higgsfield MCP 接入 Claude 后，5 分钟免费做出整部动漫，并列出从写剧本、拆分镜到生成动画的步骤",
+          "relation_zh": "教程向视频，补充官方说的 Claude + Higgsfield MCP 用法：连接 MCP、用 /anime-studio 描述想法，再由 Claude 写剧本、拆镜头并生成动画",
+          "metrics": {
+            "likes": 244,
+            "retweets": 168,
+            "replies": 9,
+            "quotes": 1,
+            "bookmarks": 61,
+            "views": 10000
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2134352704193589248/vid/avc1/1920x1080/8n6SvwAxjm4E17m4.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2134352704193589248/img/UZQeJD9fbjsqXSGG.jpg",
+              "duration_ms": 39541
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/axultan/status/2134352808958964097/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/higgsfield/status/2134288526623588441",
+          "article_title": null,
+          "attached_at": "2026-12-20T09:15:57.500795+00:00"
+        },
+        {
+          "id": "2134315669672104358",
+          "url": "https://x.com/gengdaJ/status/2134315669672104358",
+          "handle": "gengdaJ",
+          "display_name": "逸尘",
+          "avatar": "https://pbs.twimg.com/profile_images/1976552498564579328/SFfHx_IG_normal.jpg",
+          "verified": false,
+          "followers": 65576,
+          "created_at": "2026-12-19T15:51:23.000Z",
+          "lang": "zh",
+          "text": "动漫工作室天塌了...这是Higgsfield Anime Studio一键直出的效果，张力和色彩过于离谱...\n生成费用为需0美元。",
+          "text_zh": "动漫工作室天塌了...这是Higgsfield Anime Studio一键直出的效果，张力和色彩过于离谱...\n生成费用为需0美元。",
+          "summary_zh": "逸尘用视频展示 Higgsfield Anime Studio 一键直出的动漫效果，称画面张力和色彩很强，生成费用为 0 美元",
+          "relation_zh": "中文创作者的实测成片，从画面张力和色彩评价 Anime Studio 一键生成、零费用的效果",
+          "metrics": {
+            "likes": 87,
+            "retweets": 6,
+            "replies": 14,
+            "quotes": 9,
+            "bookmarks": 38,
+            "views": 10648
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2134312096213127168/vid/avc1/1920x1080/jnYayJjUyXZH1B11.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2134312096213127168/img/Op2P_oxEa3wOwgm3.jpg",
+              "duration_ms": 34791
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/gengdaJ/status/2134315669672104358/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-20T09:15:57.500795+00:00"
+        }
+      ]
     },
     {
       "id": "2134204021112012828",
