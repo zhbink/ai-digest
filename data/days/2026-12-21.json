@@ -375,7 +375,166 @@
       "external_url": null,
       "note_tweet": null,
       "x_long": false,
-      "article_summary_zh": "OpenAI 发布了一份约 896 页的手稿，声称证明了有理数域上所有椭圆曲线的 Birch 和 Swinnerton-Dyer 秩猜想，并同时公开了 Lean 形式化证明。BSD 猜想是克雷数学研究所七个千禧年大奖难题之一，此前只有秩为 0 或 1 的情形得到证明。据《Scientific American》报道，MIT 数学家 Andrew Sutherland 已独立确认该 Lean 证明正确；该结果解决了克雷研究所所述版本的问题，但并未完全证明 BSD 猜想中关于首项系数的公式。报道还提到，自 9 月以来 AI 已解决三个千禧年难题，并在第四个上取得重大进展。"
+      "article_summary_zh": "OpenAI 发布了一份约 896 页的手稿，声称证明了有理数域上所有椭圆曲线的 Birch 和 Swinnerton-Dyer 秩猜想，并同时公开了 Lean 形式化证明。BSD 猜想是克雷数学研究所七个千禧年大奖难题之一，此前只有秩为 0 或 1 的情形得到证明。据《Scientific American》报道，MIT 数学家 Andrew Sutherland 已独立确认该 Lean 证明正确；该结果解决了克雷研究所所述版本的问题，但并未完全证明 BSD 猜想中关于首项系数的公式。报道还提到，自 9 月以来 AI 已解决三个千禧年难题，并在第四个上取得重大进展。",
+      "attached_posts": [
+        {
+          "id": "2134554418359971930",
+          "url": "https://x.com/crypto_banter/status/2134554418359971930",
+          "handle": "crypto_banter",
+          "display_name": "Crypto Banter",
+          "avatar": "https://pbs.twimg.com/profile_images/1459203645782831117/GURd33BT_normal.jpg",
+          "verified": true,
+          "followers": 441922,
+          "created_at": "2026-12-20T07:40:06.000Z",
+          "lang": "en",
+          "text": "🚨OPENAI’S BSD PAPER DOESN’T AFFECT CRYPTO!\n\n@OpenAI released a paper claiming progress on the Birch and Swinnerton-Dyer conjecture for elliptic curves over the rationals.\n\nThat conjecture is about rational points on those curves.\nCrypto uses elliptic curves over finite fields, where the hard problem is the discrete log.\n\nThe two are not the same, and this result doesn’t give a way to break private keys or signatures.\n\nThe math that actually secures $BTC, $ETH, and the rest has been in place for decades. This doesn’t change it.",
+          "text_zh": "🚨 OPENAI 的 BSD 论文不影响加密货币！\n\n@OpenAI 发布了一篇论文，声称在有理数域上椭圆曲线的 Birch 和 Swinnerton-Dyer 猜想上取得进展。\n\n该猜想讨论的是这些曲线上的有理点。\n加密货币使用的是有限域上的椭圆曲线，那里的难题是离散对数。\n\n两者并不相同，这项结果也没有提供破解私钥或签名的方法。\n\n真正保护 $BTC、$ETH 及其他加密资产的数学已经沿用了几十年。这次结果不会改变这一点。",
+          "summary_zh": "Crypto Banter 视频说明：OpenAI 的 BSD 论文讨论的是有理数域上椭圆曲线的有理点，而加密货币用的是有限域上的离散对数问题，这项结果不能用来破解私钥或签名",
+          "relation_zh": "评论视频，澄清这份 BSD 证明并不影响比特币等加密货币的安全性",
+          "metrics": {
+            "likes": 66,
+            "retweets": 0,
+            "replies": 7,
+            "quotes": 1,
+            "bookmarks": 5,
+            "views": 12589
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1280,
+              "h": 720,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2134554353528684544/vid/avc1/1280x720/AES6Uq-6cMHIvP1G.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2134554353528684544/img/wkyOJMUlI10HBhkK.jpg",
+              "duration_ms": 19931
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/crypto_banter/status/2134554418359971930/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "OpenAI"
+          ],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-21T01:53:21.202550+00:00"
+        },
+        {
+          "id": "2134761567006670849",
+          "url": "https://x.com/singularity_bly/status/2134761567006670849",
+          "handle": "singularity_bly",
+          "display_name": "Sahibzada Allahyar",
+          "avatar": "https://pbs.twimg.com/profile_images/2125459300638183424/FpKo8q-H_normal.jpg",
+          "verified": true,
+          "followers": 6646,
+          "created_at": "2026-12-20T21:23:14.000Z",
+          "lang": "en",
+          "text": "Visual Explanation of OpenAI’s new Millennium Prize Proof: The Birch and Swinnerton-Dyer (BSD) conjecture.\n\nThe best explanation of the core breakthroughs. also, i added intuitive explanations to make it accessible to a wider audience.\n\nmost people don't even understand what the conjecture itself is asking so i start off with that",
+          "text_zh": "OpenAI 新的千禧年大奖证明的可视化讲解：Birch 和 Swinnerton-Dyer（BSD）猜想。\n\n对核心突破的讲解，我也加了直观解释，方便更多人看懂。\n\n多数人甚至不清楚这个猜想本身在问什么，所以我从这里讲起",
+          "summary_zh": "singularity_bly 用约 3 分钟视频讲解 OpenAI 这份 BSD 猜想证明，从猜想本身在问什么讲起，并补充直观解释",
+          "relation_zh": "讲解视频，帮助理解 BSD 猜想及其核心突破，并引用了 Sam Altman 的原帖",
+          "metrics": {
+            "likes": 6,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 5,
+            "views": 515
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2134761289708675072/vid/avc1/1920x1080/emZyTZU7whBglr4y.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2134761289708675072/img/Fep1qbXC_hPTwUTs.jpg",
+              "duration_ms": 204866
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/singularity_bly/status/2134761567006670849/video/1",
+            "https://twitter.com/sama/status/2134459705598894566"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2134459705598894566",
+          "article_title": null,
+          "attached_at": "2026-12-21T01:53:21.202597+00:00"
+        },
+        {
+          "id": "2134467017541632002",
+          "url": "https://x.com/j4kcdq/status/2134467017541632002",
+          "handle": "j4kcdq",
+          "display_name": "Dzy",
+          "avatar": "https://pbs.twimg.com/profile_images/2103421432818761728/xrczsCvC_normal.jpg",
+          "verified": true,
+          "followers": 11389,
+          "created_at": "2026-12-20T01:52:48.000Z",
+          "lang": "zh",
+          "text": "😱疯了吧，OpenAI 一周干穿俩千禧年难题？！\n\n全人类最顶级的数学家，26 年才解开 1 道悬赏百万美元的千禧年难题\n\n结果 OpenAI 这 8 天跟刷日常任务一样：\n\n12 月 12 日，发黎曼猜想\n\n12 月 14 日，发百万悬赏的比尔猜想\n\n今天奥特曼亲自下场，直接甩出 896 页论文，宣称攻克又一个千禧年难题 BSD 猜想的核心部分\n\n论文作者栏只有一个名字：OpenAI\n\nClaude解决一个黎曼猜想，数学界震惊了\n\n这下GPT真是一点不给Claude面子\n\n历史书大概真的要从 2026 年 12 月重新分页了",
+          "text_zh": "😱疯了吧，OpenAI 一周干穿俩千禧年难题？！\n\n全人类最顶级的数学家，26 年才解开 1 道悬赏百万美元的千禧年难题\n\n结果 OpenAI 这 8 天跟刷日常任务一样：\n\n12 月 12 日，发黎曼猜想\n\n12 月 14 日，发百万悬赏的比尔猜想\n\n今天奥特曼亲自下场，直接甩出 896 页论文，宣称攻克又一个千禧年难题 BSD 猜想的核心部分\n\n论文作者栏只有一个名字：OpenAI\n\nClaude解决一个黎曼猜想，数学界震惊了\n\n这下GPT真是一点不给Claude面子\n\n历史书大概真的要从 2026 年 12 月重新分页了",
+          "summary_zh": "中文配图评论：称 OpenAI 近期接连给出黎曼猜想、比尔猜想和 BSD 猜想核心部分的结果，并强调 BSD 这篇 896 页论文作者栏只署 OpenAI",
+          "relation_zh": "中文配图讨论，把这次 BSD 证明放进近期多项数学难题进展的对照里",
+          "metrics": {
+            "likes": 131,
+            "retweets": 0,
+            "replies": 60,
+            "quotes": 1,
+            "bookmarks": 11,
+            "views": 13770
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2354,
+              "h": 1719,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZ8mZ6ja8AI2s9E.jpg",
+              "src": null
+            },
+            {
+              "type": "photo",
+              "w": 2480,
+              "h": 2340,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZ8mavNbcAAQPaq.jpg",
+              "src": null
+            },
+            {
+              "type": "photo",
+              "w": 2800,
+              "h": 3712,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZ8mbelacAAjXEH.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo",
+            "photo",
+            "photo"
+          ],
+          "links": [
+            "https://x.com/j4kcdq/status/2134467017541632002/photo/1",
+            "https://x.com/j4kcdq/status/2134467017541632002/photo/2",
+            "https://x.com/j4kcdq/status/2134467017541632002/photo/3"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-21T01:53:21.202612+00:00"
+        }
+      ]
     },
     {
       "id": "2134781958031086029",
@@ -1011,7 +1170,140 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2134711215423390061",
+          "url": "https://x.com/testingcatalog/status/2134711215423390061",
+          "handle": "testingcatalog",
+          "display_name": "🚨 AI News | TestingCatalog",
+          "avatar": "https://pbs.twimg.com/profile_images/1899962463115751424/i-6MBWau_normal.jpg",
+          "verified": true,
+          "followers": 91142,
+          "created_at": "2026-12-20T18:03:09.000Z",
+          "lang": "en",
+          "text": "GOOGLE 🔥: Antigravity opened remote agents to Free, Plus and Pro trial users!\n\n> Previously limited to paid Pro and Ultra plans, remote agents let users run Gemini Helium swarms without needing a local computer.\n\n> Varun Mohan also teased more Antigravity updates for tomorrow and confirmed in a reply that a mobile app is on the way.\n\nSoon 👀",
+          "text_zh": "GOOGLE 🔥：Antigravity 已向免费、Plus 和 Pro 试用用户开放远程 Agent！\n\n> 此前仅限付费 Pro 和 Ultra，远程 Agent 让用户无需本地电脑即可运行 Gemini Helium 集群。\n\n> Varun Mohan 还预告明天会有更多 Antigravity 更新，并在一条回复中确认手机应用即将推出。\n\n很快见 👀",
+          "summary_zh": "TestingCatalog 配图报道：Antigravity 远程 Agent 已向免费、Plus 和 Pro 试用用户开放，此前仅限付费 Pro 和 Ultra；并提到 Varun Mohan 预告明天还有更新、回复确认手机应用在路上",
+          "relation_zh": "配图新闻，复述这次免费档开放，并补上明天更新和手机应用的后续",
+          "metrics": {
+            "likes": 745,
+            "retweets": 0,
+            "replies": 55,
+            "quotes": 9,
+            "bookmarks": 170,
+            "views": 37236
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1398,
+              "h": 1398,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaAEiODXYAIv6zS.jpg",
+              "src": null
+            },
+            {
+              "type": "photo",
+              "w": 400,
+              "h": 400,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaAEiORXEAA-Jag.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo",
+            "photo"
+          ],
+          "links": [
+            "https://x.com/testingcatalog/status/2134711215423390061/photo/1",
+            "https://x.com/testingcatalog/status/2134711215423390061/photo/2",
+            "https://twitter.com/_mohansolo/status/2134695270940323961"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2134695270940323961",
+          "article_title": null,
+          "attached_at": "2026-12-21T01:53:21.172984+00:00"
+        },
+        {
+          "id": "2134699827766464991",
+          "url": "https://x.com/TimJayas/status/2134699827766464991",
+          "handle": "TimJayas",
+          "display_name": "Tim Jayas",
+          "avatar": "https://pbs.twimg.com/profile_images/2120775426700402688/M6uFKKeI_normal.jpg",
+          "verified": true,
+          "followers": 6607,
+          "created_at": "2026-12-20T17:17:54.000Z",
+          "lang": "en",
+          "text": "🚨 Antigravity mobile app (tomorrow)\n\nGoogle just rolled out remote agents in Antigravity for all plans including free users and Varun just hinted about Antigravity mobile app coming tomorrow\n\nwe are eating good https://t.co/CCht0r5Lob https://t.co/I2qC2Tv4YM",
+          "text_zh": "🚨 Antigravity 手机应用（明天）\n\nGoogle 刚把 Antigravity 的远程 Agent 开放给包括免费用户在内的所有方案，Varun 还暗示 Antigravity 手机应用明天可能到来\n\n这波福利不错",
+          "summary_zh": "Tim Jayas 配图称，远程 Agent 已向包括免费用户在内的所有方案开放，并说 Varun 暗示 Antigravity 手机应用明天可能到来",
+          "relation_zh": "配图讨论，把免费开放和随后关于手机应用的暗示连在一起",
+          "metrics": {
+            "likes": 374,
+            "retweets": 0,
+            "replies": 11,
+            "quotes": 1,
+            "bookmarks": 32,
+            "views": 9916
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1024,
+              "h": 1024,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HZ_59abawAEPy81.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/TimJayas/status/2134699827766464991/photo/1",
+            "https://twitter.com/i/status/2134695270940323961"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2134695270940323961",
+          "article_title": null,
+          "attached_at": "2026-12-21T01:53:21.173054+00:00"
+        },
+        {
+          "id": "2134764668681871846",
+          "url": "https://x.com/ilanginc/status/2134764668681871846",
+          "handle": "ilanginc",
+          "display_name": "iLang",
+          "avatar": "https://pbs.twimg.com/profile_images/2127877945704218624/VHgznNsC_normal.jpg",
+          "verified": true,
+          "followers": 8484,
+          "created_at": "2026-12-20T21:35:33.000Z",
+          "lang": "zh",
+          "text": "Google Antigravity 云端 Remote Agents 直接向免费账号全量开放了，不用绑卡，不用开本地电脑。\n\n以前只有付费 Pro 和 Ultra 才能用的 Google 云端隔离环境，现在所有个人 Google 账号（Free / Google AI Plus / Pro / Ultra）都能直接跑，合上笔记本、关掉浏览器，任务照样在云端继续跑。\n\n▸ 网页零安装直开，桌面和手机浏览器打开就能用，也能用 Antigravity App（2.28.3+）或 CLI（1.4.12+）连\n\n▸ 自带云端终端、Git 代码提交、Web 预览和内置云端浏览器，桌面网页还能实时看浏览器画面\n\n▸ 支持挂 GitHub 仓库、Google Drive 文件或本地上传（单文件上限 8 MiB，单项目最多 50 个文件 / 100 MiB，账号总额 2 GiB）\n\n▸ 支持 AGENTS.md、Marketplace 插件和 /swarm 多 Agent 并行团队\n\n怎么用：\n\n1. 打开入口地址（放评论区），用个人 Google 账号登录，免绑卡。\n\n2. 直接在输入框发任务，或点左侧 Projects 新建项目，授权挂上 GitHub 仓库 / Drive / 本地文件。\n\n3. 习惯终端的升级 CLI 后跑 agy --remote-agent，就能在本地命令行直连云端会话。\n\n⚠️ 门槛和限制：\n\n免费版和 Plus 不能用云端定时任务（Cloud scheduled Automations 仅限 Pro / Ultra / 符合条件的 Team 与 Workspace 按量付费），也不支持 auto 自动授权模式，且消耗个人账号对应档位的 Antigravity 额度。\n\n入口和官方文档放评论区 👇",
+          "text_zh": "Google Antigravity 云端 Remote Agents 直接向免费账号全量开放了，不用绑卡，不用开本地电脑。\n\n以前只有付费 Pro 和 Ultra 才能用的 Google 云端隔离环境，现在所有个人 Google 账号（Free / Google AI Plus / Pro / Ultra）都能直接跑，合上笔记本、关掉浏览器，任务照样在云端继续跑。\n\n▸ 网页零安装直开，桌面和手机浏览器打开就能用，也能用 Antigravity App（2.28.3+）或 CLI（1.4.12+）连\n\n▸ 自带云端终端、Git 代码提交、Web 预览和内置云端浏览器，桌面网页还能实时看浏览器画面\n\n▸ 支持挂 GitHub 仓库、Google Drive 文件或本地上传（单文件上限 8 MiB，单项目最多 50 个文件 / 100 MiB，账号总额 2 GiB）\n\n▸ 支持 AGENTS.md、Marketplace 插件和 /swarm 多 Agent 并行团队\n\n怎么用：\n\n1. 打开入口地址（放评论区），用个人 Google 账号登录，免绑卡。\n\n2. 直接在输入框发任务，或点左侧 Projects 新建项目，授权挂上 GitHub 仓库 / Drive / 本地文件。\n\n3. 习惯终端的升级 CLI 后跑 agy --remote-agent，就能在本地命令行直连云端会话。\n\n⚠️ 门槛和限制：\n\n免费版和 Plus 不能用云端定时任务（Cloud scheduled Automations 仅限 Pro / Ultra / 符合条件的 Team 与 Workspace 按量付费），也不支持 auto 自动授权模式，且消耗个人账号对应档位的 Antigravity 额度。\n\n入口和官方文档放评论区 👇",
+          "summary_zh": "中文使用说明：免费账号可在网页、App 或 CLI 使用云端 Remote Agents，列出可挂载的仓库与文件上限，并指出免费版和 Plus 不能用云端定时任务、不支持 auto 自动授权",
+          "relation_zh": "中文教程，补充怎么用以及免费档仍受哪些限制",
+          "metrics": {
+            "likes": 4,
+            "retweets": 0,
+            "replies": 3,
+            "quotes": 0,
+            "bookmarks": 4,
+            "views": 544
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-21T01:53:21.173065+00:00"
+        }
+      ]
     },
     {
       "id": "2134501006142820436",
