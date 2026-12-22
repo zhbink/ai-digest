@@ -127,7 +127,146 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2135138004805030288",
+          "url": "https://x.com/github/status/2135138004805030288",
+          "handle": "github",
+          "display_name": "GitHub",
+          "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_normal.jpg",
+          "verified": true,
+          "followers": 2764432,
+          "created_at": "2026-12-21T22:19:03.000Z",
+          "lang": "en",
+          "text": "Claude Opus 5.6 and Claude Sonnet 5.6 from @AnthropicAI are now generally available in GitHub Copilot.\n\n• Claude Opus 5.6 is designed for agentic coding, long-running tasks, and complex knowledge work. In early testing, Opus 5.6 solved more terminal and multistep coding tasks than Claude Opus 5.5 while using fewer steps. In Visual Studio Code, it matched Claude Opus 5.5 while using significantly fewer tokens.\n• Claude Sonnet 5.6 is designed for everyday coding, agentic work, and knowledge work. In early testing, Sonnet 5.6 solved significantly more terminal and multistep coding tasks than Claude Sonnet 5.5, and on several of those tasks it outperformed Claude Opus 5.5 while using fewer steps.\n\nTry them both in the Copilot app, CLI, and @code.\nhttps://t.co/cZQIc7G6FC",
+          "text_zh": "Anthropic 的 Claude Opus 5.6 和 Claude Sonnet 5.6 现已在 GitHub Copilot 全面可用。\n\n• Claude Opus 5.6 面向 Agent 编程、长时间运行的任务和复杂知识工作。早期测试中，Opus 5.6 解决的终端和多步编程任务比 Claude Opus 5.5 更多，所用步骤更少。在 Visual Studio Code 中，它的表现与 Claude Opus 5.5 相当，但 token 用量明显更少。\n• Claude Sonnet 5.6 面向日常编程、Agent 工作和知识工作。早期测试中，Sonnet 5.6 解决的终端和多步编程任务明显多于 Claude Sonnet 5.5，在其中几项任务上还超过了 Claude Opus 5.5，所用步骤更少。\n\n欢迎在 Copilot 应用、CLI 和 @code 中试用这两款模型。\nhttps://t.co/cZQIc7G6FC",
+          "summary_zh": "GitHub 官方发布约 81 秒视频，宣布 Claude Opus 5.6 与 Sonnet 5.6 已在 GitHub Copilot 全面可用：早期测试中 Opus 5.6 解决的终端和多步编程任务比 Opus 5.5 更多、步骤更少，在 VS Code 中 token 用量明显更低；Sonnet 5.6 在多项任务上超过 Opus 5.5，可在 Copilot 应用、CLI 和 VS Code 中使用",
+          "relation_zh": "GitHub 官方视频，展示新一代 Claude 5.6 双模型当天登陆 Copilot 的情况与早期编程测试结论",
+          "metrics": {
+            "likes": 433,
+            "retweets": 0,
+            "replies": 55,
+            "quotes": 14,
+            "bookmarks": 58,
+            "views": 44931
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135137968415227904/vid/avc1/1920x1080/1uZ599sFX1pP-5r_.mp4?tag=16",
+              "poster": "https://pbs.twimg.com/media/HaGIsudW4AIUCis.jpg",
+              "duration_ms": 81193
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/github/status/2135138004805030288/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "AnthropicAI"
+          ],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-22T05:05:22.715403+00:00"
+        },
+        {
+          "id": "2135112421429977351",
+          "url": "https://x.com/srikanthvaluri/status/2135112421429977351",
+          "handle": "srikanthvaluri",
+          "display_name": "Sree",
+          "avatar": "https://pbs.twimg.com/profile_images/1876055631079313408/PCnRUOxe_normal.jpg",
+          "verified": true,
+          "followers": 908,
+          "created_at": "2026-12-21T20:37:24.000Z",
+          "lang": "en",
+          "text": "Just put the brand-new Claude Opus 5.6 and Sonnet 5.6 head-to-head against GPT-6.3 Astra on the exact same running fox animation prompt:\n\nTop: Claude Opus 5.6\nMiddle: Claude Sonnet 5.6\nBottom: GPT-6.3 Astra\n\nSonnet 5.6 itself cooked GPT-6.3 Astra https://t.co/VQSinnee0n https://t.co/NqIqj7XKeK",
+          "text_zh": "我刚用完全相同的“奔跑的狐狸”动画提示词，让全新的 Claude Opus 5.6 和 Sonnet 5.6 与 GPT-6.3 Astra 正面对比：\n\n上：Claude Opus 5.6\n中：Claude Sonnet 5.6\n下：GPT-6.3 Astra\n\nSonnet 5.6 本身就赢了 GPT-6.3 Astra https://t.co/VQSinnee0n https://t.co/NqIqj7XKeK",
+          "summary_zh": "开发者 srikanthvaluri 用同一个“奔跑的狐狸”动画提示词，让 Claude Opus 5.6、Sonnet 5.6 与 GPT-6.3 Astra 同题对比，15 秒视频从上到下依次展示三者效果，并称 Sonnet 5.6 本身就胜过了 GPT-6.3 Astra",
+          "relation_zh": "同题动画对比视频，直观展示 Opus 5.6 与 Sonnet 5.6 相对 GPT-6.3 Astra 的生成效果",
+          "metrics": {
+            "likes": 23,
+            "retweets": 0,
+            "replies": 6,
+            "quotes": 0,
+            "bookmarks": 4,
+            "views": 3431
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1350,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135111862161428480/vid/avc1/1080x1350/D_XToBdrO6lnxXhz.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135111862161428480/img/BX2AUlM9xUEulhVG.jpg",
+              "duration_ms": 15000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/srikanthvaluri/status/2135112421429977351/video/1",
+            "https://twitter.com/i/status/2135101644681756692"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2135101644681756692",
+          "article_title": null,
+          "attached_at": "2026-12-22T05:05:22.715531+00:00"
+        },
+        {
+          "id": "2135146531926003938",
+          "url": "https://x.com/perplexity_ai/status/2135146531926003938",
+          "handle": "perplexity_ai",
+          "display_name": "Perplexity",
+          "avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_normal.jpg",
+          "verified": true,
+          "followers": 520216,
+          "created_at": "2026-12-21T22:52:56.000Z",
+          "lang": "en",
+          "text": "Claude Opus 5.6 and Sonnet 5.6 are now available on Perplexity.\n\nIn Computer, Opus 5.6 is the default for Standard effort and Sonnet 5.6 for Light.\n\nOn Frontier Knowledge Work, Opus 5.6 beats Opus 5.5 by 67% (28.1% vs 16.8%) and Sonnet 5.6 (21.5%) beats it at under half the cost. https://t.co/lkXQbett8E",
+          "text_zh": "Claude Opus 5.6 和 Sonnet 5.6 现已在 Perplexity 上线。\n\n在 Computer 中，Opus 5.6 是 Standard 档的默认模型，Sonnet 5.6 是 Light 档的默认模型。\n\n在 Frontier Knowledge Work 基准上，Opus 5.6 比 Opus 5.5 高出 67%（28.1% 对 16.8%），Sonnet 5.6（21.5%）也超过了 Opus 5.5，而成本不到后者的一半。 https://t.co/lkXQbett8E",
+          "summary_zh": "Perplexity 配图宣布 Claude Opus 5.6 与 Sonnet 5.6 已上线：在 Computer 中，Opus 5.6 是 Standard 档默认模型，Sonnet 5.6 是 Light 档默认模型；在 Frontier Knowledge Work 上，Opus 5.6 以 28.1% 比 Opus 5.5 的 16.8% 高出 67%，Sonnet 5.6 以 21.5% 超过 Opus 5.5，成本不到其一半",
+          "relation_zh": "Perplexity 官方配图，补充 5.6 双模型在第三方平台的接入方式与知识工作基准数据",
+          "metrics": {
+            "likes": 211,
+            "retweets": 0,
+            "replies": 32,
+            "quotes": 6,
+            "bookmarks": 26,
+            "views": 31500
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2560,
+              "h": 1600,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaGQdK_aMAA_I5P.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/perplexity_ai/status/2135146531926003938/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-22T05:05:22.715545+00:00"
+        }
+      ]
     },
     {
       "id": "2135014448427565210",
@@ -277,7 +416,148 @@
         },
         "text": "We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nThe first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:\n- Chip design\n- Kernel optimization\n- Software engineering\n- Animation and game development\n- Physical engineering\n- Forecasting and quantitative research\n- Cosmology\n- Particle physics\n…and more.\n\nTo help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.\n\nWe named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.\n\nVoyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\n\nhttps://t.co/iAyjKBPaJU"
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2135034264077103560",
+          "url": "https://x.com/adilinthewild/status/2135034264077103560",
+          "handle": "adilinthewild",
+          "display_name": "Adil Alimzhanov",
+          "avatar": "https://pbs.twimg.com/profile_images/2042947369512374274/4xz_sKwW_normal.jpg",
+          "verified": true,
+          "followers": 18431,
+          "created_at": "2026-12-21T15:26:50.000Z",
+          "lang": "en",
+          "text": "Higgsfield GPT-Ada. 4 hours of work\n\nHiggsfield Plugin + Blender + Unreal Engine\n\n@higgsfield creative engineers had early access through the @openai Voyager program, and it is a monstrosity of a model for creative engineering. Burned 40B last week alone https://t.co/mgGKg3n8oL https://t.co/JTQ5s88blD",
+          "text_zh": "Higgsfield 用 GPT-Ada，4 小时的工作量\n\nHiggsfield 插件 + Blender + Unreal Engine\n\n@higgsfield 的创意工程师通过 @openai Voyager 计划获得了早期访问权限，这是一个用于创意工程的庞然大物级模型。仅上周就消耗了 400 亿 token https://t.co/mgGKg3n8oL https://t.co/JTQ5s88blD",
+          "summary_zh": "adilinthewild 发布约 103 秒视频，展示 Higgsfield 创意工程师通过 OpenAI Voyager 计划提前使用 GPT-Ada，配合 Higgsfield 插件、Blender 和 Unreal Engine 完成约 4 小时的创作工程，并称该模型上周就消耗了 400 亿 token",
+          "relation_zh": "合作方实测视频，展示 GPT-Ada 在 Voyager 早期合作中用于 3D 与游戏创作工程的效果",
+          "metrics": {
+            "likes": 1902,
+            "retweets": 0,
+            "replies": 86,
+            "quotes": 47,
+            "bookmarks": 661,
+            "views": 234267
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3440,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135030885397536768/vid/avc1/3440x2160/OWNF1buvf9yWITCU.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135030885397536768/img/-80b_BgCm7i5t67o.jpg",
+              "duration_ms": 103166
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/adilinthewild/status/2135034264077103560/video/1",
+            "https://twitter.com/higgsfield/status/2135015587298615445"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "higgsfield",
+            "OpenAI"
+          ],
+          "quoted_post_url": "https://x.com/i/status/2135015587298615445",
+          "article_title": null,
+          "attached_at": "2026-12-22T05:05:22.749761+00:00"
+        },
+        {
+          "id": "2135011599677260186",
+          "url": "https://x.com/wallstengine/status/2135011599677260186",
+          "handle": "wallstengine",
+          "display_name": "Wall St Engine",
+          "avatar": "https://pbs.twimg.com/profile_images/1691846947857178624/oZp5wB4r_normal.jpg",
+          "verified": true,
+          "followers": 239276,
+          "created_at": "2026-12-21T13:56:46.000Z",
+          "lang": "en",
+          "text": "OPENAI UNVEILS GPT-ADA, A NEW AI MODEL THAT CAN DESIGN CHIPS AND OPERATE ROBOTS\n\nThe public won’t have access to it yet.\n\nOpenAI is initially making GPT-Ada available to a small group of companies and researchers through a new program called Voyager.\n\nHere’s what the model has already accomplished, according to OpenAI.\n\nChip design\n\nGPT-Ada designed a 64-bit RISC-V CPU core from scratch using only written specifications. Its successful designs averaged 5x the estimated performance of the reference core in simulation.\n\nGPU efficiency\n\nBy rewriting software for Nvidia and AMD GPUs, GPT-Ada could potentially reduce a $100 million AI hardware bill to just $28 million while handling the same traffic, according to benchmarks validated by SemiAnalysis.\n\nRobotics\n\nGPT-Ada controlled real robots performing household and industrial tasks. In one experiment, a robot went from missing 12 of 59 piano notes to playing all 59 correctly in under 20 minutes.\n\nCoding\n\nA single engineer used roughly 70 GPT-Ada agents working in parallel to build a JavaScript engine in two days, generating over 375,000 lines of code and tests.\n\nForecasting\n\nGPT-Ada reduced forecasting errors by 7.8% against prediction market and forecasting community consensus. Another unreleased Voyager model achieved a 14.5% reduction.\n\nEngineering\n\nGPT-Ada designed an entire laptop in 3D, including its motherboard, battery, cooling system and case.\n\nAMD, Shopify, Epic Games, Higgsfield and Diode Computers are among the companies working with OpenAI through Voyager.\n\nOpenAI plans to bring some of these capabilities to its publicly available models over time.",
+          "text_zh": "OpenAI 发布 GPT-Ada，一款能设计芯片、操控机器人的新 AI 模型\n\n公众暂时还无法使用它。\n\nOpenAI 初期通过一个名为 Voyager 的新计划，向一小部分企业和研究人员开放 GPT-Ada。\n\n以下是 OpenAI 介绍的这款模型已经取得的成果。\n\n芯片设计\n\nGPT-Ada 仅凭书面规格就从零设计出一颗 64 位 RISC-V CPU 核心。在仿真中，其成功设计的性能平均达到参考核心预估性能的 5 倍。\n\nGPU 效率\n\n通过重写 NVIDIA 和 AMD GPU 的软件，GPT-Ada 有望在处理相同流量的情况下，把 1 亿美元的 AI 硬件账单降到仅 2800 万美元，这一结论来自经 SemiAnalysis 验证的基准测试。\n\n机器人\n\nGPT-Ada 控制真实机器人完成家务和工业任务。在一项实验中，一台机器人从 59 个钢琴音符弹错 12 个，到不到 20 分钟就能把 59 个音符全部弹对。\n\n编程\n\n一名工程师使用约 70 个并行工作的 GPT-Ada Agent，在两天内构建出一个 JavaScript 引擎，生成了超过 37.5 万行代码和测试。\n\n预测\n\n与预测市场和预测社区的共识相比，GPT-Ada 将预测误差降低了 7.8%。另一款尚未发布的 Voyager 模型则降低了 14.5%。\n\n工程\n\nGPT-Ada 用 3D 设计出一整台笔记本电脑，包括主板、电池、散热系统和外壳。\n\nAMD、Shopify、Epic Games、Higgsfield 和 Diode Computers 等公司正在通过 Voyager 与 OpenAI 合作。\n\nOpenAI 计划逐步把其中部分能力带到面向公众的模型中。",
+          "summary_zh": "wallstengine 发布约 78 秒视频并梳理 GPT-Ada 成果：仅凭文字规格从零设计 64 位 RISC-V CPU 核心，仿真性能平均约为参考核心的 5 倍；重写 NVIDIA 与 AMD GPU 软件后，据 SemiAnalysis 验证的基准，1 亿美元算力账单有望降到 2800 万美元；还控制真实机器人、用约 70 个并行 Agent 两天写出 JavaScript 引擎，并完成整台笔记本的 3D 设计。AMD、Shopify、Epic Games、Higgsfield 等已通过 Voyager 合作",
+          "relation_zh": "新闻视频长帖，逐项汇总 OpenAI 公布的 GPT-Ada 在芯片设计、算力效率、机器人、编程和工程上的早期成果",
+          "metrics": {
+            "likes": 723,
+            "retweets": 0,
+            "replies": 45,
+            "quotes": 31,
+            "bookmarks": 181,
+            "views": 111412
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135011368197931008/vid/avc1/1920x1080/Er0HJG16UYWJ9XY5.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135011368197931008/img/rXixo_nGMGCRJbk2.jpg",
+              "duration_ms": 78357
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/wallstengine/status/2135011599677260186/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-22T05:05:22.749811+00:00"
+        },
+        {
+          "id": "2135134921291399597",
+          "url": "https://x.com/higgsfield_ai/status/2135134921291399597",
+          "handle": "higgsfield_ai",
+          "display_name": "Higgsfield AI 🧩",
+          "avatar": "https://pbs.twimg.com/profile_images/1906739239183630336/907a7JTU_normal.jpg",
+          "verified": true,
+          "followers": 268219,
+          "created_at": "2026-12-21T22:06:48.000Z",
+          "lang": "en",
+          "text": "Meet GPT-Ada.\n\nGPT-Ada is ranked #1 on Higgsfield Arena in LLM (Code to Video).\n\nThe first in a new class of OpenAI's most capable models.\n\n> A new state of the art in coding and cybersecurity\n> The most advanced computer use of any OpenAI model\n> Full games, VFX, short films and motion design built in code\n\nAvailable exclusively through OpenAI Voyager.",
+          "text_zh": "认识一下 GPT-Ada。\n\nGPT-Ada 在 Higgsfield Arena 的 LLM（代码生成视频）榜单中排名第一。\n\n它是 OpenAI 新一类最强模型中的首款。\n\n> 编程和网络安全领域新的最高水平\n> OpenAI 所有模型中最先进的计算机操作能力\n> 用代码制作完整游戏、视觉特效、短片和动态设计\n\n仅通过 OpenAI Voyager 开放。",
+          "summary_zh": "Higgsfield 官方发布约 73 秒视频介绍 GPT-Ada：它在 Higgsfield Arena 的“代码生成视频”LLM 榜单排名第一，是 OpenAI 新一类最强模型中的首款，主打编程与网络安全、计算机操作能力，以及用代码制作完整游戏、视觉特效、短片和动态设计，目前仅通过 OpenAI Voyager 开放",
+          "relation_zh": "Higgsfield 官方演示视频，介绍 GPT-Ada 的定位及其在代码生成视频榜单上的第一名成绩",
+          "metrics": {
+            "likes": 880,
+            "retweets": 0,
+            "replies": 37,
+            "quotes": 11,
+            "bookmarks": 311,
+            "views": 50802
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135132315663622144/vid/avc1/1920x1080/wRcP40DM3KrXmle4.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135132315663622144/img/RrQUxmkKNpROVaXP.jpg",
+              "duration_ms": 72875
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/higgsfield_ai/status/2135134921291399597/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-22T05:05:22.749827+00:00"
+        }
+      ]
     },
     {
       "id": "2135047112945459497",
@@ -650,7 +930,147 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2135072489416048738",
+          "url": "https://x.com/_mohansolo/status/2135072489416048738",
+          "handle": "_mohansolo",
+          "display_name": "Varun Mohan",
+          "avatar": "https://pbs.twimg.com/profile_images/1658293192549339138/V0Y7u33__normal.jpg",
+          "verified": true,
+          "followers": 202678,
+          "created_at": "2026-12-21T17:58:43.000Z",
+          "lang": "en",
+          "text": "Launching the Antigravity mobile app on both Android and iOS today. It's been a pleasure to use for both managing remote agents and remote control.\n\nWe know you've been waiting so please try and let us know what you think! \n\nSwarming has never been easier 🚀 https://t.co/pwGDCS2HkZ",
+          "text_zh": "今天在 Android 和 iOS 上同步推出 Antigravity 移动应用。用它管理远程 Agent 和进行远程控制一直很顺手。\n\n我们知道大家期待已久，欢迎试用并告诉我们你的想法！\n\n集群式调度从未如此简单 🚀 https://t.co/pwGDCS2HkZ",
+          "summary_zh": "Antigravity 负责人 _mohansolo 发布约 21 秒视频，宣布 Antigravity 移动应用当天同时登陆 Android 和 iOS，称自己用它管理远程 Agent 和远程控制都很顺手，并邀请大家试用后反馈，表示集群式调度从未如此简单",
+          "relation_zh": "Antigravity 负责人发布的演示视频，亲自介绍移动应用上线及其在远程 Agent 管理中的用途",
+          "metrics": {
+            "likes": 5011,
+            "retweets": 0,
+            "replies": 603,
+            "quotes": 200,
+            "bookmarks": 405,
+            "views": 320924
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135071395302313985/vid/avc1/3840x2160/krwfb00wpTtBk8Vk.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135071395302313985/img/wpWdCyW_CPfUH1U5.jpg",
+              "duration_ms": 21312
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/_mohansolo/status/2135072489416048738/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-22T05:05:22.778859+00:00"
+        },
+        {
+          "id": "2135111451014565979",
+          "url": "https://x.com/Google/status/2135111451014565979",
+          "handle": "Google",
+          "display_name": "Google",
+          "avatar": "https://pbs.twimg.com/profile_images/2042749771337564160/AgOFPEL3_normal.jpg",
+          "verified": true,
+          "followers": 31860087,
+          "created_at": "2026-12-21T20:33:33.000Z",
+          "lang": "en",
+          "text": "Google @Antigravity is now available as a native mobile app on @Android and iOS, giving you a mission control for your agents away from your desk 🧵 https://t.co/nHkdWNbZsH",
+          "text_zh": "Google @Antigravity 现已作为原生移动应用登陆 @Android 和 iOS，让你离开办公桌也能指挥自己的 Agent 🧵 https://t.co/nHkdWNbZsH",
+          "summary_zh": "Google 官方发布约 21 秒视频并配串帖，宣布 Google Antigravity 原生移动应用已登陆 Android 和 iOS，让用户离开办公桌后也能在手机上指挥自己的 Agent",
+          "relation_zh": "Google 官方视频，确认 Antigravity 原生移动应用在 Android 与 iOS 上线",
+          "metrics": {
+            "likes": 2482,
+            "retweets": 0,
+            "replies": 106,
+            "quotes": 58,
+            "bookmarks": 372,
+            "views": 592511
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135110998260318209/vid/avc1/3840x2160/QwVlQGKZYvhQ8mkg.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135110998260318209/img/9q0ClxVYGNIJaQwV.jpg",
+              "duration_ms": 21312
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/Google/status/2135111451014565979/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "antigravity",
+            "Android"
+          ],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-22T05:05:22.778906+00:00"
+        },
+        {
+          "id": "2135074510541836393",
+          "url": "https://x.com/AndroidDev/status/2135074510541836393",
+          "handle": "AndroidDev",
+          "display_name": "Android Developers",
+          "avatar": "https://pbs.twimg.com/profile_images/2119883216354250752/-PPtPCjP_normal.jpg",
+          "verified": true,
+          "followers": 2054222,
+          "created_at": "2026-12-21T18:06:45.000Z",
+          "lang": "en",
+          "text": "📱 Build with agents anywhere. Google Antigravity is now on Android and iOS, a companion to Antigravity on your desktop.\n\nGuide active agents, review code diffs, and get push notifications when an agent finishes or needs your approval. Get it in the Google Play store → https://t.co/zNeuUeQEpQ and the App Store → https://t.co/DgTMH0KbYp",
+          "text_zh": "📱 随时随地与 Agent 一起构建。Google Antigravity 现已登陆 Android 和 iOS，是桌面版 Antigravity 的移动伴侣。\n\n你可以引导正在运行的 Agent、审查代码差异，并在 Agent 完成任务或需要你批准时收到推送通知。前往 Google Play 商店 → https://t.co/zNeuUeQEpQ 和 App Store → https://t.co/DgTMH0KbYp 下载",
+          "summary_zh": "Android Developers 发布约 12 秒视频：Google Antigravity 已登陆 Android 和 iOS，作为桌面版的移动伴侣，可引导正在运行的 Agent、审查代码差异，并在 Agent 完成或需要批准时收到推送通知，附 Google Play 与 App Store 下载链接",
+          "relation_zh": "Android 官方账号视频，补充移动应用的审查代码差异、推送通知等具体功能与下载入口",
+          "metrics": {
+            "likes": 354,
+            "retweets": 0,
+            "replies": 16,
+            "quotes": 4,
+            "bookmarks": 35,
+            "views": 27379
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135065742940762112/vid/avc1/1920x1080/MjQPxQr06Oc4OlDa.mp4?tag=16",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135065742940762112/img/UqS1CCJPu4bUZiQ2.jpg",
+              "duration_ms": 12083
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/AndroidDev/status/2135074510541836393/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-22T05:05:22.778920+00:00"
+        }
+      ]
     },
     {
       "id": "2135099163721240932",
@@ -1533,7 +1953,145 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2135109754544652638",
+          "url": "https://x.com/devops_nk/status/2135109754544652638",
+          "handle": "devops_nk",
+          "display_name": "Nandkishor",
+          "avatar": "https://pbs.twimg.com/profile_images/2124174256594681856/0XnOf5mc_normal.jpg",
+          "verified": true,
+          "followers": 25758,
+          "created_at": "2026-12-21T20:26:48.000Z",
+          "lang": "en",
+          "text": "Claude Opus 5.6 and Sonnet 5.6 launch week just got better for builders.\n\n- Christmas holidays 🎄\n- Free reset gift\n- 2x usage limits for 2 weeks\n- Year-end break, no more work\n- No meetings, no deadlines\n- Time to ship those side projects\n- Finally building all those crazy ideas\n- More experiments, more shipping\n\nIt's a wet dream for builders.\n\nLock in. Build something cool.",
+          "text_zh": "对开发者来说，Claude Opus 5.6 和 Sonnet 5.6 的发布周变得更美好了。\n\n- 圣诞假期 🎄\n- 免费额度重置礼物\n- 连续两周 2 倍用量上限\n- 年末休假，不用再上班\n- 没有会议，没有截止日期\n- 正好把那些副项目做出来\n- 终于能动手实现那些疯狂的想法\n- 更多实验，更多交付\n\n这简直是开发者梦寐以求的时刻。\n\n专注起来，做点酷东西。",
+          "summary_zh": "devops_nk 发布约 33 秒视频并引用 Claude 的发布帖：Opus 5.6 与 Sonnet 5.6 上线这周又赶上圣诞假期、免费额度重置、为期两周的 2 倍用量，以及年末没有会议和截止日期的空档，正适合开发者集中精力做副项目和各种实验",
+          "relation_zh": "引用发布帖的视频，从开发者视角说明假期 2 倍额度叠加新模型上线的意义",
+          "metrics": {
+            "likes": 13,
+            "retweets": 0,
+            "replies": 5,
+            "quotes": 0,
+            "bookmarks": 5,
+            "views": 796
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 720,
+              "h": 542,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135109257171550208/vid/avc1/720x542/eaMZQVrDdRCFfeU1.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135109257171550208/img/xizOsCusXwNH8Oa6.jpg",
+              "duration_ms": 33000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/devops_nk/status/2135109754544652638/video/1",
+            "https://twitter.com/i/status/2135097185549070631"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2135097185549070631",
+          "article_title": null,
+          "attached_at": "2026-12-22T05:05:22.816441+00:00"
+        },
+        {
+          "id": "2135131407752343961",
+          "url": "https://x.com/XMRVoid/status/2135131407752343961",
+          "handle": "XMRVoid",
+          "display_name": "Mav",
+          "avatar": "https://pbs.twimg.com/profile_images/2116128080192299008/53cn5KjN_normal.jpg",
+          "verified": true,
+          "followers": 7806,
+          "created_at": "2026-12-21T21:52:51.000Z",
+          "lang": "en",
+          "text": "OPUS 5.6, 2X USAGE AND A FREE RESET \n\nALL HEIL CLAUDE https://t.co/TsVvPRjbKH",
+          "text_zh": "OPUS 5.6、2 倍用量，还有一次免费重置\n\nCLAUDE 万岁 https://t.co/TsVvPRjbKH",
+          "summary_zh": "XMRVoid 发布约 21 秒视频，配文欢呼“Opus 5.6、2 倍用量和一次免费重置”，表达用户对新模型上线同时获得假期额度福利的兴奋",
+          "relation_zh": "用户反应视频，体现社区对 Opus 5.6 上线叠加 2 倍用量与免费重置的热烈回应",
+          "metrics": {
+            "likes": 14,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 592
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1280,
+              "h": 720,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135130418978631680/vid/avc1/1280x720/1lfU7ECkiTkOZ6sv.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135130418978631680/img/zVUx5viyShp3nYqw.jpg",
+              "duration_ms": 20933
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/XMRVoid/status/2135131407752343961/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-22T05:05:22.816502+00:00"
+        },
+        {
+          "id": "2135238419492061534",
+          "url": "https://x.com/devtoolboxnews/status/2135238419492061534",
+          "handle": "devtoolboxnews",
+          "display_name": "Developer Toolbox",
+          "avatar": "https://pbs.twimg.com/profile_images/2128732711728697344/XR7x1oLc_normal.jpg",
+          "verified": true,
+          "followers": 58209,
+          "created_at": "2026-12-22T04:58:04.000Z",
+          "lang": "en",
+          "text": "Anthropic is giving Claude Pro, Max, Ultra, Team, and Enterprise seat plans 2x usage through Jan 3 at 4pm PT.\n\nUsage counts half as much toward 5-hour and weekly limits in Claude Code and Claude apps.\n\nPlans started before Dec 21 at 10am PT also get one limit reset by Dec 24. https://t.co/MSHzelANFO",
+          "text_zh": "Anthropic 为 Claude Pro、Max、Ultra、Team 和按席位计费的 Enterprise 计划提供 2 倍用量，截至 1 月 3 日下午 4 点（太平洋时间）。\n\n在 Claude Code 和 Claude 应用中，用量按一半计入 5 小时和每周限额。\n\n12 月 21 日上午 10 点（太平洋时间）前开通的计划，还可在 12 月 24 日前获得一次额度重置。 https://t.co/MSHzelANFO",
+          "summary_zh": "devtoolboxnews 发布视频说明：Anthropic 为 Claude Pro、Max、Ultra、Team 和按席位计费的 Enterprise 计划提供 2 倍用量，截至 1 月 3 日下午 4 点（太平洋时间）；在 Claude Code 和 Claude 应用中，用量按一半计入 5 小时和每周限额；12 月 21 日上午 10 点（太平洋时间）前开通的计划还可在 12 月 24 日前获得一次额度重置",
+          "relation_zh": "资讯视频，补充假期 2 倍额度的适用计划、计算方式和额度重置截止时间",
+          "metrics": {
+            "likes": 1,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 2,
+            "views": 210
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1280,
+              "h": 720,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135238389599256576/vid/avc1/1280x720/gPzy46XFo6WlIY6U.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135238389599256576/img/Pa721e38f7FUvf2a.jpg",
+              "duration_ms": 5041
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/devtoolboxnews/status/2135238419492061534/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-22T05:05:22.816518+00:00"
+        }
+      ]
     },
     {
       "id": "2135029878361591884",
