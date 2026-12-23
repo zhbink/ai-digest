@@ -170,7 +170,143 @@
    "external_url": "https://Kimi.ai",
    "note_tweet": null,
    "x_long": false,
-   "article_summary_zh": "Kimi 官方博客介绍，K3.2 Flash 是其首款主打速度与成本效率的小型模型，支持 100 万上下文和图像、视频输入，编码、推理和 Agent 任务表现不错，但在高难度任务上仍不及 K3.1 Pro。计划中的 API 定价为每百万输入 token 0.30 美元、输出 1.20 美元，缓存输入仅 0.006 美元，API 与开源权重将在未来几周推出，并已针对华为昇腾 950DT 等国产芯片做了适配。官方建议把它作为 K3.1 Pro 的子 Agent，并行做代码库探索、测试和验证，也适合文档处理、浏览器操作和视频分镜等场景。已知局限包括回答过度展开、Max 档推理过度思考，以及偶尔越界访问任务范围外的文件。"
+   "article_summary_zh": "Kimi 官方博客介绍，K3.2 Flash 是其首款主打速度与成本效率的小型模型，支持 100 万上下文和图像、视频输入，编码、推理和 Agent 任务表现不错，但在高难度任务上仍不及 K3.1 Pro。计划中的 API 定价为每百万输入 token 0.30 美元、输出 1.20 美元，缓存输入仅 0.006 美元，API 与开源权重将在未来几周推出，并已针对华为昇腾 950DT 等国产芯片做了适配。官方建议把它作为 K3.1 Pro 的子 Agent，并行做代码库探索、测试和验证，也适合文档处理、浏览器操作和视频分镜等场景。已知局限包括回答过度展开、Max 档推理过度思考，以及偶尔越界访问任务范围外的文件。",
+   "attached_posts": [
+    {
+     "id": "2135261270559559915",
+     "url": "https://x.com/xueyu1125/status/2135261270559559915",
+     "handle": "xueyu1125",
+     "display_name": "雪瑜",
+     "avatar": "https://pbs.twimg.com/profile_images/2110402753453522944/adVFvjV5_normal.jpg",
+     "verified": true,
+     "followers": 11894,
+     "created_at": "2026-12-22T06:28:52.000Z",
+     "lang": "zh",
+     "text": "Kimi K3.2 Flash vs DeepSeek 4.1 Flash 1214\n\n相同提示词\n\nKimi K3.2 Flash 总用时 1小时29分38秒，97 tok/s\n\nDeepSeek 4.1 Flash 1214 总用时1小时42分29秒，313 tok/s https://t.co/xanAtFGWh2",
+     "text_zh": "Kimi K3.2 Flash vs DeepSeek 4.1 Flash 1214\n\n相同提示词\n\nKimi K3.2 Flash 总用时 1小时29分38秒，97 tok/s\n\nDeepSeek 4.1 Flash 1214 总用时1小时42分29秒，313 tok/s https://t.co/xanAtFGWh2",
+     "summary_zh": "雪瑜发布约 12 秒对比视频：相同提示词下，Kimi K3.2 Flash 总用时 1 小时 29 分 38 秒、97 tok/s，DeepSeek 4.1 Flash 1214 总用时 1 小时 42 分 29 秒、313 tok/s",
+     "relation_zh": "中文实测对比视频，比较 Kimi K3.2 Flash 与 DeepSeek 4.1 Flash 的完成时间和生成速度",
+     "metrics": {
+      "likes": 245,
+      "retweets": 0,
+      "replies": 35,
+      "quotes": 3,
+      "bookmarks": 50,
+      "views": 61943
+     },
+     "media": [
+      {
+       "type": "video",
+       "w": 1920,
+       "h": 2160,
+       "alt": null,
+       "mp4": "https://video.twimg.com/amplify_video/2135261073301508096/vid/avc1/1920x2160/P2Z6kTzmfT651rzO.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2135261073301508096/img/PF7Kf5B1Br-B3Mzw.jpg",
+       "duration_ms": 12000
+      }
+     ],
+     "media_types": [
+      "video"
+     ],
+     "links": [
+      "https://x.com/xueyu1125/status/2135261270559559915/video/1"
+     ],
+     "hashtags": [],
+     "mentions": [],
+     "quoted_post_url": null,
+     "article_title": null,
+     "attached_at": "2026-12-23T03:14:40.577325+00:00"
+    },
+    {
+     "id": "2135359578791673967",
+     "url": "https://x.com/Bhavani_00007/status/2135359578791673967",
+     "handle": "Bhavani_00007",
+     "display_name": "Bhavy☄️",
+     "avatar": "https://pbs.twimg.com/profile_images/1980236068583559168/dEO9pxtO_normal.jpg",
+     "verified": true,
+     "followers": 7964,
+     "created_at": "2026-12-22T12:59:31.000Z",
+     "lang": "en",
+     "text": "I gave Opus 5.6, Sonnet 5.6, Kimi K3.2 Flash, 6.3 Astra rocket launch prompt in Three.js.\n\nOpus 5.6: $16 | 55 mins\nSonnet 5.6: $5 | 20 mins\nKimi K3.2 Flash: $0.37 | 9 mins\nGPT 6.3 Astra: $5.30 | 8 mins\n\nSonnet 5.6 and Kimi K3.2 Flash really surprised me. Sonnet’s launch looked the most realistic, and Kimi’s was on par with it for just 37 cents. I didn’t expect that level of detail from Kimi.\n\nOpus 5.6 looked good, but it was the slowest and most expensive of the four. Astra also delivered a good result and finished the fastest.\n\nOverall, Sonnet 5.6 and Kimi K3.2 Flash are my new favorites.",
+     "text_zh": "我用同一个火箭发射提示词，让 Opus 5.6、Sonnet 5.6、Kimi K3.2 Flash 和 6.3 Astra 在 Three.js 里生成。Opus 5.6：16 美元、55 分钟。Sonnet 5.6：5 美元、20 分钟。Kimi K3.2 Flash：0.37 美元、9 分钟。GPT 6.3 Astra：5.30 美元、8 分钟。Sonnet 5.6 和 Kimi K3.2 Flash 让我很意外。Sonnet 的发射看起来最真实，而 Kimi 只花了 37 美分，效果与它相当。我没想到 Kimi 能有这种细节。Opus 5.6 看起来不错，但是四个里最慢也最贵。Astra 效果也好，而且完成最快。总体来说，Sonnet 5.6 和 Kimi K3.2 Flash 是我现在的新宠。",
+     "summary_zh": "Bhavani 用同一火箭发射提示词在 Three.js 中比较四个模型：Opus 5.6 花费 16 美元、55 分钟，Sonnet 5.6 为 5 美元、20 分钟，Kimi K3.2 Flash 为 0.37 美元、9 分钟，GPT 6.3 Astra 为 5.30 美元、8 分钟，并认为 Kimi 的效果接近 Sonnet",
+     "relation_zh": "多方对比演示视频，突出 Kimi K3.2 Flash 的低成本和较短用时",
+     "metrics": {
+      "likes": 161,
+      "retweets": 0,
+      "replies": 28,
+      "quotes": 2,
+      "bookmarks": 28,
+      "views": 16907
+     },
+     "media": [
+      {
+       "type": "video",
+       "w": 1200,
+       "h": 1600,
+       "alt": null,
+       "mp4": "https://video.twimg.com/amplify_video/2135357752872685569/vid/avc1/1200x1600/0YoGs4ZMESB9gqiL.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2135357752872685569/img/g1g60yOs0v7zV_hA.jpg",
+       "duration_ms": 25000
+      }
+     ],
+     "media_types": [
+      "video"
+     ],
+     "links": [
+      "https://x.com/Bhavani_00007/status/2135359578791673967/video/1"
+     ],
+     "hashtags": [],
+     "mentions": [],
+     "quoted_post_url": null,
+     "article_title": null,
+     "attached_at": "2026-12-23T03:14:40.577375+00:00"
+    },
+    {
+     "id": "2135212413561803223",
+     "url": "https://x.com/dragono64v/status/2135212413561803223",
+     "handle": "dragono64v",
+     "display_name": "dragon",
+     "avatar": "https://pbs.twimg.com/profile_images/2108032896644874240/ZA-gyZbU_normal.jpg",
+     "verified": true,
+     "followers": 4259,
+     "created_at": "2026-12-22T03:14:44.000Z",
+     "lang": "zh",
+     "text": "🚨 Kimi K3.2 Flash 跑分出炉！智能指数直接追平 K3.1 Pro，拿下 43 分！\n\n在 Artificial Analysis 智能指数 榜中，K3.2 Flash 与 K3.1 Pro、MiniMax M4 同为 43 分，领先 DeepSeek V4.1 Flash 的 38 分\n\nKimi K3.2 Flash 现已位列国模第一Flash模型! https://t.co/UmZxoSQKfg",
+     "text_zh": "🚨 Kimi K3.2 Flash 跑分出炉！智能指数直接追平 K3.1 Pro，拿下 43 分！\n\n在 Artificial Analysis 智能指数 榜中，K3.2 Flash 与 K3.1 Pro、MiniMax M4 同为 43 分，领先 DeepSeek V4.1 Flash 的 38 分\n\nKimi K3.2 Flash 现已位列国模第一Flash模型! https://t.co/UmZxoSQKfg",
+     "summary_zh": "dragon 配图称 Kimi K3.2 Flash 在 Artificial Analysis 智能指数拿到 43 分，与 K3.1 Pro、MiniMax M4 持平，高于 DeepSeek V4.1 Flash 的 38 分，并称其位列国产 Flash 模型第一",
+     "relation_zh": "中文跑分配图，补充 Kimi K3.2 Flash 发布后的智能指数位置",
+     "metrics": {
+      "likes": 14,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 1,
+      "bookmarks": 3,
+      "views": 3907
+     },
+     "media": [
+      {
+       "type": "photo",
+       "w": 1632,
+       "h": 861,
+       "alt": null,
+       "orig": "https://pbs.twimg.com/media/HaHMXokbAAAW3PF.jpg",
+       "src": null
+      }
+     ],
+     "media_types": [
+      "photo"
+     ],
+     "links": [
+      "https://x.com/dragono64v/status/2135212413561803223/photo/1"
+     ],
+     "hashtags": [],
+     "mentions": [],
+     "quoted_post_url": null,
+     "article_title": null,
+     "attached_at": "2026-12-23T03:14:40.577389+00:00"
+    }
+   ]
   },
   {
    "id": "2135407515081064800",
@@ -745,7 +881,157 @@
    "note_tweet": {
     "text": "A handful of AI companies decide which scientists get frontier AI, and what they’re allowed to ask it. We believe this is highly unscientific and dangerous.\n\n🧪 Introducing Mistral Discovery, our new research team with one goal: build the AI that accelerates science, in the open, for researchers everywhere. The ambition of Bell Labs, the openness of CERN, for the AI era 🧵"
    },
-   "x_long": true
+   "x_long": true,
+   "attached_posts": [
+    {
+     "id": "2135555306843443540",
+     "url": "https://x.com/bytebaat/status/2135555306843443540",
+     "handle": "bytebaat",
+     "display_name": "Tech Byte",
+     "avatar": "https://pbs.twimg.com/profile_images/2134011368412270592/zxfS2F7x_normal.jpg",
+     "verified": true,
+     "followers": 0,
+     "created_at": "2026-12-23T01:57:16.000Z",
+     "lang": "en",
+     "text": "Mistral Discovery: a dozen scientists with CNRS, INRIA and CERN, promising open methods and reasoning cheap enough for a laptop. No new model shipped. #TechByte #AI https://t.co/SkegK35u9k",
+     "text_zh": "Mistral Discovery：约十二名科学家与 CNRS、INRIA 和 CERN 合作，承诺开放方法，以及便宜到笔记本也能跑的推理。这次没有发布新模型。",
+     "summary_zh": "bytebaat 发布约 52 秒视频，介绍 Mistral Discovery：约十二名科学家与 CNRS、INRIA、CERN 合作，承诺开放方法，并让推理成本低到一台笔记本也能承担；同时指出这次没有发布新模型",
+     "relation_zh": "新闻短视频，概括 Mistral Discovery 的团队规模、合作方和开放科研定位",
+     "metrics": {
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 4
+     },
+     "media": [
+      {
+       "type": "video",
+       "w": 1080,
+       "h": 1920,
+       "alt": null,
+       "mp4": "https://video.twimg.com/amplify_video/2135555187800690688/vid/avc1/720x1280/Sdn5y37YzN3M3j9W.mp4?tag=14",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2135555187800690688/img/N2FSh5Bw2VMbXLI_.jpg",
+       "duration_ms": 51870
+      }
+     ],
+     "media_types": [
+      "video"
+     ],
+     "links": [
+      "https://x.com/bytebaat/status/2135555306843443540/video/1"
+     ],
+     "hashtags": [
+      "TechByte",
+      "AI"
+     ],
+     "mentions": [],
+     "quoted_post_url": null,
+     "article_title": null,
+     "attached_at": "2026-12-23T03:14:40.544659+00:00"
+    },
+    {
+     "id": "2135442812325826908",
+     "url": "https://x.com/Terry79747623/status/2135442812325826908",
+     "handle": "Terry79747623",
+     "display_name": "Terry的AI公司日记",
+     "avatar": "https://pbs.twimg.com/profile_images/2116058737647689728/yMwKtKMF_normal.jpg",
+     "verified": true,
+     "followers": 2493,
+     "created_at": "2026-12-22T18:30:15.000Z",
+     "lang": "zh",
+     "text": "科研 AI 不该由少数大厂说了算\n\nMistral 刚成立专门的科研团队 Mistral Discovery，直言现在少数几家公司决定哪些科学家能用前沿模型、能问什么问题，很不科学也很危险。团队目前约十来名科学家，目标是把开源模型和科研工具做到普通学术硬件甚至一台笔记本就能跑，官方还晒出用 Mistral 5 Nano 在学生笔记本上花不到 3 美元重新解出四道埃尔德什问题的例子。",
+     "text_zh": "科研 AI 不该由少数大厂说了算\n\nMistral 刚成立专门的科研团队 Mistral Discovery，直言现在少数几家公司决定哪些科学家能用前沿模型、能问什么问题，很不科学也很危险。团队目前约十来名科学家，目标是把开源模型和科研工具做到普通学术硬件甚至一台笔记本就能跑，官方还晒出用 Mistral 5 Nano 在学生笔记本上花不到 3 美元重新解出四道埃尔德什问题的例子。",
+     "summary_zh": "Terry的AI公司日记用约 4 秒视频和中文说明介绍 Mistral Discovery：团队约十来名科学家，目标是让开源模型和科研工具能在普通学术硬件甚至笔记本上运行，并提到用 Mistral 5 Nano 在学生笔记本上花不到 3 美元重新解出四道埃尔德什问题",
+     "relation_zh": "中文短视频解读，呼应官方「科研 AI 不应由少数公司决定」的立场，并补充低成本解题例子",
+     "metrics": {
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 8
+     },
+     "media": [
+      {
+       "type": "video",
+       "w": 2400,
+       "h": 1350,
+       "alt": null,
+       "mp4": "https://video.twimg.com/ext_tw_video/2135442800279744512/pu/vid/avc1/1280x720/YuxKLStX1bYoLue-.mp4?tag=12",
+       "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2135442800279744512/pu/img/PvQwArI9zoPf1ywF.jpg",
+       "duration_ms": 4416
+      }
+     ],
+     "media_types": [
+      "video"
+     ],
+     "links": [
+      "https://x.com/Terry79747623/status/2135442812325826908/video/1"
+     ],
+     "hashtags": [],
+     "mentions": [],
+     "quoted_post_url": null,
+     "article_title": null,
+     "attached_at": "2026-12-23T03:14:40.544710+00:00"
+    },
+    {
+     "id": "2135442322271953280",
+     "url": "https://x.com/NFT_Chen/status/2135442322271953280",
+     "handle": "NFT_Chen",
+     "display_name": "SuSu_酥酥👅",
+     "avatar": "https://pbs.twimg.com/profile_images/1948253379005906944/uGx9Ufe-_normal.jpg",
+     "verified": true,
+     "followers": 39051,
+     "created_at": "2026-12-22T18:28:18.000Z",
+     "lang": "zh",
+     "text": "🔥好样的！欧洲开源模型Mistral正式推出开放研究平台Mistral Discovery，公开叫板Dario和Anthropic的AI霸权！\n\nDario与Anthropic以“安全”名义关起门来，自家内部模型加速发展，由少数公司决定科学家能用什么AI、能问什么，这就是专制。\n\nMistral Discovery：贝尔实验室雄心 + CERN开放性\n\n用开放权重模型加速科学发现，公开方法论、数据集和思维链，把前沿AI交到所有研究者手里。\n\n“明天的科学不能关起门来构建。”\n\n开源对抗闭源垄断，欧洲正在打破美国AI霸权。\n\n#MistralDiscovery #OpenSourceAI #Anthropic #DarioAmodei #科学主权 #开源AI #欧洲模型",
+     "text_zh": "🔥好样的！欧洲开源模型Mistral正式推出开放研究平台Mistral Discovery，公开叫板Dario和Anthropic的AI霸权！\n\nDario与Anthropic以“安全”名义关起门来，自家内部模型加速发展，由少数公司决定科学家能用什么AI、能问什么，这就是专制。\n\nMistral Discovery：贝尔实验室雄心 + CERN开放性\n\n用开放权重模型加速科学发现，公开方法论、数据集和思维链，把前沿AI交到所有研究者手里。\n\n“明天的科学不能关起门来构建。”\n\n开源对抗闭源垄断，欧洲正在打破美国AI霸权。\n\n#MistralDiscovery #OpenSourceAI #Anthropic #DarioAmodei #科学主权 #开源AI #欧洲模型",
+     "summary_zh": "NFT_Chen 配两张图评论 Mistral Discovery：称其以开放权重模型加速科学发现，公开方法论、数据集和思维链，并把贝尔实验室的雄心与 CERN 的开放对照起来",
+     "relation_zh": "中文配图评论，引用并讨论 Mistral Discovery 的开放科研主张",
+     "metrics": {
+      "likes": 31,
+      "retweets": 0,
+      "replies": 7,
+      "quotes": 1,
+      "bookmarks": 3,
+      "views": 3198
+     },
+     "media": [
+      {
+       "type": "photo",
+       "w": 1486,
+       "h": 2048,
+       "alt": null,
+       "orig": "https://pbs.twimg.com/media/HaKdeMEaAAA1yNh.jpg",
+       "src": null
+      },
+      {
+       "type": "photo",
+       "w": 1150,
+       "h": 2048,
+       "alt": null,
+       "orig": "https://pbs.twimg.com/media/HaKdeMEawAATYvW.jpg",
+       "src": null
+      }
+     ],
+     "media_types": [
+      "photo",
+      "photo"
+     ],
+     "links": [
+      "https://x.com/NFT_Chen/status/2135442322271953280/photo/1",
+      "https://x.com/NFT_Chen/status/2135442322271953280/photo/2",
+      "https://twitter.com/mistralai/status/2135411818650534072"
+     ],
+     "hashtags": [],
+     "mentions": [],
+     "quoted_post_url": "https://x.com/i/status/2135411818650534072",
+     "article_title": null,
+     "attached_at": "2026-12-23T03:14:40.544726+00:00"
+    }
+   ]
   },
   {
    "id": "2135408967232991441",
@@ -3012,7 +3298,130 @@
    "external_url": "https://openai.com/index/next-generation-game-development/",
    "note_tweet": null,
    "x_long": false,
-   "article_summary_zh": "OpenAI 在博文中介绍，通过 OpenAI Voyager 计划向部分企业和研究机构提前开放的首个模型 GPT-Ada，可以创建越来越逼真、完全可编辑的 3D 世界，同时让美术人员精确控制角色动作和光线等细节。OpenAI 与 Native Foreign 和 Amersia 的电影制作人合作，利用动画电影 CRITTERZ 的片段和概念图，把片中的角色和环境重现为可玩的游戏。OpenAI 的一个小团队还在 Unreal Engine 中从零制作了一款原创游戏，期间测试了几十个原型，并打造了一个玩家可以拆解数百个单独建模物体的世界。OpenAI 认为，更快的原型制作让游戏工作室能并行探索更多创意，也让电影制作方有可能在拍摄电影的同时开发游戏。"
+   "article_summary_zh": "OpenAI 在博文中介绍，通过 OpenAI Voyager 计划向部分企业和研究机构提前开放的首个模型 GPT-Ada，可以创建越来越逼真、完全可编辑的 3D 世界，同时让美术人员精确控制角色动作和光线等细节。OpenAI 与 Native Foreign 和 Amersia 的电影制作人合作，利用动画电影 CRITTERZ 的片段和概念图，把片中的角色和环境重现为可玩的游戏。OpenAI 的一个小团队还在 Unreal Engine 中从零制作了一款原创游戏，期间测试了几十个原型，并打造了一个玩家可以拆解数百个单独建模物体的世界。OpenAI 认为，更快的原型制作让游戏工作室能并行探索更多创意，也让电影制作方有可能在拍摄电影的同时开发游戏。",
+   "attached_posts": [
+    {
+     "id": "2135530991238435270",
+     "url": "https://x.com/Needrixcom/status/2135530991238435270",
+     "handle": "Needrixcom",
+     "display_name": "Needrix",
+     "avatar": "https://pbs.twimg.com/profile_images/2118394645080420352/eigcf0KJ_normal.jpg",
+     "verified": true,
+     "followers": 327,
+     "created_at": "2026-12-23T00:20:39.000Z",
+     "lang": "en",
+     "text": "OpenAI's New GPT-Ada Helped Build Two Video Games in Two Weeks. \n\nWhich will you use,Gpt-Ada or Opus 5.6? https://t.co/LbGZVHOwZG",
+     "text_zh": "OpenAI 的新模型 GPT-Ada 在两周内帮助做出了两款电子游戏。你会用 GPT-Ada 还是 Opus 5.6？",
+     "summary_zh": "Needrix 发布约 52 秒视频，介绍 OpenAI 新模型 GPT-Ada 在两周内协助做出两款游戏，并抛出 GPT-Ada 与 Opus 5.6 你会选哪个的问题",
+     "relation_zh": "围绕「两周两款游戏」的演示视频，直接对应 OpenAI 称 GPT-Ada 擅长游戏开发的说法",
+     "metrics": {
+      "likes": 5,
+      "retweets": 0,
+      "replies": 3,
+      "quotes": 0,
+      "bookmarks": 1,
+      "views": 89
+     },
+     "media": [
+      {
+       "type": "video",
+       "w": 1920,
+       "h": 1080,
+       "alt": null,
+       "mp4": "https://video.twimg.com/amplify_video/2135530974075342848/vid/avc1/1920x1080/73ypwpdwzke7E4Lq.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2135530974075342848/img/0kzNY1DRsxkJz8jK.jpg",
+       "duration_ms": 52200
+      }
+     ],
+     "media_types": [
+      "video"
+     ],
+     "links": [
+      "https://x.com/Needrixcom/status/2135530991238435270/video/1"
+     ],
+     "hashtags": [],
+     "mentions": [],
+     "quoted_post_url": null,
+     "article_title": null,
+     "attached_at": "2026-12-23T03:14:40.510437+00:00"
+    },
+    {
+     "id": "2135563017760973148",
+     "url": "https://x.com/_jayyy18_13k/status/2135563017760973148",
+     "handle": "_jayyy18_13k",
+     "display_name": "Jaysen♨️",
+     "avatar": "https://pbs.twimg.com/profile_images/2072334961181655041/AN0ljQxX_normal.jpg",
+     "verified": true,
+     "followers": 1404,
+     "created_at": "2026-12-23T02:27:54.000Z",
+     "lang": "en",
+     "text": "GPT-Ada did all this in just 5 hours of game development\n\nthis is actually crazy  https://t.co/nhK0GqhHJv",
+     "text_zh": "GPT-Ada 仅用大约 5 小时就完成了这些游戏开发工作，实在太夸张了",
+     "summary_zh": "_jayyy18_13k 转发约 91 秒视频，展示 GPT-Ada 配合 Unreal Engine 与 fal 完成约 5 小时的游戏开发，并称其 3D 建模明显快于 Astra",
+     "relation_zh": "第三方游戏开发实测视频，补充 GPT-Ada 用于 3D 建模和游戏制作的速度表现",
+     "metrics": {
+      "likes": 9,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 338
+     },
+     "media": [
+      {
+       "type": "video",
+       "w": 3840,
+       "h": 2400,
+       "alt": null,
+       "mp4": "https://video.twimg.com/amplify_video/2135466155645280256/vid/avc1/3456x2160/UljQqNGvXEO9c5tu.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2135466155645280256/img/pIeER3d1N32IQRRN.jpg",
+       "duration_ms": 91116
+      }
+     ],
+     "media_types": [
+      "video"
+     ],
+     "links": [
+      "https://x.com/xikhar/status/2135468954890199178/video/1"
+     ],
+     "hashtags": [],
+     "mentions": [],
+     "quoted_post_url": null,
+     "article_title": null,
+     "attached_at": "2026-12-23T03:14:40.510518+00:00"
+    },
+    {
+     "id": "2135570478291189960",
+     "url": "https://x.com/coco_mos12138/status/2135570478291189960",
+     "handle": "coco_mos12138",
+     "display_name": "cocomos",
+     "avatar": "https://pbs.twimg.com/profile_images/1994996209828990981/JBkE_itI_normal.jpg",
+     "verified": true,
+     "followers": 1361,
+     "created_at": "2026-12-23T02:57:33.000Z",
+     "lang": "zh",
+     "text": "OpenAI 今天 06:01 又发了一组 GPT-Ada 的游戏开发演示。GPT-Ada 本身是 12-21 22:08 随 OpenAI Voyager 一起公布的，这组是后续。\n\n官方这组里说：\n- 两周内用 GPT-Ada 做了两款游戏：把在制动画 CRITTERZ 做成可玩的 3D 世界，以及用 Unreal Engine 做的 Bite Size Town\n- 在 Codex 里用 GPT-Ada 搭了 Character Studio，让美术微调角色动作\n- OpenAI Voyager 第一批早期体验，目前先面向游戏工作室开放申请登记\n\n下面不评价游戏质量，只转述官方发布信息。\n\n如果后面开放给个人，可以先核对 3 件事：\n1. 个人开发者能不能直接在 Codex 里用到，还是仍然只面向工作室和合作方\n2. 演示里的原型和角色动作，换成自己的玩法规则之后，还能不能接着改\n3. 接 Unreal 这类引擎时，工程步骤和额度消耗有没有公开说明\n\n这 3 条是核对办法，不是实测结论。\n\n如果 AI 做游戏原型真能压到按周算，你最想先拿它试哪类玩法？",
+     "text_zh": "OpenAI 今天 06:01 又发了一组 GPT-Ada 的游戏开发演示。GPT-Ada 本身是 12-21 22:08 随 OpenAI Voyager 一起公布的，这组是后续。\n\n官方这组里说：\n- 两周内用 GPT-Ada 做了两款游戏：把在制动画 CRITTERZ 做成可玩的 3D 世界，以及用 Unreal Engine 做的 Bite Size Town\n- 在 Codex 里用 GPT-Ada 搭了 Character Studio，让美术微调角色动作\n- OpenAI Voyager 第一批早期体验，目前先面向游戏工作室开放申请登记\n\n下面不评价游戏质量，只转述官方发布信息。\n\n如果后面开放给个人，可以先核对 3 件事：\n1. 个人开发者能不能直接在 Codex 里用到，还是仍然只面向工作室和合作方\n2. 演示里的原型和角色动作，换成自己的玩法规则之后，还能不能接着改\n3. 接 Unreal 这类引擎时，工程步骤和额度消耗有没有公开说明\n\n这 3 条是核对办法，不是实测结论。\n\n如果 AI 做游戏原型真能压到按周算，你最想先拿它试哪类玩法？",
+     "summary_zh": "coco_mos12138 用中文梳理 OpenAI 这组 GPT-Ada 游戏开发演示：两周做出 CRITTERZ 可玩 3D 世界和 Unreal 的 Bite Size Town，并在 Codex 中搭建 Character Studio，Voyager 首批面向游戏工作室开放登记",
+     "relation_zh": "中文要点转述，把两款游戏、Character Studio 和早期体验申请范围说清楚",
+     "metrics": {
+      "likes": 0,
+      "retweets": 0,
+      "replies": 1,
+      "quotes": 0,
+      "bookmarks": 0,
+      "views": 19
+     },
+     "media": [],
+     "media_types": [],
+     "links": [],
+     "hashtags": [],
+     "mentions": [],
+     "quoted_post_url": null,
+     "article_title": null,
+     "attached_at": "2026-12-23T03:14:40.510531+00:00"
+    }
+   ]
   },
   {
    "id": "2135487821628752302",
