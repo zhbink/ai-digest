@@ -113,7 +113,142 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2135680329495228858",
+          "url": "https://x.com/adityaa_behera/status/2135680329495228858",
+          "handle": "adityaa_behera",
+          "display_name": "CHIKU",
+          "avatar": "https://pbs.twimg.com/profile_images/2098787565818261504/5Rr1OInU_normal.jpg",
+          "verified": true,
+          "followers": 2957,
+          "created_at": "2026-12-23T10:14:04.000Z",
+          "lang": "en",
+          "text": "🚨Gemini 4 Neon 2 will release soon\n\nIt has been spotted in Google Cloud quotas today! \n\nModel identifiers appearing in Google Cloud quota filters/values:\nbase_model:gemini-4-neon-2-qcd\nbase_model:gemini-4-neon-cyber-permissive-qcd (cyber/security-related variant)\nAlongside the existing base_model:gemini-4-neon-qcd and model:gemini-4-neon.\n\nBe Ready for Neon 2",
+          "text_zh": "🚨Gemini 4 Neon 2 很快就会发布\n\n今天它在 Google Cloud 配额中被发现了！\n\n出现在 Google Cloud 配额筛选/取值中的模型标识：\nbase_model:gemini-4-neon-2-qcd\nbase_model:gemini-4-neon-cyber-permissive-qcd（网络安全相关变体）\n与现有的 base_model:gemini-4-neon-qcd 和 model:gemini-4-neon 并列。\n\n准备好迎接 Neon 2 吧",
+          "summary_zh": "adityaa_behera 配图称 Gemini 4 Neon 2「很快会发布」：Google Cloud 配额筛选项中出现 base_model:gemini-4-neon-2-qcd 和网安相关的 gemini-4-neon-cyber-permissive-qcd，与现有 Neon 标识并列。Google 尚未官宣",
+          "relation_zh": "同一传闻的早期配图帖，列出 Google Cloud 配额中出现的 Neon 2 模型标识；属未经官方确认的线索",
+          "metrics": {
+            "likes": 645,
+            "retweets": 0,
+            "replies": 35,
+            "quotes": 21,
+            "bookmarks": 43,
+            "views": 77579
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1672,
+              "h": 941,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaN17-RawAE7ha7.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/adityaa_behera/status/2135680329495228858/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.376267+00:00"
+        },
+        {
+          "id": "2135764153256030302",
+          "url": "https://x.com/vorpal_0/status/2135764153256030302",
+          "handle": "vorpal_0",
+          "display_name": "vorpal",
+          "avatar": "https://pbs.twimg.com/profile_images/2109703264107139072/5_P1zSG0_normal.jpg",
+          "verified": true,
+          "followers": 8095,
+          "created_at": "2026-12-23T15:47:09.000Z",
+          "lang": "en",
+          "text": "🚨Damn! Google really isn't even letting Opus 5.6 breathe for 48 hours \n\n`gemini-4-neon-2-qcd` just surfaced in Google Cloud's Vertex AI quotas the ONLY Gemini 4 model with a `-2` ID out of 9,000+ historical snapshots and rumors are already saying Neon 2 could land at Opus 5.6 level for cheaper\n\nMind you, Neon 1 is barely a month old and already edges out Opus 5.6 on CursorBench (65.4% vs 63.9%). What happens if Neon 2 closes the Terminal-Bench gap?",
+          "text_zh": "🚨天哪！Google 连 48 小时都不让 Opus 5.6 喘口气\n\n`gemini-4-neon-2-qcd` 刚刚出现在 Google Cloud 的 Vertex AI 配额中，在 9000 多个历史快照里，它是唯一带 `-2` 的 Gemini 4 标识，而且已经有传闻说 Neon 2 可能以更低价格达到 Opus 5.6 的水平\n\n要知道，Neon 1 才发布一个来月，在 CursorBench 上已经略胜 Opus 5.6（65.4% 对 63.9%）。如果 Neon 2 缩小了 Terminal-Bench 上的差距，又会怎样？",
+          "summary_zh": "vorpal 配图称 gemini-4-neon-2-qcd 出现在 Vertex AI 配额中，是 9000 多个历史快照里唯一带「-2」的 Gemini 4 标识；并转述传闻称 Neon 2 可能以更低价格达到 Opus 5.6 水平。均为传闻，未经官方确认",
+          "relation_zh": "同一传闻的配图讨论，补充模型标识线索并转述性能传闻；明确属于传闻",
+          "metrics": {
+            "likes": 506,
+            "retweets": 0,
+            "replies": 10,
+            "quotes": 4,
+            "bookmarks": 69,
+            "views": 108792
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2048,
+              "h": 1319,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaPCJZ5WgAAbqKL.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/vorpal_0/status/2135764153256030302/photo/1",
+            "https://twitter.com/vorpal_0/status/2135613529671516500"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2135613529671516500",
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.376325+00:00"
+        },
+        {
+          "id": "2135763613684015536",
+          "url": "https://x.com/leo114119/status/2135763613684015536",
+          "handle": "leo114119",
+          "display_name": "LeoChenX",
+          "avatar": "https://pbs.twimg.com/profile_images/2097524411033100288/TICgviAl_normal.jpg",
+          "verified": true,
+          "followers": 16755,
+          "created_at": "2026-12-23T15:45:00.000Z",
+          "lang": "zh",
+          "text": "看来圣诞夜 Google Gemini 又要发新模型了？\n\nVertex AI 云端配额列表里刚被扒出两个 Gemini 4 新代号：gemini-4-neon-2-qcd 和 gemini-4-titanium-cyber-permis...\n\n再联系上前面反重力安装包里藏着的圣诞额度重置，谷歌这波明显在憋圣诞大礼，坐等看明天到底掏什么货出来。。。\n\ngemini-4-titanium应该是之前公布的必须要申请才能使用的模型；\n\nemini-4-neon-2-qcd难道会是Neon第二代吗？直接叫neon2会不会有点随意？",
+          "text_zh": "看来圣诞夜 Google Gemini 又要发新模型了？\n\nVertex AI 云端配额列表里刚被扒出两个 Gemini 4 新代号：gemini-4-neon-2-qcd 和 gemini-4-titanium-cyber-permis...\n\n再联系上前面反重力安装包里藏着的圣诞额度重置，谷歌这波明显在憋圣诞大礼，坐等看明天到底掏什么货出来。。。\n\ngemini-4-titanium应该是之前公布的必须要申请才能使用的模型；\n\nemini-4-neon-2-qcd难道会是Neon第二代吗？直接叫neon2会不会有点随意？",
+          "summary_zh": "阑夕（leo114119）配图发问：Vertex AI 配额列表中出现 gemini-4-neon-2-qcd 和 gemini-4-titanium-cyber-permis... 两个新代号，猜测圣诞前后可能有新模型；并说明 gemini-4-titanium 应是此前公布的需申请才能使用的模型，对 neon-2 是否为 Neon 第二代持疑问",
+          "relation_zh": "中文配图讨论同一配额线索，以疑问口吻推测，未将其当作已确认发布",
+          "metrics": {
+            "likes": 18,
+            "retweets": 0,
+            "replies": 6,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 2415
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1098,
+              "h": 628,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaO84qqbkAAR1_N.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/leo114119/status/2135763613684015536/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.376345+00:00"
+        }
+      ]
     },
     {
       "id": "2135828725987987575",
@@ -488,7 +623,167 @@
       "note_tweet": {
         "text": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\n\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases.\n\nThe American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.\n\nHere are our principles:\n\n1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.\n\n2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators.\n\n3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work.\n\n4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security.\n\n5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence."
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2135860275878273484",
+          "url": "https://x.com/YahooFinance/status/2135860275878273484",
+          "handle": "YahooFinance",
+          "display_name": "Yahoo Finance",
+          "avatar": "https://pbs.twimg.com/profile_images/1852386668646379524/H-Kso-3l_normal.png",
+          "verified": true,
+          "followers": 2097503,
+          "created_at": "2026-12-23T22:09:06.000Z",
+          "lang": "en",
+          "text": "Sam Altman calls for a federal AI agency in a new X post. https://t.co/TcnVsTxrwa",
+          "text_zh": "Sam Altman 在 X 上发布新帖，呼吁设立联邦 AI 机构。 https://t.co/TcnVsTxrwa",
+          "summary_zh": "Yahoo Finance 发布约 10 秒新闻短视频：Sam Altman 在 X 上的新帖中呼吁设立联邦 AI 监管机构",
+          "relation_zh": "财经媒体新闻短视频，报道 Altman 呼吁设立联邦 AI 机构",
+          "metrics": {
+            "likes": 33,
+            "retweets": 0,
+            "replies": 11,
+            "quotes": 1,
+            "bookmarks": 8,
+            "views": 13632
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1920,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135860251756769280/vid/avc1/1080x1920/lgPY7T1N4qw8mrcG.mp4?tag=16",
+              "poster": "https://pbs.twimg.com/media/HaQZmg-XEAEAY8d.jpg",
+              "duration_ms": 9980
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/YahooFinance/status/2135860275878273484/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.340643+00:00"
+        },
+        {
+          "id": "2135887716998926769",
+          "url": "https://x.com/kevinnbass/status/2135887716998926769",
+          "handle": "kevinnbass",
+          "display_name": "Kevin Bass",
+          "avatar": "https://pbs.twimg.com/profile_images/1947236538409988096/hZXVsMlX_normal.jpg",
+          "verified": true,
+          "followers": 249079,
+          "created_at": "2026-12-23T23:58:09.000Z",
+          "lang": "en",
+          "text": "Sam Altman wants a federal agency inspecting the AI labs, with safeguards for \"objectivity\" and \"neutrality\".\n\nI don't want neutral. I want @elonmusk's people going through OpenAI's models (with two lawsuits against OpenAI still open).\n\nNobody looks harder than somebody who wants you to lose.\n\nMusk said it in September: \"instead of kind of grading your own homework, you would at least have competitors grading your homework\".\n\nHe's right. But it can't be just any competitor, because a lot of them have money invested in each other.\n\nEight labs signed the White House accord on superintelligence. That makes 28 possible pairs. I had the money in every one of them mapped, and it gets in the way in ten.\n\nStart with OpenAI. Microsoft owns about 24% of it. Amazon put $50 billion into it. Nvidia owns shares and sells OpenAI chips.\n\nIf they find something ugly at OpenAI, it could cost them a fortune.\n\nSo they can't be the ones looking. They are ruled out.\n\nAnthropic is worse. Amazon owns 14.6% of it. Google owns 13.4%. It buys compute from SpaceXAI. Money ties it to five of the other seven labs.\n\nYou don't let the owners grade the homework. You send in the rivals.\n\nSo here's a first proposal.\n\nSpaceX tests OpenAI.\n\nOpenAI tests Anthropic.\n\nAnd since Meta shut ChatGPT out of WhatsApp in January, OpenAI gets a crack at Meta, too.\n\nEvery lab gets two testers, and nobody tests a lab that they've got big money in.\n\nThen publish everything.\n\nOpenAI and Anthropic already tested each other's models in 2025, and both published what they found. So don't tell me it can't be done.\n\nJust do it without the swap. If you test a lab, it never gets to test you.\n\nThe government's job is to hold the stick. Any lab that won't open its doors gets hit with it.\n\nIf there is any evidence of collusion, the government hits that lab hard with a stick too.\n\nBut keep the government out of the labs.\n\nAn inspector might want a job at OpenAI someday.\n\nElon Musk wants to beat OpenAI.\n\nCheck out the image of what that might look like.\n\nThen watch the Elon video.\n\nAn adversarial testing system is what we need.\n\nLet them fight.",
+          "text_zh": "Sam Altman 希望设立一个联邦机构来检查 AI 实验室，并附带保障「客观性」和「中立性」的措施。\n\n我不想要中立。我想让 @elonmusk 的人去审查 OpenAI 的模型（针对 OpenAI 的两起诉讼仍未结案）。\n\n没有人比希望你输的人查得更仔细。\n\n马斯克 9 月说过：「与其说是自己给自己的作业打分，至少应该让竞争对手来批改你的作业」。\n\n他说得对。但不能是随便哪个竞争对手，因为很多竞争对手之间有资金往来。\n\n八家实验室签署了白宫关于超级智能的协议，这意味着有 28 种可能的配对。我把其中所有的资金关系都梳理了一遍，其中有十对会受到影响。\n\n先看 OpenAI。微软拥有它约 24% 的股份。亚马逊向它投入了 500 亿美元。英伟达持有股份并向 OpenAI 出售芯片。\n\n如果它们在 OpenAI 发现丑事，可能会损失一大笔钱。\n\n所以不能让它们来查。它们被排除在外。\n\nAnthropic 更糟。亚马逊拥有它 14.6%，谷歌拥有 13.4%。它从 SpaceXAI 购买算力。资金关系把它和另外七家实验室中的五家绑在一起。\n\n你不会让所有者来批改作业。你要派对手进去。\n\n所以这是第一个提议。\n\nSpaceX 测试 OpenAI。\n\nOpenAI 测试 Anthropic。\n\n并且由于 Meta 在 1 月把 ChatGPT 挡在了 WhatsApp 之外，也让 OpenAI 有机会测试 Meta。\n\n每家实验室有两个测试方，而且谁都不能测试与自己有重大资金往来的实验室。\n\n然后公开一切。\n\nOpenAI 和 Anthropic 在 2025 年已经互相测试过对方的模型，并且都公布了发现。所以别跟我说这做不到。\n\n只是不要互换。如果你测试了某家实验室，它就永远不能反过来测试你。\n\n政府的职责是拿着棍子。任何不愿开门的实验室都会挨这一棍。\n\n如果有任何串通的证据，政府也会狠狠地打那家实验室一棍。\n\n但别让政府进入实验室。\n\n检查员说不定哪天想去 OpenAI 工作。\n\n而埃隆·马斯克想打败 OpenAI。\n\n看看这可能是什么样子的配图。\n\n然后看看马斯克的视频。\n\n我们需要的是对抗式测试体系。\n\n让他们去斗。",
+          "summary_zh": "Kevin Bass 引用 Altman 长帖，配图并附约 40 秒马斯克视频，提出「对抗式测试」方案：不信任政府中立检查，主张让没有重大利益关联的竞争对手互相测试模型（如 SpaceX 测 OpenAI、OpenAI 测 Anthropic），政府只负责对拒绝开放的实验室施压",
+          "relation_zh": "引用原帖的批评性回应，针对 Altman 提出的联邦机构检查机制给出替代方案",
+          "metrics": {
+            "likes": 112,
+            "retweets": 0,
+            "replies": 15,
+            "quotes": 3,
+            "bookmarks": 14,
+            "views": 4033
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 3200,
+              "h": 3640,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaQyYtOXEAAbKXJ.jpg",
+              "src": null
+            },
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1920,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135887584513384448/vid/avc1/1080x1920/8yFfQo_cItZV2x_L.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135887584513384448/img/gtokhi2QXLe9anmh.jpg",
+              "duration_ms": 39839
+            }
+          ],
+          "media_types": [
+            "photo",
+            "video"
+          ],
+          "links": [
+            "https://x.com/kevinnbass/status/2135887716998926769/video/1",
+            "https://x.com/kevinnbass/status/2135887716998926769/video/2",
+            "https://twitter.com/sama/status/2135841878721589325"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "elonmusk"
+          ],
+          "quoted_post_url": "https://x.com/i/status/2135841878721589325",
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.340713+00:00"
+        },
+        {
+          "id": "2135848837579452799",
+          "url": "https://x.com/testingcatalog/status/2135848837579452799",
+          "handle": "testingcatalog",
+          "display_name": "🚨 AI News | TestingCatalog",
+          "avatar": "https://pbs.twimg.com/profile_images/1899962463115751424/i-6MBWau_normal.jpg",
+          "verified": true,
+          "followers": 91694,
+          "created_at": "2026-12-23T21:23:39.000Z",
+          "lang": "en",
+          "text": "OPENAI 🔥: Sam Altman is proposing a U.S. federal AI agency to regulate frontier labs, saying the company has already slowed capability growth on its own to focus on safety.\n\n> The agency would oversee only the small group of companies building the most advanced models, limited to systems capable of causing catastrophic harm.\n\n> It would set shared capability thresholds, require safety cases to advance, inspect lab development, and eventually cap AI intelligence relative to humans.\n\n> Altman favors a single national framework over state-by-state rules, while still engaging California and other states for now, with the agency later leading global standards.\n\nNo hope 👀",
+          "text_zh": "OPENAI 🔥：Sam Altman 提议设立美国联邦 AI 机构来监管前沿实验室，并表示公司已主动放缓能力提升，以聚焦安全。\n\n> 该机构只监管开发最先进模型的少数公司，且仅限可能造成灾难性危害的系统。\n\n> 它将设定共同的能力门槛，要求进一步提升前提供安全论证，检查实验室的研发，并最终限制 AI 相对于人类的智能水平。\n\n> Altman 倾向于单一的全国性框架而非各州各自立法，不过目前仍会与加州及其他州合作，该机构之后将主导全球标准。\n\n毫无希望 👀",
+          "summary_zh": "TestingCatalog 配图梳理 Altman 的提议：设立美国联邦 AI 机构监管前沿实验室，OpenAI 称已主动放缓能力提升以聚焦安全；机构只管少数最先进公司中可能造成灾难性危害的系统，设定共同能力门槛、要求安全论证、检查研发，最终限制 AI 相对人类的智能水平，并倾向全国统一框架",
+          "relation_zh": "引用原帖的要点梳理配图，概括五项原则中的监管范围、能力上限与全国统一框架",
+          "metrics": {
+            "likes": 202,
+            "retweets": 0,
+            "replies": 15,
+            "quotes": 4,
+            "bookmarks": 24,
+            "views": 14000
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1160,
+              "h": 1160,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaQPMkjWcAAhc0k.jpg",
+              "src": null
+            },
+            {
+              "type": "photo",
+              "w": 400,
+              "h": 400,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaQPMkQWYAEWo3M.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo",
+            "photo"
+          ],
+          "links": [
+            "https://x.com/testingcatalog/status/2135848837579452799/photo/1",
+            "https://x.com/testingcatalog/status/2135848837579452799/photo/2",
+            "https://twitter.com/sama/status/2135841878721589325"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2135841878721589325",
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.340738+00:00"
+        }
+      ]
     },
     {
       "id": "2135762188380045558",
@@ -887,7 +1182,177 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2135799015606530487",
+          "url": "https://x.com/choblin29/status/2135799015606530487",
+          "handle": "choblin29",
+          "display_name": "Choblin",
+          "avatar": "https://pbs.twimg.com/profile_images/2085656969873149952/dDMt4puX_normal.jpg",
+          "verified": true,
+          "followers": 11170,
+          "created_at": "2026-12-23T18:05:41.000Z",
+          "lang": "en",
+          "text": "🤯 OPENAI JUST RELEASED INSANE OUTPUTS OF GPT-ADA (Voyager) and my mind is completely blown. Just Watch these videos. WTFFFF.\n\nGPT-Ada literally wrote code and drove professional 3D tools to build entire animated worlds from scratch. Physics, lighting, camera, sound, all 100% editable.\n\nThis model is straight-up mogging Opus 5.6, and honestly probably whatever Anthropic drops next.\n\n3D pipelines, VFX, CGI... we are genuinely cooked. It's actually fucking over.",
+          "text_zh": "🤯 OPENAI 刚刚发布了 GPT-ADA（Voyager）的惊人成果，我彻底被震撼了。看看这些视频。太离谱了。\n\nGPT-Ada 真的通过编写代码并驱动专业 3D 工具，从零构建了完整的动画世界。物理、光照、镜头、声音，全部 100% 可编辑。\n\n这个模型直接碾压 Opus 5.6，说实话可能连 Anthropic 接下来要发布的也一样。\n\n3D 流程、VFX、CGI……我们真的完了。这实在太夸张了。",
+          "summary_zh": "choblin 发布 4 段 GPT-Ada 输出视频（约 19–29 秒）：称 GPT-Ada 通过写代码并驱动专业 3D 工具从零构建动画世界，物理、光照、镜头、声音全部可编辑",
+          "relation_zh": "第三方汇总的 GPT-Ada 成果视频，展示人与 GPT-Ada 协作产出的可编辑 3D 动画",
+          "metrics": {
+            "likes": 364,
+            "retweets": 0,
+            "replies": 14,
+            "quotes": 3,
+            "bookmarks": 151,
+            "views": 17813
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1440,
+              "h": 810,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135796122731810816/vid/avc1/1440x810/2ST4B48mtnWC_AS1.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135796122731810816/img/7FAhcEmGm5PBJmBF.jpg",
+              "duration_ms": 28625
+            },
+            {
+              "type": "video",
+              "w": 1440,
+              "h": 768,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135798201324068864/vid/avc1/1440x768/dphMJmpSzqbcIVWP.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135798201324068864/img/cn9xaX8qEyTFUzD7.jpg",
+              "duration_ms": 28083
+            },
+            {
+              "type": "video",
+              "w": 1440,
+              "h": 810,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135798255309012992/vid/avc1/1440x810/rBaPpPMtdb6yGyfk.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135798255309012992/img/LxaGOzAQnt_5Yw2u.jpg",
+              "duration_ms": 22541
+            },
+            {
+              "type": "video",
+              "w": 1216,
+              "h": 640,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135798688769306624/vid/avc1/1216x640/KY0zsEviLDdg5NZ4.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135798688769306624/img/csKcXE1GRr6JqMrF.jpg",
+              "duration_ms": 19333
+            }
+          ],
+          "media_types": [
+            "video",
+            "video",
+            "video",
+            "video"
+          ],
+          "links": [
+            "https://x.com/choblin29/status/2135799015606530487/video/1",
+            "https://x.com/choblin29/status/2135799015606530487/video/2",
+            "https://x.com/choblin29/status/2135799015606530487/video/3",
+            "https://x.com/choblin29/status/2135799015606530487/video/4"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.305169+00:00"
+        },
+        {
+          "id": "2135921066237424109",
+          "url": "https://x.com/TBJorry/status/2135921066237424109",
+          "handle": "TBJorry",
+          "display_name": "쪼리 JJory",
+          "avatar": "https://pbs.twimg.com/profile_images/2126151101087166464/8YSn8-nY_normal.jpg",
+          "verified": true,
+          "followers": 9861,
+          "created_at": "2026-12-24T02:10:40.000Z",
+          "lang": "ko",
+          "text": ">>진짜 AI로 안 만든 것 같은 OpenAI 신기술 나옴<<\n\nOpenAI가 공개한 GPT-Ada (Voyager 모델) 영상인데,\n보자마자 소름 돋은게 AI인데 AI가 안 만든것 같음.\n\n그냥 AI로 영상 픽셀을 그럴듯하게 뭉개 뽑는 게 아니라,\n코드랑 전문 3D 툴을 직접 다뤄서\n캐릭터·조명·카메라·물리 법칙·효과음까지\n\"통째로 편집 가능한 3D 애니메이션 세계\"를 만들어 냄.\n\n공식 블로그(Animating worlds) 에서\n안내한 정보는 아래임.\n\n- 900만 격자 셀로 수중 해류·기포 움직임\n  시뮬레이션 + 유리창 양면 빛 굴절·반사 계산\n- 1,200만 개 이상의 빛 경로를 계산해 번개가\n   구름을 비추는 장면 렌더링\n- 바람에 펄럭이는 스카프가 염소 뿔에 걸리는\n   순간까지 연속 물리 시뮬레이션 구현\n- 화면 속 움직임 타이밍에 맞춘 효과음까지 함께\n   생성·미세 조정 가능\n\n기존 AI 영상은 조금만 어색하면 통째로 다시 뽑아야 했는데,\n이건 조명·날씨·카메라 각도·캐릭터 표정을 따로\n고칠 수 있다는 게 핵심임.\n\n픽셀을 흉내 낸 게 아니라 진짜 3D 물리·빛 \n계산으로 렌더링하니까\n\"AI인데 AI로 안 만든 것 같은 느낌\"이 나와버림.\n\n다만 아직 일반 공개는 아니고, \nOpenAI가 선정한 기업·연구기관 대상 \nVoyager 프로그램으로 먼저 푸는 단계임.\n\n영상 퀄리티랑 물리 디테일 보면 \n애니메이션·게임 제작 판도가 진짜 바뀔 듯함.\n아니 이미 바뀐것 같음. https://t.co/GWiq1l0OcM",
+          "text_zh": ">>看起来完全不像 AI 做的 OpenAI 新技术来了<<\n\n这是 OpenAI 公开的 GPT-Ada（Voyager 模型）视频，\n一看就起鸡皮疙瘩的是：明明是 AI，却感觉不像 AI 做的。\n\n它不是用 AI 把视频像素勉强拼凑得像样，\n而是直接操作代码和专业 3D 工具，\n把角色、光照、镜头、物理规律、音效\n一起做成「整体可编辑的 3D 动画世界」。\n\n官方博客（Animating worlds）\n给出的信息如下：\n\n- 用 900 万个网格单元模拟水下洋流和气泡运动，并计算玻璃窗两面的光线折射与反射\n- 计算 1200 万条以上的光线路径，渲染闪电照亮云层的场景\n- 连续物理模拟一直做到被风吹起的围巾挂到山羊角上的瞬间\n- 还能配合画面中动作的时机生成并微调音效\n\n以往的 AI 视频只要稍有不自然就得整段重做，\n而这个的关键在于光照、天气、镜头角度、角色表情都可以单独修改。\n\n因为不是模仿像素，而是用真正的 3D 物理和光线计算来渲染，\n所以才会产生「明明是 AI，却不像 AI 做的」的感觉。\n\n不过目前尚未向公众开放，\n仍处于通过 OpenAI 面向选定企业和研究机构的 Voyager 计划优先提供的阶段。\n\n从视频质量和物理细节来看，\n动画和游戏制作的格局真的可能会改变。\n不，好像已经改变了。 https://t.co/GWiq1l0OcM",
+          "summary_zh": "TBJorry 转发官方约 2 分钟视频并整理「Animating worlds」博客要点：用 900 万网格单元模拟水下洋流与气泡、计算 1200 万条以上光线路径渲染闪电照亮云层、连续模拟围巾被风吹起挂到羊角上，并能生成与画面同步的音效；成果可单独修改光照、天气、机位和表情，目前仅通过 Voyager 向受邀机构开放",
+          "relation_zh": "韩文视频解读，转发官方演示并补充制作细节与「尚未公开」的可用范围",
+          "metrics": {
+            "likes": 12,
+            "retweets": 0,
+            "replies": 4,
+            "quotes": 0,
+            "bookmarks": 3,
+            "views": 523
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135792941818134528/vid/avc1/1920x1080/63LMOkNBX18BA962.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135792941818134528/img/gFjYsEa3wAd_AzUA.jpg",
+              "duration_ms": 120000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2135793003688288338/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.305226+00:00"
+        },
+        {
+          "id": "2135947554672324927",
+          "url": "https://x.com/RixFenix/status/2135947554672324927",
+          "handle": "RixFenix",
+          "display_name": "RixFenix",
+          "avatar": "https://pbs.twimg.com/profile_images/2098324813945434112/lJjlEQDE_normal.jpg",
+          "verified": true,
+          "followers": 5440,
+          "created_at": "2026-12-24T03:55:55.000Z",
+          "lang": "en",
+          "text": "This is what GPT-Ada can do\n\nBuilt through collaboration between humans and AI\n\nRealistic physics, dynamic lighting, destruction, sound, and fully interactive 3D worlds\n\nAI is moving beyond video generation. We're entering an era where AI can build entire worlds we can explore and interact with 🔥\n\n这是 GPT-Ada 能做到的事情\n\n由人类与 AI 协作共同创造\n\n真实的物理效果、动态光照、破坏效果、声音，以及完全可交互的 3D 世界\n\nAI 正在超越视频生成。我们正在进入一个新时代，AI 能够构建出可以探索和互动的完整世界 🔥 https://t.co/cIAC3QUX8l",
+          "text_zh": "这就是 GPT-Ada 能做到的事情\n\n由人类与 AI 协作共同创造\n\n真实的物理效果、动态光照、破坏效果、声音，以及完全可交互的 3D 世界\n\nAI 正在超越视频生成。我们正在进入一个新时代，AI 能够构建出可以探索和互动的完整世界 🔥 https://t.co/cIAC3QUX8l",
+          "summary_zh": "Rix 转发官方约 2 分钟视频：称成果由人类与 AI 协作完成，包含逼真物理、动态光照、破坏效果、声音和可交互的 3D 世界，认为 AI 正从视频生成走向构建可探索、可互动的完整世界",
+          "relation_zh": "转发官方演示视频的评论，强调人机协作与可交互 3D 世界",
+          "metrics": {
+            "likes": 8,
+            "retweets": 0,
+            "replies": 6,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 412
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135792941818134528/vid/avc1/1920x1080/63LMOkNBX18BA962.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135792941818134528/img/gFjYsEa3wAd_AzUA.jpg",
+              "duration_ms": 120000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2135793003688288338/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.305248+00:00"
+        }
+      ]
     },
     {
       "id": "2135821781680509089",
@@ -1001,7 +1466,148 @@
       "note_tweet": {
         "text": "I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.\n\nA lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.\n\nSo here goes. This is how I use Claude Code today."
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2135836839647101251",
+          "url": "https://x.com/kirillk_web3/status/2135836839647101251",
+          "handle": "kirillk_web3",
+          "display_name": "Kirill",
+          "avatar": "https://pbs.twimg.com/profile_images/1993759164468752384/zEekCUZh_normal.jpg",
+          "verified": true,
+          "followers": 44481,
+          "created_at": "2026-12-23T20:35:59.000Z",
+          "lang": "en",
+          "text": "> be Boris Cherny\n> build a tiny terminal app just to learn the API\n> it turns into Claude Code\n> 2 years later\n> drop the terminal tabs, run everything in the cloud with the laptop closed\n> let a second Claude decide what the first Claude is allowed to run\n> let Claude review and approve most of Anthropic's code\n> schedule Claudes to delete dead code every week\n> stop writing code by hand\n> post all 12 tips for free\n\nthe guy who created Claude Code barely touches code anymore. he manages Claudes.\n\nwatch it below ↓",
+          "text_zh": "> 扮演 Boris Cherny\n> 为了学 API 写了个小终端应用\n> 它变成了 Claude Code\n> 2 年后\n> 丢掉终端标签页，合上笔记本，全部在云端运行\n> 让第二个 Claude 决定第一个 Claude 被允许执行什么\n> 让 Claude 审查并批准 Anthropic 的大部分代码\n> 安排 Claude 每周删除无用代码\n> 不再手写代码\n> 免费公开全部 12 条技巧\n\n创造 Claude Code 的人几乎不再碰代码了。他在管理 Claude 们。\n\n在下方观看 ↓",
+          "summary_zh": "Kirill 引用 Boris 长帖并配约 15 秒视频，用「> be Boris Cherny」梗概括：从为学 API 写的小终端应用做起，两年后转向合上笔记本在云端运行、让第二个 Claude 审批操作、让 Claude 审查并批准 Anthropic 大部分代码、每周定时清理死代码",
+          "relation_zh": "引用原帖的视频概括，提炼 Boris 从亲手写代码转向「管理多个 Claude」的用法变化",
+          "metrics": {
+            "likes": 422,
+            "retweets": 0,
+            "replies": 7,
+            "quotes": 1,
+            "bookmarks": 243,
+            "views": 71462
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135836759376158720/vid/avc1/1920x1080/948LM-89llVqti1h.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135836759376158720/img/7eCJ5jhKglAH7uFY.jpg",
+              "duration_ms": 15023
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/kirillk_web3/status/2135836839647101251/video/1",
+            "https://twitter.com/bcherny/status/2135821781680509089"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2135821781680509089",
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.266888+00:00"
+        },
+        {
+          "id": "2135842672397181139",
+          "url": "https://x.com/DevAdventur3s/status/2135842672397181139",
+          "handle": "DevAdventur3s",
+          "display_name": "Developing Adventures",
+          "avatar": "https://pbs.twimg.com/profile_images/2114041408264781825/8sytjSDC_normal.jpg",
+          "verified": true,
+          "followers": 1813,
+          "created_at": "2026-12-23T20:59:09.000Z",
+          "lang": "en",
+          "text": "The creator of Claude Code barely uses the CLI anymore 👀\n\nBoris now does 95% of his work in Projects.\n\nI went through his entire thread and picked 5 things worth stealing for your own workflow. https://t.co/YUNoADQ0Ki https://t.co/MBW5rsYyp0",
+          "text_zh": "Claude Code 的创造者几乎不再使用命令行了 👀\n\nBoris 现在 95% 的工作都在 Projects 中完成。\n\n我通读了他的整串帖子，挑出了 5 条值得借鉴到你自己工作流中的做法。 https://t.co/YUNoADQ0Ki https://t.co/MBW5rsYyp0",
+          "summary_zh": "DevAdventures 引用 Boris 长帖并发布约 91 秒视频：指出 Claude Code 创始人已很少使用命令行，Boris 现在 95% 的工作在 Projects 中完成，并从整串帖子中挑出 5 条值得借鉴的做法",
+          "relation_zh": "引用原帖的视频讲解，提炼 Boris 12 条用法中的 5 个要点",
+          "metrics": {
+            "likes": 5,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 2,
+            "views": 344
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135842559121330176/vid/avc1/1920x1080/ZbT0VJBnkkpMU_Ct.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135842559121330176/img/6RWfTYs3EMP373Ce.jpg",
+              "duration_ms": 91400
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/DevAdventur3s/status/2135842672397181139/video/1",
+            "https://twitter.com/bcherny/status/2135821781680509089"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2135821781680509089",
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.266949+00:00"
+        },
+        {
+          "id": "2135888329363341514",
+          "url": "https://x.com/ziyouzhixu/status/2135888329363341514",
+          "handle": "ziyouzhixu",
+          "display_name": "知序",
+          "avatar": "https://pbs.twimg.com/profile_images/2134373244685979648/6CbepApm_normal.jpg",
+          "verified": true,
+          "followers": 12529,
+          "created_at": "2026-12-24T00:00:35.000Z",
+          "lang": "zh",
+          "text": "写 Claude Code 的人，早不用终端敲它了\n\n4 小时狂揽 237 万阅、2.99 万赞、5.85 万收藏（收藏比点赞快翻倍），Claude Code 创始人 Boris Cherny（@bcherny）刚晒了 12 条最新用法，跟一年前完全拧着来\n\n最反常识的三条变化：\n• 95% 的活挪进 Claude 桌面端 Projects，剩下 5% 在 Slack 里用 Tag，他自己几乎不开终端了（嫌来回切一堆本地分支窗口太碎，直接给大任务，让 Claude 自己调度子代理干活）\n• 活全扔云端跑，不用一直开着笔记本守着，还省得并行编译把电脑卡崩；任务在后台跑几小时甚至几周，本地只留查 WiFi、清硬盘这类活\n• 全程开免费自带的 Auto Mode（让第二个 Claude 当保安审命令权限），真被误拦就敲 /permissions 放行一次或永久放行\n\n真正值回这 5.85 万收藏、拿走就能抄的 5 招：\n• 在 .claude/skills/ 里建个叫 verify 的技能文件，给模型配真跑一遍的自测入口（iOS 模拟器、Chrome 插件或 Docker 容器），它自己测出 Bug 改完再交差\n• 仓库里补齐三份文件：docs/PRODUCT.md、docs/DESIGN.md、docs/SECURITY.md。他特别点名最后那份安全边界清单（原文叫威胁模型），不写清你在乎哪条底线，Claude 就会脑补最坏情况、过度保守乱拦\n• 少写保姆式步骤：别写「先审遍单测跑 5 遍、存 txt、开新代理核对再让我确认」，换成「查清所有不稳定测试的根因，用 CI 数据找出来修彻底，每周跑一遍」\n• 后台扫雷交给定时任务 Routines：每周自动删死代码、随机灌脏数据找崩溃、修时好时坏的测试；代码审查跑 /code-review medium，想省钱改 low\n• 看下面这支 16 秒视频：摸陌生大仓库别干瞪眼啃源码，让模型生成这种动画讲解。视频把 json-schema-to-typescript 的 9 步流水线拆得明明白白，从 JSON 建语法树、去重优化到转出 TypeScript 再格式化，看一遍顶啃半天代码\n\n国内用 Claude Code 和云端 Projects 需要海外账号与网络（还得留心封号风险），但 verify 自测技能、三份边界文档、高目标少废话、让模型画讲解动画这 4 招，放到 Cursor、Trae、OpenCode 配 DeepSeek / Kimi / Qwen 上照样能抄\n\n顺手转给天天切窗口写代码的队友，我觉得这波最实在的提醒就一句：去年「开一堆终端、手写一长串步骤」的老习惯真该换了，以后你只管给清目标、权限、自测通道和边界文档",
+          "text_zh": "写 Claude Code 的人，早不用终端敲它了\n\n4 小时狂揽 237 万阅、2.99 万赞、5.85 万收藏（收藏比点赞快翻倍），Claude Code 创始人 Boris Cherny（@bcherny）刚晒了 12 条最新用法，跟一年前完全拧着来\n\n最反常识的三条变化：\n• 95% 的活挪进 Claude 桌面端 Projects，剩下 5% 在 Slack 里用 Tag，他自己几乎不开终端了（嫌来回切一堆本地分支窗口太碎，直接给大任务，让 Claude 自己调度子代理干活）\n• 活全扔云端跑，不用一直开着笔记本守着，还省得并行编译把电脑卡崩；任务在后台跑几小时甚至几周，本地只留查 WiFi、清硬盘这类活\n• 全程开免费自带的 Auto Mode（让第二个 Claude 当保安审命令权限），真被误拦就敲 /permissions 放行一次或永久放行\n\n真正值回这 5.85 万收藏、拿走就能抄的 5 招：\n• 在 .claude/skills/ 里建个叫 verify 的技能文件，给模型配真跑一遍的自测入口（iOS 模拟器、Chrome 插件或 Docker 容器），它自己测出 Bug 改完再交差\n• 仓库里补齐三份文件：docs/PRODUCT.md、docs/DESIGN.md、docs/SECURITY.md。他特别点名最后那份安全边界清单（原文叫威胁模型），不写清你在乎哪条底线，Claude 就会脑补最坏情况、过度保守乱拦\n• 少写保姆式步骤：别写「先审遍单测跑 5 遍、存 txt、开新代理核对再让我确认」，换成「查清所有不稳定测试的根因，用 CI 数据找出来修彻底，每周跑一遍」\n• 后台扫雷交给定时任务 Routines：每周自动删死代码、随机灌脏数据找崩溃、修时好时坏的测试；代码审查跑 /code-review medium，想省钱改 low\n• 看下面这支 16 秒视频：摸陌生大仓库别干瞪眼啃源码，让模型生成这种动画讲解。视频把 json-schema-to-typescript 的 9 步流水线拆得明明白白，从 JSON 建语法树、去重优化到转出 TypeScript 再格式化，看一遍顶啃半天代码\n\n国内用 Claude Code 和云端 Projects 需要海外账号与网络（还得留心封号风险），但 verify 自测技能、三份边界文档、高目标少废话、让模型画讲解动画这 4 招，放到 Cursor、Trae、OpenCode 配 DeepSeek / Kimi / Qwen 上照样能抄\n\n顺手转给天天切窗口写代码的队友，我觉得这波最实在的提醒就一句：去年「开一堆终端、手写一长串步骤」的老习惯真该换了，以后你只管给清目标、权限、自测通道和边界文档",
+          "summary_zh": "自由秩序（ziyouzhixu）配约 17 秒视频，中文梳理 Boris 的 12 条新用法：95% 工作在桌面端 Projects、全部上云、全程开 Auto Mode；并推荐 verify 自检技能、三份边界文档、少写步骤多给目标、Routines 定时维护、让模型生成讲解动画等可直接借鉴的做法",
+          "relation_zh": "中文视频解读，系统整理 Boris 长帖的核心变化与可复用技巧",
+          "metrics": {
+            "likes": 2,
+            "retweets": 0,
+            "replies": 4,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 190
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135888302503055361/vid/avc1/1920x1080/ONr40-elvwEw6kgS.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135888302503055361/img/Rrt8VYB-p99jkRAw.jpg",
+              "duration_ms": 16600
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/ziyouzhixu/status/2135888329363341514/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "bcherny"
+          ],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.266970+00:00"
+        }
+      ]
     },
     {
       "id": "2135764857261838341",
@@ -1158,7 +1764,146 @@
       "is_article": false,
       "external_url": "https://huggingface.co/zai-org/GLM-5.4",
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2135928137053864102",
+          "url": "https://x.com/404latitude/status/2135928137053864102",
+          "handle": "404latitude",
+          "display_name": "404资源库",
+          "avatar": "https://pbs.twimg.com/profile_images/2068986008352493568/RyrS6e1I_normal.jpg",
+          "verified": true,
+          "followers": 5277,
+          "created_at": "2026-12-24T02:38:46.000Z",
+          "lang": "zh",
+          "text": "780GB，免费下载——但你家里那台电脑，装得下也跑不动\n\n智谱昨天真把 GLM-5.4 的权重开源了，官方帖一天跑到约 25 万浏览。先别急着下，我把账算完你再决定。\n\n这笔账是这样的：\n· 权重 780GB，282 个分片，下载本身就是一整天\n· 光把权重装进显存，就要约 10 张 80GB 的 H100，还没算上下文缓存\n· 754B 总参数，每生成一个 token 激活约 32B，上下文 100 万\n· 78 层物理层，中间 28 层跑两遍，等效 106 层，官方称智能对标 2 万亿到 3 万亿参数的模型\n\n三盆冷水也得说清：\n· 「对标 2-3T」是官方自报，旗舰版跑分表至今没公布，没人独立复现过\n· 许可证不是无条件免费：个人和小团队可免费商用，但做模型即服务、年营收超 10 亿美元的，要先过智谱的安全审查\n· 自托管是机房级的活，不是下载完双击就能跑\n\n我的判断：这种开源权重对普通人真正的价值，不是自己跑，而是它摆在那里，所有卖 API 的都得掂量降价。下载权在你手里，议价权才在你手里。\n\n你会下这 780GB 自己跑，还是坐等 API 降价？",
+          "text_zh": "780GB，免费下载——但你家里那台电脑，装得下也跑不动\n\n智谱昨天真把 GLM-5.4 的权重开源了，官方帖一天跑到约 25 万浏览。先别急着下，我把账算完你再决定。\n\n这笔账是这样的：\n· 权重 780GB，282 个分片，下载本身就是一整天\n· 光把权重装进显存，就要约 10 张 80GB 的 H100，还没算上下文缓存\n· 754B 总参数，每生成一个 token 激活约 32B，上下文 100 万\n· 78 层物理层，中间 28 层跑两遍，等效 106 层，官方称智能对标 2 万亿到 3 万亿参数的模型\n\n三盆冷水也得说清：\n· 「对标 2-3T」是官方自报，旗舰版跑分表至今没公布，没人独立复现过\n· 许可证不是无条件免费：个人和小团队可免费商用，但做模型即服务、年营收超 10 亿美元的，要先过智谱的安全审查\n· 自托管是机房级的活，不是下载完双击就能跑\n\n我的判断：这种开源权重对普通人真正的价值，不是自己跑，而是它摆在那里，所有卖 API 的都得掂量降价。下载权在你手里，议价权才在你手里。\n\n你会下这 780GB 自己跑，还是坐等 API 降价？",
+          "summary_zh": "404latitude 发布约 39 秒中文视频，算了一笔 GLM-5.4 开放权重的账：权重约 780GB、282 个分片，仅装入显存就需约 10 张 80GB H100；并指出「对标 2–3T」是官方自报、尚无独立复现，年营收超 10 亿美元的 MaaS 厂商需先过智谱安全审查",
+          "relation_zh": "中文视频解读 GLM-5.4 开放权重，梳理部署成本、许可证限制，并提醒官方能力说法尚未经独立验证",
+          "metrics": {
+            "likes": 2,
+            "retweets": 0,
+            "replies": 3,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 112
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 2048,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135928047073415168/vid/avc1/1080x2048/ub56CPwJavCPEDgu.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135928047073415168/img/BWl4tTxQQYzLrk_I.jpg",
+              "duration_ms": 39240
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/404latitude/status/2135928137053864102/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.231022+00:00"
+        },
+        {
+          "id": "2135968777812455656",
+          "url": "https://x.com/Dataphil3/status/2135968777812455656",
+          "handle": "Dataphil3",
+          "display_name": "DataPhile",
+          "avatar": "https://pbs.twimg.com/profile_images/1959971360760807425/eWv7nacF_normal.jpg",
+          "verified": true,
+          "followers": 5773,
+          "created_at": "2026-12-24T05:20:15.000Z",
+          "lang": "en",
+          "text": "466 TOKENS A SECOND.\n754 BILLION PARAMETERS.\nONE WORKSTATION.\n\nOur 4-bit GLM-5.4 did NOT fit four RTX PRO 6000. So we squeezed 47 layers to 3 bits. Now EVERY expert is in the cards.\n\n32 agents, tuned clocks.\n\nWeights out Dec 23. Who runs it faster on four cards?\n\n#GLM #LocalLLM https://t.co/QGIiwJ3dbS",
+          "text_zh": "每秒 466 个 TOKEN。\n7540 亿参数。\n一台工作站。\n\n我们的 4-bit GLM-5.4 放不进四张 RTX PRO 6000，于是我们把 47 层压到了 3-bit。现在所有专家都装进了显卡。\n\n32 个智能体，调校过的频率。\n\n权重于 12 月 23 日放出。谁能在四张卡上跑得更快？\n\n#GLM #LocalLLM https://t.co/QGIiwJ3dbS",
+          "summary_zh": "Dataphil 发布约 28 秒视频：称其 4-bit GLM-5.4 放不进四张 RTX PRO 6000，于是把 47 层压到 3-bit，让所有专家都装进显卡，在单台工作站上以 32 个并发达到每秒 466 token",
+          "relation_zh": "第三方本地部署实测视频，展示开放权重后社区在多卡工作站上运行量化版 GLM-5.4 的尝试",
+          "metrics": {
+            "likes": 1,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 100
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/ext_tw_video/2135968675060498432/pu/vid/avc1/1280x720/DRy_xUgD_5zoh6aI.mp4?tag=12",
+              "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2135968675060498432/pu/img/sU8bBE2XsuHT66uJ.jpg",
+              "duration_ms": 27733
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/Dataphil3/status/2135968777812455656/video/1"
+          ],
+          "hashtags": [
+            "GLM",
+            "LocalLLM"
+          ],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.231090+00:00"
+        },
+        {
+          "id": "2135980649727025346",
+          "url": "https://x.com/liuliwan888/status/2135980649727025346",
+          "handle": "liuliwan888",
+          "display_name": "刘丽婉",
+          "avatar": "https://pbs.twimg.com/profile_images/2125758865992261632/qJvM-RfU_normal.jpg",
+          "verified": true,
+          "followers": 1310,
+          "created_at": "2026-12-24T06:07:26.000Z",
+          "lang": "zh",
+          "text": "🔥 昨晚深夜（12 月 23 日），智谱直接把 754B 旗舰模型 GLM-5.4 的权重开源了！而且一上来就亮出两个让圈内直呼「会玩」的设计👇\n\n🧠 1. 首款 Loop Transformer 旗舰，78 层跑出 106 层深度\n看官方 config.json 很有意思：权重实际只存了 78 层（26 层前导 + 28 层循环块 + 24 层尾段），但中间 28 层会连续循环跑 2 轮，等效深度直接拉到 106 层！\n• 总参数 754B，支持 100 万 Token（1048576）上下文 + 视觉理解\n• 官方称智能水平可比 2T–3T 参数级模型，主打「泛 Coding」——写代码调用工具做视频、游戏、3D 建模和机械设计\n• Day-0 已支持 SGLang / vLLM / TokenSpeed / Transformers 本地部署 🛠️\n\n📜 2. 许可证暗藏「防大厂白嫖」条款\n个人开发者和绝大多数企业都可以免费商用、微调、部署；但如果你是做 MaaS（模型即服务）且连续 12 个月营收超过 10 亿美元的大厂，商用前必须先过智谱的安全审查 👀\n\n开源权重不藏着掖着，同时把规则写明白，这波操作你怎么看？🤔\n\n🔗 Hugging Face 权重：https://t.co/iddgUCQJju\n📖 智谱中文文档：https://t.co/NeGstrlE3O",
+          "text_zh": "🔥 昨晚深夜（12 月 23 日），智谱直接把 754B 旗舰模型 GLM-5.4 的权重开源了！而且一上来就亮出两个让圈内直呼「会玩」的设计👇\n\n🧠 1. 首款 Loop Transformer 旗舰，78 层跑出 106 层深度\n看官方 config.json 很有意思：权重实际只存了 78 层（26 层前导 + 28 层循环块 + 24 层尾段），但中间 28 层会连续循环跑 2 轮，等效深度直接拉到 106 层！\n• 总参数 754B，支持 100 万 Token（1048576）上下文 + 视觉理解\n• 官方称智能水平可比 2T–3T 参数级模型，主打「泛 Coding」——写代码调用工具做视频、游戏、3D 建模和机械设计\n• Day-0 已支持 SGLang / vLLM / TokenSpeed / Transformers 本地部署 🛠️\n\n📜 2. 许可证暗藏「防大厂白嫖」条款\n个人开发者和绝大多数企业都可以免费商用、微调、部署；但如果你是做 MaaS（模型即服务）且连续 12 个月营收超过 10 亿美元的大厂，商用前必须先过智谱的安全审查 👀\n\n开源权重不藏着掖着，同时把规则写明白，这波操作你怎么看？🤔\n\n🔗 Hugging Face 权重：https://t.co/iddgUCQJju\n📖 智谱中文文档：https://t.co/NeGstrlE3O",
+          "summary_zh": "liuliwan888 配图梳理 GLM-5.4 开放权重：官方 config 显示实际存储 78 层（26 前导 + 28 循环块 + 24 尾段），中间 28 层循环两轮、等效 106 层；总参 754B、100 万上下文、支持视觉；许可证要求做 MaaS 且连续 12 个月营收超 10 亿美元的厂商商用前须通过智谱安全审查",
+          "relation_zh": "中文配图解读，结合官方 config.json 解释 Loop Transformer 结构和许可证条款",
+          "metrics": {
+            "likes": 1,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 6
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1200,
+              "h": 648,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaSHEjSXsAAY9Ae.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/liuliwan888/status/2135980649727025346/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.231110+00:00"
+        }
+      ]
     },
     {
       "id": "2135739198753669180",
@@ -1432,7 +2177,145 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2135830251640938948",
+          "url": "https://x.com/testingcatalog/status/2135830251640938948",
+          "handle": "testingcatalog",
+          "display_name": "🚨 AI News | TestingCatalog",
+          "avatar": "https://pbs.twimg.com/profile_images/1899962463115751424/i-6MBWau_normal.jpg",
+          "verified": true,
+          "followers": 91694,
+          "created_at": "2026-12-23T20:09:48.000Z",
+          "lang": "en",
+          "text": "ANTHROPIC 🔥: Claude Code Projects can now message each other on Pro, Max and Ultra plans.\n\n> Each project keeps separate context, so users can ask Claude to query another project and return the answer to the active chat. \n\n> Claude previews the first outgoing message before sending, and messaging can be turned off per project in settings.\n\nIMO, Projects should have been Bots from the beginning.  https://t.co/cgbMvC7SSI",
+          "text_zh": "ANTHROPIC 🔥：Claude Code Projects 现在可以在 Pro、Max 和 Ultra 套餐上互相发消息了。\n\n> 每个项目保持独立的上下文，用户可以让 Claude 去询问另一个项目，并把答案带回当前对话。\n\n> Claude 在发送前会预览第一条外发消息，并且可以在设置中按项目关闭消息功能。\n\n个人看法：Projects 从一开始就应该做成 Bots。  https://t.co/cgbMvC7SSI",
+          "summary_zh": "TestingCatalog 转发官方 25 秒演示视频：Claude Code Projects 现可在 Pro、Max、Ultra 套餐上互相发消息；每个项目保持独立上下文，Claude 发送前会预览第一条外发消息，且可在设置中按项目关闭互发",
+          "relation_zh": "附带官方演示视频的功能速报，补充了「首次发送前预览消息」「可按项目关闭」两个细节",
+          "metrics": {
+            "likes": 357,
+            "retweets": 0,
+            "replies": 48,
+            "quotes": 4,
+            "bookmarks": 80,
+            "views": 18175
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135828359309672448/vid/avc1/1920x1080/uCc0HRUaQ10BzpXV.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135828359309672448/img/GkTIcG5gXDeL6FKG.jpg",
+              "duration_ms": 24500
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2135828462955081861/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.193191+00:00"
+        },
+        {
+          "id": "2135882676909330594",
+          "url": "https://x.com/minchoi/status/2135882676909330594",
+          "handle": "minchoi",
+          "display_name": "Min Choi",
+          "avatar": "https://pbs.twimg.com/profile_images/1638359113221517312/CBZaJFyA_normal.jpg",
+          "verified": true,
+          "followers": 393931,
+          "created_at": "2026-12-23T23:38:07.000Z",
+          "lang": "en",
+          "text": "Anthropic now lets your Claude Code Projects message each other directly.\n\nInstead of manually copy-pasting context between separate repos, docs, or workstreams, you just tell Claude what you need from another project.\n\nHere's how it works:\n\n- Isolated context, connected work: Each project keeps its own repositories, files, instructions, and memory - so you don't have to cram everything into one messy chat.\n\n- Live demo: In Anthropic's walkthrough, a user in their \"Website launch\" project asks Claude to check with their \"Newsletter\" project on when the January issue goes out. Claude drafts the question, messages the Newsletter project, pulls the date from its history (Friday, January 8), and brings the answer straight back to the Website launch chat.\n\n- Pass decisions or hand off tasks: You can tell a Payments API project that a v2 endpoint is live, ask a Docs site project which pages still mention the old endpoint, or send a stack trace to a Mobile app project and ask for a fix.\n\n- Built-in approval controls: The first time two projects connect, Claude shows you the exact message before sending with three options - Deny, Allow once, or Always allow. You can turn cross-project messaging off for any project in its settings (which also clears previous Always allow permissions).\n\n- Availability: Available on Claude Pro, Max, and Ultra plans.\n\nAI workspaces are quietly shifting from one overloaded chat to a team of specialized projects that coordinate with each other on their own.",
+          "text_zh": "Anthropic 现在允许你的 Claude Code Projects 直接互相发消息。\n\n不用再在不同的代码仓库、文档或工作流之间手动复制粘贴上下文，只需告诉 Claude 你需要从另一个项目获取什么。\n\n工作原理如下：\n\n- 上下文隔离、工作相连：每个项目保留自己的代码仓库、文件、指令和记忆，不必把所有东西塞进一个杂乱的对话。\n\n- 现场演示：在 Anthropic 的演示中，用户在「Website launch」项目里让 Claude 去问「Newsletter」项目一月刊什么时候发布。Claude 起草问题，给 Newsletter 项目发消息，从它的历史记录中找到日期（1 月 8 日，周五），并把答案直接带回 Website launch 的对话。\n\n- 传递决定或交接任务：你可以告诉 Payments API 项目 v2 接口已上线，问 Docs site 项目哪些页面还提到旧接口，或把一段报错堆栈发给 Mobile app 项目请它修复。\n\n- 内置审批控制：两个项目首次连接时，Claude 会在发送前把具体消息展示给你，提供三个选项——拒绝（Deny）、仅允许一次（Allow once）或始终允许（Always allow）。你可以在任一项目的设置中关闭跨项目消息（这也会清除之前的「始终允许」权限）。\n\n- 可用范围：面向 Claude Pro、Max 和 Ultra 套餐。\n\nAI 工作空间正悄然从「一个超载的对话」转向「一组能自行协作的专业化项目」。",
+          "summary_zh": "Min Choi 引用官方帖并配 12 秒视频，讲解跨项目消息机制：上下文相互隔离但工作可连通；演示中「Website launch」项目向「Newsletter」项目询问一月刊发布日期并带回 1 月 8 日（周五）；首次连接时可选拒绝、仅允许一次或始终允许",
+          "relation_zh": "带演示视频的功能详解，梳理了官方演示流程、可用场景（传递决定、交接任务）和审批选项",
+          "metrics": {
+            "likes": 51,
+            "retweets": 0,
+            "replies": 27,
+            "quotes": 0,
+            "bookmarks": 43,
+            "views": 8305
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135882656210399233/vid/avc1/1920x1080/vPK2lcDZYVnqO2hK.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135882656210399233/img/wtBrUfP-R6hAqrLh.jpg",
+              "duration_ms": 12000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/minchoi/status/2135882676909330594/video/1",
+            "https://twitter.com/ClaudeDevs/status/2135828462955081861"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2135828462955081861",
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.193282+00:00"
+        },
+        {
+          "id": "2135944806081909033",
+          "url": "https://x.com/leo114119/status/2135944806081909033",
+          "handle": "leo114119",
+          "display_name": "LeoChenX",
+          "avatar": "https://pbs.twimg.com/profile_images/2097524411033100288/TICgviAl_normal.jpg",
+          "verified": true,
+          "followers": 16755,
+          "created_at": "2026-12-24T03:45:00.000Z",
+          "lang": "zh",
+          "text": "Claude Code 的 Projects 现在能互相发消息了，以后改接口、查报错直接让项目之间自己对接，不用人在中间来回复制粘贴了。\n\n不过别急着开 Always allow，俩项目聊嗨了 5 小时额度直接双倍烧，怕没聊几句额度就见底。。\n\n前几天 Anthropic 刚说内部 Agent 每天聊的天比 Reddit 评论还多，今天就把同款放出来了。。。。。\n\n https://t.co/hLGepsRS94",
+          "text_zh": "Claude Code 的 Projects 现在能互相发消息了，以后改接口、查报错直接让项目之间自己对接，不用人在中间来回复制粘贴了。\n\n不过别急着开 Always allow，俩项目聊嗨了 5 小时额度直接双倍烧，怕没聊几句额度就见底。。\n\n前几天 Anthropic 刚说内部 Agent 每天聊的天比 Reddit 评论还多，今天就把同款放出来了。。。。。\n\n https://t.co/hLGepsRS94",
+          "summary_zh": "阑夕（leo114119）转发官方视频并评论：Claude Code Projects 能互相发消息后，改接口、查报错可以让项目之间自己对接；同时提醒别急着开「Always allow」，两个项目来回聊可能让 5 小时额度消耗翻倍",
+          "relation_zh": "中文视频评论，呼应官方功能并提示「始终允许」可能带来的额度消耗问题",
+          "metrics": {
+            "likes": 10,
+            "retweets": 0,
+            "replies": 13,
+            "quotes": 2,
+            "bookmarks": 1,
+            "views": 806
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2135828359309672448/vid/avc1/1920x1080/uCc0HRUaQ10BzpXV.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2135828359309672448/img/GkTIcG5gXDeL6FKG.jpg",
+              "duration_ms": 24500
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2135828462955081861/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-24T06:14:40.193303+00:00"
+        }
+      ]
     },
     {
       "id": "2135847190467641383",
