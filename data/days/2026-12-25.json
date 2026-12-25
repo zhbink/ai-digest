@@ -113,7 +113,158 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2136242265475452967",
+          "url": "https://x.com/SyberG3/status/2136242265475452967",
+          "handle": "SyberG3",
+          "display_name": "SyberG",
+          "avatar": "https://pbs.twimg.com/profile_images/2110685111863881728/OXu8E6yp_normal.jpg",
+          "verified": false,
+          "followers": 8020,
+          "created_at": "2026-12-24T23:27:00.000Z",
+          "lang": "en",
+          "text": "Grok 4.8 is going looped. Musk says xAI swapped the planned 1.7T non-looped model for a 1.8T looped one, and a 3.6T model is already in training 👀 https://t.co/D4FQmRWEJg",
+          "text_zh": "Grok 4.8 要改用循环架构了。马斯克说，xAI 用 1.8T 循环模型替换了原计划的 1.7T 非循环模型，3.6T 模型也已经开始训练。",
+          "summary_zh": "SyberG3 发布短视频：Grok 4.8 改为循环架构。马斯克称 xAI 用 1.8T 循环模型替换原计划的 1.7T 非循环模型，3.6T 模型也已开始训练。",
+          "relation_zh": "带标题画面的短视频速报，复述 1.8T 循环模型替换 1.7T 非循环模型，以及 3.6T 已开训",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 36
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1280,
+              "h": 720,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2136238938230788096/vid/avc1/1280x720/Tozxo-3gEiHhNZPf.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2136238938230788096/img/VSBQNHXLKHEFTQh6.jpg",
+              "duration_ms": 22916
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/SyberG3/status/2136242265475452967/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-25T03:05:31.925660+00:00"
+        },
+        {
+          "id": "2136246434185756955",
+          "url": "https://x.com/airesearchmania/status/2136246434185756955",
+          "handle": "airesearchmania",
+          "display_name": "AI Research Mania",
+          "avatar": "https://pbs.twimg.com/profile_images/2127775503578763264/1dRWEjWQ_normal.jpg",
+          "verified": false,
+          "followers": 0,
+          "created_at": "2026-12-24T23:43:34.000Z",
+          "lang": "en",
+          "text": "The biggest AI model just lost to a loop. Grok 4.8 went looped, 1.8 trillion parameters, and beat the unlooped giant. 35 seconds, the whole story. #Grok #LoopedModels #AIResearch https://t.co/P1cAugfyVM",
+          "text_zh": "最大的 AI 模型输给了循环。Grok 4.8 改用循环架构，1.8 万亿参数，并击败了非循环方案。35 秒讲完整件事。",
+          "summary_zh": "airesearchmania 发布约 35 秒视频：循环赢了。Grok 4.8 改用 1.8 万亿参数的循环模型，并胜过非循环方案。",
+          "relation_zh": "短视频解说同一决定，强调循环模型胜过原定非循环方案",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 1,
+            "bookmarks": 0,
+            "views": 34
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2136246288806993920/vid/avc1/1080x1080/PeYLZwd_r_v41ahg.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2136246288806993920/img/_WchERsmjJ64eUuS.jpg",
+              "duration_ms": 35533
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/airesearchmania/status/2136246434185756955/video/1"
+          ],
+          "hashtags": [
+            "Grok",
+            "LoopedModels",
+            "AIResearch"
+          ],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-25T03:05:31.925706+00:00"
+        },
+        {
+          "id": "2136246493447069948",
+          "url": "https://x.com/testingcatalog/status/2136246493447069948",
+          "handle": "testingcatalog",
+          "display_name": "🚨 AI News | TestingCatalog",
+          "avatar": "https://pbs.twimg.com/profile_images/1899962463115751424/i-6MBWau_normal.jpg",
+          "verified": true,
+          "followers": 91803,
+          "created_at": "2026-12-24T23:43:48.000Z",
+          "lang": "en",
+          "text": "SPACEXSI 🔥: Elon Musk says Grok 4.8 will use a 1.8T looped model instead, with at least a beta launching shortly after Christmas.\n\n> The 1.8T looped model is currently in RL after beating the 1.7T unlooped version by a wide margin.\n\n> A larger 3.6T looped model with more unique training data has also begun training and is roughly 20 days from finishing.\n\nSoon again 👀",
+          "text_zh": "SPACEXSI：马斯克说 Grok 4.8 将改用 1.8T 循环模型，圣诞后不久至少发布一个测试版。\n\n> 1.8T 循环模型目前在做强化学习，此前以较大优势超过 1.7T 非循环版本。\n\n> 更大的 3.6T 循环模型使用了更多独特训练数据，也已开始训练，大约还有 20 天完成。\n\n又是「很快」👀",
+          "summary_zh": "TestingCatalog 配上马斯克原帖截图：Grok 4.8 改用 1.8T 循环模型，圣诞后不久至少发布测试版。1.8T 已进入强化学习；更大的 3.6T 循环模型已开训，大约还有 20 天完成。",
+          "relation_zh": "配原帖截图的速报，补上 3.6T 循环模型约 20 天完成训练这一句",
+          "metrics": {
+            "likes": 189,
+            "retweets": 4,
+            "replies": 14,
+            "quotes": 4,
+            "bookmarks": 13,
+            "views": 9033
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1142,
+              "h": 1142,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaV43O0WEAEVkmR.jpg",
+              "src": null
+            },
+            {
+              "type": "photo",
+              "w": 400,
+              "h": 400,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaV43O0WEAAKD7z.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo",
+            "photo"
+          ],
+          "links": [
+            "https://x.com/testingcatalog/status/2136246493447069948/photo/1",
+            "https://x.com/testingcatalog/status/2136246493447069948/photo/2",
+            "https://twitter.com/elonmusk/status/2136222634945790377"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2136222634945790377",
+          "article_title": null,
+          "attached_at": "2026-12-25T03:05:31.925723+00:00"
+        }
+      ]
     },
     {
       "id": "2136012037058654655",
@@ -2347,7 +2498,144 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2136284486853636113",
+          "url": "https://x.com/aBrightFuture69/status/2136284486853636113",
+          "handle": "aBrightFuture69",
+          "display_name": "The Future Is Bright",
+          "avatar": "https://pbs.twimg.com/profile_images/2115044339726393344/DoOjAolb_normal.jpg",
+          "verified": false,
+          "followers": 1594,
+          "created_at": "2026-12-25T02:14:46.000Z",
+          "lang": "en",
+          "text": "OpenAI President Greg Brockman just shared a behind-the-scenes look at a GPT-Ada simulation, and the level of physical detail is wild 🤖\n\nIn this 30-second first-person ice-climbing sequence, the scene repeatedly wipes back to the raw blue wireframe \"Mountain mesh\" while breaking down what the model is simulating under the hood: ice-axe surface impacts, dynamic sun-to-camera lighting, spatial \"Wind noise\" wrapping around the climber's head, and even biological breathing acoustics modeled through \"Vocal folds\" and \"Airway\" airflow diagrams.\n\nGPT-Ada is one of OpenAI's Voyager models built to collaborate with human artists on 3D scenes, physics simulations, and procedural sound timed directly to on-screen motion.\n\n🎥 via @gdb",
+          "text_zh": "OpenAI 总裁 Greg Brockman 刚分享了一段 GPT-Ada 仿真的幕后，物理细节程度很夸张。\n\n这段 30 秒第一人称攀冰里，画面反复切回原始的蓝色线框「Mountain mesh」，并拆开模型在底下模拟的东西：冰镐与表面的撞击、随太阳和镜头变化的光照、绕着攀登者头部的空间「风声」，甚至用「声带」和「气道」气流示意图表现的呼吸声。\n\nGPT-Ada 是 OpenAI Voyager 里的模型之一，用来和人类艺术家一起做 3D 场景、物理仿真，以及和画面动作对齐的程序化声音。\n\n视频来自 @gdb",
+          "summary_zh": "aBrightFuture69 转发这段 30 秒第一人称攀冰幕后：画面多次切回蓝色线框「Mountain mesh」，并拆出冰镐撞击、随太阳和镜头变化的光照、绕头的风声，以及用声带和气道示意的呼吸声。",
+          "relation_zh": "同一段幕后视频的解说转发，补充了线框网格、物理接触、光照和程序化声音这些画面里的拆解点",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 28
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2136284436261986304/vid/avc1/1920x1080/_B30b6zGeRWfzpyA.mp4?tag=16",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2136284436261986304/img/-KiAZTUstJ_7l-tY.jpg",
+              "duration_ms": 30000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/aBrightFuture69/status/2136284486853636113/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-25T03:05:31.896442+00:00"
+        },
+        {
+          "id": "2136252420565156176",
+          "url": "https://x.com/xulijian1994/status/2136252420565156176",
+          "handle": "xulijian1994",
+          "display_name": "Kxians",
+          "avatar": "https://pbs.twimg.com/profile_images/2110312016539955200/zs8ZVq-E_normal.jpg",
+          "verified": false,
+          "followers": 8401,
+          "created_at": "2026-12-25T00:07:21.000Z",
+          "lang": "zh",
+          "text": "Brockman 刚刚放出了前几天爆火的 GPT-Ada 雪山攀登视频的幕后花絮\n\n真正震撼的是，画面背后是一个可编辑、可交互的三维世界，视觉效果建立在真实的物理模拟之上，而不是单纯生成一段逼真的视频，这就有点可怕了\n\n继图像生成和视频生成之后，难道世界模型被大语言模型的涌现能力吞噬也是迟早的事吗🤨 https://t.co/n5YCmtv5aI",
+          "text_zh": "Brockman 刚刚放出了前几天爆火的 GPT-Ada 雪山攀登视频的幕后花絮\n\n真正震撼的是，画面背后是一个可编辑、可交互的三维世界，视觉效果建立在真实的物理模拟之上，而不是单纯生成一段逼真的视频，这就有点可怕了\n\n继图像生成和视频生成之后，难道世界模型被大语言模型的涌现能力吞噬也是迟早的事吗🤨",
+          "summary_zh": "xulijian1994 转发幕后视频并评论：Brockman 放出前几天爆火的 GPT-Ada 雪山攀登幕后；真正关键的是背后有可编辑、可交互的三维世界，画面建立在物理模拟上，而不是只生成一段逼真视频。",
+          "relation_zh": "同一段幕后视频的中文解读，强调可编辑三维世界和物理模拟，而不是单纯视频生成",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 124
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2136193319776784384/vid/avc1/1920x1080/o_AmqIhmYa_0SyBG.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2136193319776784384/img/idNy0fz4KzTtFE70.jpg",
+              "duration_ms": 30000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/gdb/status/2136195685477486879/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-25T03:05:31.896499+00:00"
+        },
+        {
+          "id": "2136205076624724390",
+          "url": "https://x.com/Hesamation/status/2136205076624724390",
+          "handle": "Hesamation",
+          "display_name": "hesam",
+          "avatar": "https://pbs.twimg.com/profile_images/2135756113660264448/gOjlZcyy_normal.jpg",
+          "verified": false,
+          "followers": 96055,
+          "created_at": "2026-12-24T20:59:13.000Z",
+          "lang": "en",
+          "text": "it’s funny how the ultimate video generation model turned out to be just a really good coding model.\n\nOpus 5.5 proved that with animations,\nnow GPT Ada with simulations. https://t.co/7nBtEBhCLJ",
+          "text_zh": "有意思的是，最终极的视频生成模型，结果只是一个非常强的编程模型。\n\nOpus 5.5 用动画证明了这一点，现在 GPT-Ada 用仿真再次证明。",
+          "summary_zh": "Hesamation 转发这段幕后视频并评论：最终极的视频生成模型，结果是一个很强的编程模型。Opus 5.5 用动画证明过这一点，现在 GPT-Ada 用仿真再次证明。",
+          "relation_zh": "同一段幕后视频的转发，观点是高质量仿真来自编程和三维构建，而不是传统视频生成",
+          "metrics": {
+            "likes": 41,
+            "retweets": 1,
+            "replies": 9,
+            "quotes": 3,
+            "bookmarks": 9,
+            "views": 2841
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2136193319776784384/vid/avc1/1920x1080/o_AmqIhmYa_0SyBG.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2136193319776784384/img/idNy0fz4KzTtFE70.jpg",
+              "duration_ms": 30000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/gdb/status/2136195685477486879/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-25T03:05:31.896514+00:00"
+        }
+      ]
     },
     {
       "id": "2136133569693258170",
@@ -3367,7 +3655,142 @@
         "text": "这是一篇 Agent Harness 的优秀干货文章，太干以至于你不花一点时间很难看完，一开始就甩数学公式让我以为在 arxiv 上看论文。如果你对 Harness 感兴趣，值得花时间仔细看看。\n\n它是 MiniMax 团队做常驻 AI 工作管家 Bunny 的经验总结，建议对照 Anthropic 那篇《Building always-on agents》一起读。\n\n两篇讲的都是“全天候在线”的智能体，Anthropic 讲通用零件，MiniMax 讲一个产品实测出来的数字。\n\n2026 年我已经不用 IDE 了，新的麻烦是项目多、会话多，来回切换很耗注意力。\n\n所以 2027 年的新挑战是怎么省注意力。一个管家式的智能体要帮上忙，得做到四件事。\n\n1. 一直在线，但不一直烧钱\n\n“全天候在线”指的是你随时找得到它，模型并没有一直在跑。\n\n早年小龙虾是在后台不停跑循环刷新，那样既烧钱又容易疯狂刷屏。\n\n两家解法一致：没事时模型完全休眠，零 Token。常驻的是外面的“收件箱”和“发件箱”，也就是存在数据库里的事件清单。\n\n微信飞书发来的指令、到点的定时任务、后台交卷，都先进收件箱排队，按需叫醒管家处理一轮，干完接着休眠。\n\n在线还不能烦人。Bunny 给发件箱设了三级门槛：内部返工静默消化，日常进展只留在桌面上供你扫一眼，只有高危权限审批、路线分叉、成品通过验收才发消息找你。\n\n汇报压在 450 字以内，先给结论。检测到你正在打字，简报会自动顺延，不抢输入框。\n\n2. 记得住你说过的话\n\nAnthropic 的做法是在外部维护一组笔记文件，还可以让智能体回顾旧会话“做梦”，整理记忆。Bunny 直接拿掉了“新建对话”按钮，一条对话连用几个月。\n\n有两条经验：\n\n一是别等窗口快满才压缩。用到六成就在后台悄悄做交接，不耽误你继续发消息，算上后台开销总成本还省 23%。\n\n二是压缩早晚对记性影响很小，关键看压完还能不能查回原话。四档压缩时机的得分最多差 0.04，关掉原文检索立刻掉 0.18。\n\n所以 Bunny 永久留存聊天原文，核对细节时把前后几轮原话整段调出来，免得只搜到当初的提议，漏掉紧接着那句否决。\n\n再加上按项目分开记的规矩账本，跨周期记忆测试的准确率从 51.5% 提到了 78.8%。\n\n3. 够聪明\n\n首先不玩“传话游戏”。多层转包容易把需求传走样，文中引用的测试里，多跳协作的成功率反降 30%。\n\nBunny 用代码规定只派一层，你的原话、约束和项目简报由程序一字不改拼进任务开头，不靠模型转述。\n\n其次旗舰模型只当管家，负责理解意图、排优先级和验收，消耗约占全链路的 10%，重活全部派出去。\n\nMiniMax 也不建议什么事都找管家。手头只有一件急事、人又盯着屏幕时，多绕一层要多花 31% 到 41% 的 Token，直接开普通会话更快。\n\n同时铺开 3 条以上工作线，或者打算离开电脑挂机，管家才划算。\n\n4. 靠得住\n\n把活交给后台，得放心它不乱来。两家的共同点是：关系到信任的事，不指望模型自觉。\n\nMiniMax 重点防“假交卷”。文中引用的统计说，执行模型交卷时口头汇报的内容，只覆盖它实际操作的 9.4%。\n\n所以 Bunny 把“跑完”和“合格”拆成两步。先用不花 Token 的本地程序查目标文件在不在、有没有占位符，再由管家或独立的只读验收员对照你的原话查硬盘上的真文件，不合格静默退回重做。\n\n套餐额度剩不到 20% 时，后台巡检自动停掉，不跟正事抢额度。\n\nAnthropic 重点讲无人值守时的权限。密钥放在外部代理层，智能体碰不到。分类器审查高风险操作，危险的拦下来。\n\n必须人拍板的操作，就把会话存盘挂起，发一张审批卡片，你点了同意再接着跑，等待期间它还能处理别的事。\n\n两篇对照着看完，2027 年好用的常驻智能体轮廓就清楚了：平时休眠不烧 Token，记得住你说的话，聪明的模型统管全局、派子智能体干体力活，再用程序守住安全和验收的底线。\n\nMiniMax 在结尾的总结是：模型越强，外围越不用替它操心怎么推理，该花功夫的是模型代劳不了的那部分，也就是人和它怎么配合。"
       },
       "x_long": true,
-      "article_summary_zh": "宝玉推荐 MiniMax 团队总结常驻 AI 工作管家 Bunny 的长篇工程文章，指出其干货密度堪比论文，详细阐述了全天候在线 Agent 的外围框架（Harness）设计、验收机制与安全边界，建议与 Anthropic 的《Building always-on agents》对照阅读。"
+      "article_summary_zh": "宝玉推荐 MiniMax 团队总结常驻 AI 工作管家 Bunny 的长篇工程文章，指出其干货密度堪比论文，详细阐述了全天候在线 Agent 的外围框架（Harness）设计、验收机制与安全边界，建议与 Anthropic 的《Building always-on agents》对照阅读。",
+      "attached_posts": [
+        {
+          "id": "2136271293553197533",
+          "url": "https://x.com/Shijie_MiniMax/status/2136271293553197533",
+          "handle": "Shijie_MiniMax",
+          "display_name": "ShiJie Xie",
+          "avatar": "https://pbs.twimg.com/profile_images/2101137270506221568/8cmnfLOH_normal.jpg",
+          "verified": false,
+          "followers": 3213,
+          "created_at": "2026-12-25T01:22:21.000Z",
+          "lang": "zh",
+          "text": "MiniMax Code Bunny 的系统架构图\n\n如何基于事件驱动设计一个 always-on 的 harness 系统? 如何协调派发任务 Agent 并核对? 如何在一个对话中无端对话从而实现类似无限上下文的效果? 如何做主动性? 如何复用用户的上下文并持续沉淀?\n\n如果你对这些感兴趣, 请看大图😋 https://t.co/Xt6sTgR2W5 https://t.co/dZwi8DjLVl",
+          "text_zh": "MiniMax Code Bunny 的系统架构图\n\n如何基于事件驱动设计一个 always-on 的 harness 系统？如何协调派发任务 Agent 并核对？如何在一个对话中无端对话从而实现类似无限上下文的效果？如何做主动性？如何复用用户的上下文并持续沉淀？\n\n如果你对这些感兴趣，请看大图😋",
+          "summary_zh": "MiniMax 的 ShiJie Xie 贴出 Bunny 系统架构图：事件驱动的 Inbox/Outbox 常驻底座，中间是主对话与协调者，并标出零模型门槛、会话调度器、后台异步压缩、三级门槛和两步验收。",
+          "relation_zh": "原文作者发布的架构配图，把宝玉长帖里的收件箱、发件箱、压缩和验收画成一张系统图",
+          "metrics": {
+            "likes": 125,
+            "retweets": 12,
+            "replies": 19,
+            "quotes": 3,
+            "bookmarks": 101,
+            "views": 5471
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 4096,
+              "h": 2152,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaWJwVYa0AEq12w.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/Shijie_MiniMax/status/2136271293553197533/photo/1",
+            "https://twitter.com/i/status/2135958034560291222"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2135958034560291222",
+          "article_title": null,
+          "attached_at": "2026-12-25T03:05:31.862528+00:00"
+        },
+        {
+          "id": "2136260394318483762",
+          "url": "https://x.com/zheng_nyx/status/2136260394318483762",
+          "handle": "zheng_nyx",
+          "display_name": "Zheng Nyx｜AI 投研",
+          "avatar": "https://pbs.twimg.com/profile_images/2126185938925801472/Km5bPVVY_normal.jpg",
+          "verified": false,
+          "followers": 765,
+          "created_at": "2026-12-25T00:39:02.000Z",
+          "lang": "zh",
+          "text": "执行模型交卷时说的话，只覆盖它实际操作的 9.4%。剩下九成它没说，你也没查。\n\nMiniMax 团队做常驻管家 Bunny 的实测，经宝玉长帖转述，数字按原帖口径。三件事值得抄：\n\n1. 记性不在压缩，在能不能查回原话。四档压缩时机得分最多差 0.04，关掉原文检索直接掉 0.18。原文永久留存、再加按项目记的规矩账本，跨周期记忆准确率从 51.5% 提到 78.8%。\n\n2. 传话层数越少越好。原帖引用的测试里，多跳协作成功率反降 30%。原话和约束由程序一字不改拼进任务开头，不靠模型层层转述——转述一次，需求就漂一次。\n\n3. 管家不是万能。单件急事、人又盯着屏幕，走管家要多花 31% 到 41% 的 Token；同时铺开 3 条以上工作线，管家才开始划算。\n\n落到验收：把「跑完」和「合格」拆开。先用不花 Token 的程序查文件在不在、有没有占位符，再对照原话查硬盘上的真文件。汇报只当索引，不当证据。\n\n失效条件：哪天执行模型的汇报覆盖率能稳定到九成以上、抽查和硬盘次次对得上，这套验收纪律就可以松。现在不行。\n\n#AI #Agent",
+          "text_zh": "执行模型交卷时说的话，只覆盖它实际操作的 9.4%。剩下九成它没说，你也没查。\n\nMiniMax 团队做常驻管家 Bunny 的实测，经宝玉长帖转述，数字按原帖口径。三件事值得抄：\n\n1. 记性不在压缩，在能不能查回原话。四档压缩时机得分最多差 0.04，关掉原文检索直接掉 0.18。原文永久留存、再加按项目记的规矩账本，跨周期记忆准确率从 51.5% 提到 78.8%。\n\n2. 传话层数越少越好。原帖引用的测试里，多跳协作成功率反降 30%。原话和约束由程序一字不改拼进任务开头，不靠模型层层转述——转述一次，需求就漂一次。\n\n3. 管家不是万能。单件急事、人又盯着屏幕，走管家要多花 31% 到 41% 的 Token；同时铺开 3 条以上工作线，管家才开始划算。\n\n落到验收：把「跑完」和「合格」拆开。先用不花 Token 的程序查文件在不在、有没有占位符，再对照原话查硬盘上的真文件。汇报只当索引，不当证据。\n\n失效条件：哪天执行模型的汇报覆盖率能稳定到九成以上、抽查和硬盘次次对得上，这套验收纪律就可以松。现在不行。",
+          "summary_zh": "zheng_nyx 配图梳理宝玉转述的 Bunny 数字：执行模型口头汇报只覆盖实际操作的 9.4%；原文留存加规矩账本把跨周期记忆准确率从 51.5% 提到 78.8%；关掉原文检索掉 0.18，四档压缩时机最多差 0.04。",
+          "relation_zh": "中文信息图，把收藏帖里的验收与记忆数字画成对照，并注明数字按原帖口径",
+          "metrics": {
+            "likes": 2,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 90
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1080,
+              "h": 1350,
+              "alt": "数据图：执行模型口头汇报仅覆盖实际操作的 9.4%；跨周期记忆准确率从无原文检索的 51.5% 升至留原文加规矩账本的 78.8%；四档压缩时机得分差 0.04，关掉原文检索掉分 0.18。数据为宝玉长帖转述 MiniMax Bunny 团队口径。",
+              "orig": "https://pbs.twimg.com/media/HaWFaOcWMAArxDe.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/zheng_nyx/status/2136260394318483762/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-25T03:05:31.862604+00:00"
+        },
+        {
+          "id": "2135961032824852710",
+          "url": "https://x.com/HraZbk/status/2135961032824852710",
+          "handle": "HraZbk",
+          "display_name": "Wei(mac mini+claude)",
+          "avatar": "https://pbs.twimg.com/profile_images/1432699618542952469/ekZpnlUM_normal.jpg",
+          "verified": false,
+          "followers": 913,
+          "created_at": "2026-12-24T04:49:29.000Z",
+          "lang": "zh",
+          "text": "实测：MiniMax 把 AI 管家常驻后台\n（模型能无限加，人不行）\n\nMiniMax Code 那边搞了个叫 Bunny 的常驻 AI 工作管家，核心思路挺实在：不是让你多开一个聊天窗口，而是让它一直在线，替你接杂事。\n\n它的底座是 Inbox / Outbox 的事件驱动结构，有活进来就处理，结果丢出去，不用你每件事都手动喊一次。异步软线压缩加上持久状态层，把长上下文和状态分开存，模型再扩，跑的人也不用跟着扩脑子。\n\n协调模型加两步交付验收，我比较看重这个。普通 agent 跑完就交，Bunny 得先自己过一遍再给你，出错的概率会低不少。还有个细节叫克制的主动性，说白了就是它会干活，但不会硬刷存在感，这个尺度其实最难调。\n\n⏳ 我自己家里常开一台机器跑脚本，这种常驻管家的形态确实比一次性对话舒服。模型可以无限扩展，人的注意力不能，这句话说到点子上了。\n\n#AI编程",
+          "text_zh": "实测：MiniMax 把 AI 管家常驻后台\n（模型能无限加，人不行）\n\nMiniMax Code 那边搞了个叫 Bunny 的常驻 AI 工作管家，核心思路挺实在：不是让你多开一个聊天窗口，而是让它一直在线，替你接杂事。\n\n它的底座是 Inbox / Outbox 的事件驱动结构，有活进来就处理，结果丢出去，不用你每件事都手动喊一次。异步软线压缩加上持久状态层，把长上下文和状态分开存，模型再扩，跑的人也不用跟着扩脑子。\n\n协调模型加两步交付验收，我比较看重这个。普通 agent 跑完就交，Bunny 得先自己过一遍再给你，出错的概率会低不少。还有个细节叫克制的主动性，说白了就是它会干活，但不会硬刷存在感，这个尺度其实最难调。\n\n我自己家里常开一台机器跑脚本，这种常驻管家的形态确实比一次性对话舒服。模型可以无限扩展，人的注意力不能，这句话说到点子上了。",
+          "summary_zh": "HraZbk 配图实测笔记：Bunny 不是多开一个聊天窗口，而是用 Inbox/Outbox 事件驱动一直在线；异步软压缩加持久状态层分开存上下文和状态，协调模型加两步交付验收，并强调克制的主动性。",
+          "relation_zh": "带示意图的中文实测 recap，复述事件驱动、持久状态和两步验收，和宝玉长帖同一主题",
+          "metrics": {
+            "likes": 2,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 56
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1536,
+              "h": 1024,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaR1FtcbkAAu-zo.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/HraZbk/status/2135961032824852710/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-25T03:05:31.862617+00:00"
+        }
+      ]
     },
     {
       "id": "2136114695824359438",
