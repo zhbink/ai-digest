@@ -388,7 +388,135 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2136855219971768553",
+          "url": "https://x.com/NFT_Chen/status/2136855219971768553",
+          "handle": "NFT_Chen",
+          "display_name": "SuSu_酥酥👅",
+          "avatar": "https://pbs.twimg.com/profile_images/1948253379005906944/uGx9Ufe-_normal.jpg",
+          "verified": true,
+          "followers": 39924,
+          "created_at": "2026-12-26T16:02:39.000Z",
+          "lang": null,
+          "text": "🤮恶心至极！Anthropic员工脑子里有屎吧！今天Anthropic员工Michael跳出来问“开源模型会不会不安全”？！\n\nHermes联创Teknium火速严辞怼了他，并把Anthropic那套邪恶逻辑撕开了：\n\n你们用闭源模型把数学问题一个个提前解决掉，然后把它们专利化、商业化，却不给这些数学家开放你们的内部模型 https://t.co/K3xHM1bXxD https://t.co/NQZ9ajV64N",
+          "text_zh": "恶心至极！Anthropic 员工脑子里有屎吧！今天 Anthropic 员工 Michael 跳出来问“开源模型会不会不安全”？！\n\nHermes 联创 Teknium 火速严辞怼了他，并把 Anthropic 那套邪恶逻辑撕开了：\n\n你们用闭源模型把数学问题一个个提前解决掉，然后把它们专利化、商业化，却不给这些数学家开放你们的内部模型。\n\n让真正一辈子泡在这个领域的人，在自己的事业被彻底接管前还能参与最后一段的机会都不给。\n\n然后 Anthropic 员工还好意思转头说“我们不想破坏就业和人类意义”。\n\n这种既要吃光、又要装清白的嘴脸，真的恶心到了极点。\n\n你们不是在担心安全，你们是在怕别人也能摸到你们摸到的东西。\n\n#Anthropic #Teknium #开源AI #AI垄断 #恶心 #Dario #Hermes",
+          "article_title": null,
+          "summary_zh": "SuSu_酥酥配图转述这场争论：Anthropic 员工 Michael 质疑开源模型是否安全，Nous 的 Teknium 反驳闭源实验室正用内部模型抢先解决数学问题并加以专利化。",
+          "relation_zh": "中文配图评论，站在 Teknium 一侧，批评闭源实验室以安全为名垄断发现。",
+          "metrics": {
+            "likes": 825,
+            "retweets": 74,
+            "replies": 27,
+            "quotes": 5,
+            "bookmarks": 89,
+            "views": 58318
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1320,
+              "h": 1736,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaeiXWebgAAmucl.jpg",
+              "src": null
+            },
+            {
+              "type": "photo",
+              "w": 1320,
+              "h": 1132,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaeiXWibAAElMJf.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo",
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2136746020113731966",
+          "attached_at": "2026-12-27T10:33:16.013544+00:00"
+        },
+        {
+          "id": "2137092043855774114",
+          "url": "https://x.com/loopandbuild/status/2137092043855774114",
+          "handle": "loopandbuild",
+          "display_name": "Vinayak Paroonon Kooloth",
+          "avatar": "https://pbs.twimg.com/profile_images/2135646512818622464/uUOYbf4Y_normal.jpg",
+          "verified": true,
+          "followers": 16,
+          "created_at": "2026-12-27T07:43:43.000Z",
+          "lang": null,
+          "text": "The open-source vs closed-lab safety fight on X is about two different risks, and both are real.\n\nMichael Graczyk (@mgrczyk, at Anthropic per his bio, posting personal views) argued that the \"anti safety stance of open source labs comes from selection bias.\" His claim: people at https://t.co/IqlG2Bxuri https://t.co/lNRGbYcmPE",
+          "text_zh": "X 上这场开源与闭源实验室的安全争论，讨论的是两种不同风险，而且两者都真实存在。\n\nMichael Graczyk（@mgrczyk，按其简介在 Anthropic 工作，发表的是个人观点）认为，“开源实验室的反安全立场来自选择偏差”。他的说法是，开源实验室的人“拒绝超级智能可能实现这一前提”，而不是认为“超级智能无处不在、不受控制”也会是安全的。他后来表示支持当前的开放权重模型，但预计它们“在未来 5 年内某个时点将不可避免地变得有风险”。\n\nTeknium（@Teknium，Nous Research 的联合创始人、Hermes Agent 首席工程师）回应的重点是权力集中，而不是能力本身：“我当然不希望未来变成你们在任何人有机会亲自做出科学发现之前，就把这些发现全部吃掉。”\n\n对构建智能体和机器人的团队，有三个实际问题：\n\n1. 访问：你能否在本地运行模型，还是由单一提供商决定价格、政策和可用性？\n2. 可审计性：你能否自己检查权重、评估和失败，还是只能通过 API？\n3. 治理：已发布的权重无法收回，因此发布决定应当像安全论证一样谨慎。\n\n封闭访问会集中权力。开放权重会扩散能力。两者都要纳入规划。",
+          "article_title": null,
+          "summary_zh": "Vinayak 配图梳理争论双方：Michael 认为开源实验室的反安全立场来自选择偏差，Teknium 担心少数实验室垄断科学发现，并给出访问、可审计和治理三个问题。",
+          "relation_zh": "带图的平衡解读，把双方论点拆开，并落到智能体团队可检查的访问与治理问题。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 42
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1600,
+              "h": 900,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/Hah50d0bQAAlcNI.png",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2136567667167309981",
+          "attached_at": "2026-12-27T10:33:16.013544+00:00"
+        },
+        {
+          "id": "2136567667167309981",
+          "url": "https://x.com/mgrczyk/status/2136567667167309981",
+          "handle": "mgrczyk",
+          "display_name": "Michael",
+          "avatar": "https://pbs.twimg.com/profile_images/1135807308573732864/PqGJjntO_normal.png",
+          "verified": false,
+          "followers": 5172,
+          "created_at": "2026-12-25T21:00:02.000Z",
+          "lang": "en",
+          "text": "I honestly believe that the anti safety stance of open source labs comes from selection bias\n\nResearchers who believe scaling laws will continue holding would not choose to work at a sub-frontier lab. So you end up with an echo chamber of people who  literally do not believe the AI will become much more capable, or they lack imagination of what such capability would entail.\n\nIt's not that they think a world with super intelligence everywhere, uncontrolled, free to ablate and do what you want with, would be compatible with human control and civilization. Instead, they reject the premise that super intelligence is possible.",
+          "text_zh": "我真心认为，开源实验室的反安全立场来自选择偏差。\n\n相信扩展定律会继续成立的研究者，不会选择去一家次前沿实验室工作。于是那里形成了一个回音室，里面的人要么根本不相信 AI 会变得强大很多，要么缺乏想象力，想不到这种能力意味着什么。\n\n并不是他们认为，超级智能无处不在、不受控制、可以随意消融和任意使用的世界，仍能与人类控制和文明相容。相反，他们拒绝的是“超级智能可能实现”这一前提。",
+          "article_title": null,
+          "summary_zh": "Anthropic 的 Michael 原帖称，开源实验室的反安全立场来自选择偏差：相信扩展定律会继续成立的研究者不会去次前沿实验室，于是那里形成了不相信 AI 会变得更强的回音室。",
+          "relation_zh": "争论的起点原帖，给出 Michael 对开源实验室为何低估超级智能风险的解释。",
+          "metrics": {
+            "likes": 1248,
+            "retweets": 51,
+            "replies": 484,
+            "quotes": 295,
+            "bookmarks": 774,
+            "views": 1087605
+          },
+          "media": [],
+          "media_types": [],
+          "links": [
+            "https://twitter.com/NousResearch/status/2135888805362270705"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2135888805362270705",
+          "attached_at": "2026-12-27T10:33:16.013544+00:00"
+        }
+      ]
     },
     {
       "id": "2136934410326859977",
@@ -915,7 +1043,116 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2137041867032203753",
+          "url": "https://x.com/FrontierAI_News/status/2137041867032203753",
+          "handle": "FrontierAI_News",
+          "display_name": "Frontier AI News",
+          "avatar": "https://pbs.twimg.com/profile_images/2133743361412517888/T-2jTK4N_normal.jpg",
+          "verified": true,
+          "followers": 1556,
+          "created_at": "2026-12-27T04:24:20.000Z",
+          "lang": null,
+          "text": "🎁 Codex holiday reset #3 is coming!\n\nTibo confirmed that the delayed Plus reset is complete. The next one is expected by:\n🇺🇸 Dec 27 — 4 PM PST\n🇺🇸 Dec 27 — 7 PM EST\n🌍 Dec 28 — 00:00 UTC\nEligible plans are still unclear.\nMeanwhile, Claude Code creator Boris Cherny says he’s been https://t.co/xrgxkyiiIu",
+          "text_zh": "🎁 Codex 节日第 3 次重置要来了！\n\nTibo 确认，延迟的 Plus 重置已经完成。下一次预计在：\n🇺🇸 12 月 27 日 — 太平洋时间下午 4 点\n🇺🇸 12 月 27 日 — 美东时间晚上 7 点\n🌍 12 月 28 日 — UTC 00:00\n适用套餐仍不清楚。\n与此同时，Claude Code 作者 Boris Cherny 说，他整周都在用个人 Claude Ultra 套餐写代码，远没有碰到限额。\n\n看来开发者放假是为了写更多代码。\nOpenAI 的 GPU 节日也没休息。",
+          "article_title": null,
+          "summary_zh": "Frontier AI News 视频称 Codex 节日第 3 次重置将至：Tibo 确认延迟的 Plus 重置已完成，下一次预计在太平洋时间 12 月 27 日下午 4 点前。",
+          "relation_zh": "视频跟进后续重置进度，补充 Plus 延迟重置已完成，以及下一次的时间点。",
+          "metrics": {
+            "likes": 4,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 327
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2137041814951436288/vid/avc1/1920x1080/whPTCrd3EY5r1hrq.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2137041814951436288/img/sngrP6xMD4_AOg6c.jpg",
+              "duration_ms": 24000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "attached_at": "2026-12-27T10:33:16.013544+00:00"
+        },
+        {
+          "id": "2136995950824673692",
+          "url": "https://x.com/thsottiaux/status/2136995950824673692",
+          "handle": "thsottiaux",
+          "display_name": "Tibo",
+          "avatar": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_normal.jpg",
+          "verified": true,
+          "followers": 1297056,
+          "created_at": "2026-12-27T01:21:52.000Z",
+          "lang": null,
+          "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr",
+          "text_zh": "Plus 的重置卡了一下，但现在已经完成。明天还有一次，用来庆祝节日。会在太平洋时间下午 4 点前落地。",
+          "article_title": null,
+          "summary_zh": "Codex 负责人 Tibo 称，Plus 重置一度卡住，现已完成；明天还有一次节日重置，将在太平洋时间下午 4 点前落地。",
+          "relation_zh": "Tibo 本人的后续确认，说明每日重置仍在继续，并给出下一次时间。",
+          "metrics": {
+            "likes": 16015,
+            "retweets": 857,
+            "replies": 2791,
+            "quotes": 1235,
+            "bookmarks": 929,
+            "views": 1604632
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2136950463580999714",
+          "attached_at": "2026-12-27T10:33:16.013544+00:00"
+        },
+        {
+          "id": "2137132528922419273",
+          "url": "https://x.com/jing548799/status/2137132528922419273",
+          "handle": "jing548799",
+          "display_name": "jing",
+          "avatar": "https://pbs.twimg.com/profile_images/2119000851721383936/WNxnwMlK_normal.jpg",
+          "verified": true,
+          "followers": 1424,
+          "created_at": "2026-12-27T10:24:35.000Z",
+          "lang": "zh",
+          "text": "Codex 负责人 Tibo 在北京时间 12 月 27 日早上发帖说，Plus 的重置刚才卡了一下，现在已经完成。他还说，明天还有一次节日重置，会在太平洋时间下午 4 点前落地，换算过来是北京时间 12 月 28 日早上 8 点前。\nhttps://t.co/IRgjcF1YZ1\n\n前一天，他回复 Chubby 时说过，接下来几天可以每天重置一次。宝玉当时问了一句，此话当真。\nhttps://t.co/SthcSn5fS1\nhttps://t.co/Ur74lfXF7X\n\n这次推进的过程中，有 Plus 用户在回复里说自己还在等。\nhttps://t.co/cUbNd1S99f\n\n如果你用的是 Plus，先打开用量页面，看这一次有没有到账。下一次落地以后，再决定手里留着的重置卡要不要用，免得和这次全局重置撞在一起。",
+          "text_zh": "Codex 负责人 Tibo 在北京时间 12 月 27 日早上发帖说，Plus 的重置刚才卡了一下，现在已经完成。他还说，明天还有一次节日重置，会在太平洋时间下午 4 点前落地，换算过来是北京时间 12 月 28 日早上 8 点前。\n\n前一天，他回复 Chubby 时说过，接下来几天可以每天重置一次。宝玉当时问了一句，此话当真。\n\n这次推进的过程中，有 Plus 用户在回复里说自己还在等。\n\n如果你用的是 Plus，先打开用量页面，看这一次有没有到账。下一次落地以后，再决定手里留着的重置卡要不要用，免得和这次全局重置撞在一起。",
+          "article_title": null,
+          "summary_zh": "jing 转述 Tibo：Plus 重置卡住后已完成，下一次节日重置在北京时间 12 月 28 日早上 8 点前，并提醒 Plus 用户先查看用量页。",
+          "relation_zh": "中文转述最新官方进展，并把下一次重置换算成北京时间。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 8
+          },
+          "media": [],
+          "media_types": [],
+          "links": [
+            "https://x.com/thsottiaux/status/2136995950824673692"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2136995950824673692",
+          "attached_at": "2026-12-27T10:33:16.013544+00:00"
+        }
+      ]
     },
     {
       "id": "2136825872703213573",
@@ -1038,7 +1275,136 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2136884534490918999",
+          "url": "https://x.com/themacrosift/status/2136884534490918999",
+          "handle": "themacrosift",
+          "display_name": "RC | Macro Sift",
+          "avatar": "https://pbs.twimg.com/profile_images/2096253652583460866/ZdKbEH7V_normal.jpg",
+          "verified": true,
+          "followers": 11242,
+          "created_at": "2026-12-26T17:59:09.000Z",
+          "lang": null,
+          "text": "DAILY AI BRIEF 📰 Sat, Dec 26\n\nPost-Christmas AI drops kept rolling: Anthropic is quietly building interactive \"Playable pages\" for Claude, OpenAI is resetting Codex limits daily for the holidays, an unreleased Google \"Cobalt-M\" model leaked in a merged GitHub PR, a driver says https://t.co/zw3Hsvej8P",
+          "text_zh": "每日 AI 简报｜周六，12 月 26 日\n\n节后 AI 动态仍在继续：Anthropic 正在悄悄为 Claude 打造交互式「Playable pages」，OpenAI 节日期间每天重置 Codex 限额，一个未发布的 Google「Cobalt-M」模型出现在已合并的 GitHub PR 中，有司机称 Grok 通过语音启动了 Tesla FSD，WSJ 报道还详述了朝鲜黑客利用美国 AI 聊天机器人盗取超过 4 亿美元加密货币。完整梳理如下。\n\nANTHROPIC\n• 测试中：Claude 里发现隐藏的「Playable pages」，这是分步交互体验，从聊天卡片打开侧栏（手机上为全屏），在沙箱中运行，并把双向回复送回对话。\n\nOPENAI\n• Codex 负责人 Thibault Sottiaux 在前一天圣诞额度重置之后，安排今天太平洋时间下午 4 点前进行第二次重置，并表示接下来几天会每天重置限额。\n• 推出「12 Days of Astra」节日 3D 竞赛，奖金为价值 8500 美元的 OpenAI 额度。\n\nGOOGLE\n• 测试中 / 未经证实的泄露：一个未发布的抢先体验模型（「gemini-4-cobalt-m-eap」）曾被记为 OpenCode Darkline 仓库已合并 PR（#801）的代码审查来源，随后 PR 文本被改成「automated review」。\n• Google DeepMind 与 Research 的 arXiv 论文「Capabilities of Gemini 4 in Medicine」（2612.38225）于 12 月 22 日发布。\n\nXAI / GROK\n• Elon Musk 强调由 Grok 驱动的纯语音 Tesla FSD V15.2 行程。有司机说「Hey Grok, take me to the grocery store」后，车辆启动 FSD，倒出车道并停在商店，司机无需操作。\n• Musk 还提到，SpaceX 团队在连续各次训练中显著改善了训练算力的能耗。\n\n安全、政策与行业\n• WSJ 报道，与 FBI 所称盗取超过 4 亿美元加密货币有关的朝鲜「FaceStealer」黑客，在恶意软件和虚假视频通话骗局中使用了 Gemini（121 天）、ChatGPT、Claude 和 Grok。\n• 据 Bloomberg/CCTV，中国国家数据局计划加快制定 AI 模型训练合法数据相关规则。\n• TechCrunch 统计，2026 年有 16 名以上实验室研究人员因前沿 AI 推进速度而「节奏性离职」或被推动离开。",
+          "article_title": null,
+          "summary_zh": "Macro Sift 的 12 月 26 日 AI 简报视频提到，Anthropic 正在测试 Claude 的「Playable pages」：聊天卡片可打开分步交互页，桌面进侧栏、手机全屏，并支持双向回复。",
+          "relation_zh": "当日 AI 简报视频，把 Playable pages 列为 Anthropic 测试中的功能，并补充页面在沙箱中运行。",
+          "metrics": {
+            "likes": 3,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 1,
+            "bookmarks": 0,
+            "views": 396
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 480,
+              "h": 640,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2136884515847229440/vid/avc1/480x640/yZUd7ea8Z-wAl02P.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2136884515847229440/img/IDbKmmGKwtNX3ZGx.jpg",
+              "duration_ms": 3435
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "attached_at": "2026-12-27T10:33:16.013544+00:00"
+        },
+        {
+          "id": "2136846773541056869",
+          "url": "https://x.com/zane_os/status/2136846773541056869",
+          "handle": "zane_os",
+          "display_name": "Zane",
+          "avatar": "https://pbs.twimg.com/profile_images/1805084052514594816/LDNa5TLe_normal.jpg",
+          "verified": true,
+          "followers": 3212,
+          "created_at": "2026-12-26T15:29:06.000Z",
+          "lang": null,
+          "text": "Claude 也要上线类似 ChatGPT 的 Intelligent UI 功能\n\n据 TestingCatalog 爆料  A/ 正在研发一项名为 Playable Pages 的新功能 Claude 可以根据对话内容直接生成分步骤的交互式页面\n\nOpenAI 在12 月 18 日公开了 ChatGPT 智能 UI 的详细技术实现方案 \n\n8 天之后 A/ 就被爆料未来会上新类似功能 https://t.co/kWCdsUJBpO",
+          "text_zh": "Claude 也要上线类似 ChatGPT 的 Intelligent UI 功能\n\n据 TestingCatalog 爆料，Anthropic 正在研发一项名为 Playable Pages 的新功能，Claude 可以根据对话内容直接生成分步骤的交互式页面。\n\nOpenAI 在 12 月 18 日公开了 ChatGPT 智能 UI 的详细技术实现方案。\n\n8 天之后，Anthropic 就被爆料未来会上新类似功能，果然是一家爱学习爱借鉴的好公司。",
+          "article_title": null,
+          "summary_zh": "Zane 配图称，Claude 被爆料正在研发 Playable Pages，可按对话生成分步交互页面，并对照 OpenAI 12 月 18 日公开的 ChatGPT Intelligent UI 方案。",
+          "relation_zh": "中文配图对照，把 Playable pages 和 ChatGPT 智能 UI 放在一起看。",
+          "metrics": {
+            "likes": 13,
+            "retweets": 0,
+            "replies": 7,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 2095
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2000,
+              "h": 1125,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaeZX0_akAMpVoK.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "attached_at": "2026-12-27T10:33:16.013544+00:00"
+        },
+        {
+          "id": "2136984213115260983",
+          "url": "https://x.com/def1984/status/2136984213115260983",
+          "handle": "def1984",
+          "display_name": "hyaos",
+          "avatar": "https://pbs.twimg.com/profile_images/2123242218131804160/74RAhVHh_normal.jpg",
+          "verified": false,
+          "followers": 183,
+          "created_at": "2026-12-27T00:35:14.000Z",
+          "lang": null,
+          "text": "Claude 正在开发「Playable pages」新功能，把对话升级成分步可交互体验：\n\n• 聊天内生成预览卡片，桌面/网页端侧栏打开，移动端全屏运行\n• 支持按步骤触发专属推荐追问或直接输入交互\n• 问答自动带页面名标签，回流至主对话\n\n从“看回答”到“边点边学”，AI 交互形态又进一步。 https://t.co/z8MDoqwkOY",
+          "text_zh": "Claude 正在开发「Playable pages」新功能，把对话升级成分步可交互体验：\n\n• 聊天内生成预览卡片，桌面/网页端侧栏打开，移动端全屏运行\n• 支持按步骤触发专属推荐追问或直接输入交互\n• 问答自动带页面名标签，回流至主对话\n\n从“看回答”到“边点边学”，AI 交互形态又进一步。",
+          "article_title": null,
+          "summary_zh": "hyaos 配图梳理 Playable pages：聊天内出现预览卡片，桌面和网页用侧栏、移动端全屏，步骤里的追问会带上页面名回到主对话。",
+          "relation_zh": "中文配图拆解交互方式，强调从阅读回答变成边点边学。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 8
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 2048,
+              "h": 1152,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HagXqEdaUAAKngi.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "attached_at": "2026-12-27T10:33:16.013544+00:00"
+        }
+      ]
     },
     {
       "id": "2136964308747665620",
