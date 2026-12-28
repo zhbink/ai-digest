@@ -122,7 +122,142 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2137383020265140254",
+          "url": "https://x.com/nanashiii_AI/status/2137383020265140254",
+          "handle": "nanashiii_AI",
+          "display_name": "nanashi_aiNews",
+          "avatar": "https://pbs.twimg.com/profile_images/2132449116072673280/863YujLx_normal.png",
+          "verified": false,
+          "followers": 24,
+          "created_at": "2026-12-28T02:59:57.000Z",
+          "lang": "ja",
+          "text": "Codexで作ったアプリを、競合のGoogleが受け入れる予定\nGoogle AI Studio、外部AIからの無料デプロイを予告（テスト中）\n\n・早期テスト中・時期未定。無料公開数や接続方法、個人限定等の条件も未発表で、各開発AIの利用料は別契約\n・Antigravityに加えCodexやClaude Code等を名指し。参考として現行の無料枠は個人アカウントで最大10個公開可\n・動画では現行Starter Tierの条件と未発表項目、待つ人・確認する人の整理をまとめています\nhttps://t.co/I02EyU35pL\n※ AI で情報収集しました、不正確な情報を表示することがあります。 #AIニュース",
+          "text_zh": "用 Codex 做好的应用，竞争对手 Google 也准备接收了。\nGoogle AI Studio 预告支持从外部 AI 免费部署（测试中）\n\n・正在早期测试，时间未定。免费公开数量、接入方式、是否仅限个人等条件都还没公布，各个开发 AI 的使用费另算\n・除了 Antigravity，还点名了 Codex、Claude Code 等。作为参考，现行免费额度下个人账号最多可公开 10 个\n・视频整理了现行 Starter Tier 的条件、尚未公布的项目，以及哪些人适合等、哪些人适合先确认\n\n※ 使用 AI 收集信息，可能显示不准确的内容。 #AIニュース",
+          "article_title": null,
+          "summary_zh": "nanashi_aiNews 用视频说明 Google AI Studio 将支持从 Codex、Claude Code 等外部编程 Agent 免费部署，目前仍在早期测试，日期和额度未公布。",
+          "relation_zh": "日文视频解说，引用 Logan 原帖，并区分现行免费额度和尚未公布的条件。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 15
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 720,
+              "h": 1280,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2137382963319046144/vid/avc1/720x1280/d71ibQjXURDyZKCa.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2137382963319046144/img/u5BUB_QKn19e7ZU0.jpg",
+              "duration_ms": 113036
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/nanashiii_AI/status/2137383020265140254/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/OfficialLoganK/status/2137237622418530322",
+          "attached_at": "2026-12-28T03:12:39.823755+00:00"
+        },
+        {
+          "id": "2137334293605019858",
+          "url": "https://x.com/Rakel076/status/2137334293605019858",
+          "handle": "Rakel076",
+          "display_name": "越川",
+          "avatar": "https://pbs.twimg.com/profile_images/2114382879300161536/ZGu2W_98_normal.png",
+          "verified": false,
+          "followers": 6909,
+          "created_at": "2026-12-27T23:46:20.000Z",
+          "lang": "zh",
+          "text": "用 Codex 或 Claude Code 写完代码，以后能直接白嫖谷歌的服务器上线了。\n\nGoogle AI Studio 高管 Logan Kilpatrick 今天宣布，很快就能从任意编程 Agent 直接免费部署应用到 AI Studio，不光自家的 Antigravity，连对家的 Codex、Claude Code 和 OpenCode 都支持。\n\n这波能免得这么干脆，靠的是谷歌 12 月中旬刚调高的 Cloud Run 免费额度：符合条件的个人账号最多能免费托管 10 个应用，还不用绑卡。写完网页或小工具，省了再去折腾部署绑卡这一步。\n\n更有意思的是评论区——帖子发出才 4 分钟，OpenAI 负责开发者关系的 VB 就亲自跑来搭茬，主动问 Codex 这边需不需要帮忙。\n\n目前这个功能还在内测，具体什么时候全量放开还没公布。不过谷歌这算盘打得很清楚：代码你们用谁的都行，上线全放我这儿来。",
+          "text_zh": "用 Codex 或 Claude Code 写完代码，以后能直接白嫖谷歌的服务器上线了。\n\nGoogle AI Studio 高管 Logan Kilpatrick 今天宣布，很快就能从任意编程 Agent 直接免费部署应用到 AI Studio，不光自家的 Antigravity，连对家的 Codex、Claude Code 和 OpenCode 都支持。\n\n这波能免得这么干脆，靠的是谷歌 12 月中旬刚调高的 Cloud Run 免费额度：符合条件的个人账号最多能免费托管 10 个应用，还不用绑卡。写完网页或小工具，省了再去折腾部署绑卡这一步。\n\n更有意思的是评论区——帖子发出才 4 分钟，OpenAI 负责开发者关系的 VB 就亲自跑来搭茬，主动问 Codex 这边需不需要帮忙。\n\n目前这个功能还在内测，具体什么时候全量放开还没公布。不过谷歌这算盘打得很清楚：代码你们用谁的都行，上线全放我这儿来。",
+          "article_title": null,
+          "summary_zh": "越川配图解读：Codex 或 Claude Code 写完后，以后可直接免费部署到 Google AI Studio，并提到 Cloud Run 个人免费托管额度和 OpenAI 开发者关系负责人在评论区的回应。",
+          "relation_zh": "中文配图评论，补充免费托管额度和评论区里 OpenAI 方面的互动。",
+          "metrics": {
+            "likes": 7,
+            "retweets": 0,
+            "replies": 11,
+            "quotes": 0,
+            "bookmarks": 5,
+            "views": 1046
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1644,
+              "h": 1215,
+              "alt": "配图",
+              "orig": "https://pbs.twimg.com/media/HalWNrAWQAEuqZV.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/Rakel076/status/2137334293605019858/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "attached_at": "2026-12-28T03:12:39.823755+00:00"
+        },
+        {
+          "id": "2137345591835541910",
+          "url": "https://x.com/Aetherius521/status/2137345591835541910",
+          "handle": "Aetherius521",
+          "display_name": "小童木｜AI + 美股",
+          "avatar": "https://pbs.twimg.com/profile_images/2091043185275658240/IRHg8zUl_normal.jpg",
+          "verified": false,
+          "followers": 5433,
+          "created_at": "2026-12-28T00:31:13.000Z",
+          "lang": "zh",
+          "text": "Google 这次够狠：Codex、Claude Code 写完代码，即将免费直推 Google AI Studio 部署\n\nGoogle AI Studio 负责人 Logan Kilpatrick 凌晨刚放话，很快就能从任意编码 Agent 直接把项目部署到 Google AI Studio，而且完全免费。点名的有 Antigravity、Codex、Claude Code、Open Code。这条帖 6 小时已经冲到 33.7 万浏览、7,000 多赞、1,065 次收藏。\n\n产品经理 Ammaar Reshi 也跟着确认了，说很快能从任何常用入口免费构建和部署。\n\n不过先别当成已经全量上线，目前还在早期访问测试，有四个关键细节官方一个没给：\n- 什么时候正式开放\n- 支持哪些应用类型和运行时\n- 免费额度和调用上限怎么算\n- 部署时涉及的数据和权限边界\n\n如果最后真能把「写完代码 → 配部署平台」这一步直接省掉，个人小工具和原型验证的成本能降一大截。",
+          "text_zh": "Google 这次够狠：Codex、Claude Code 写完代码，即将免费直推 Google AI Studio 部署\n\nGoogle AI Studio 负责人 Logan Kilpatrick 凌晨刚放话，很快就能从任意编码 Agent 直接把项目部署到 Google AI Studio，而且完全免费。点名的有 Antigravity、Codex、Claude Code、Open Code。这条帖 6 小时已经冲到 33.7 万浏览、7,000 多赞、1,065 次收藏。\n\n产品经理 Ammaar Reshi 也跟着确认了，说很快能从任何常用入口免费构建和部署。\n\n不过先别当成已经全量上线，目前还在早期访问测试，有四个关键细节官方一个没给：\n- 什么时候正式开放\n- 支持哪些应用类型和运行时\n- 免费额度和调用上限怎么算\n- 部署时涉及的数据和权限边界\n\n如果最后真能把「写完代码 → 配部署平台」这一步直接省掉，个人小工具和原型验证的成本能降一大截。",
+          "article_title": null,
+          "summary_zh": "小童木配图提醒：从任意编码 Agent 免费部署到 Google AI Studio 仍在早期访问，开放时间、应用类型、免费额度和数据权限边界都还没公布。",
+          "relation_zh": "中文配图评论，强调尚未全量上线，并列出四个官方还没给出的细节。",
+          "metrics": {
+            "likes": 5,
+            "retweets": 1,
+            "replies": 7,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 116
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1200,
+              "h": 675,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HalgeqcbUAAA6EH.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/Aetherius521/status/2137345591835541910/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "attached_at": "2026-12-28T03:12:39.823755+00:00"
+        }
+      ]
     },
     {
       "id": "2137206228300300321",
@@ -1169,7 +1304,149 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2137335648751415617",
+          "url": "https://x.com/signalorbital/status/2137335648751415617",
+          "handle": "signalorbital",
+          "display_name": "시그널 오비탈",
+          "avatar": "https://pbs.twimg.com/profile_images/2136719983283765248/QZPRkFhF_normal.jpg",
+          "verified": false,
+          "followers": 0,
+          "created_at": "2026-12-27T23:51:43.000Z",
+          "lang": "en",
+          "text": "AI just threw its hat at a $1,000,000 Millennium Prize problem — the 60-year-old BSD conjecture.\n\nOn Dec 27, OpenAI merged PR #11 into openai/math: 8 new manuscripts (family 387) + Lean formalizations — +4,280,748 lines across 20,964 files. They claim the full Birch and Swinnerton-Dyer formula for abelian varieties over number fields: order of vanishing at s=1 equals the Mordell–Weil rank, and the leading Taylor coefficient equals the BSD-predicted value. 11 Comparator statements in Lean.\n\nHold on — \"claims\" is the word. No independent verification of this Dec 25 batch has been published yet. MIT's Andrew Sutherland re-verified only the Dec 19 batch (48/48 checks, rechecked Dec 24). Not peer-reviewed; the Clay Institute still lists BSD as open. Inside OpenAI's own Lean guide: Artin twists cover the order of vanishing only, and identifying Kato's original classes uses comparison results outside Lean. The repo calls these manuscripts \"raw research data,\" produced by an unnamed internal model (~3 h of ChatGPT Pro thinking compute per result).\n\nWhat is BSD? Whether one function — an L-function — can tell you if a curve's clean (rational) solutions are finite or infinite, and exactly how many. The internet security and crypto wallets you use every day sit on elliptic curves.\n\nSo is it solved? Not yet. Now mathematicians get to judge.\n\nProfile link → 「요즘 세상 어디까지 왔지?」 (SIGNAL ORBITAL)",
+          "text_zh": "AI 向一道悬赏 100 万美元的千禧年难题——有 60 年历史的 BSD 猜想——发起了冲击。\n\n12 月 27 日，OpenAI 把 PR #11 合并进 openai/math：新增 8 篇手稿（family 387）和 Lean 形式化，共增加 4,280,748 行、涉及 20,964 个文件。他们声称证明了数域上阿贝尔簇的完整 Birch and Swinnerton-Dyer 公式：L 函数在 s=1 处的零点阶数等于 Mordell–Weil 秩，首项泰勒系数等于 BSD 预测值。Lean 里有 11 条 Comparator 陈述。\n\n先停一下——关键词是「声称」。这批 12 月 25 日的结果还没有公开的独立验证。MIT 的 Andrew Sutherland 只复核了 12 月 19 日那一批（48/48 次检查通过，12 月 24 日再次核对）。尚未经过同行评审；Clay 研究所仍将 BSD 列为未解。OpenAI 自己的 Lean 说明里写到：Artin twist 只覆盖零点阶数，而识别 Kato 原始类用到了 Lean 之外的比较结果。仓库把这些手稿称为「原始研究数据」，由一个未公开姓名的内部模型生成（每个结果大约 3 小时的 ChatGPT Pro 思考算力）。\n\n什么是 BSD？就是问：能不能用一个函数——L 函数——判断一条曲线的「干净」（有理）解是有限还是无限，以及到底有多少。日常用的互联网安全和加密钱包，底层就建立在椭圆曲线上。\n\n所以它解决了吗？还没有。接下来要由数学家来评判。",
+          "article_title": null,
+          "summary_zh": "시그널 오비탈 用视频梳理 OpenAI 数学仓库的完整 BSD 宣称，并提醒 12 月 25 日这批还没有独立验证，Clay 仍把 BSD 列为未解。",
+          "relation_zh": "带保留意见的视频解说，补充仓库规模、Lean 形式化和尚未同行复核这一点。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 8
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1920,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2137334409129050112/vid/avc1/1080x1920/n6T3pNWPbzQhHH-A.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2137334409129050112/img/Y9UWMAFWbQJuL4UL.jpg",
+              "duration_ms": 60000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/signalorbital/status/2137335648751415617/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "attached_at": "2026-12-28T03:12:39.823755+00:00"
+        },
+        {
+          "id": "2137147416596058319",
+          "url": "https://x.com/NFT_Chen/status/2137147416596058319",
+          "handle": "NFT_Chen",
+          "display_name": "SuSu_酥酥👅",
+          "avatar": "https://pbs.twimg.com/profile_images/1948253379005906944/uGx9Ufe-_normal.jpg",
+          "verified": false,
+          "followers": 40131,
+          "created_at": "2026-12-27T11:23:45.000Z",
+          "lang": "zh",
+          "text": "😰我靠！OpenAI内部模型声称完整证明了千禧年七大难题之一的Birch and Swinnerton-Dyer猜想（强形式）！！而且就在圣诞节当天发布论文！\n\n60年无人能解的$100万大奖问题，圣诞当天直接扔在GitHub上：\n\n不仅椭圆曲线的“有理点数量”（rank）和L函数零点阶数完全对得上，连最难的leading coefficient精确公式也吻合了，还扩展到任意数域上的阿贝尔簇！\n\n12月19日先出rank证明，MIT跑了48次Lean验证全过。\n\n6天后又甩8篇手稿补上系数部分，顺手发明了新数学理论……\n\n这速度真的离谱。还是2026啊朋友们。\n\n#OpenAI #AI数学 #千禧年问题 #BSD猜想 #数学突破 #SamAltman",
+          "text_zh": "😰我靠！OpenAI内部模型声称完整证明了千禧年七大难题之一的Birch and Swinnerton-Dyer猜想（强形式）！！而且就在圣诞节当天发布论文！\n\n60年无人能解的$100万大奖问题，圣诞当天直接扔在GitHub上：\n\n不仅椭圆曲线的“有理点数量”（rank）和L函数零点阶数完全对得上，连最难的leading coefficient精确公式也吻合了，还扩展到任意数域上的阿贝尔簇！\n\n12月19日先出rank证明，MIT跑了48次Lean验证全过。\n\n6天后又甩8篇手稿补上系数部分，顺手发明了新数学理论……\n\n这速度真的离谱。还是2026啊朋友们。\n\n#OpenAI #AI数学 #千禧年问题 #BSD猜想 #数学突破 #SamAltman",
+          "article_title": null,
+          "summary_zh": "SuSu_酥酥配图转述：OpenAI 内部模型声称在圣诞节当天完整证明强形式 BSD 猜想，并扩展到任意数域上的阿贝尔簇。",
+          "relation_zh": "中文配图梳理，把 12 月 19 日的秩证明和 6 天后补上系数、推广到阿贝尔簇的进展串在一起。",
+          "metrics": {
+            "likes": 84,
+            "retweets": 6,
+            "replies": 9,
+            "quotes": 1,
+            "bookmarks": 15,
+            "views": 8033
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 848,
+              "h": 1088,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaisO_eaMAAzt-4.jpg",
+              "src": null
+            },
+            {
+              "type": "photo",
+              "w": 1320,
+              "h": 2001,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaisO-Pa4AAiVjR.jpg",
+              "src": null
+            },
+            {
+              "type": "photo",
+              "w": 1320,
+              "h": 1998,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaisO_baIAAmUoq.jpg",
+              "src": null
+            }
+          ],
+          "media_types": [
+            "photo",
+            "photo",
+            "photo"
+          ],
+          "links": [
+            "https://x.com/NFT_Chen/status/2137147416596058319/photo/1",
+            "https://x.com/NFT_Chen/status/2137147416596058319/photo/2",
+            "https://x.com/NFT_Chen/status/2137147416596058319/photo/3"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/nft_chen/status/2132787907580809309",
+          "attached_at": "2026-12-28T03:12:39.823755+00:00"
+        },
+        {
+          "id": "2137109245749575957",
+          "url": "https://x.com/gdb/status/2137109245749575957",
+          "handle": "gdb",
+          "display_name": "Greg Brockman",
+          "avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_normal.jpg",
+          "verified": false,
+          "followers": 1134368,
+          "created_at": "2026-12-27T08:52:04.000Z",
+          "lang": "en",
+          "text": "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development: https://t.co/GrTilvUgyh",
+          "text_zh": "完整 Birch and Swinnerton-Dyer 猜想的证明，还包括一些相关理论进展：",
+          "article_title": null,
+          "summary_zh": "OpenAI 总裁 Greg Brockman 转发数学仓库更新，称之为完整 Birch and Swinnerton-Dyer 猜想的证明，并提到相关理论发展。",
+          "relation_zh": "OpenAI 联创兼总裁的原帖，直接把这次仓库更新表述为完整 BSD 猜想的证明。",
+          "metrics": {
+            "likes": 3020,
+            "retweets": 170,
+            "replies": 192,
+            "quotes": 111,
+            "bookmarks": 247,
+            "views": 174652
+          },
+          "media": [],
+          "media_types": [],
+          "links": [],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/danintheory/status/2137083755848438014",
+          "attached_at": "2026-12-28T03:12:39.823755+00:00"
+        }
+      ]
     },
     {
       "id": "2137059469611630721",
@@ -1417,7 +1694,148 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2136795985733120217",
+          "url": "https://x.com/DonPudgy/status/2136795985733120217",
+          "handle": "DonPudgy",
+          "display_name": "Don",
+          "avatar": "https://pbs.twimg.com/profile_images/2126369962977546240/cg0T8BDb_normal.jpg",
+          "verified": false,
+          "followers": 8310,
+          "created_at": "2026-12-26T12:07:17.000Z",
+          "lang": "en",
+          "text": "I made this anime fight with AI in Higgsfield Genkai\n\nSafZ vs Don 🥊\n\nGood tech, more to come 💎 https://t.co/H0MyIjJFtB",
+          "text_zh": "我用 Higgsfield Genkai 的 AI 做了这段动漫打斗。\n\nSafZ vs Don 🥊\n\n技术不错，后面还有更多 💎",
+          "article_title": null,
+          "summary_zh": "DonPudgy 用 Higgsfield Genkai 做了一段动漫打斗短片，标题写成 SafZ vs Don。",
+          "relation_zh": "用户自制的 Genkai 动漫打斗演示视频，展示把实拍或角色对打转成动漫的效果。",
+          "metrics": {
+            "likes": 108,
+            "retweets": 2,
+            "replies": 57,
+            "quotes": 1,
+            "bookmarks": 0,
+            "views": 2128
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1912,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2136795900492050432/vid/avc1/1912x1080/mADJ0RSAatw0xW96.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2136795900492050432/img/MH7vwS0X7q8y0R1t.jpg",
+              "duration_ms": 43916
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/DonPudgy/status/2136795985733120217/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "attached_at": "2026-12-28T03:12:39.823755+00:00"
+        },
+        {
+          "id": "2137243933747089422",
+          "url": "https://x.com/BebesBotanica/status/2137243933747089422",
+          "handle": "BebesBotanica",
+          "display_name": "Dreams&Schemes",
+          "avatar": "https://pbs.twimg.com/profile_images/2132976777056104448/10kDw2NH_normal.jpg",
+          "verified": false,
+          "followers": 11081,
+          "created_at": "2026-12-27T17:47:16.000Z",
+          "lang": "en",
+          "text": "Genkai might be one of my favorite @higgsfield models! Took a segment from Power Peepers episode 1 and turned my 3D show to a straight anime! OG on top New G on the bottom and you just gotta watch it for yourself to see how insane this is https://t.co/he8GP76RLH",
+          "text_zh": "Genkai 可能是我最喜欢的 @higgsfield 模型之一！我拿 3D 动画《Power Peepers》第一集的一段，把它直接转成了动漫。上面是原片，下面是新的 Genkai 效果，得自己看才知道有多夸张。",
+          "article_title": null,
+          "summary_zh": "BebesBotanica 把 3D 动画《Power Peepers》第一集的一段用 Genkai 转成动漫，上下对比原片和新效果。",
+          "relation_zh": "前后对比演示视频：上方是原 3D 片段，下方是 Genkai 转成的动漫效果。",
+          "metrics": {
+            "likes": 2,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 192
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1912,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2137243801936592896/vid/avc1/1912x2160/J9jcBEIpiyOdlNP6.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2137243801936592896/img/DUckC-Sjo5lmA-Q3.jpg",
+              "duration_ms": 43916
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/BebesBotanica/status/2137243933747089422/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "higgsfield"
+          ],
+          "quoted_post_url": null,
+          "attached_at": "2026-12-28T03:12:39.823755+00:00"
+        },
+        {
+          "id": "2137373382362775759",
+          "url": "https://x.com/puexip/status/2137373382362775759",
+          "handle": "puexip",
+          "display_name": "玄投君",
+          "avatar": "https://pbs.twimg.com/profile_images/2067226821742252032/d9M40bXt_normal.jpg",
+          "verified": false,
+          "followers": 46,
+          "created_at": "2026-12-28T02:21:39.000Z",
+          "lang": "zh",
+          "text": "刚才刷到 @higgsfield 两小时前刚发布的 Genkai 演示片（顺带同步升级了对话插件，直接在聊天窗口里就能做片子、做音乐和 3D），画面一放出来我直接停手看完了。\n\n玩法简单到离谱：你随便丢进去一段普通实拍视频，它能直接帮你换成几十种日漫风格，连你自己设定的角色、场景、新运镜和爆炸打击帧都能一并套上去。\n\n下面我精剪了 28 秒官方实测片段，100% 保留了原片真实的配乐与打击音效，没有加任何 AI 旁白。\n\n以前拍条像样的二次元宣传片，没几十万预算连门都摸不到；现在一个人拿着手机拍段素材，下午就能做出一条风格拉满的创意短片。\n\n对做自媒体和出海小产品的朋友来说，这其实是个实打实的省钱信号：创意的试错成本已经降到了地板价，多拍、多测、多留住用户的眼睛，比死磕昂贵制作团队管用多了。原片来源 @higgsfield。",
+          "text_zh": "刚才刷到 @higgsfield 两小时前刚发布的 Genkai 演示片（顺带同步升级了对话插件，直接在聊天窗口里就能做片子、做音乐和 3D），画面一放出来我直接停手看完了。\n\n玩法简单到离谱：你随便丢进去一段普通实拍视频，它能直接帮你换成几十种日漫风格，连你自己设定的角色、场景、新运镜和爆炸打击帧都能一并套上去。\n\n下面我精剪了 28 秒官方实测片段，100% 保留了原片真实的配乐与打击音效，没有加任何 AI 旁白。\n\n以前拍条像样的二次元宣传片，没几十万预算连门都摸不到；现在一个人拿着手机拍段素材，下午就能做出一条风格拉满的创意短片。\n\n对做自媒体和出海小产品的朋友来说，这其实是个实打实的省钱信号：创意的试错成本已经降到了地板价，多拍、多测、多留住用户的眼睛，比死磕昂贵制作团队管用多了。原片来源 @higgsfield。",
+          "article_title": null,
+          "summary_zh": "玄投君剪了 28 秒 Higgsfield Genkai 官方演示，说明普通实拍可以转成多种日漫风格，并换角色、场景、运镜和打击帧。",
+          "relation_zh": "中文解说并附官方演示剪辑，补充 Genkai 的用法和创作成本变化。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 0
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2137373339018764288/vid/avc1/1920x1080/6xGea-H1-hghoA8m.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2137373339018764288/img/V4aEjQ22qo-TONOL.jpg",
+              "duration_ms": 28000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/puexip/status/2137373382362775759/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "higgsfield"
+          ],
+          "quoted_post_url": null,
+          "attached_at": "2026-12-28T03:12:39.823755+00:00"
+        }
+      ]
     },
     {
       "id": "2137005548390449588",
