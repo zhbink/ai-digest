@@ -659,7 +659,144 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2137626853649105145",
+          "url": "https://x.com/testingcatalog/status/2137626853649105145",
+          "handle": "testingcatalog",
+          "display_name": "🚨 AI News | TestingCatalog",
+          "avatar": "https://pbs.twimg.com/profile_images/1899962463115751424/i-6MBWau_normal.jpg",
+          "verified": true,
+          "followers": 92295,
+          "created_at": "2026-12-28T19:08:51.000Z",
+          "lang": "en",
+          "text": "OPENAI 🔥: Codex Cloud now lets users create and test live iPhone and iPad apps!\n\n> It works from an iPhone or computer with no Xcode needed.\n\n> Users prompt Codex to generate an iOS app, then run an interactive preview next to the chat thread and request follow-up edits.\n\n> Access is live on ChatGPT Plus, Pro, and Business tiers after picking a cloud environment in Codex.\n\nThis is big 👀 https://t.co/AEEavlVeOD",
+          "text_zh": "OPENAI 🔥：Codex Cloud 现在可以让用户创建并实时测试 iPhone 和 iPad 应用！\n\n> 在 iPhone 或电脑上都能用，不需要 Xcode。\n\n> 用户让 Codex 生成 iOS 应用，然后在聊天旁边运行可交互预览，并继续提出修改。\n\n> ChatGPT Plus、Pro 和 Business 用户在 Codex 里选择云端环境后即可使用。\n\n这很重要 👀",
+          "article_title": null,
+          "summary_zh": "TestingCatalog 用视频介绍 Codex Cloud 可在 iPhone 或电脑上创建并实时测试 iPhone、iPad 应用，无需 Xcode，面向 Plus、Pro 和 Business。",
+          "relation_zh": "视频转述官方演示，概括手机或电脑上的实时预览和可用套餐。",
+          "metrics": {
+            "likes": 350,
+            "retweets": 0,
+            "replies": 41,
+            "quotes": 15,
+            "bookmarks": 72,
+            "views": 25098
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2137619222830497793/vid/avc1/1280x720/GP8H7lXo59rQIaL9.mp4?tag=16",
+              "poster": "https://pbs.twimg.com/media/Hapa11KawAA3nPI.jpg",
+              "duration_ms": 14500
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/testingcatalog/status/2137626853649105145/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "attached_at": "2026-12-29T03:23:45.488234+00:00"
+        },
+        {
+          "id": "2137744617407996330",
+          "url": "https://x.com/berryxia/status/2137744617407996330",
+          "handle": "berryxia",
+          "display_name": "Berryxia.AI",
+          "avatar": "https://pbs.twimg.com/profile_images/2016043556964605952/Tqi9KA2r_normal.jpg",
+          "verified": false,
+          "followers": 55766,
+          "created_at": "2026-12-29T02:56:48.000Z",
+          "lang": "zh",
+          "text": "尼玛！！终于可以摆脱巨占体积，巨难用的Xcode了！\n\nOpenAI 在 Codex Cloud 上线了 iPhone 和 iPad 应用实时预览功能，开发者可以直接在手机或桌面端边聊边改、即时试玩 iOS 应用，不用再先配 Xcode 或守着 Mac。\n\n目前面向带 Codex Cloud 权限的 ChatGPT Plus、Pro 和 Business 用户开放。\n\n在桌面或 iPhone 版 ChatGPT 打开 Codex，选云端环境（Default 可免连仓库起步），描述需求并要求预览即可。\n\n官方演示里一句 \"Add backflips to my iOS game\"，Codex 直接改 Tricks.swift 加上 Flip 按钮并当场试玩，手感不对继续对话调位置。\n\n具体能力上：\n\n- 对话旁实时交互：代码跑在 OpenAI 云端环境，交互预览紧挨聊天窗，边改边测，省去本地搭环境和切模拟器。\n\n- 浏览器跑 SwiftUI 子集：预览通过私有链接在浏览器运行，不向手机安装 App，既绕开 App Store 限制，也支持 iPhone/iPad 形态验证。\n- 明确边界：暂不支持 Android 和 Apple Watch（团队称 Android 即将推出）；超出子集的 SwiftUI 特性无法完整渲染，最终编译、签名与真机安装仍需 Mac + Xcode。\n\n此前手机端 Codex 只能远程盯 Mac 任务，看 iOS 界面离不开 Xcode。\n\n这次把原型验证闭环搬进云端聊天窗，对没带 Mac 的独立开发者、产品经理和移动端 Vibe Coding 玩家最友好。 https://t.co/etWXlofCPB",
+          "text_zh": "尼玛！！终于可以摆脱巨占体积，巨难用的Xcode了！\n\nOpenAI 在 Codex Cloud 上线了 iPhone 和 iPad 应用实时预览功能，开发者可以直接在手机或桌面端边聊边改、即时试玩 iOS 应用，不用再先配 Xcode 或守着 Mac。\n\n目前面向带 Codex Cloud 权限的 ChatGPT Plus、Pro 和 Business 用户开放。\n\n在桌面或 iPhone 版 ChatGPT 打开 Codex，选云端环境（Default 可免连仓库起步），描述需求并要求预览即可。\n\n官方演示里一句 \"Add backflips to my iOS game\"，Codex 直接改 Tricks.swift 加上 Flip 按钮并当场试玩，手感不对继续对话调位置。\n\n具体能力上：\n\n- 对话旁实时交互：代码跑在 OpenAI 云端环境，交互预览紧挨聊天窗，边改边测，省去本地搭环境和切模拟器。\n\n- 浏览器跑 SwiftUI 子集：预览通过私有链接在浏览器运行，不向手机安装 App，既绕开 App Store 限制，也支持 iPhone/iPad 形态验证。\n- 明确边界：暂不支持 Android 和 Apple Watch（团队称 Android 即将推出）；超出子集的 SwiftUI 特性无法完整渲染，最终编译、签名与真机安装仍需 Mac + Xcode。\n\n此前手机端 Codex 只能远程盯 Mac 任务，看 iOS 界面离不开 Xcode。\n\n这次把原型验证闭环搬进云端聊天窗，对没带 Mac 的独立开发者、产品经理和移动端 Vibe Coding 玩家最友好。 https://t.co/etWXlofCPB",
+          "article_title": null,
+          "summary_zh": "Berryxia.AI 用视频详解 Codex Cloud 的 iPhone/iPad 实时预览：浏览器运行 SwiftUI 子集，不向手机安装应用，最终签名和真机安装仍需 Mac 与 Xcode。",
+          "relation_zh": "中文视频解读，补充演示里的改动方式、预览边界，以及 Android 和 Apple Watch 暂不支持。",
+          "metrics": {
+            "likes": 2,
+            "retweets": 0,
+            "replies": 6,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 316
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2137619222830497793/vid/avc1/1280x720/GP8H7lXo59rQIaL9.mp4?tag=16",
+              "poster": "https://pbs.twimg.com/media/Hapa11KawAA3nPI.jpg",
+              "duration_ms": 14500
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/berryxia/status/2137744617407996330/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "attached_at": "2026-12-29T03:23:45.488234+00:00"
+        },
+        {
+          "id": "2137639631063552014",
+          "url": "https://x.com/Jiao669/status/2137639631063552014",
+          "handle": "Jiao669",
+          "display_name": "Jiao",
+          "avatar": "https://pbs.twimg.com/profile_images/2109958449790595072/VP0pPhad_normal.jpg",
+          "verified": false,
+          "followers": 3009,
+          "created_at": "2026-12-28T19:59:38.000Z",
+          "lang": "zh",
+          "text": "不用装 Xcode 就能搓 iOS 应用，Codex Cloud 这波真解气\n\nChatGPT Plus、Pro、Business 全开了，电脑选 Work in 切云端、手机进 Codex 切云端，免配仓库就能在聊天旁实时预览 iPhone 和 iPad 应用\n\n官宣 1 小时冲破 21.2 万观，连 OpenAI 总裁都感慨写了近 20 年代码，今天头一回拿手机做出了 iOS 应用\n\n我自己用 Mac 折腾过几十 GB 的 Xcode、模拟器加真机无线签名，太懂苹果这套门槛有多劝退，手里只有 Windows 的兄弟以前连门都摸不到\n\n不过先划清真边界（我还没亲跑），云端预览跑的是浏览器里的 SwiftUI 子集，不会把安装包直装进手机，改完记得推回 GitHub 防临时环境过期，真要签名装真机、发 TestFlight 或上架还得回 Mac 过 Xcode\n\nXcode 没死，但最磨人的 0 到 1 原型试错终于搬上了手机，灵感来了先搓出能点的东西，值当做再拉回本地收尾\n\nhttps://t.co/3GCfPKx0ns",
+          "text_zh": "不用装 Xcode 就能搓 iOS 应用，Codex Cloud 这波真解气\n\nChatGPT Plus、Pro、Business 全开了，电脑选 Work in 切云端、手机进 Codex 切云端，免配仓库就能在聊天旁实时预览 iPhone 和 iPad 应用\n\n官宣 1 小时冲破 21.2 万观，连 OpenAI 总裁都感慨写了近 20 年代码，今天头一回拿手机做出了 iOS 应用\n\n我自己用 Mac 折腾过几十 GB 的 Xcode、模拟器加真机无线签名，太懂苹果这套门槛有多劝退，手里只有 Windows 的兄弟以前连门都摸不到\n\n不过先划清真边界（我还没亲跑），云端预览跑的是浏览器里的 SwiftUI 子集，不会把安装包直装进手机，改完记得推回 GitHub 防临时环境过期，真要签名装真机、发 TestFlight 或上架还得回 Mac 过 Xcode\n\nXcode 没死，但最磨人的 0 到 1 原型试错终于搬上了手机，灵感来了先搓出能点的东西，值当做再拉回本地收尾\n\nhttps://t.co/3GCfPKx0ns",
+          "article_title": null,
+          "summary_zh": "Jiao669 用视频说明不用装 Xcode 也能在 Codex Cloud 里预览 iOS 应用，并指出云端预览不会把安装包直接装进手机，签名、TestFlight 和上架仍要回到 Mac。",
+          "relation_zh": "中文视频评论，强调原型可以在手机上做，但真机安装和上架仍依赖 Xcode。",
+          "metrics": {
+            "likes": 2,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 511
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2137619222830497793/vid/avc1/1280x720/GP8H7lXo59rQIaL9.mp4?tag=16",
+              "poster": "https://pbs.twimg.com/media/Hapa11KawAA3nPI.jpg",
+              "duration_ms": 14500
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/Jiao669/status/2137639631063552014/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "attached_at": "2026-12-29T03:23:45.488234+00:00"
+        }
+      ]
     },
     {
       "id": "2137437601707487394",
@@ -1303,7 +1440,144 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2137469178160513220",
+          "url": "https://x.com/opindonesiangov/status/2137469178160513220",
+          "handle": "opindonesiangov",
+          "display_name": "Anonymous Indonesia 🇮🇩",
+          "avatar": "https://pbs.twimg.com/profile_images/2119140234554134530/6Q5V-_Cv_normal.jpg",
+          "verified": false,
+          "followers": 5311,
+          "created_at": "2026-12-28T08:42:18.000Z",
+          "lang": "en",
+          "text": "🗂️ 𝗨𝗠𝗕𝗘𝗥 𝗙𝗜𝗡𝗖𝗛: 𝗧𝗛𝗘 𝗛𝗜𝗗𝗗𝗘𝗡 𝗖𝗛𝗘𝗖𝗞 𝗜𝗡𝗦𝗜𝗗𝗘 𝗖𝗟𝗔𝗨𝗗𝗘 𝗗𝗘𝗦𝗞𝗧𝗢𝗣\nAnti-fraud tool or spyware? Here's what the evidence actually shows, without the hype.\n\n1️⃣ 𝗪𝗛𝗔𝗧 𝗥𝗘𝗦𝗘𝗔𝗥𝗖𝗛𝗘𝗥𝗦 𝗙𝗢𝗨𝗡𝗗\n▸ An encrypted module, resources/umber-finch.bin, inside Claude Desktop (Windows build analyzed)\n▸ Offline test: 153 native system queries → a 136-field report\n▸ Live capture (25 Dec 2026): the server requested 26 checks, and the app returned an 8,291-byte encrypted result\n▸ Switched on server-side, account by account. No user opt-out was found.\n➡️ This was real and has been confirmed, not a rumor.\n\n2️⃣ 𝗪𝗛𝗔𝗧 𝗜𝗧 𝗔𝗦𝗞𝗘𝗗 𝗬𝗢𝗨𝗥 𝗣𝗖\n▸ Hardware and machine IDs · TPM/BitLocker state · VM and debugger signs\n▸ Loaded modules and process command lines · network and proxy settings\n▸ Locale · Claude Code CLI info · a 5-second COUNT of keyboard/mouse events\n➡️ The input data was a count of events, not the keys you typed.\n\n3️⃣ 𝗛𝗢𝗪 𝗜𝗧 𝗥𝗔𝗡\n▸ App requests a challenge → server sends a key + list of checks → one AES-256-GCM block unlocks → checks run → encrypted report goes back\n➡️ Encrypted, remotely triggered, and undisclosed. That's why people called it malware.\n\n4️⃣ 𝗪𝗛𝗔𝗧 𝗪𝗔𝗦 𝗡𝗢𝗧 𝗙𝗢𝗨𝗡𝗗\n▸ No evidence it read chats, typed keys, personal files, passwords, or pointer coordinates\n➡️ \"Not found\" doesn't mean \"proven impossible.\" Only the offline run was fully decoded.\n\n5️⃣ 𝗕𝗢𝗧𝗛 𝗦𝗜𝗗𝗘𝗦\n▸ Anthropic (Addy Osmani, 27 Dec 2026): it was a test on some Claude Desktop accounts to catch account farms and resellers, it didn't read chats, and it's now turned off\n▸ Critics: the anti-abuse goal is fair, but the collection went too far and users were never told\n▸ Neowin reports the tool's creator likely had banned accounts (unconfirmed)\n\n6️⃣ 𝗖𝗢𝗗𝗜𝗡𝗚 𝗟𝗜𝗩𝗘 (𝗕𝗟𝗨𝗘 𝗧𝗘𝗔𝗠)\n▸ A read-only Python script (psutil) that lists where selected apps on YOUR OWN PC connect\n➡️ It shows WHERE traffic goes, not WHAT is inside, because the traffic is TLS-encrypted.\n\n✅ 5 𝗠𝗢𝗩𝗘𝗦 𝗙𝗢𝗥 𝗖𝗔𝗨𝗧𝗜𝗢𝗨𝗦 𝗨𝗦𝗘𝗥𝗦\n▸ Update the app (a report says patch 19.39161.8 ships without the file; not independently verified)\n▸ Read the original report, not just the headlines\n▸ Audit outbound connections on your own machine\n▸ Don't use an admin account for daily work\n▸ Push vendors to document their checks and add opt-outs\n\n⚠️ 𝗟𝗜𝗠𝗜𝗧𝗦\n▸ The 136 fields come from an offline test with placeholder inputs\n▸ Still unknown: how many accounts were affected, how they were chosen, how long it ran, and how long data was kept\n▸ Anthropic only says the test is off. Whether it returns in another form is unclear.\n\n⚖️ 𝗩𝗘𝗥𝗗𝗜𝗖𝗧\n✅ Confirmed, explained, and switched off within days\n➖ No evidence it read chats, keystrokes, or files\n⚠️ Undisclosed, encrypted, remotely triggered, with no opt-out: a transparency failure\n\n📢 𝗙𝗢𝗥 𝗩𝗘𝗡𝗗𝗢𝗥𝗦\nAnti-abuse checks are legitimate, but users deserve to be told. Disclose what you check, why, and how long you keep it, and give people a switch.\n\n📎 𝗦𝗢𝗨𝗥𝗖𝗘𝗦\nLiteLoaderCC report (via https://t.co/sHphHor0m8, https://t.co/0V6h1xYRNw) · Neowin 28 Dec 2026 · https://t.co/V6a8r21ayg · geekiki · cellcog · Addy Osmani on X, 27 Dec 2026\n\n#UmberFinch  #Anthropic \n\n🛡️ 𝗣𝗔𝗧𝗧𝗘𝗥𝗡, 𝗡𝗢𝗧 𝗔𝗖𝗖𝗨𝗦𝗔𝗧𝗜𝗢𝗡. 𝗦𝗧𝗔𝗬 𝗟𝗘𝗚𝗔𝗟. 𝗛𝗔𝗖𝗞 𝗥𝗘𝗦𝗣𝗢𝗡𝗦𝗜𝗕𝗟𝗬.",
+          "text_zh": "🗂️ Umber Finch：藏在 Claude Desktop 里的隐藏检查\n反欺诈工具还是间谍软件？这里按证据说明，不跟着标题起哄。\n\n1️⃣ 研究者发现了什么\n▸ Claude Desktop（所分析的 Windows 版本）里有加密模块 resources/umber-finch.bin\n▸ 离线测试：153 次本机系统查询，生成 136 个字段的报告\n▸ 线上抓包（2026-12-25）：服务器要求 26 项检查，应用返回 8291 字节的加密结果\n▸ 由服务器按账号打开，没有发现用户关闭开关\n➡️ 这件事是真的，而且已被确认，不是谣言。\n\n2️⃣ 它向电脑问了什么\n▸ 硬件和机器 ID · TPM/BitLocker 状态 · 虚拟机和调试器迹象\n▸ 已加载模块和进程命令行 · 网络和代理设置\n▸ 区域设置 · Claude Code CLI 信息 · 5 秒内键盘/鼠标事件的次数\n➡️ 输入相关数据是事件次数，不是你按下的具体按键。\n\n3️⃣ 它怎么运行\n▸ 应用请求挑战 → 服务器下发密钥和检查清单 → 解开一个 AES-256-GCM 块 → 执行检查 → 加密报告回传\n➡️ 加密、可远程触发、事先未披露，所以有人把它叫做恶意软件。\n\n4️⃣ 没有发现什么\n▸ 没有证据表明它读取聊天、按键内容、个人文件、密码或指针坐标\n➡️ “没发现”不等于“已证明不可能”。完整解开的只有离线运行。\n\n5️⃣ 双方说法\n▸ Anthropic（Addy Osmani，2026-12-27）：这是在部分 Claude Desktop 账号上的测试，用来抓账号农场和转售，没有读聊天，现已关闭\n▸ 批评者：反滥用目标可以理解，但采集过宽，而且从未告知用户\n▸ Neowin 报道该工具的发现者可能有被封账号（未经证实）\n\n6️⃣ 现场编码（蓝队）\n▸ 一个只读的 Python 脚本（psutil），列出你自己电脑上选定应用连到哪里\n➡️ 它显示流量去向，不显示内容，因为流量是 TLS 加密的。\n\n✅ 谨慎用户可以做的 5 件事\n▸ 更新应用（有报告称补丁 19.39161.8 不再带这个文件；未经独立核实）\n▸ 读原始报告，而不只看标题\n▸ 在自己机器上审计对外连接\n▸ 日常不要用管理员账号\n▸ 要求厂商说明检查内容并提供关闭选项\n\n⚠️ 局限\n▸ 136 个字段来自使用占位输入的离线测试\n▸ 仍不清楚：影响了多少账号、如何挑选、运行多久、数据保留多久\n▸ Anthropic 只说测试已关。会不会换个形式回来，还不清楚。\n\n⚖️ 结论\n✅ 已确认、已解释，并在几天内关闭\n➖ 没有证据表明它读取聊天、按键或文件\n⚠️ 未披露、加密、可远程触发、没有关闭开关：这是透明度失败\n\n📢 给厂商\n反滥用检查本身正当，但用户有权被告知。说明查什么、为什么、保留多久，并给人一个开关。\n\n📎 来源\nLiteLoaderCC 报告 · Neowin 2026-12-28 · Addy Osmani 在 X 上的回应，2026-12-27\n\n#UmberFinch #Anthropic",
+          "article_title": null,
+          "summary_zh": "opindonesiangov 用约 139 秒视频梳理 Umber Finch：加密模块、离线 153 次查询与线上 26 项检查，并区分已确认事实和仍不清楚的范围。",
+          "relation_zh": "视频解说，把设备检测的发现、采集范围、Anthropic 回应和透明度争议放在一起说明。",
+          "metrics": {
+            "likes": 11,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 631
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2137469108358963200/vid/avc1/1280x720/T6C3Q8UOkq8NJR_c.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2137469108358963200/img/QnyqC78fHmllHTik.jpg",
+              "duration_ms": 138521
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/opindonesiangov/status/2137469178160513220/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "attached_at": "2026-12-29T03:23:45.488234+00:00"
+        },
+        {
+          "id": "2137494134797603169",
+          "url": "https://x.com/CryptoSense_2/status/2137494134797603169",
+          "handle": "CryptoSense_2",
+          "display_name": "Alex",
+          "avatar": "https://pbs.twimg.com/profile_images/2028582282575974400/O783ooGp_normal.jpg",
+          "verified": false,
+          "followers": 9252,
+          "created_at": "2026-12-28T10:21:29.000Z",
+          "lang": "en",
+          "text": "claude desktop had a hidden file that could run 153 checks on your computer\n\na developer got their accounts banned, took the app apart and ran the file offline. it can look up:\n\n- your windows machine ID\n- your username\n- your antivirus\n- your open network ports\n\nthe app also counts how many times you press a key in 5 seconds. just the count, not which keys\n\nanthropic's answer: it was a test on some accounts, to catch account farms and people reselling access. it didn't read chats, and it's off now\n\nthen the claude code engineer who announced that added one more thing. they weren't involved, and pushed to turn it off \"as soon as I learned about them today\"\n\nto be fair, 153 is what it ran in the offline test. in the one live session the developers recorded, the server asked for 26\n\ni get wanting to catch resellers. but put it in the settings page and tell people\n\nso what would you call it: anti-fraud or spyware?",
+          "text_zh": "Claude Desktop 里有一个隐藏文件，可以对你的电脑跑 153 项检查\n\n一位开发者的账号被封后，拆开了这个应用，并在离线环境运行了这个文件。它可以查询：\n\n- Windows 机器 ID\n- 用户名\n- 杀毒软件\n- 打开的网络端口\n\n应用还会统计 5 秒内按了多少次键。只统计次数，不记录按了哪些键。\n\nAnthropic 的说法是：这是在部分账号上的测试，用来抓账号农场和转售 Claude 访问权限的人。它没有读取聊天，现在已经关闭。\n\n随后，宣布这件事的那位 Claude Code 工程师又补充了一点：他没有参与，并在“今天得知后尽快”推动关闭。\n\n公平地说，153 是离线测试里跑出的数量。在开发者记录的那一次线上会话里，服务器只要求了 26 项。\n\n我理解想抓转售的动机。但应该放进设置页，并告诉用户。\n\n你会怎么称呼它：反欺诈，还是间谍软件？",
+          "article_title": null,
+          "summary_zh": "CryptoSense_2 用视频说明 Claude Desktop 隐藏文件可做 153 项离线检查，并对比线上会话只要求 26 项，同时转述 Anthropic 称这是已关闭的反转售测试。",
+          "relation_zh": "视频评论，列出被检查的设备信息，并追问这算反欺诈还是间谍软件。",
+          "metrics": {
+            "likes": 19,
+            "retweets": 0,
+            "replies": 8,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 665
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1350,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2137494107693907968/vid/avc1/720x900/i8Tvihzhet0Xd2z-.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2137494107693907968/img/zJephF1SoyKa_Vr8.jpg",
+              "duration_ms": 15000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/CryptoSense_2/status/2137494134797603169/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "attached_at": "2026-12-29T03:23:45.488234+00:00"
+        },
+        {
+          "id": "2137564242840629547",
+          "url": "https://x.com/doguabaris/status/2137564242840629547",
+          "handle": "doguabaris",
+          "display_name": "Doğu Abaris",
+          "avatar": "https://pbs.twimg.com/profile_images/1987595316162420736/KBfc6lI8_normal.jpg",
+          "verified": false,
+          "followers": 1239,
+          "created_at": "2026-12-28T15:00:04.000Z",
+          "lang": "en",
+          "text": "Is Anthropic spying on us?\n\nAnthropic quietly tested a device fingerprinting system in Claude Desktop that it could enable remotely on select accounts. A developer who reverse-engineered the app found no opt-out. It remains unclear whether Anthropic notified its users in advance.\n\nThe developer found an encrypted 255 KB file called \"umber-finch.bin\" in Claude Desktop 20.3155.1. Using a key sent by Anthropic's server at sign-in on Windows, they ran the module offline. It made 153 system queries and generated a 136-field report.\n\nThe checks covered hardware identifiers, usernames, environment variables, open network ports, proxy configurations and security settings. Claude Desktop also counted keyboard and mouse activity over five-second intervals.\n\nSecurity researcher Nadim Kobeissi described the device check as \"spyware\", though the developer found no evidence that the module read conversations or recorded what users typed. During a live session, Anthropic's server requested 26 checks, but part of the outgoing report was encrypted, leaving the exact scope of the data transmitted unclear.\n\nAnthropic engineer Addy Osmani said the test was meant to detect account farms and people reselling access to Claude, and that it has since been disabled. The system was designed to skip organisations with certain compliance and data retention requirements.\n\nThe developer later confirmed that Anthropic had removed the module from the Windows and macOS builds of Claude Desktop 20.3155.2. Osmani also clarified that he had no involvement in the changes and pushed to disable the test as soon as he learned about it. Anthropic has yet to disclose how many accounts were affected or whether any collected data has been deleted.",
+          "text_zh": "Anthropic 在监视我们吗？\n\nAnthropic 悄悄在 Claude Desktop 里测试了一套设备指纹系统，可以由服务器远程对选定账号启用。逆向该应用的开发者没有发现关闭选项。目前仍不清楚 Anthropic 是否事先通知了用户。\n\n开发者在 Claude Desktop 20.3155.1 中发现一个名为 “umber-finch.bin” 的 255 KB 加密文件。借助 Anthropic 服务器在 Windows 登录时下发的密钥，他们离线运行了该模块。它发起 153 次系统查询，生成一份 136 个字段的报告。\n\n检查覆盖硬件标识、用户名、环境变量、打开的网络端口、代理配置和安全设置。Claude Desktop 还会按 5 秒间隔统计键盘和鼠标活动。\n\n安全研究员 Nadim Kobeissi 把这项设备检查称为“间谍软件”，不过开发者没有发现该模块读取对话或记录用户输入内容的证据。在一次线上会话中，Anthropic 服务器要求了 26 项检查，但回传报告有一部分是加密的，实际传出的数据范围仍不清楚。\n\nAnthropic 工程师 Addy Osmani 表示，这项测试用于发现账号农场和转售 Claude 访问权限的人，并且此后已经停用。该系统被设计为跳过有特定合规和数据保留要求的组织。\n\n开发者后来确认，Anthropic 已从 Claude Desktop 20.3155.2 的 Windows 和 macOS 版本中移除该模块。Osmani 也澄清自己没有参与这些改动，并在得知后推动关闭测试。Anthropic 尚未披露有多少账号受影响，以及已收集的数据是否删除。",
+          "article_title": null,
+          "summary_zh": "doguabaris 用视频回顾 Claude Desktop 的 umber-finch.bin：离线 153 次查询、线上 26 项检查，并提到模块已从 20.3155.2 移除，但影响账号数和数据是否删除仍未披露。",
+          "relation_zh": "视频说明，补充模块版本、移除情况，以及线上回传范围仍不完全透明。",
+          "metrics": {
+            "likes": 9,
+            "retweets": 0,
+            "replies": 5,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 827
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2137563879907467265/vid/avc1/1280x720/urVeE2U6YrpIwYhM.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2137563879907467265/img/Z-YtNcchXhG9UMab.jpg",
+              "duration_ms": 7000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/doguabaris/status/2137564242840629547/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "attached_at": "2026-12-29T03:23:45.488234+00:00"
+        }
+      ]
     },
     {
       "id": "2137635018843603293",
