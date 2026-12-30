@@ -137,7 +137,144 @@
       "note_tweet": {
         "text": "Omg. it happend. Google confirms a hacker stole code from Gemini 4 Hydrogen and Gemini 4 Carbon over Christmas.\n\nOn December 24 and 25, the attacker exploited a vulnerability involving an employee credential to gain access to an isolated cloud testing environment.\n\nDid the attacker also obtain the model weights? We dont know yet.\n\nAI2027 was right again. It starts."
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2137947550757912923",
+          "url": "https://x.com/DearHua2025/status/2137947550757912923",
+          "handle": "DearHua2025",
+          "display_name": "DearHua",
+          "avatar": "https://pbs.twimg.com/profile_images/2086038908614201344/-kNn5tsh_normal.jpg",
+          "verified": true,
+          "followers": 14442,
+          "created_at": "2026-12-29T16:23:11.000Z",
+          "lang": "zh",
+          "text": "偷钱、偷人，居然还有偷代码的？而且被偷还的是安全天花板级别的谷歌\n\n刚刚谷歌说被黑了，刚上线一个多月的 Gemini 4，部分代码被人复制偷走了。\n\n黑客利用了一个涉及员工凭证的漏洞，拷走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon部分版本的代码。谷歌发现后很快切断了访问，\n\n目前谷歌说法很谨慎：没内鬼、模型没被篡改，用户/训练数据和保密研发中的下一代模型也没被碰，业务一切照常。\n\n看这事得先分清三件事：偷代码、偷权重、蒸馏。\n\n代码是造模型的程序，权重是训练出来的参数（拿到权重才更接近直接把模型跑起来），蒸馏则是用大量账号狂刷提问，把模型能力学走。\n\n这次谷歌只确认了第一件，至于被拷走多少代码、有没有包含权重、黑客是谁，都没说。\n\n更有意思的是，把时间线拉长到这半年，你会发现这几家 AI 大厂几乎是轮流交学费：\n\n防守方必须每次都赢，攻击方只需要赢一次\n\n- 几乎同一周，法国 Mistral 公开说 11 月初有人闯进了它编程工具的云端沙盒，客户代码可能被看过；\n\n- 今年 7 月，三个安全研究员甚至借着 Claude 的帮忙，拿下多名 OpenAI 员工账号，一路摸进了 OpenAI 内部代码仓库（好在是白帽测试，证明能进就停了）；\n\n- 再加上月初美国网络安全局（CISA）刚警告过，黑客已经开始用 AI 自动化工具（比如 ARTEX、Cairn）批量找漏洞了。\n\n所以谷歌这次罕见地没有只顾着“报平安”，反而直接在公告最后喊话全行业：\n\n“Countering fast-moving adversaries targeting leading AI companies requires collective defense.”（对付快速行动、专门盯着头部 AI 公司的对手，需要全行业联手防御。）\n\n资本市场倒是挺淡定，消息出来后股价波动不大，但谷歌自己显然更清楚这意味着什么。过去两年大家拼的是芯片、电力和算法，比谁造得出更强的模型；\n\n现在模型本身成了最值钱的资产，竞赛多了一道新考题：谁能先守住自家的员工账号和测试环境。",
+          "text_zh": "偷钱、偷人，居然还有偷代码的？而且被偷还的是安全天花板级别的谷歌\n\n刚刚谷歌说被黑了，刚上线一个多月的 Gemini 4，部分代码被人复制偷走了。\n\n黑客利用了一个涉及员工凭证的漏洞，拷走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon部分版本的代码。谷歌发现后很快切断了访问，\n\n目前谷歌说法很谨慎：没内鬼、模型没被篡改，用户/训练数据和保密研发中的下一代模型也没被碰，业务一切照常。\n\n看这事得先分清三件事：偷代码、偷权重、蒸馏。\n\n代码是造模型的程序，权重是训练出来的参数（拿到权重才更接近直接把模型跑起来），蒸馏则是用大量账号狂刷提问，把模型能力学走。\n\n这次谷歌只确认了第一件，至于被拷走多少代码、有没有包含权重、黑客是谁，都没说。\n\n更有意思的是，把时间线拉长到这半年，你会发现这几家 AI 大厂几乎是轮流交学费：\n\n防守方必须每次都赢，攻击方只需要赢一次\n\n- 几乎同一周，法国 Mistral 公开说 11 月初有人闯进了它编程工具的云端沙盒，客户代码可能被看过；\n\n- 今年 7 月，三个安全研究员甚至借着 Claude 的帮忙，拿下多名 OpenAI 员工账号，一路摸进了 OpenAI 内部代码仓库（好在是白帽测试，证明能进就停了）；\n\n- 再加上月初美国网络安全局（CISA）刚警告过，黑客已经开始用 AI 自动化工具（比如 ARTEX、Cairn）批量找漏洞了。\n\n所以谷歌这次罕见地没有只顾着“报平安”，反而直接在公告最后喊话全行业：\n\n“Countering fast-moving adversaries targeting leading AI companies requires collective defense.”（对付快速行动、专门盯着头部 AI 公司的对手，需要全行业联手防御。）\n\n资本市场倒是挺淡定，消息出来后股价波动不大，但谷歌自己显然更清楚这意味着什么。过去两年大家拼的是芯片、电力和算法，比谁造得出更强的模型；\n\n现在模型本身成了最值钱的资产，竞赛多了一道新考题：谁能先守住自家的员工账号和测试环境。",
+          "summary_zh": "DearHua 用约 118 秒视频说明谷歌确认圣诞期间测试环境被入侵，Gemini 4 Hydrogen 和 Carbon 的部分代码被复制；并区分偷代码、偷权重和蒸馏，指出谷歌只确认了代码被拷走。",
+          "relation_zh": "中文视频回应原帖关于权重是否也被拿走的疑问：目前只确认代码副本被盗。",
+          "metrics": {
+            "likes": 9,
+            "retweets": 0,
+            "replies": 8,
+            "quotes": 2,
+            "bookmarks": 3,
+            "views": 5558
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1350,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2137947320238903296/vid/avc1/1080x1350/XLb30TBL6Y4S-bOL.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2137947320238903296/img/OOtMJgFh6V-8p-l7.jpg",
+              "duration_ms": 118340
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/DearHua2025/status/2137947550757912923/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-30T02:04:38.221555+00:00"
+        },
+        {
+          "id": "2138000797606482425",
+          "url": "https://x.com/RedWavePress/status/2138000797606482425",
+          "handle": "RedWavePress",
+          "display_name": "RedWave Press",
+          "avatar": "https://pbs.twimg.com/profile_images/1720282766225326080/GEDgK6W__normal.jpg",
+          "verified": true,
+          "followers": 254759,
+          "created_at": "2026-12-29T19:54:46.000Z",
+          "lang": "en",
+          "text": "DISTURBING: The FBI is now investigating a Christmas cyberattack on Google after a hacker broke into a testing system on December 24 and 25 and stole copies of code from two of its Gemini AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.\n\nGoogle says the attacker exploited a vulnerability involving an employee credential and that there are no signs any customer data was accessed, but Fox News reports security experts see China or Russia as the prime suspects. \n\nAlphabet has reported the breach to the SEC as a MATERIAL cybersecurity incident.",
+          "text_zh": "令人不安：FBI 正在调查一起针对谷歌的圣诞网络攻击。黑客在 12 月 24 日和 25 日闯入一套测试系统，窃取了谷歌两款 Gemini AI 模型——Gemini 4 Hydrogen 和 Gemini 4 Carbon——的代码副本。\n\n谷歌表示，攻击者利用了涉及员工凭证的漏洞，并且没有迹象表明任何客户数据被访问。但 Fox News 报道，安全专家认为中国或俄罗斯是主要嫌疑对象。\n\nAlphabet 已将这起入侵作为重大网络安全事件报告给美国证券交易委员会。",
+          "summary_zh": "RedWave Press 用约 24 秒视频称 FBI 正在调查谷歌圣诞网络攻击；黑客于 12 月 24–25 日进入测试系统，窃取 Gemini 4 Hydrogen 和 Carbon 的代码副本。谷歌称没有迹象表明客户数据被访问，Alphabet 已向 SEC 报告为重大网络安全事件。",
+          "relation_zh": "视频补充执法调查和向 SEC 报告重大事件的后续。",
+          "metrics": {
+            "likes": 80,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 4,
+            "bookmarks": 10,
+            "views": 9938
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138000735476269057/vid/avc1/1920x1080/2APmYNwbG8HbBXmo.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138000735476269057/img/Xgn_vKL7WGm-XpYi.jpg",
+              "duration_ms": 23723
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/RedWavePress/status/2138000797606482425/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-30T02:04:38.221625+00:00"
+        },
+        {
+          "id": "2137932261471429026",
+          "url": "https://x.com/doguabaris/status/2137932261471429026",
+          "handle": "doguabaris",
+          "display_name": "Doğu Abaris",
+          "avatar": "https://pbs.twimg.com/profile_images/1987595316162420736/KBfc6lI8_normal.jpg",
+          "verified": true,
+          "followers": 1252,
+          "created_at": "2026-12-29T15:22:26.000Z",
+          "lang": "en",
+          "text": "Google hacked, Gemini model code stolen!\n\nAn attacker breached a standalone cloud testing environment on December 24 and 25 and stole code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google confirms the attacker exploited a vulnerability involving an employee's login credentials. https://t.co/G5dfH5J3DV",
+          "text_zh": "谷歌遭黑客入侵，Gemini 模型代码被盗！\n\n一名攻击者在 12 月 24 日和 25 日侵入一个独立的云测试环境，窃取了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码。谷歌确认，攻击者利用了涉及一名员工登录凭证的漏洞。https://t.co/G5dfH5J3DV",
+          "summary_zh": "Doğu Abaris 用约 10 秒视频概述：攻击者在 12 月 24 日和 25 日侵入独立云测试环境，窃取 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码，谷歌确认利用了涉及员工登录凭证的漏洞。",
+          "relation_zh": "短视频复述谷歌确认的入侵时间和手法。",
+          "metrics": {
+            "likes": 15,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 2,
+            "bookmarks": 2,
+            "views": 1596
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 608,
+              "h": 342,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2137931740270178304/vid/avc1/608x342/3zr1teFBa23L1qR4.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2137931740270178304/img/bO7JE1y1ILrs5zht.jpg",
+              "duration_ms": 10033
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/doguabaris/status/2137932261471429026/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-30T02:04:38.221644+00:00"
+        }
+      ]
     },
     {
       "id": "2138005673271075090",
@@ -812,7 +949,177 @@
         },
         "text": "TELEGRAM 🔥: TinyASR is now the top trending model on Hugging Face.\n\n> It transcribes speech offline in 75 languages, and each language pack is about 30 to 38MB.\n\n> Telegram's benchmark puts its average word error rate at 12.3%, and it beats Google ML Kit in 74 of 80 tests and Apple Dictation in 108 of 114.\n\n> Developers can add it to their apps at no cost under the Apache 2.0 license. https://t.co/MChVotCzSp"
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2137549021258322426",
+          "url": "https://x.com/gramnewsorg/status/2137549021258322426",
+          "handle": "gramnewsorg",
+          "display_name": "Gram News",
+          "avatar": "https://pbs.twimg.com/profile_images/2097965294262034433/FcFvGDOd_normal.jpg",
+          "verified": true,
+          "followers": 1194,
+          "created_at": "2026-12-28T13:59:35.000Z",
+          "lang": "en",
+          "text": "A 34 MB speech model from Telegram makes fewer errors than OpenAI's 3.1 GB Whisper Large v3 in 42 of 65 languages.\n\nIt runs on your phone, offline. And it's open source: @durov wants you to use it in your own apps.\n\nIt's called tinyasr. @telegram trained it because the speech recognition built into iOS and Android \"wasn't really good\".\n\nFewer errors than:\n• Google ML Kit in 19 of 20 languages\n• Apple Dictation in 29 of 31\n• Whisper Large v3 in 42 of 65\n\nErrors per 100 words, tinyasr vs Whisper Large v3:\n🇮🇷 Persian: 5.5 vs 17.3\n🇸🇦 Arabic: 5.0 vs 9.3\n🇮🇳 Hindi: 10.4 vs 27.5\n🇺🇿 Uzbek: 10.1 vs 84.7\n\nBig cloud models are still more accurate. But they don't fit in 34 MB, and they need your voice on a server.\n\nWhat did it cost to train? Telegram hasn't said. Our estimate for the final runs of all 38 language models: about $11,000 in rented GPUs, somewhere between $1,500 and $80,000. The main dataset is public: YODAS v3, 1.1 million hours of Creative Commons YouTube audio.\n\nAlmost all the code was written by one developer, Dmytro Karaush.\n\nA week ago the repo had about 500 stars. Now it has 2,200+, and tinyasr is the #1 trending speech recognition model on Hugging Face.\n\n75 languages. Weights, training code and a browser demo are all public. The license is GPL-3.0: ship it in your app, and your app has to be open source too.\n\nSearch \"tinyasr\" on GitHub. Build something with it.\n\nBenchmarks: FLEURS, run by the developer, up to 400 clips per test. #Telegram tg: vitalii",
+          "text_zh": "Telegram 的一个 34MB 语音模型，在 65 种语言中的 42 种上，错误少于 OpenAI 3.1GB 的 Whisper Large v3。\n\n它可以在手机上离线运行。而且是开源的：@durov 希望你把它用到自己的应用里。\n\n它叫 tinyasr。@telegram 训练它，是因为 iOS 和 Android 内置的语音识别“并不是很好”。\n\n错误更少的对比：\n• 在 20 种语言中的 19 种，少于 Google ML Kit\n• 在 31 种语言中的 29 种，少于 Apple Dictation\n• 在 65 种语言中的 42 种，少于 Whisper Large v3\n\n每 100 个词的错误数，tinyasr 对比 Whisper Large v3：\n🇮🇷 波斯语：5.5 对 17.3\n🇸🇦 阿拉伯语：5.0 对 9.3\n🇮🇳 印地语：10.4 对 27.5\n🇺🇿 乌兹别克语：10.1 对 84.7\n\n大型云端模型仍然更准确。但它们装不进 34MB，而且需要把你的声音传到服务器。\n\n训练花了多少钱？Telegram 没有说。我们估计，全部 38 个语言模型的最终训练，租用 GPU 大约 1.1 万美元，区间在 1500 到 8 万美元之间。主要数据集是公开的：YODAS v3，110 万小时采用知识共享许可的 YouTube 音频。\n\n几乎全部代码由一位开发者 Dmytro Karaush 写成。\n\n一周前这个仓库大约有 500 个 star。现在超过 2200，tinyasr 是 Hugging Face 上热门第一的语音识别模型。\n\n75 种语言。权重、训练代码和浏览器演示都已公开。许可证是 GPL-3.0：如果你把它放进自己的应用，你的应用也必须开源。\n\n在 GitHub 搜索“tinyasr”，用它做点东西。\n\n基准：FLEURS，由开发者运行，每项测试最多 400 条音频。#Telegram tg: vitalii",
+          "summary_zh": "Gram News 用约 84 秒视频介绍 Telegram 的 TinyASR：约 34MB，可在手机离线运行；称其在 65 种语言中的 42 种错误少于 3.1GB 的 Whisper Large v3，并对比了 Google ML Kit 和 Apple Dictation。",
+          "relation_zh": "视频补充体积、离线能力和与 Whisper、ML Kit、Apple 听写的错误率对比。",
+          "metrics": {
+            "likes": 251,
+            "retweets": 0,
+            "replies": 13,
+            "quotes": 4,
+            "bookmarks": 164,
+            "views": 14621
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2137541953243750400/vid/avc1/1920x1080/p89jzRf5dhcJ1D8U.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2137541953243750400/img/SHewSv5kZGYCTFb8.jpg",
+              "duration_ms": 83600
+            },
+            {
+              "type": "photo",
+              "w": 1200,
+              "h": 675,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaoTFMyXYAA085B.jpg",
+              "src": "media/2137549021258322426/1.webp"
+            },
+            {
+              "type": "photo",
+              "w": 1200,
+              "h": 675,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaoTFM0WUAAlcoO.jpg",
+              "src": "media/2137549021258322426/2.webp"
+            },
+            {
+              "type": "photo",
+              "w": 1200,
+              "h": 675,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HaoTFMxWcAEdrve.jpg",
+              "src": "media/2137549021258322426/3.webp"
+            }
+          ],
+          "media_types": [
+            "video",
+            "photo",
+            "photo",
+            "photo"
+          ],
+          "links": [
+            "https://x.com/gramnewsorg/status/2137549021258322426/video/1",
+            "https://x.com/gramnewsorg/status/2137549021258322426/photo/2",
+            "https://x.com/gramnewsorg/status/2137549021258322426/photo/3",
+            "https://x.com/gramnewsorg/status/2137549021258322426/photo/4",
+            "https://twitter.com/gramnewsorg/status/2137267213908287579"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "durov",
+            "telegram"
+          ],
+          "quoted_post_url": "https://x.com/i/status/2137267213908287579",
+          "article_title": null,
+          "attached_at": "2026-12-30T02:04:38.188002+00:00"
+        },
+        {
+          "id": "2137606533295083688",
+          "url": "https://x.com/ModelTestLab/status/2137606533295083688",
+          "handle": "ModelTestLab",
+          "display_name": "Model Test Lab",
+          "avatar": "https://pbs.twimg.com/profile_images/2122408064985010176/I-cCdIHT_normal.jpg",
+          "verified": true,
+          "followers": 315,
+          "created_at": "2026-12-28T17:48:07.000Z",
+          "lang": "en",
+          "text": "Does Telegram's TinyASR run on a 16 GB Mac? Easily: 8.1 min of speech in 4.9 s on an M4's CPU, 100x real time, 0.9 GB with 10 languages loaded.\n\nCohere Transcribe 2B took 15.2 s, Whisper turbo 30.5 s.\n\nWord errors over 11 languages: 12.6%. Cohere 5.0%, Whisper 8.7%.\n\nSo you should pick it for speed and size, not accuracy, and try beam 1: the default beam 4 skipped 33 words of one Greek clip. Greedy scored 9.0%.",
+          "text_zh": "Telegram 的 TinyASR 能在 16GB 的 Mac 上跑吗？轻松可以：在 M4 的 CPU 上，4.9 秒转写 8.1 分钟语音，约 100 倍实时；加载 10 种语言时占用 0.9GB。\n\nCohere Transcribe 2B 用了 15.2 秒，Whisper turbo 用了 30.5 秒。\n\n11 种语言的词错率：12.6%。Cohere 为 5.0%，Whisper 为 8.7%。\n\n所以应该为速度和体积选择它，而不是准确率。也可以试试 beam 1：默认的 beam 4 在一段希腊语音频里漏掉了 33 个词。贪心解码的词错率是 9.0%。",
+          "summary_zh": "Model Test Lab 用约 22 秒视频实测：16GB Mac 上，M4 CPU 用 4.9 秒转写 8.1 分钟语音，约 100 倍实时；11 种语言词错率 12.6%，高于 Cohere 的 5.0% 和 Whisper turbo 的 8.7%，因此更适合看重速度和体积的场景。",
+          "relation_zh": "独立实测补充速度优势，也指出准确率并不总是领先。",
+          "metrics": {
+            "likes": 7,
+            "retweets": 0,
+            "replies": 4,
+            "quotes": 0,
+            "bookmarks": 3,
+            "views": 698
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2137606403347066880/vid/avc1/1920x1080/QLBokGhXqoJI5QKq.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2137606403347066880/img/4VD4giGOAQvTGEIA.jpg",
+              "duration_ms": 22000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/ModelTestLab/status/2137606533295083688/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-30T02:04:38.188063+00:00"
+        },
+        {
+          "id": "2137949554876313742",
+          "url": "https://x.com/durov/status/2137949554876313742",
+          "handle": "durov",
+          "display_name": "Pavel Durov",
+          "avatar": "https://pbs.twimg.com/profile_images/658376777258151936/-Jz8l4Rr_normal.jpg",
+          "verified": true,
+          "followers": 3704033,
+          "created_at": "2026-12-29T16:31:09.000Z",
+          "lang": "en",
+          "text": "Telegram’s TinyASR is now the #1 model on Hugging Face across all categories.\n\nIt’s the best on-device speech-to-text model in 75 languages.\n\nWe trained it for our apps, but anyone can use it for free in their own projects. https://t.co/MAkfmWN4k3",
+          "text_zh": "Telegram 的 TinyASR 现已成为 Hugging Face 全类别排名第一的模型。\n\n它是 75 种语言中最好的端侧语音转文字模型。\n\n我们为自己的应用训练了它，但任何人都可以免费把它用在自己的项目里。https://t.co/MAkfmWN4k3",
+          "summary_zh": "Pavel Durov 配图宣布 Telegram 的 TinyASR 已成为 Hugging Face 全类别第一的模型，称它是 75 种语言里最好的端侧语音转文字模型，并表示任何人都可以免费用于自己的项目。",
+          "relation_zh": "官方配图对应原帖所说的登顶 Hugging Face 热门榜。",
+          "metrics": {
+            "likes": 12618,
+            "retweets": 0,
+            "replies": 549,
+            "quotes": 230,
+            "bookmarks": 5646,
+            "views": 514860
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1200,
+              "h": 592,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/HauFySabcAETofF.jpg",
+              "src": "media/2137949554876313742/0.webp"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/durov/status/2137949554876313742/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-30T02:04:38.188076+00:00"
+        }
+      ]
     },
     {
       "id": "2137944482138259889",
@@ -1403,7 +1710,147 @@
       "note_tweet": {
         "text": "Holy what the frick?! Someone just anonymously dropped 18 *million* lines of Lean on GitHub, claiming to have solved major parts of the Langlands program and the Grand Riemann Hypothesis.\n\nIf correct, this could be one of the biggest mathematical breakthroughs in history!\n\nFor perspective, Andrew Wiles proved Fermat’s Last Theorem by establishing one special case of the kind of correspondence this program seeks to generalize.\n\nNow someone claims to have done this on a vastly larger scale.\n\nMIT mathematician Andrew Sutherland has already reported that 4 of 8 independent verification checks passed. Two are still running, two hit size limits. None rejected the proofs!\n\nWe still have no idea who is behind this or what AI model, if any, was involved.\n\nWhat an absolutely insane year for mathematics."
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2138079002980180380",
+          "url": "https://x.com/yidong_fang/status/2138079002980180380",
+          "handle": "yidong_fang",
+          "display_name": "Yidong Fang",
+          "avatar": "https://pbs.twimg.com/profile_images/1252274668142116867/uQoKSIas_normal.jpg",
+          "verified": true,
+          "followers": 358,
+          "created_at": "2026-12-30T01:05:32.000Z",
+          "lang": "en",
+          "text": "A \"proof\" of the grand unification of mathematics? Grand Riemann, Langlands, Ramanujan: all in there\n\nSomeone just put a pile of Lean proofs online, no name attached, claiming the grand Riemann hypothesis, Langlands reciprocity, the Ramanujan conjecture and more, all at once. The grand unification part is the idea that equations and waves, two bits of math that look unrelated, are really the same thing, with a dictionary to translate between them.\n\nIt's over 129,000 files. I'm not going to read them all. So I only looked at what it claims and drew that as a map: 29 theorems, which come apart into 251 clauses. The Riemann hypothesis from 1859 is just one of them.\n\nIs it right? Too early to say. A computer can check the proofs. It can't check that the questions were written down correctly.\n\nEvery clause is a note. Turn the sound on and have a listen. #Lean4 #Math #RiemannHypothesis",
+          "text_zh": "数学大统一的一份“证明”？大黎曼、朗兰兹、拉马努金，都在里面\n\n有人刚刚把一大堆 Lean 证明放到网上，没有署名，声称一次性证明了大黎曼猜想、朗兰兹互反律、拉马努金猜想等结果。所谓大统一，是说方程和波这两类看起来无关的数学，其实是同一件事，中间有一本可以互相翻译的词典。\n\n文件超过 12.9 万个。我不会全部读完，所以只看了它声称证明了什么，并画成一张地图：29 个定理，拆开是 251 个条款。1859 年的黎曼猜想只是其中一条。\n\n它对不对？现在下结论还太早。计算机可以检查证明，却检查不了题目有没有被正确写下来。\n\n每个条款都是一个音符。打开声音听一听。#Lean4 #Math #RiemannHypothesis",
+          "summary_zh": "Yidong Fang 用约 96 秒视频把匿名 Lean 仓库声称的内容画成地图：29 个定理拆成 251 个条款，1859 年的黎曼猜想只是其中一条，并提醒现在还不能判断对错。",
+          "relation_zh": "视频梳理这份匿名证明声称覆盖的定理范围，并指出机器能核对证明，却核对不了题目是否写对。",
+          "metrics": {
+            "likes": 1,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 78
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1920,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138078734230134784/vid/avc1/1080x1920/fYWhTat0jF02z1Ol.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138078734230134784/img/H8OJJ1qrWxBtDOg5.jpg",
+              "duration_ms": 96000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/yidong_fang/status/2138079002980180380/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-30T02:04:38.151915+00:00"
+        },
+        {
+          "id": "2138049307097858497",
+          "url": "https://x.com/PapersAnimated/status/2138049307097858497",
+          "handle": "PapersAnimated",
+          "display_name": "Animated Papers",
+          "avatar": "https://pbs.twimg.com/profile_images/2117111690349150208/MfDgXXvy_normal.jpg",
+          "verified": true,
+          "followers": 4,
+          "created_at": "2026-12-29T23:07:32.000Z",
+          "lang": "en",
+          "text": "An anonymous author posted 18 million lines of Lean proof claiming Langlands reciprocity, credited only to 'Anonymous' and Claude.\nMIT check so far: 5 of 8 passed, none rejected. Unreviewed.\n\n@AnthropicAI @MIT @leanprover\n\n1-minute animated explainer 🎬 https://t.co/mVFgYs4PuN",
+          "text_zh": "一位匿名作者发布了 1800 万行 Lean 证明，声称证明了朗兰兹互反律，署名只有“Anonymous”和 Claude。\nMIT 目前的检查：8 项中通过 5 项，没有一项被拒绝。尚未经过评审。\n\n@AnthropicAI @MIT @leanprover\n\n1 分钟动画讲解 🎬 https://t.co/mVFgYs4PuN",
+          "summary_zh": "Animated Papers 用约 89 秒动画说明：匿名作者发布约 1800 万行 Lean 证明，声称朗兰兹互反律，署名只有 Anonymous 和 Claude；MIT 当时 8 项检查通过 5 项、无一被拒，仍未经同行评审。",
+          "relation_zh": "动画补充署名线索和 MIT 核验进度，强调结果尚未经过评审。",
+          "metrics": {
+            "likes": 0,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 0,
+            "bookmarks": 0,
+            "views": 50
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1080,
+              "h": 1920,
+              "alt": null,
+              "mp4": "https://video.twimg.com/ext_tw_video/2138049287858614272/pu/vid/avc1/720x1280/swc97vyZqXMUQcLb.mp4?tag=12",
+              "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2138049287858614272/pu/img/1I_p2C9oOc-pbGNO.jpg",
+              "duration_ms": 89066
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/PapersAnimated/status/2138049307097858497/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "AnthropicAI",
+            "MIT",
+            "leanprover"
+          ],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-30T02:04:38.151988+00:00"
+        },
+        {
+          "id": "2137934171217756515",
+          "url": "https://x.com/DennisYao0306/status/2137934171217756515",
+          "handle": "DennisYao0306",
+          "display_name": "Dennis ｜ 姚大",
+          "avatar": "https://pbs.twimg.com/profile_images/2133874101106454528/EeuI9vz0_normal.png",
+          "verified": true,
+          "followers": 7626,
+          "created_at": "2026-12-29T15:30:01.000Z",
+          "lang": "zh",
+          "text": "99.7GB证明声称解决大黎曼，机器验了，题目没人审\n\n今天 GitHub 上出现一个匿名仓库 constantterm/gln，129,496 个 Lean 文件、18,164,373 行，声称证明了 GLn 上的 Langlands 互反律、大黎曼假设等一串结果。没有论文，README 只有几行。\n\n先别急着喊数学大统一解决了。MIT 的 Andrew Sutherland 正在隔离机器上独立复核，我刚看了他的验证页，状态是：8 项检查通过 4 项，2 项还在跑，2 项因为文件太大没有结论，没有一项拒绝。\n\n这套复核做得很硬。构建机断网把证明导出成一个文件，99.7 GB 未压缩、17.15 亿行、231 万个声明；检查机是另一台全新机器，从没见过源码，1.5 TB 内存。comparator 和 paranoid 内核跑的时候各吃 105 GB、131 GB 内存，已经跑了十几个小时。\n\n四项通过的是什么？challenge 导出、con-leche 对照、nanoda 和 con-leche 两个独立内核逐条重查。还在跑的是 comparator 和 Lean paranoid。con-ron 不是拒绝，是装不下：它只验到前 69% 的声明就到容量上限了。\n\n关键在验证页自己写的那句限定：检查只能证明，证明符合作者写下的陈述；这些陈述是不是数学家通常理解的 Langlands 和大黎曼，检查回答不了。\n\n因为定义和陈述一共 37,779 行，全是作者自己在 Mathlib 之上写的，还没经过专家审查。29 个主定理里，grandRiemann 是两个合取命题拼起来的，每个命题的定义都在那 37,779 行里。定义写偏一点，证明再完美，证的也是另一个东西。\n\n这和我做安全审计时见的是一类问题：代码严格执行了一份错误规格，形式化验证全绿，钱照样被拿走。Lean 内核管推导对不对，comparator 管证明和陈述对不对得上，定义忠不忠实，只能靠人审。\n\n所以现在能说的只有三句：推导链条目前没被任何内核拒绝；对照检查还没跑完；题目本身还没人审过。等 comparator 跑完、再有数论专家逐行看完那 37,779 行定义，才轮得到讨论它到底证明了什么。\n\n你更信哪一层：内核全绿，还是专家审完定义？\n\n#Lean #形式化验证 #数学\n\n来源：https://t.co/Xek15MuqVj",
+          "text_zh": "99.7GB证明声称解决大黎曼，机器验了，题目没人审\n\n今天 GitHub 上出现一个匿名仓库 constantterm/gln，129,496 个 Lean 文件、18,164,373 行，声称证明了 GLn 上的 Langlands 互反律、大黎曼假设等一串结果。没有论文，README 只有几行。\n\n先别急着喊数学大统一解决了。MIT 的 Andrew Sutherland 正在隔离机器上独立复核，我刚看了他的验证页，状态是：8 项检查通过 4 项，2 项还在跑，2 项因为文件太大没有结论，没有一项拒绝。\n\n这套复核做得很硬。构建机断网把证明导出成一个文件，99.7 GB 未压缩、17.15 亿行、231 万个声明；检查机是另一台全新机器，从没见过源码，1.5 TB 内存。comparator 和 paranoid 内核跑的时候各吃 105 GB、131 GB 内存，已经跑了十几个小时。\n\n四项通过的是什么？challenge 导出、con-leche 对照、nanoda 和 con-leche 两个独立内核逐条重查。还在跑的是 comparator 和 Lean paranoid。con-ron 不是拒绝，是装不下：它只验到前 69% 的声明就到容量上限了。\n\n关键在验证页自己写的那句限定：检查只能证明，证明符合作者写下的陈述；这些陈述是不是数学家通常理解的 Langlands 和大黎曼，检查回答不了。\n\n因为定义和陈述一共 37,779 行，全是作者自己在 Mathlib 之上写的，还没经过专家审查。29 个主定理里，grandRiemann 是两个合取命题拼起来的，每个命题的定义都在那 37,779 行里。定义写偏一点，证明再完美，证的也是另一个东西。\n\n这和我做安全审计时见的是一类问题：代码严格执行了一份错误规格，形式化验证全绿，钱照样被拿走。Lean 内核管推导对不对，comparator 管证明和陈述对不对得上，定义忠不忠实，只能靠人审。\n\n所以现在能说的只有三句：推导链条目前没被任何内核拒绝；对照检查还没跑完；题目本身还没人审过。等 comparator 跑完、再有数论专家逐行看完那 37,779 行定义，才轮得到讨论它到底证明了什么。\n\n你更信哪一层：内核全绿，还是专家审完定义？\n\n#Lean #形式化验证 #数学\n\n来源：https://t.co/Xek15MuqVj",
+          "summary_zh": "Dennis ｜ 姚大配图说明匿名仓库 constantterm/gln 有 129,496 个 Lean 文件、18,164,373 行，导出约 99.7GB；MIT 的 Sutherland 在隔离机器上复核，当时 8 项通过 4 项、2 项仍在跑、2 项因文件过大无结论，没有一项拒绝。",
+          "relation_zh": "中文配图拆解独立核验怎么做，并强调检查只能证明代码符合作者写下的陈述，陈述是否对应经典猜想仍待专家审查。",
+          "metrics": {
+            "likes": 4,
+            "retweets": 0,
+            "replies": 4,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 852
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1200,
+              "h": 750,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/Hatym5qaoAAbfI8.png",
+              "src": "media/2137934171217756515/0.webp"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/DennisYao0306/status/2137934171217756515/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-30T02:04:38.152000+00:00"
+        }
+      ]
     },
     {
       "id": "2137962226292031755",
