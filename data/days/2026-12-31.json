@@ -56,7 +56,146 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2138195876858450280",
+          "url": "https://x.com/QwenDevs/status/2138195876858450280",
+          "handle": "QwenDevs",
+          "display_name": "Qwen Developers",
+          "avatar": "https://pbs.twimg.com/profile_images/2079037454556987392/zGNYEiMo_normal.jpg",
+          "verified": false,
+          "followers": 32203,
+          "created_at": "2026-12-30T08:49:57.000Z",
+          "lang": "en",
+          "text": "Qwen-Image-3.5 maintains impressive visual consistency even after hundreds of consecutive edits\n\nAnd of all the things we could do with Qwen-Image-3.5, dressing up Mona Lisa might be my personal favorite😉 https://t.co/MkBVat7ps4 https://t.co/bUGTIBPpI1",
+          "text_zh": "Qwen-Image-3.5 即使在连续数百次编辑之后，仍能保持出色的视觉一致性。\n\n而在 Qwen-Image-3.5 能做的所有事情里，给蒙娜丽莎换装可能是我个人的最爱😉",
+          "summary_zh": "Qwen Developers 用约 50 秒视频展示 Qwen-Image-3.5 在连续数百次编辑后仍能保持画面一致，并以给蒙娜丽莎换装为例。",
+          "relation_zh": "开发者账号的演示视频对应原帖所说的多轮编辑和视觉一致性。",
+          "metrics": {
+            "likes": 960,
+            "retweets": 0,
+            "replies": 60,
+            "quotes": 25,
+            "bookmarks": 135,
+            "views": 42994
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1536,
+              "h": 2272,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138195045962629120/vid/avc1/1536x2272/x2balrp_gCPSR_NV.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138195045962629120/img/uzqpWzfnnSnuE6i4.jpg",
+              "duration_ms": 50100
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/QwenDevs/status/2138195876858450280/video/1",
+            "https://twitter.com/i/status/2138184689110405281"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2138184689110405281",
+          "article_title": null,
+          "attached_at": "2026-12-31T04:58:48.044957+00:00"
+        },
+        {
+          "id": "2138210332489470095",
+          "url": "https://x.com/chetaslua/status/2138210332489470095",
+          "handle": "chetaslua",
+          "display_name": "Chetaslua",
+          "avatar": "https://pbs.twimg.com/profile_images/1926364057004646400/z3oD9QyB_normal.jpg",
+          "verified": false,
+          "followers": 53402,
+          "created_at": "2026-12-30T09:47:23.000Z",
+          "lang": "en",
+          "text": "Qwen-Image-3.5 solved image editing with precision https://t.co/zKisDEa50l https://t.co/UpzqLXCtOi",
+          "text_zh": "Qwen-Image-3.5 以精确的方式解决了图像编辑。",
+          "summary_zh": "Chetaslua 用约 5 秒视频展示 Qwen-Image-3.5 的精确图像编辑效果，并引用官方发布帖。",
+          "relation_zh": "短视频展示该模型编辑时的精度，补充官方发布内容。",
+          "metrics": {
+            "likes": 404,
+            "retweets": 0,
+            "replies": 16,
+            "quotes": 1,
+            "bookmarks": 85,
+            "views": 17414
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 2048,
+              "h": 1152,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138210143896805376/vid/avc1/2048x1152/eh5Z12vbjs1zDQ9x.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138210143896805376/img/RSn1GPggO_2nw0Ge.jpg",
+              "duration_ms": 5000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/chetaslua/status/2138210332489470095/video/1",
+            "https://twitter.com/i/status/2138184689110405281"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2138184689110405281",
+          "article_title": null,
+          "attached_at": "2026-12-31T04:58:48.044957+00:00"
+        },
+        {
+          "id": "2138194427340603447",
+          "url": "https://x.com/eternityspring/status/2138194427340603447",
+          "handle": "eternityspring",
+          "display_name": "烁皓",
+          "avatar": "https://pbs.twimg.com/profile_images/2064269397582385152/D2rjc6wa_normal.jpg",
+          "verified": false,
+          "followers": 12578,
+          "created_at": "2026-12-30T08:44:11.000Z",
+          "lang": "zh",
+          "text": "Qwen-Image-3.5 发布了，多轮编辑的效果还挺稳定 https://t.co/NVXMsMIE7R",
+          "text_zh": "Qwen-Image-3.5 发布了，多轮编辑的效果还挺稳定 https://t.co/NVXMsMIE7R",
+          "summary_zh": "烁皓用约 10 秒视频介绍 Qwen-Image-3.5 发布，并表示多轮编辑的效果比较稳定。",
+          "relation_zh": "中文短视频补充多轮编辑稳定性的观感，对应原帖的图像生成与编辑发布。",
+          "metrics": {
+            "likes": 6,
+            "retweets": 0,
+            "replies": 3,
+            "quotes": 0,
+            "bookmarks": 3,
+            "views": 751
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 2368,
+              "h": 1760,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138183859221188608/vid/avc1/2368x1760/ow1lP_FZv1W3a0dU.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138183859221188608/img/I5yrQJ3Hp5qCH2T9.jpg",
+              "duration_ms": 10000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/Alibaba_Qwen/status/2138184692696559749/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-31T04:58:48.044957+00:00"
+        }
+      ]
     },
     {
       "id": "2138418069097906601",
@@ -223,7 +362,158 @@
       "is_article": false,
       "external_url": null,
       "note_tweet": null,
-      "x_long": false
+      "x_long": false,
+      "attached_posts": [
+        {
+          "id": "2138345428529844415",
+          "url": "https://x.com/EHuanglu/status/2138345428529844415",
+          "handle": "EHuanglu",
+          "display_name": "el.cine",
+          "avatar": "https://pbs.twimg.com/profile_images/1793460098867838976/hoeoWt9M_normal.jpg",
+          "verified": false,
+          "followers": 161319,
+          "created_at": "2026-12-30T18:44:13.000Z",
+          "lang": "en",
+          "text": "this is crazy..\n\nNvidia just dropped SceneAnything, it turns any video into 3D scene https://t.co/NE4bY4iYzX https://t.co/0YUJZIB60d",
+          "text_zh": "这太疯狂了……\n\nNVIDIA 刚发布 SceneAnything，它能把任意视频变成 3D 场景。",
+          "summary_zh": "el.cine 用约 18 秒视频展示 NVIDIA SceneAnything：输入一段视频，就能得到可转成 3D 的场景。该帖引用了 NVIDIA AI 的官方发布帖，互动量较高。",
+          "relation_zh": "演示视频直观展示从视频生成 3D 场景的效果，对应原帖介绍的 SceneAnything。",
+          "metrics": {
+            "likes": 2181,
+            "retweets": 0,
+            "replies": 31,
+            "quotes": 10,
+            "bookmarks": 1764,
+            "views": 170759
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1684,
+              "h": 1098,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138344970117586944/vid/avc1/1684x1098/V540pPJTmc9fjCJI.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138344970117586944/img/YiGbwcNncuT6jJC9.jpg",
+              "duration_ms": 18196
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/EHuanglu/status/2138345428529844415/video/1",
+            "https://twitter.com/NVIDIAAI/status/2138315060007030864"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2138315060007030864",
+          "article_title": null,
+          "attached_at": "2026-12-31T04:58:48.044957+00:00"
+        },
+        {
+          "id": "2138389200072315062",
+          "url": "https://x.com/Elizaveta_ai/status/2138389200072315062",
+          "handle": "Elizaveta_ai",
+          "display_name": "Elizaveta Zabrodskaya",
+          "avatar": "https://pbs.twimg.com/profile_images/2110480221065396224/1mqCKuIa_normal.jpg",
+          "verified": false,
+          "followers": 3259,
+          "created_at": "2026-12-30T21:38:09.000Z",
+          "lang": "en",
+          "text": "This is mind-blowing 🤯\n\nNvidia just dropped SceneAnything. You can turn any video into 3D scene https://t.co/hKHoiyGxf5 https://t.co/IQaM2VDNLo",
+          "text_zh": "这太令人震惊了 🤯\n\nNVIDIA 刚发布 SceneAnything。你可以把任意视频变成 3D 场景。",
+          "summary_zh": "Elizaveta Zabrodskaya 用约 23 秒视频展示 SceneAnything 把视频变成 3D 场景的效果，并引用 NVIDIA AI 的发布帖。",
+          "relation_zh": "另一段演示视频补充 SceneAnything 从视频到 3D 场景的视觉效果。",
+          "metrics": {
+            "likes": 48,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 38,
+            "views": 4647
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 2494,
+              "h": 3324,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138389117100544000/vid/avc1/2160x2878/dAqv_SCMA6ui9UNi.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138389117100544000/img/39pAISoxgZ2v54PZ.jpg",
+              "duration_ms": 23061
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/Elizaveta_ai/status/2138389200072315062/video/1",
+            "https://twitter.com/NVIDIAAI/status/2138315060007030864"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2138315060007030864",
+          "article_title": null,
+          "attached_at": "2026-12-31T04:58:48.044957+00:00"
+        },
+        {
+          "id": "2138402386360340512",
+          "url": "https://x.com/HardTechBrief/status/2138402386360340512",
+          "handle": "HardTechBrief",
+          "display_name": "Hard Tech Brief",
+          "avatar": "https://pbs.twimg.com/profile_images/2134080822387126272/XRoErZWK_normal.png",
+          "verified": false,
+          "followers": 402,
+          "created_at": "2026-12-30T22:30:33.000Z",
+          "lang": "en",
+          "text": "Wow, I think NVIDIA just solved 3D reconstruction and editable robotics simulation environments from a single video 😱. SceneAnything even handles dynamic moving objects right inside the scene, tracking their motion paths and turning them into animated 3D meshes in Blender. I have never seen anything like this before. \nThis simply gives you a 3D reconstruction, a world model and editable simulation scene. This is a breakthrough in robotics. \n\nBelow is an example of a scene with dynamic objects with the raw footage as input and fully editable Blender scene as output. 😱😱\n\nThis is huge for robotics and simulation. Can you imagine feeding normal real-world videos straight into a robot training sim like this? (long $NVDA)",
+          "text_zh": "哇，我觉得 NVIDIA 刚刚用一段视频解决了 3D 重建，以及可编辑的机器人仿真环境 😱。SceneAnything 甚至能处理场景里动态移动的物体，跟踪它们的运动轨迹，并在 Blender 里把它们变成动画 3D 网格。我以前从没见过这样的东西。\n它直接给你一份 3D 重建、一个世界模型和一个可编辑的仿真场景。这是机器人领域的突破。\n\n下面是一个带动态物体的场景示例，输入是原始素材，输出是完全可编辑的 Blender 场景。😱😱\n\n这对机器人和仿真来说很大。你能想象把普通的现实世界视频直接喂进这样的机器人训练仿真吗？",
+          "summary_zh": "Hard Tech Brief 用两段视频（约 24 秒和 16 秒）介绍 SceneAnything，称它还能处理场景里移动的物体，跟踪运动轨迹并在 Blender 中做成可编辑的动画网格，并把它和机器人仿真场景联系起来。",
+          "relation_zh": "视频补充动态物体和机器人仿真这一层，说明生成结果不只是静态可编辑场景。",
+          "metrics": {
+            "likes": 2,
+            "retweets": 0,
+            "replies": 0,
+            "quotes": 1,
+            "bookmarks": 3,
+            "views": 177
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1280,
+              "h": 720,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138402095854395392/vid/avc1/1280x720/p2Dd1pXb5cOEQTwp.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138402095854395392/img/lDZuXKgIU0Egafdy.jpg",
+              "duration_ms": 24000
+            },
+            {
+              "type": "video",
+              "w": 1272,
+              "h": 720,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138402124581261312/vid/avc1/1272x720/VN4zY64u-sDUMjRl.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138402124581261312/img/irHhRzyFTB84QFVV.jpg",
+              "duration_ms": 16320
+            }
+          ],
+          "media_types": [
+            "video",
+            "video"
+          ],
+          "links": [
+            "https://x.com/HardTechBrief/status/2138402386360340512/video/1",
+            "https://x.com/HardTechBrief/status/2138402386360340512/video/2",
+            "https://twitter.com/NVIDIAAI/status/2138315060007030864"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2138315060007030864",
+          "article_title": null,
+          "attached_at": "2026-12-31T04:58:48.044957+00:00"
+        }
+      ]
     },
     {
       "id": "2138305950477881835",
@@ -288,7 +578,144 @@
       "note_tweet": {
         "text": "Holy sh*t Anthropic reportedly cut off SpaceX and Tesla from accessing its AI models last month.\n\nAccording to the NYT, SpaceX secretly used Claude to train Grok for over a year, repeatedly finding ways around Anthropic’s restrictions.\n\nSo Anthropic even cut off SpaceX although Anthropic is leasing their colossus for their Claude models. What a turnaround of events."
       },
-      "x_long": true
+      "x_long": true,
+      "attached_posts": [
+        {
+          "id": "2138330106150146523",
+          "url": "https://x.com/FlowOpsDaily/status/2138330106150146523",
+          "handle": "FlowOpsDaily",
+          "display_name": "FlowOps Daily",
+          "avatar": "https://pbs.twimg.com/profile_images/2085522777931718656/k2f6_BEj_normal.jpg",
+          "verified": false,
+          "followers": 4784,
+          "created_at": "2026-12-30T17:43:20.000Z",
+          "lang": "zh",
+          "text": "笑死我了！马斯克Claude账号封号了？秘密抄anthropic代码训Grok，特斯拉连带断网\n\n2026年12月30日，《纽约时报》甩出一篇震撼硅谷的独家调查：马斯克旗下 SpaceX 的工程师团队，在长达一年多时间里，一直秘密动用竞争对手 Anthropic 的 Claude 模型来训练自家大模型 Grok。\n\n业内把拿顶尖模型输出结果喂给自家模型的做法，称为模型蒸馏。报道披露，SpaceX 动用了数百名数据标注与模型训练人员，反复对比 Grok 与 Claude 的回答，专门抓取 Claude 在编程任务中的逐步推理示例。\n\n按照内部原计划，其中一个大型项目试图一口气收集 100 万条 Claude 编程样本，换算下来高达 5000 亿 Token，最终在收集到大约 10 万条时被迫停手。\n\n期间每当 Anthropic 察觉并封堵权限，部分人员还会换用个人账号，或借道 Cursor、Blackbox AI 等第三方编程工具继续绕封，猫鼠游戏整整持续了一年多。\n\n2026年11月，Anthropic 高层摸清整条流水线后直接向 SpaceX 管理层摊牌。\n\n紧接着，SpaceX 与特斯拉工程师同时收到内部急电，Anthropic 模型权限立即停用，日常高度依赖 Claude 写代码的特斯拉研发团队也无辜遭遇集体断网。\n\n几天后，特斯拉与未涉事团队陆续恢复访问，但直接参与 Grok 训练的 SpaceX 员工被永久切断权限、相关项目彻底关停，Anthropic 还强硬拿下了对 SpaceX 模型使用的合规审计权。\n\n这桩风波背后藏着耐人寻味的双重讽刺：一方面，Grok 自己的服务条款同样明文禁止客户拿输出去训练竞品；另一方面，Anthropic 同时又是 SpaceX 算力基础设施的超级大客户，签着数十亿美元规模的算力租赁大单。\n\n截至 2026年12月30日，Anthropic、SpaceX 与特斯拉三方均未公开回应。当全球最顶级的 AI 实验室一边在机房里做大生意、一边在模型上互设防线甚至暗中抄作业，这场竞赛拼的早已不只是谁显卡更多，而是谁先焊死下一代技术护城河。",
+          "text_zh": "笑死我了！马斯克Claude账号封号了？秘密抄anthropic代码训Grok，特斯拉连带断网\n\n2026年12月30日，《纽约时报》甩出一篇震撼硅谷的独家调查：马斯克旗下 SpaceX 的工程师团队，在长达一年多时间里，一直秘密动用竞争对手 Anthropic 的 Claude 模型来训练自家大模型 Grok。\n\n业内把拿顶尖模型输出结果喂给自家模型的做法，称为模型蒸馏。报道披露，SpaceX 动用了数百名数据标注与模型训练人员，反复对比 Grok 与 Claude 的回答，专门抓取 Claude 在编程任务中的逐步推理示例。\n\n按照内部原计划，其中一个大型项目试图一口气收集 100 万条 Claude 编程样本，换算下来高达 5000 亿 Token，最终在收集到大约 10 万条时被迫停手。\n\n期间每当 Anthropic 察觉并封堵权限，部分人员还会换用个人账号，或借道 Cursor、Blackbox AI 等第三方编程工具继续绕封，猫鼠游戏整整持续了一年多。\n\n2026年11月，Anthropic 高层摸清整条流水线后直接向 SpaceX 管理层摊牌。\n\n紧接着，SpaceX 与特斯拉工程师同时收到内部急电，Anthropic 模型权限立即停用，日常高度依赖 Claude 写代码的特斯拉研发团队也无辜遭遇集体断网。\n\n几天后，特斯拉与未涉事团队陆续恢复访问，但直接参与 Grok 训练的 SpaceX 员工被永久切断权限、相关项目彻底关停，Anthropic 还强硬拿下了对 SpaceX 模型使用的合规审计权。\n\n这桩风波背后藏着耐人寻味的双重讽刺：一方面，Grok 自己的服务条款同样明文禁止客户拿输出去训练竞品；另一方面，Anthropic 同时又是 SpaceX 算力基础设施的超级大客户，签着数十亿美元规模的算力租赁大单。\n\n截至 2026年12月30日，Anthropic、SpaceX 与特斯拉三方均未公开回应。当全球最顶级的 AI 实验室一边在机房里做大生意、一边在模型上互设防线甚至暗中抄作业，这场竞赛拼的早已不只是谁显卡更多，而是谁先焊死下一代技术护城河。",
+          "summary_zh": "FlowOps Daily 用约 148 秒中文视频梳理纽约时报的报道：SpaceX 工程师一年多来用 Claude 输出蒸馏训练 Grok，编码项目原计划收集 100 万条样本、停手时约 10 万条；2026 年 11 月 SpaceX 与特斯拉的 Claude 权限被停，特斯拉随后恢复，涉事 SpaceX 员工被永久切断。",
+          "relation_zh": "中文视频补充蒸馏规模、绕过封禁的方式和断供后的权限处理，对应原帖转述的纽约时报报道。",
+          "metrics": {
+            "likes": 24,
+            "retweets": 0,
+            "replies": 4,
+            "quotes": 0,
+            "bookmarks": 15,
+            "views": 5280
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1440,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138329776008151040/vid/avc1/1440x1080/Sf0FGCZ6K2ntyC0i.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138329776008151040/img/qMU6cbtmHx9rAivI.jpg",
+              "duration_ms": 148033
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/FlowOpsDaily/status/2138330106150146523/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-31T04:58:48.044957+00:00"
+        },
+        {
+          "id": "2138421161147158640",
+          "url": "https://x.com/dd6267368/status/2138421161147158640",
+          "handle": "dd6267368",
+          "display_name": "怪兽8号888-努力版",
+          "avatar": "https://pbs.twimg.com/profile_images/2113860340408864768/5eqeSqWi_normal.jpg",
+          "verified": false,
+          "followers": 6416,
+          "created_at": "2026-12-30T23:45:09.000Z",
+          "lang": "zh",
+          "text": "兄弟们，这瓜有点大。《纽约时报》12月30日报道，援引十余名现任和前任员工的话说，SpaceX工程师一年多来一直在用Anthropic的模型蒸馏训练自家Grok，一个编码项目原计划收集100万条步进示例，被叫停时已经攒了至少10万条。注意这是报道指控，SpaceX和特斯拉没有回应纽时。\n\n更戏剧的是后续：报道称2026年11月Anthropic高层投诉后，SpaceX和特斯拉员工的访问权限被立即禁用，特斯拉几天后恢复，训Grok的那批SpaceX工程师被永久切断，Anthropic还拿到了审计权。马斯克12月30日在X上回怼，说是他因为数据归属争议主动短暂切断、几天就恢复了，还说Grok用了约130万亿token训练，Anthropic那点示例量小到无关紧要。\n\n一边是SpaceX给Anthropic的算力协议最高能到1205亿美元、一路排到2029年，一边是偷训指控和互相切权限。12月30日SpaceX股价跌约2.2%，Anthropic涨约2%。你们觉得这事最后是和解收场，还是会打成一场大官司？",
+          "text_zh": "兄弟们，这瓜有点大。《纽约时报》12月30日报道，援引十余名现任和前任员工的话说，SpaceX工程师一年多来一直在用Anthropic的模型蒸馏训练自家Grok，一个编码项目原计划收集100万条步进示例，被叫停时已经攒了至少10万条。注意这是报道指控，SpaceX和特斯拉没有回应纽时。\n\n更戏剧的是后续：报道称2026年11月Anthropic高层投诉后，SpaceX和特斯拉员工的访问权限被立即禁用，特斯拉几天后恢复，训Grok的那批SpaceX工程师被永久切断，Anthropic还拿到了审计权。马斯克12月30日在X上回怼，说是他因为数据归属争议主动短暂切断、几天就恢复了，还说Grok用了约130万亿token训练，Anthropic那点示例量小到无关紧要。\n\n一边是SpaceX给Anthropic的算力协议最高能到1205亿美元、一路排到2029年，一边是偷训指控和互相切权限。12月30日SpaceX股价跌约2.2%，Anthropic涨约2%。你们觉得这事最后是和解收场，还是会打成一场大官司？",
+          "summary_zh": "怪兽8号用约 56 秒中文视频复述报道指控，并补上马斯克当天的回应：他说是自己因数据归属争议主动短暂切断、几天后恢复，并称 Grok 约用 130 万亿 token 训练，Anthropic 那部分示例量很小。视频还提到 12 月 30 日 SpaceX 股价约跌 2.2%、Anthropic 约涨 2%。",
+          "relation_zh": "中文视频把报道指控和马斯克的反驳放在一起，补充原帖发布后的回应与股价反应。",
+          "metrics": {
+            "likes": 1,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 293
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1280,
+              "h": 720,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138420468940156928/vid/avc1/1280x720/0pluZfdSVjk7hmW9.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138420468940156928/img/d47TUVJJWyb48lRY.jpg",
+              "duration_ms": 55794
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/dd6267368/status/2138421161147158640/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-31T04:58:48.044957+00:00"
+        },
+        {
+          "id": "2138307830717280270",
+          "url": "https://x.com/lordyonx/status/2138307830717280270",
+          "handle": "lordyonx",
+          "display_name": "Lordy ONX 🍀",
+          "avatar": "https://pbs.twimg.com/profile_images/2028420052836614144/3pSIS8Pl_normal.jpg",
+          "verified": false,
+          "followers": 1225,
+          "created_at": "2026-12-30T16:14:49.000Z",
+          "lang": "en",
+          "text": "🚨Do you understand what just happened?\n\nSpaceX engineers have been secretly using Anthropic Claude's models for over a year to improve their chatbot Grok.\n\nThey compared Grok's answers with Claude's and sometimes directly loaded Anthropic's answers into Grok's training.\n\nThis is called distillation and Anthropic rules prohibit it.\n\nWhen Anthropic blocked access, engineers found workarounds.\n\nLast month, SpaceX and Tesla temporarily cut off access to Claude.\n\nTesla was returned, but the SpaceX engineers who trained Grok were not.\n\nPreviously, Musk said that OpenAI models were also partially used in a similar way.\n\nAt the same time, Anthropic leases huge computing power from SpaceX and expects to pay about $3 billion per month.\n\n❓What lies ahead for the company now?\n\nSpaceX Risk of legal claims from Anthropic for violation of terms of use.\nTension in relations with one of the largest capacity rental clients. This could hit SpaceX's compute revenue.\n\nAnthropic is heavily dependent on SpaceX for computing power. Conflict can complicate a big deal.\nBoth companies rely heavily on each other in the AI ​​race: one for technology, the other for power.",
+          "text_zh": "🚨你明白刚刚发生了什么吗？\n\n据报道，SpaceX 工程师一年多来一直在秘密使用 Anthropic 的 Claude 模型，来改进自家聊天机器人 Grok。\n\n他们把 Grok 的回答和 Claude 的回答作对比，有时还直接把 Anthropic 的回答放进 Grok 的训练。\n\n这种做法叫蒸馏，Anthropic 的规则禁止这样做。\n\nAnthropic 封锁访问后，工程师找到了绕过的办法。\n\n上个月，SpaceX 和特斯拉曾暂时切断对 Claude 的访问。\n\n特斯拉后来恢复了，但训练 Grok 的那些 SpaceX 工程师没有恢复。\n\n此前马斯克说过，OpenAI 的模型也曾以类似方式被部分使用。\n\n与此同时，Anthropic 向 SpaceX 租用大量算力，预计每月支付约 30 亿美元。\n\n❓这家公司接下来会怎样？\n\nSpaceX 可能面临 Anthropic 因违反使用条款而提出的法律主张。\n与最大的算力租赁客户之一关系紧张，可能冲击 SpaceX 的算力收入。\n\nAnthropic 在算力上高度依赖 SpaceX，冲突可能让一笔大交易变得复杂。\n两家公司在 AI 竞赛中彼此高度依赖：一方靠技术，另一方靠算力。",
+          "summary_zh": "Lordy ONX 用约 9 秒视频说明：报道称 SpaceX 工程师一年多来对比 Grok 与 Claude 的回答，有时直接把 Claude 的回答放进 Grok 训练；Anthropic 封禁后有人绕过限制。视频还提到特斯拉权限后来恢复，而训练 Grok 的 SpaceX 工程师没有恢复，并指出 Anthropic 同时向 SpaceX 租用大量算力。",
+          "relation_zh": "短视频概括蒸馏做法、权限恢复差异，以及双方在算力租赁上的相互依赖。",
+          "metrics": {
+            "likes": 11,
+            "retweets": 0,
+            "replies": 2,
+            "quotes": 1,
+            "bookmarks": 4,
+            "views": 3119
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1280,
+              "h": 720,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138307769958608896/vid/avc1/1280x720/BCofRF5xddxqIxkn.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138307769958608896/img/u0cp22LrtOLOvbdZ.jpg",
+              "duration_ms": 9427
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/lordyonx/status/2138307830717280270/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2026-12-31T04:58:48.044957+00:00"
+        }
+      ]
     },
     {
       "id": "2138406322781487180",
