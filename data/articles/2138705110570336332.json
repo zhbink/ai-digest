@@ -1,0 +1,11 @@
+{
+  "id": "2138705110570336332",
+  "post_id": "2138705110570336332",
+  "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content · Issue #71902 · openai/codex · GitHub",
+  "source": "https://github.com/openai/codex/issues/71902",
+  "html": "<h1>Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content · Issue #71902 · openai/codex · GitHub</h1><p>I was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled. I came across the November independent Codex audit, which identified a Git diff analytics event, and wanted to verif...</p>",
+  "markdown": "# Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content · Issue #71902 · openai/codex · GitHub\n\nI was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled. I came across the November independent Codex audit, which identified a Git diff analytics event, and wanted to verif...\n",
+  "images": [],
+  "kind": "repo",
+  "fetched_at": "2027-01-01T00:41:08.092630+00:00"
+}

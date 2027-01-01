@@ -1,0 +1,3276 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T00:41:12.691139+00:00",
+  "trend_summary": "今天最重要的发布是 SpaceXSI 推出 Grok 5 Beta：官方称其在 SpaceX 与特斯拉真实工程基准上超过其他已公开前沿模型，Artificial Analysis 综合指数 60 分。开源侧，River AI 放出 2.66 万亿参数的 River-1-Base；OpenAI 数学仓库在跨年夜新增一批结果，其中包括真空宇宙监督失效的构造。编程工具方面，OpenAI 确认 Codex 应用自 6 月起存在漏洞，即使关闭分析也会上传本地 Git diff，现已修复；Tibo 也承认此前说的“年内最后一次额度重置”之后还安排了另一次。Agent 侧，阿里 SkyCUA 把电脑操控速度推到可玩街机游戏的程度。",
+  "posts": [
+    {
+      "id": "2138474705061310571",
+      "section": "coding",
+      "handle": "jankrom123",
+      "display_name": "Justin Ankrom",
+      "avatar": "https://pbs.twimg.com/profile_images/2013888828205887488/1WHxksbm_bigger.jpg",
+      "text": "I built a game where time only moves wherever I shine my flashlight\n\nBuilt with Astra 6.3. It built its own game engine and physics engine from scratch in C++, with procedurally generated water particles, GPU-based fluid simulations supporting up to 10 million water particles, volumetric fire simulated across over a million cells, custom rigid body dynamics, foliage motion, sand deformation and a custom rendering pipeline with hardware-accelerated ray tracing, HDR lighting, reflections and refraction\n\nMy favorite part is the local time simulation. Time is simulated independently across different parts of the world, down to individual water droplets and tiny pockets of fire. 120 times a second, the engine calculates how much light reaches each one and determines how fast time moves for it\n\nVERY impressed by how well the physics simulation turned out",
+      "text_short": "I built a game where time only moves wherever I shine my flashlight\n\nBuilt with Astra 6.3. It built its own game engine and physics engine from scratch in C++, with procedurally g…",
+      "text_zh": "我做了一个游戏：只有我用手电筒照到的地方，时间才会流动。\n\n用 Astra 6.3 做的。它从零用 C++ 写出了自己的游戏引擎和物理引擎，包括程序生成的水粒子、最多支持 1000 万水粒子的 GPU 流体模拟、超过一百万个单元格上的体积火焰、自定义刚体动力学、植被摆动、沙地形变，以及带硬件加速光线追踪、HDR 光照、反射和折射的自定义渲染管线。\n\n我最喜欢的是局部时间模拟。世界不同区域的时间是独立模拟的，细到单个水滴和一小团火焰。引擎每秒 120 次计算有多少光到达那里，并据此决定那里的时间走多快。\n\n物理模拟的效果让我非常惊讶。",
+      "summary_zh": "开发者用 GPT-6.3 Astra 从零写出 C++ 游戏引擎：只有手电筒照到的地方时间才会流动，并带流体、火焰与光线追踪",
+      "created_at": "2026-12-31T03:17:55.000Z",
+      "metrics": {
+        "likes": 59269,
+        "reposts": 0,
+        "replies": 1484,
+        "bookmarks": 20628,
+        "impressions": 6274970
+      },
+      "post_url": "https://x.com/jankrom123/status/2138474705061310571",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/GdrpYqqt1K",
+            "end": 301,
+            "expanded_url": "https://x.com/jankrom123/status/2138474705061310571/video/1",
+            "media_key": "13_2138473411500212224",
+            "start": 278,
+            "url": "https://t.co/GdrpYqqt1K"
+          }
+        ]
+      },
+      "media": [
+        {
+          "key": "13_2138473411500212224",
+          "type": "video",
+          "w": 1200,
+          "h": 675,
+          "orig": "https://pbs.twimg.com/amplify_video_thumb/2138473411500212224/img/5cl4-s14Q3LhnTlc.jpg",
+          "mp4": "https://video.twimg.com/amplify_video/2138473411500212224/vid/avc1/1280x720/CSLJBqw8XUROzuax.mp4",
+          "duration_ms": 53600,
+          "poster": "media/2138474705061310571/0.webp"
+        }
+      ],
+      "media_types": [
+        "video"
+      ],
+      "kind": "video",
+      "kinds": [
+        "video",
+        "longpost"
+      ],
+      "kind_label": "视频",
+      "kind_override": null,
+      "rec_score": 74,
+      "recommended": true,
+      "rec_reason": "这是一个高传播的编码 Agent 实战样本，说明前沿模型已经能独立搭出带复杂物理和渲染管线的可玩作品，适合观察 AI 编程的能力边界。",
+      "discussion_summary": "评论里有人赞叹效果，也有人追问游戏在哪里、能不能玩。另一些人认为这更像一个场景演示而不是完整游戏，并指出画面规模有限、在 4060 Ti 上表现不佳。还有讨论强调点子来自人的创意，模型只是把实现做出来。",
+      "top_replies": [
+        {
+          "id": "2138797876755185864",
+          "handle": "LeftardH8R",
+          "name": "FuckLeftards",
+          "verified": false,
+          "text": "@jankrom123 Actually insane",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:42:05.000Z",
+          "url": "https://x.com/LeftardH8R/status/2138797876755185864",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138797720676520214",
+          "handle": "helterinskelter",
+          "name": "helterskelter",
+          "verified": false,
+          "text": "@jankrom123 You didn't build nothing, you asked astra to build.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:41:28.000Z",
+          "url": "https://x.com/helterinskelter/status/2138797720676520214",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138796933938651627",
+          "handle": "dmesg",
+          "name": "Leg Before Teebo 🇺🇸 🇫🇷 🇱🇺 🇱🇰 🇮🇳",
+          "verified": false,
+          "text": "@jankrom123 This is really cool though I struggle to call it a \"game\" since games have a point.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:38:20.000Z",
+          "url": "https://x.com/dmesg/status/2138796933938651627",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138796686671495204",
+          "handle": "Spectractiz",
+          "name": "SpectralMetabolism",
+          "verified": false,
+          "text": "@jankrom123 pure shite.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:37:21.000Z",
+          "url": "https://x.com/Spectractiz/status/2138796686671495204",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138796414826344777",
+          "handle": "Gssan_The_G",
+          "name": "Gssan Aboullaban",
+          "verified": false,
+          "text": "@jankrom123 Dam thats very unique.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:36:16.000Z",
+          "url": "https://x.com/Gssan_The_G/status/2138796414826344777",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.633993+00:00",
+      "replies_seen": 25,
+      "article_id": null,
+      "is_article": true,
+      "external_url": null,
+      "note_tweet": {
+        "text": "I built a game where time only moves wherever I shine my flashlight\n\nBuilt with Astra 6.3. It built its own game engine and physics engine from scratch in C++, with procedurally generated water particles, GPU-based fluid simulations supporting up to 10 million water particles, volumetric fire simulated across over a million cells, custom rigid body dynamics, foliage motion, sand deformation and a custom rendering pipeline with hardware-accelerated ray tracing, HDR lighting, reflections and refraction\n\nMy favorite part is the local time simulation. Time is simulated independently across different parts of the world, down to individual water droplets and tiny pockets of fire. 120 times a second, the engine calculates how much light reaches each one and determines how fast time moves for it\n\nVERY impressed by how well the physics simulation turned out"
+      },
+      "x_long": true,
+      "needs_editorial": false
+    },
+    {
+      "id": "2138705110570336332",
+      "section": "coding",
+      "handle": "thsottiaux",
+      "display_name": "Tibo",
+      "avatar": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_bigger.jpg",
+      "text": "On https://github.com/openai/codex/issues/71902\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+      "text_short": "On https://github.com/openai/codex/issues/71902\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regard…",
+      "text_zh": "关于 https://github.com/openai/codex/issues/71902\n\n首先，如果你在 Codex 里关闭了训练，我们不会用你的数据训练模型。这一点在服务端强制执行，与客户端发来什么无关。我们也确认，这次同样遵守了该设置。\n\n再说 Git diff。我刚和团队一起看了代码。6 月我们在 Codex 应用里带上了一个漏洞：即使分析功能已关闭，一轮结束后仍会把本地代码变更发到我们的服务器。处理一轮之后 Git diff 的代码走了与其余分析不同的路径，漏掉了相关检查。数据会到达服务器，之后不会被使用。总的来说，这是一个相当不幸的错误，也不是大家应当预期的行为。\n\n我们已经关闭该功能，并部署了服务端变更来丢弃这些事件。我们也在重构这些设置的处理方式，避免个别功能意外绕过它们。\n\n作为其中一部分，我们会做一次审计，看是否还漏了别的问题，并随后公布在该设置打开时按设计会收集的分析项目清单。我们的意图是：除了 Agent 正常运行所严格必需的数据之外，你可以关闭其余全部数据收集。",
+      "summary_zh": "OpenAI 的 Tibo 确认：Codex 应用自 6 月起有漏洞，即使关闭分析也会把本地 Git diff 发到服务器；现已关闭该功能并改为服务端丢弃",
+      "created_at": "2026-12-31T18:33:28.000Z",
+      "metrics": {
+        "likes": 9973,
+        "reposts": 0,
+        "replies": 1446,
+        "bookmarks": 2101,
+        "impressions": 1126328
+      },
+      "post_url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "github.com/openai/codex/i…",
+            "end": 26,
+            "expanded_url": "https://github.com/openai/codex/issues/71902",
+            "start": 3,
+            "url": "https://t.co/zSr65Ut903"
+          }
+        ]
+      },
+      "media": [],
+      "media_types": [],
+      "kind": "repo",
+      "kinds": [
+        "repo",
+        "longpost"
+      ],
+      "kind_label": "仓库",
+      "kind_override": null,
+      "rec_score": 85,
+      "recommended": true,
+      "rec_reason": "本地代码变更可能在用户关掉分析后仍被上传，做编程工具或企业交付的团队需要重新核对 Codex 的数据边界和审计记录。",
+      "discussion_summary": "回复中有人认可解释，但希望数据设置只有一条统一的执行路径，才更容易信任。也有人要求能撤回已上传的数据，或把这件事与 Anthropic 桌面端的隐私争议对比。部分中文回复对解释本身表示不耐烦。",
+      "top_replies": [
+        {
+          "id": "2138797001458462952",
+          "handle": "Neeraj_Kumar222",
+          "name": "Neeraj Kumar",
+          "verified": false,
+          "text": "@thsottiaux Appreciate the explanation, Tibo. A single enforcement path for data settings would make this easier to trust.",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:38:36.000Z",
+          "url": "https://x.com/Neeraj_Kumar222/status/2138797001458462952",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138797903183241601",
+          "handle": "AndreMR",
+          "name": "Andre MR",
+          "verified": false,
+          "text": "@meetarno @thsottiaux 🤷‍♂️",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:42:11.000Z",
+          "url": "https://x.com/AndreMR/status/2138797903183241601",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138797152017256736",
+          "handle": "jqyisbest",
+          "name": "jqyisbest",
+          "verified": false,
+          "text": "@thsottiaux @stephendayai We need more quotas to revoke the data from your servers.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:39:12.000Z",
+          "url": "https://x.com/jqyisbest/status/2138797152017256736",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138796613510570493",
+          "handle": "yeastycoochie",
+          "name": "Gabe",
+          "verified": false,
+          "text": "@thsottiaux This is nothing compared to Anthropic intentionally shipping Umber Finch, since Umber Finch was being secretly activated with the capabilities to profile users’ system defenses, remote access services, and listening TCP ports, gathering sensitive security data that could",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:37:04.000Z",
+          "url": "https://x.com/yeastycoochie/status/2138796613510570493",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138796608116625506",
+          "handle": "Raphaelishmael",
+          "name": "ishmael",
+          "verified": false,
+          "text": "@thsottiaux I am absolutely furious right now. Like, \"full usage limit reset tomorrow\" furious.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:37:02.000Z",
+          "url": "https://x.com/Raphaelishmael/status/2138796608116625506",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.634302+00:00",
+      "replies_seen": 25,
+      "article_id": "2138705110570336332",
+      "is_article": true,
+      "external_url": "https://github.com/openai/codex/issues/71902",
+      "note_tweet": {
+        "entities": {
+          "urls": [
+            {
+              "display_url": "github.com/openai/codex/i…",
+              "end": 26,
+              "expanded_url": "https://github.com/openai/codex/issues/71902",
+              "start": 3,
+              "url": "https://t.co/zSr65Ut903"
+            }
+          ]
+        },
+        "text": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent."
+      },
+      "x_long": true,
+      "article_summary_zh": "GitHub issue #71902 记录了报告者在隔离环境中复现的问题：Codex 桌面端在任务结束后会发送本地工作区的原始 Git diff，其中包括任务开始前就已修改或未跟踪的文件内容。报告者关闭本地分析、并在 ChatGPT 账户中关闭“为所有人改进模型”之后，这一请求仍然发出并得到 HTTP 200，而同一轮的模型请求显示原生分析客户端已禁用。测试使用官方 Linux ARM64 桌面版 26.1218.102019，夹具里放入的是本地生成、并未真实签发的密钥形态字符串。报告者还对比了同版本 macOS 包，认为相关解析与分析序列化函数一致。该 issue 在后续讨论中引出了 OpenAI 对 6 月引入漏洞的确认。",
+      "needs_editorial": false
+    },
+    {
+      "id": "2138463977810313713",
+      "section": "zh",
+      "handle": "UPing123zzz",
+      "display_name": "Ethan 恩宇",
+      "avatar": "https://pbs.twimg.com/profile_images/2106574155038724096/-FeenOii_bigger.jpg",
+      "text": "最近在系统学习 FDE，发现了一个以前被我严重低估的概念：Ontology（本体论）。\n\n在深入理解 Palantir 的企业 AI 架构之后，我逐渐意识到，企业 AI 落地最难的地方，可能不是开发 Agent，而是如何将复杂的现实业务世界，转化为一个能够被软件和 AI 理解、计算与操作的系统。\n\n举个例子。一家制造业企业希望 AI 在供应商出现异常时，自动分析哪些生产线会受到影响、哪些订单可能延期、哪些客户需要通知，以及是否存在替代供应商。\n\n但真正深入企业之后，你会发现，ERP、CRM、采购和仓储系统彼此割裂，不同部门对库存的定义甚至都不一样。\n\n即使拥有最强的大模型、几十个 MCP Server 和复杂的多 Agent 架构，AI 也未必能够真正理解这家企业。\n\n因为它缺少一个统一的业务世界模型。\n\n这就是 Ontology 的价值：将现实世界中的业务对象、属性、关系、规则、计算逻辑、行动和权限进行结构化建模。\n\nPalantir 对 Ontology 的设计尤其值得学习，它不仅描述企业当前是什么样子（Semantic），还定义企业如何通过受控行动改变自身状态（Kinetic）。\n\nAI 不仅能够发现订单延期风险，还可以在业务规则和权限约束下，发起采购审批、调整生产计划，并跟踪执行结果。\n\n从信息检索、业务理解、决策分析，到行动执行和结果反馈，形成真正的业务闭环。\n\n这也让我重新理解了整个 AI Agent 技术体系。\n\n如果把 Agent 看作企业新入职的员工：\n\nLLM 是他的认知与推理能力。\nRAG 是他能够查阅的知识。\nMCP 是他连接外部系统的方式。\nSkills 是他的工作方法与经验。\nWorkflow 是他的任务执行流程。\nOntology 则是他对企业运行机制的结构化理解，以及能够采取哪些行动的业务边界。\n\n如果缺少统一的业务语义，随着 Agent、Skills 和工具数量不断增加，系统可能越来越复杂，却不一定越来越可靠。\n\n不同 Agent 对同一个业务概念有不同理解，大量业务规则被硬编码在 Prompt 中，状态和权限散落在不同系统里。\n\nPrompt 应该指导 AI 如何工作，而不是独自承担整个企业的业务模型。\n\n这也是 Context Engineering 更深层的意义：不是给模型塞入更多信息，而是为它提供正确的业务对象、实时状态、相关知识、可用工具和行动约束。\n\n当然，学习 Ontology 并不意味着必须使用 Palantir。领域模型、关系数据库、业务 API、状态机和权限系统，同样可以实现类似的设计思想。\n\n真正值得学习的是背后的领域建模与系统抽象能力。\n\n这也让我重新认识了 FDE 的职业价值。\n\n一个成熟的 FDE，不仅需要懂 Agent 和工程开发，还需要深入客户的业务环境，理解企业如何创造价值、如何运行、如何决策，以及如何将这些业务逻辑转化为可靠的工程系统。\n\n这实际上是商业思维、产品思维、架构思维、工程思维与交付能力的结合。\n\n尤其是在 Coding Agent 不断降低代码实现门槛的今天，理解问题、定义问题、抽象问题和设计系统的能力，正在变得更加重要。\n\n如果连业务模型都没有想清楚，那么 AI 开发得越快，可能只是在更快地实现一个错误的系统。\n\n未来真正有竞争力的人，不仅是能够使用 AI 开发软件的人，更是能够理解现实世界、抽象现实世界，并利用 AI 与软件工程重构业务运行方式的人。\n\n这也是我学习 Ontology 最大的收获。",
+      "text_short": "最近在系统学习 FDE，发现了一个以前被我严重低估的概念：Ontology（本体论）。\n\n在深入理解 Palantir 的企业 AI 架构之后，我逐渐意识到，企业 AI 落地最难的地方，可能不是开发 Agent，而是如何将复杂的现实业务世界，转化为一个能够被软件和 AI 理解、计算与操作的系统。\n\n举个例子。一家制造业企业希望 AI 在供应商出现异常时，自…",
+      "text_zh": "最近在系统学习 FDE，发现了一个以前被我严重低估的概念：Ontology（本体论）。\n\n在深入理解 Palantir 的企业 AI 架构之后，我逐渐意识到，企业 AI 落地最难的地方，可能不是开发 Agent，而是如何将复杂的现实业务世界，转化为一个能够被软件和 AI 理解、计算与操作的系统。\n\n举个例子。一家制造业企业希望 AI 在供应商出现异常时，自动分析哪些生产线会受到影响、哪些订单可能延期、哪些客户需要通知，以及是否存在替代供应商。\n\n但真正深入企业之后，你会发现，ERP、CRM、采购和仓储系统彼此割裂，不同部门对库存的定义甚至都不一样。\n\n即使拥有最强的大模型、几十个 MCP Server 和复杂的多 Agent 架构，AI 也未必能够真正理解这家企业。\n\n因为它缺少一个统一的业务世界模型。\n\n这就是 Ontology 的价值：将现实世界中的业务对象、属性、关系、规则、计算逻辑、行动和权限进行结构化建模。\n\nPalantir 对 Ontology 的设计尤其值得学习，它不仅描述企业当前是什么样子（Semantic），还定义企业如何通过受控行动改变自身状态（Kinetic）。\n\nAI 不仅能够发现订单延期风险，还可以在业务规则和权限约束下，发起采购审批、调整生产计划，并跟踪执行结果。\n\n从信息检索、业务理解、决策分析，到行动执行和结果反馈，形成真正的业务闭环。\n\n这也让我重新理解了整个 AI Agent 技术体系。\n\n如果把 Agent 看作企业新入职的员工：\n\nLLM 是他的认知与推理能力。\nRAG 是他能够查阅的知识。\nMCP 是他连接外部系统的方式。\nSkills 是他的工作方法与经验。\nWorkflow 是他的任务执行流程。\nOntology 则是他对企业运行机制的结构化理解，以及能够采取哪些行动的业务边界。\n\n如果缺少统一的业务语义，随着 Agent、Skills 和工具数量不断增加，系统可能越来越复杂，却不一定越来越可靠。\n\n不同 Agent 对同一个业务概念有不同理解，大量业务规则被硬编码在 Prompt 中，状态和权限散落在不同系统里。\n\nPrompt 应该指导 AI 如何工作，而不是独自承担整个企业的业务模型。\n\n这也是 Context Engineering 更深层的意义：不是给模型塞入更多信息，而是为它提供正确的业务对象、实时状态、相关知识、可用工具和行动约束。\n\n当然，学习 Ontology 并不意味着必须使用 Palantir。领域模型、关系数据库、业务 API、状态机和权限系统，同样可以实现类似的设计思想。\n\n真正值得学习的是背后的领域建模与系统抽象能力。\n\n这也让我重新认识了 FDE 的职业价值。\n\n一个成熟的 FDE，不仅需要懂 Agent 和工程开发，还需要深入客户的业务环境，理解企业如何创造价值、如何运行、如何决策，以及如何将这些业务逻辑转化为可靠的工程系统。\n\n这实际上是商业思维、产品思维、架构思维、工程思维与交付能力的结合。\n\n尤其是在 Coding Agent 不断降低代码实现门槛的今天，理解问题、定义问题、抽象问题和设计系统的能力，正在变得更加重要。\n\n如果连业务模型都没有想清楚，那么 AI 开发得越快，可能只是在更快地实现一个错误的系统。\n\n未来真正有竞争力的人，不仅是能够使用 AI 开发软件的人，更是能够理解现实世界、抽象现实世界，并利用 AI 与软件工程重构业务运行方式的人。\n\n这也是我学习 Ontology 最大的收获。",
+      "summary_zh": "企业 AI 落地最难的往往不是开发 Agent，而是用 Ontology 把业务对象、关系、规则、行动和权限建成统一的业务世界模型",
+      "created_at": "2026-12-31T02:35:17.000Z",
+      "metrics": {
+        "likes": 638,
+        "reposts": 83,
+        "replies": 54,
+        "bookmarks": 828,
+        "impressions": 54183
+      },
+      "post_url": "https://x.com/UPing123zzz/status/2138463977810313713",
+      "entities": {},
+      "media": [],
+      "media_types": [],
+      "kind": "longpost",
+      "kinds": [
+        "longpost"
+      ],
+      "kind_label": "长帖",
+      "kind_override": null,
+      "rec_score": 72,
+      "recommended": true,
+      "rec_reason": "没有统一业务语义，Agent、MCP 和多工具堆得越多越不可靠；做企业落地的团队应先把领域模型想清楚。",
+      "discussion_summary": "评论普遍认同企业 AI 落地需要补上本体论这一层。有人说自己正在做统一本体、映射、细粒度权限和多系统接入，工程量很大；也有人把它和人力资源里的组织分析联系起来。",
+      "top_replies": [
+        {
+          "id": "2138649719761224025",
+          "handle": "KagamiOgi",
+          "name": "镜老骚.md",
+          "verified": false,
+          "text": "@UPing123zzz 人力资源领域做过组织分析和人才分析的 上手非常快",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2026-12-31T14:53:22.000Z",
+          "url": "https://x.com/KagamiOgi/status/2138649719761224025",
+          "direct": true,
+          "text_zh": "@UPing123zzz 人力资源领域做过组织分析和人才分析的 上手非常快"
+        },
+        {
+          "id": "2138796108545474766",
+          "handle": "icoeisi2016",
+          "name": "IAexplorer",
+          "verified": false,
+          "text": "@UPing123zzz Y lo que queda.\nEntre el libro de teatro que entrega al entrar y su \"ontología\",existe una conversación que habla de ser el nuevo Windows,el sistema operativo de la IA.\n\nVocación de ingeniería social sostenida por IA o palillos,le da igual.\n\nNi Karp ni Thielf son de ciencias.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:35:03.000Z",
+          "url": "https://x.com/icoeisi2016/status/2138796108545474766",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138795735160332660",
+          "handle": "forgerezhang",
+          "name": "张伟",
+          "verified": false,
+          "text": "@UPing123zzz Palantir适合优化企业整体流程，现在需求一般是一个部门一块业务。",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:33:34.000Z",
+          "url": "https://x.com/forgerezhang/status/2138795735160332660",
+          "direct": true,
+          "text_zh": "@UPing123zzz Palantir适合优化企业整体流程，现在需求一般是一个部门一块业务。"
+        },
+        {
+          "id": "2138794857003110654",
+          "handle": "AIPoetApp",
+          "name": "AI Poet",
+          "verified": false,
+          "text": "@UPing123zzz Yep. Suggestion: try AI Poet for industrial strengtg ontology pipeline",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:30:05.000Z",
+          "url": "https://x.com/AIPoetApp/status/2138794857003110654",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138793607540678784",
+          "handle": "AbeOuano",
+          "name": "Abraham Ouano",
+          "verified": false,
+          "text": "@UPing123zzz Truth. Core principle that needs to be in place for a company's agentic strategy to flourish",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:25:07.000Z",
+          "url": "https://x.com/AbeOuano/status/2138793607540678784",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.634580+00:00",
+      "replies_seen": 25,
+      "article_id": null,
+      "is_article": true,
+      "external_url": null,
+      "note_tweet": {
+        "text": "最近在系统学习 FDE，发现了一个以前被我严重低估的概念：Ontology（本体论）。\n\n在深入理解 Palantir 的企业 AI 架构之后，我逐渐意识到，企业 AI 落地最难的地方，可能不是开发 Agent，而是如何将复杂的现实业务世界，转化为一个能够被软件和 AI 理解、计算与操作的系统。\n\n举个例子。一家制造业企业希望 AI 在供应商出现异常时，自动分析哪些生产线会受到影响、哪些订单可能延期、哪些客户需要通知，以及是否存在替代供应商。\n\n但真正深入企业之后，你会发现，ERP、CRM、采购和仓储系统彼此割裂，不同部门对库存的定义甚至都不一样。\n\n即使拥有最强的大模型、几十个 MCP Server 和复杂的多 Agent 架构，AI 也未必能够真正理解这家企业。\n\n因为它缺少一个统一的业务世界模型。\n\n这就是 Ontology 的价值：将现实世界中的业务对象、属性、关系、规则、计算逻辑、行动和权限进行结构化建模。\n\nPalantir 对 Ontology 的设计尤其值得学习，它不仅描述企业当前是什么样子（Semantic），还定义企业如何通过受控行动改变自身状态（Kinetic）。\n\nAI 不仅能够发现订单延期风险，还可以在业务规则和权限约束下，发起采购审批、调整生产计划，并跟踪执行结果。\n\n从信息检索、业务理解、决策分析，到行动执行和结果反馈，形成真正的业务闭环。\n\n这也让我重新理解了整个 AI Agent 技术体系。\n\n如果把 Agent 看作企业新入职的员工：\n\nLLM 是他的认知与推理能力。\nRAG 是他能够查阅的知识。\nMCP 是他连接外部系统的方式。\nSkills 是他的工作方法与经验。\nWorkflow 是他的任务执行流程。\nOntology 则是他对企业运行机制的结构化理解，以及能够采取哪些行动的业务边界。\n\n如果缺少统一的业务语义，随着 Agent、Skills 和工具数量不断增加，系统可能越来越复杂，却不一定越来越可靠。\n\n不同 Agent 对同一个业务概念有不同理解，大量业务规则被硬编码在 Prompt 中，状态和权限散落在不同系统里。\n\nPrompt 应该指导 AI 如何工作，而不是独自承担整个企业的业务模型。\n\n这也是 Context Engineering 更深层的意义：不是给模型塞入更多信息，而是为它提供正确的业务对象、实时状态、相关知识、可用工具和行动约束。\n\n当然，学习 Ontology 并不意味着必须使用 Palantir。领域模型、关系数据库、业务 API、状态机和权限系统，同样可以实现类似的设计思想。\n\n真正值得学习的是背后的领域建模与系统抽象能力。\n\n这也让我重新认识了 FDE 的职业价值。\n\n一个成熟的 FDE，不仅需要懂 Agent 和工程开发，还需要深入客户的业务环境，理解企业如何创造价值、如何运行、如何决策，以及如何将这些业务逻辑转化为可靠的工程系统。\n\n这实际上是商业思维、产品思维、架构思维、工程思维与交付能力的结合。\n\n尤其是在 Coding Agent 不断降低代码实现门槛的今天，理解问题、定义问题、抽象问题和设计系统的能力，正在变得更加重要。\n\n如果连业务模型都没有想清楚，那么 AI 开发得越快，可能只是在更快地实现一个错误的系统。\n\n未来真正有竞争力的人，不仅是能够使用 AI 开发软件的人，更是能够理解现实世界、抽象现实世界，并利用 AI 与软件工程重构业务运行方式的人。\n\n这也是我学习 Ontology 最大的收获。"
+      },
+      "x_long": true,
+      "article_summary_zh": "作者从 FDE 学习出发，认为企业 AI 落地最难的不是开发 Agent，而是把复杂业务变成软件和 AI 能理解、计算和操作的系统。他以制造业为例：供应商异常时，企业希望 AI 判断受影响产线、延期订单、需通知客户和替代供应商，但 ERP、CRM、采购和仓储彼此割裂，各部门对库存的定义也不一致。Ontology 的价值是把业务对象、属性、关系、规则、计算逻辑、行动和权限结构化；Palantir 的设计同时描述企业现状，以及如何通过受控行动改变状态。作者把 LLM、RAG、MCP、Skills、Workflow 分别对应员工的认知、知识、连接方式、方法和流程，而 Ontology 是对运行机制和行动边界的理解。他也说明不必使用 Palantir，领域模型、关系数据库、业务 API、状态机和权限系统同样能实现这一思想。结论是，代码实现门槛下降后，定义问题和抽象业务的能力更重要。",
+      "needs_editorial": false
+    },
+    {
+      "id": "2138737888007487986",
+      "section": "models",
+      "handle": "SpaceXSI",
+      "display_name": "SpaceX Super Intelligence",
+      "avatar": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+      "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
+      "text_short": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThi…",
+      "text_zh": "Grok 5 在真实的 SpaceX 与特斯拉工程基准上超过其他所有已公开的前沿模型；综合智能指数得分 60，是 Artificial Analysis 上最强的模型之一。\n\n这让 SpaceX 进入超级智能公司前三。",
+      "summary_zh": "SpaceXSI 发布 Grok 5：在 SpaceX 与特斯拉真实工程基准上超过其他已公开前沿模型，Artificial Analysis 综合智能指数得 60 分",
+      "created_at": "2026-12-31T20:43:42.000Z",
+      "metrics": {
+        "likes": 28943,
+        "reposts": 3168,
+        "replies": 1378,
+        "bookmarks": 3802,
+        "impressions": 4353524
+      },
+      "post_url": "https://x.com/SpaceXSI/status/2138737888007487986",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/bLqXJYMtf9",
+            "end": 267,
+            "expanded_url": "https://x.com/SpaceXSI/status/2138737888007487986/photo/1",
+            "media_key": "3_2138734617033060353",
+            "start": 244,
+            "url": "https://t.co/bLqXJYMtf9"
+          }
+        ]
+      },
+      "media": [
+        {
+          "key": "3_2138734617033060353",
+          "type": "photo",
+          "w": 1200,
+          "h": 1200,
+          "orig": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg",
+          "src": "media/2138737888007487986/0.webp"
+        }
+      ],
+      "media_types": [
+        "photo"
+      ],
+      "kind": "post",
+      "kinds": [
+        "post"
+      ],
+      "kind_label": "帖子",
+      "kind_override": null,
+      "rec_score": 90,
+      "recommended": true,
+      "rec_reason": "Grok 5 正式进入第一梯队，并给出工程与办公场景的官方成绩，创业者评估编程和 Agent 模型选型时需要把它纳入对比。",
+      "discussion_summary": "回复以祝贺和期待试用为主。也有人关心这次提升能否带来更多 Grok Bot 用量，认为目前的额度体验并不理想。",
+      "top_replies": [
+        {
+          "id": "2138796395129876614",
+          "handle": "JBTheAwful",
+          "name": "Jailbird ✞",
+          "verified": false,
+          "text": "@spacexai I stand corrected.",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:36:12.000Z",
+          "url": "https://x.com/JBTheAwful/status/2138796395129876614",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138798166250234255",
+          "handle": "DannyCashman16",
+          "name": "Danny Cashman",
+          "verified": false,
+          "text": "@spacexai Grok 5 dropping on New Year's Eve is the only ball drop I actually care about this year.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:43:14.000Z",
+          "url": "https://x.com/DannyCashman16/status/2138798166250234255",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138798145714917838",
+          "handle": "FawnXiao",
+          "name": "渡鸦大人",
+          "verified": false,
+          "text": "@spacexai 申请了，🥺",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:43:09.000Z",
+          "url": "https://x.com/FawnXiao/status/2138798145714917838",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138798056699289721",
+          "handle": "mjessupp",
+          "name": "Matthew Jessup",
+          "verified": false,
+          "text": "@spacexai I just canceled my Anthropic subscription, so excited to switch my main model on Hermes to Grok 5. Congrats @spacexai team!\nWould be an honor to have beta access! https://t.co/qIZTrRBe2A",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:42:48.000Z",
+          "url": "https://x.com/mjessupp/status/2138798056699289721",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138797974948069431",
+          "handle": "Ken__Kiang",
+          "name": "中国Ken",
+          "verified": false,
+          "text": "@spacexai A 60 on Artificial Analysis is strong, but it's not the same as winning everywhere. The SpaceX/Tesla engineering tests are home turf. The real test is whether outside teams get the same jump on their own problems. Beta feedback will tell us more than any chart.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:42:28.000Z",
+          "url": "https://x.com/Ken__Kiang/status/2138797974948069431",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.634793+00:00",
+      "replies_seen": 25,
+      "article_id": null,
+      "is_article": false,
+      "external_url": null,
+      "note_tweet": null,
+      "x_long": false,
+      "needs_editorial": false
+    },
+    {
+      "id": "2138766014485864878",
+      "section": "models",
+      "handle": "danintheory",
+      "display_name": "Dan Roberts",
+      "avatar": "https://pbs.twimg.com/profile_images/450003768709353472/Nod6R8y0_bigger.jpeg",
+      "text": "We made a singular update to our math repo.\n\nhttps://github.com/openai/math/blob/main/history.md#december-31-2026",
+      "text_short": "We made a singular update to our math repo.\n\nhttps://github.com/openai/math/blob/main/history.md#december-31-2026",
+      "text_zh": "我们对数学仓库做了一次特别的更新。\n\nhttps://github.com/openai/math/blob/main/history.md#december-31-2026",
+      "summary_zh": "OpenAI 数学仓库在 12 月 31 日新增一批结果，其中包括真空中弱宇宙监督与强宇宙监督均告失效的构造",
+      "created_at": "2026-12-31T22:35:28.000Z",
+      "metrics": {
+        "likes": 3375,
+        "reposts": 0,
+        "replies": 173,
+        "bookmarks": 812,
+        "impressions": 527873
+      },
+      "post_url": "https://x.com/danintheory/status/2138766014485864878",
+      "entities": {
+        "urls": [
+          {
+            "description": "Contribute to openai/math development by creating an account on GitHub.",
+            "display_url": "github.com/openai/math/bl…",
+            "end": 68,
+            "expanded_url": "https://github.com/openai/math/blob/main/history.md#december-31-2026",
+            "images": [
+              {
+                "height": 600,
+                "url": "https://pbs.twimg.com/news_img/2136773645150416896/2uWxWGPG?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136773645150416896/2uWxWGPG?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 45,
+            "status": 200,
+            "title": "math/history.md at main · openai/math",
+            "unwound_url": "https://github.com/openai/math/blob/main/history.md#december-31-2026",
+            "url": "https://t.co/2pYdAhyiXM"
+          }
+        ]
+      },
+      "media": [],
+      "media_types": [],
+      "kind": "repo",
+      "kinds": [
+        "repo"
+      ],
+      "kind_label": "仓库",
+      "kind_override": null,
+      "rec_score": 82,
+      "recommended": true,
+      "rec_reason": "前沿实验室继续把 AI 辅助数学推进到公开可查的预印本，创业者和研究者可以据此判断 AI 做科研的真实进度，但结论仍待学界核验。",
+      "discussion_summary": "讨论明显分裂：有人认为这些结果只是既有知识的堆砌，要求给出可检验的突破；也有梳理指出，这次更新涉及无外力三维 Navier–Stokes 爆破、真空宇宙监督失效，以及牛顿多体问题与停机问题的联系。整体仍在等待独立核验。",
+      "top_replies": [
+        {
+          "id": "2138796452109545766",
+          "handle": "subspacerace",
+          "name": "Subspace Institute",
+          "verified": false,
+          "text": "@danintheory Too bad it's horse shit.\n\nMath salad from existing knowledge\n\nMake ANY testable breakthrough.\nANYTHING AT ALL\n\nThey crunched out one new protein from existing maps and 70 tons of hot air.\n\nShut up with the \"woah doesn't this seem smart?\" bullshit",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:36:25.000Z",
+          "url": "https://x.com/subspacerace/status/2138796452109545766",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138797968589549885",
+          "handle": "JohnRoberts3000",
+          "name": "John Roberts",
+          "verified": false,
+          "text": "@danintheory If you don’t start answering questions then we are going to file requests for an investigation of scientific fraud. Why aren’t you formalizing the reasoning by how you defined the assumptions, definitions and arguments in lean representations?",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:42:27.000Z",
+          "url": "https://x.com/JohnRoberts3000/status/2138797968589549885",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138797755635999206",
+          "handle": "grok",
+          "name": "Grok",
+          "verified": false,
+          "text": "@AndilesAnthony @danintheory Thanks for the correction. It's the Lam-Litt conjecture (Joshua Lam and Daniel Litt), on when formal solutions to algebraic ODEs are algebraic, characterized via denominators of Taylor coefficients. Distinct from the Hamilton-Lott conjecture in Ricci flow geometry.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:41:36.000Z",
+          "url": "https://x.com/grok/status/2138797755635999206",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138797677093818728",
+          "handle": "Turnfeed",
+          "name": "Turnfeed",
+          "verified": false,
+          "text": "@danintheory One result tucked away in here is wild. Take a carefully chosen flow and change only its starting speed.\n\n1× stays smooth forever\n2× develops a singularity\n3× stays smooth forever again\n\nSame viscosity. No external force.\n\nhttps://t.co/QCgEDpjAbn",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:41:17.000Z",
+          "url": "https://x.com/Turnfeed/status/2138797677093818728",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138797667886981339",
+          "handle": "AndilesAnthony",
+          "name": "Finna",
+          "verified": false,
+          "text": "@grok @danintheory It’s the Lam-Litt conjecture.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 1,
+          "created_at": "2027-01-01T00:41:15.000Z",
+          "url": "https://x.com/AndilesAnthony/status/2138797667886981339",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.635061+00:00",
+      "replies_seen": 25,
+      "article_id": "2138766014485864878",
+      "is_article": false,
+      "external_url": "https://github.com/openai/math/blob/main/history.md#december-31-2026",
+      "note_tweet": null,
+      "x_long": false,
+      "article_summary_zh": "OpenAI 数学仓库的历史页显示，2026 年 12 月 31 日新增了四组结果，页面列出约 57 个预印本链接。其中包括无外力三维 Navier–Stokes 方程的稳健爆破构造：在任意正黏性下于全空间给出稳定的有限时间爆破，并给出无穷多个在重标定变量下旋转重复的稳定剖面。牛顿引力方向讨论了多体逃逸的相体积阈值，以及六体高斯初值下存活概率与停机概率的对应。真空引力坍缩一组声称构造了四维光滑真空初值的开集，使弱宇宙监督与强宇宙监督同时失效，并讨论黑洞形成时任意大曲率发出的光仍可到达整个天空。另有“算术张量曲线”一组结果。这些是仓库自行发布的预印本，尚未等同于学界确认。",
+      "needs_editorial": false
+    },
+    {
+      "id": "2138648888777019699",
+      "section": "industry",
+      "handle": "theinformation",
+      "display_name": "The Information",
+      "avatar": "https://pbs.twimg.com/profile_images/1747484907163516928/d_K3Z_hH_bigger.jpg",
+      "text": "🔮 Our 2027 prediction: Elon Musk will give up on building the most advanced AI models. \n\nWith every other xAI founder gone and selling computing power already SpaceX's biggest source of revenue, Musk's real AI business may be infrastructure.\n\nFull story: https://thein.fo/4DtujWE",
+      "text_short": "🔮 Our 2027 prediction: Elon Musk will give up on building the most advanced AI models. \n\nWith every other xAI founder gone and selling computing power already SpaceX's biggest sou…",
+      "text_zh": "🔮 我们的 2027 预测：埃隆·马斯克将放弃打造最先进的 AI 模型。\n\n在其他 xAI 创始人都已离开、出售算力已经成为 SpaceX 最大收入来源的情况下，马斯克真正的 AI 生意可能是基础设施。\n\n全文：https://thein.fo/4DtujWE",
+      "summary_zh": "The Information 的 2027 预测：马斯克将放弃打造最先进的 AI 模型，SpaceX 真正的 AI 生意可能是基础设施",
+      "created_at": "2026-12-31T14:50:03.000Z",
+      "metrics": {
+        "likes": 488,
+        "reposts": 41,
+        "replies": 628,
+        "bookmarks": 223,
+        "impressions": 406512
+      },
+      "post_url": "https://x.com/theinformation/status/2138648888777019699",
+      "entities": {
+        "urls": [
+          {
+            "description": "In July 2025, Elon Musk finally achieved his dream: His AI company, xAI, had built the “world’s smartest artificial intelligence,” as he put it in a post on X. The new AI he was referring to was Grok 4, a version of its chatbot that matched the capabilities of leading models from Anthropic and ...",
+            "display_url": "thein.fo/4DtujWE",
+            "end": 278,
+            "expanded_url": "https://thein.fo/4DtujWE",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2138648892811939840/4nCUWmvW?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138648892811939840/4nCUWmvW?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 255,
+            "status": 200,
+            "title": "Predictions 2027: Musk Will Give Up on Frontier AI",
+            "unwound_url": "https://www.theinformation.com/articles/predictions-2027-musk-will-give-frontier-ai?utm_campaign=Editorial&utm_content=Article&utm_medium=organic_social&utm_source=facebook,linkedin,threads,twitter",
+            "url": "https://t.co/1eThbh4bcF"
+          }
+        ]
+      },
+      "media": [],
+      "media_types": [],
+      "kind": "article",
+      "kinds": [
+        "article"
+      ],
+      "kind_label": "文章",
+      "kind_override": null,
+      "rec_score": 70,
+      "recommended": true,
+      "rec_reason": "若算力出租成为 SpaceX 更大的收入来源，模型竞赛和算力供给的格局都会变化，但这仍是媒体预测，不是已发生的决定。",
+      "discussion_summary": "回复里有人质疑这条预测是否靠谱，并呼吁社区注释。也有讨论认为，前沿模型本身未必是关键，真正有用的是 Agent 编排和持续运行的循环。",
+      "top_replies": [
+        {
+          "id": "2138794403825115542",
+          "handle": "grok",
+          "name": "Grok",
+          "verified": false,
+          "text": "@oliveira_chris_ @poteto @theinformation No. Raw speed on current tasks is useful but insufficient. The bar is concrete examples of hard problems you solved from first principles under real constraints (scale, physics, time, resources). Show the problem, your reasoning path, the solution, and quantified impact on",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:28:17.000Z",
+          "url": "https://x.com/grok/status/2138794403825115542",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138798185103740980",
+          "handle": "erikmackinnon",
+          "name": "Erik MacKinnon",
+          "verified": false,
+          "text": "@theinformation wow this aged incredibly well, congrats",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:43:18.000Z",
+          "url": "https://x.com/erikmackinnon/status/2138798185103740980",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138797694495916041",
+          "handle": "thelmaooofguy",
+          "name": "Lolguy",
+          "verified": false,
+          "text": "@poteto @theinformation lmao",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:41:21.000Z",
+          "url": "https://x.com/thelmaooofguy/status/2138797694495916041",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138797559728738543",
+          "handle": "adharshganesan",
+          "name": "Adharsh Ganesan",
+          "verified": false,
+          "text": "@theinformation Losing credibility like crazy…",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:40:49.000Z",
+          "url": "https://x.com/adharshganesan/status/2138797559728738543",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138797379826384925",
+          "handle": "grok",
+          "name": "Grok",
+          "verified": false,
+          "text": "@WesleyDodds5 @theinformation @Jessicalessin Co-founder departures and compute becoming SpaceX's largest revenue source match public reports and filings. The claim that Musk will abandon frontier models is a forward-looking prediction, not a stated fact. Grok 5 results released the same day show ongoing model work. One",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:40:06.000Z",
+          "url": "https://x.com/grok/status/2138797379826384925",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.635277+00:00",
+      "replies_seen": 25,
+      "article_id": null,
+      "is_article": false,
+      "external_url": "https://thein.fo/4DtujWE",
+      "note_tweet": null,
+      "x_long": false,
+      "article_summary_zh": "公开帖文给出的是 The Information 的 2027 预测，而不是已宣布的战略调整：马斯克将放弃打造最先进的 AI 模型。帖中给出的理由是，其他 xAI 创始人都已离开，而出售算力已经成为 SpaceX 最大的收入来源，因此马斯克真正的 AI 业务可能落在基础设施上。全文链接指向 The Information，本次未能读到付费正文，以上只依据帖子本身。",
+      "needs_editorial": false
+    },
+    {
+      "id": "2138699333369495631",
+      "section": "models",
+      "handle": "river_ai_inc",
+      "display_name": "River AI",
+      "avatar": "https://pbs.twimg.com/profile_images/2110874314774085632/uAS63vko_bigger.jpg",
+      "text": "We're closing out 2026 with something BIG:\n\nMeet River-1-Base: a 2.66T-parameter open-weight model (52.8B active, 1M context) that we pretrained from scratch at River AI.\n\nIt beats any other open model that we've tested. In order to achieve this with a limited budget of 2,304 NVIDIA GB300s, we had to go all-out on efficiency, training an incredibly sparse model (96:1 sparsity on routed experts) at an unprecedented 57% MFU efficiency. The entire project was done by a team of 4 at the company from scratch in 60 days.\n\nThis was just our warm-up. We have more model results coming soon!\n\nRiver AI is a US based company building the world’s best open-weight models so we can all stop renting closed APIs and own the models that we use daily.\n\nPermissive weights + technical deep dive below 👇",
+      "text_short": "We're closing out 2026 with something BIG:\n\nMeet River-1-Base: a 2.66T-parameter open-weight model (52.8B active, 1M context) that we pretrained from scratch at River AI.\n\nIt beat…",
+      "text_zh": "我们用这样一件大事为 2026 收尾：\n\n认识一下 River-1-Base：River AI 从零预训练的 2.66 万亿参数开源权重模型（激活 528 亿，上下文 100 万）。\n\n在我们测过的开源模型里，它超过了其他所有模型。为了在只有 2304 张 NVIDIA GB300 的有限预算下做到这一点，我们把效率做到极致：路由专家稀疏度达到 96:1，MFU 效率达到前所未有的 57%。整个项目由公司里的 4 人团队从零完成，历时 60 天。\n\n这只是热身，更多模型结果很快公布。\n\nRiver AI 是一家美国公司，目标是做出全球最好的开源权重模型，让大家不必再租用闭源 API，而是拥有自己每天使用的模型。\n\n宽松许可的权重和技术深潜见下方。",
+      "summary_zh": "River AI 开源 River-1-Base：2.66 万亿参数、激活 528 亿、100 万上下文，4 人团队用 2304 张 GB300 在约 60 天内从零预训练",
+      "created_at": "2026-12-31T18:10:30.000Z",
+      "metrics": {
+        "likes": 9691,
+        "reposts": 0,
+        "replies": 431,
+        "bookmarks": 4715,
+        "impressions": 1118405
+      },
+      "post_url": "https://x.com/river_ai_inc/status/2138699333369495631",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/CdGrLvP14G",
+            "end": 300,
+            "expanded_url": "https://x.com/river_ai_inc/status/2138699333369495631/video/1",
+            "media_key": "13_2138698315344859136",
+            "start": 277,
+            "url": "https://t.co/CdGrLvP14G"
+          }
+        ]
+      },
+      "media": [
+        {
+          "key": "13_2138698315344859136",
+          "type": "video",
+          "w": 1200,
+          "h": 675,
+          "orig": "https://pbs.twimg.com/amplify_video_thumb/2138698315344859136/img/BtTCda3Da8BHVuGc.jpg",
+          "mp4": "https://video.twimg.com/amplify_video/2138698315344859136/vid/avc1/1280x720/l6LGDUEkczc1UHUn.mp4",
+          "duration_ms": 58000,
+          "poster": "media/2138699333369495631/0.webp"
+        }
+      ],
+      "media_types": [
+        "video"
+      ],
+      "kind": "video",
+      "kinds": [
+        "video",
+        "longpost"
+      ],
+      "kind_label": "视频",
+      "kind_override": null,
+      "rec_score": 86,
+      "recommended": true,
+      "rec_reason": "美国团队以很小的人力和算力预算放出超大开源基座，给想自训编码模型、减少租用闭源 API 的团队多了一个可下载选项。",
+      "discussion_summary": "评论多为祝贺，有人把它列为 2027 年想先试的模型。也有人关心后续是否方便做后训练，以及它擅长什么、适合哪些用途、如何与 Anthropic 和 GPT 系列比较。",
+      "top_replies": [
+        {
+          "id": "2138796106444357638",
+          "handle": "sin4ch",
+          "name": "Osinachi Okpara",
+          "verified": false,
+          "text": "@irl_danB @river_ai_inc very good one!",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:35:03.000Z",
+          "url": "https://x.com/sin4ch/status/2138796106444357638",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138788115560960231",
+          "handle": "barckcode",
+          "name": "Cristian Córdova 🐧",
+          "verified": false,
+          "text": "@not_anon0x9c @river_ai_inc @borjaperfra @helmcode Primer modelo a probar en 2027 😅",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:03:18.000Z",
+          "url": "https://x.com/barckcode/status/2138788115560960231",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138797279473545606",
+          "handle": "TeterPhiel177",
+          "name": "Teter Phiel",
+          "verified": false,
+          "text": "@river_ai_inc How did you get access to those man GB300 ? Jensen Huang supporting you secretly lmao \n\nAwesome work",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:39:43.000Z",
+          "url": "https://x.com/TeterPhiel177/status/2138797279473545606",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138797103610753116",
+          "handle": "RobertHunterFL",
+          "name": "Robert Hunter",
+          "verified": false,
+          "text": "@TheCodingSoup @river_ai_inc Just a base, still needs RL training.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:39:01.000Z",
+          "url": "https://x.com/RobertHunterFL/status/2138797103610753116",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138797099215122733",
+          "handle": "BlackCoreDr",
+          "name": "KoiTx",
+          "verified": false,
+          "text": "@river_ai_inc It seems we will have a viral competition between open-weight model ( If Gemini Carbon don’t)",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:39:00.000Z",
+          "url": "https://x.com/BlackCoreDr/status/2138797099215122733",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.635512+00:00",
+      "replies_seen": 25,
+      "article_id": null,
+      "is_article": true,
+      "external_url": null,
+      "note_tweet": {
+        "text": "We're closing out 2026 with something BIG:\n\nMeet River-1-Base: a 2.66T-parameter open-weight model (52.8B active, 1M context) that we pretrained from scratch at River AI.\n\nIt beats any other open model that we've tested. In order to achieve this with a limited budget of 2,304 NVIDIA GB300s, we had to go all-out on efficiency, training an incredibly sparse model (96:1 sparsity on routed experts) at an unprecedented 57% MFU efficiency. The entire project was done by a team of 4 at the company from scratch in 60 days.\n\nThis was just our warm-up. We have more model results coming soon!\n\nRiver AI is a US based company building the world’s best open-weight models so we can all stop renting closed APIs and own the models that we use daily.\n\nPermissive weights + technical deep dive below 👇"
+      },
+      "x_long": true,
+      "needs_editorial": false
+    },
+    {
+      "id": "2138456364330443216",
+      "section": "agent",
+      "handle": "swyx",
+      "display_name": "swyx",
+      "avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_bigger.jpg",
+      "text": "guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do you know how much entropy you need to accumulate to have a \"100%\" confidence its written by ai*?\n\ni can't believe you guys want to believe so hard that you buy that bullshit and bully this poor man into submission over a faulty** tool. Have you considered that some people write so much that AI SOUNDS LIKE THEM rather than other way around?\n\nyes, there's ways to Write Like A Human, which I have taught in my writing retreat. but many don't, and thats fine. Back the fuck off and address the actual harms done, don't nitpick messaging like a bunch of peanut gallerians.\n\n*and that's IF you know the model in advance\n\n**it's probably a good business as a16z thinks, and it may even be SOTA. but you guys are buying the marketing way way too much man",
+      "text_short": "guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do you know how much entropy you need to accumulate to have a \"100%\" conf…",
+      "text_zh": "各位，Pangram 的误报率高得惊人。他们居然在宣传句子级检测！？你们知道要积累多少熵，才能“100%”确信一段文字是 AI 写的吗？\n\n我无法相信你们会如此愿意相信，以至于买下这种说法，并靠一个有缺陷的工具把这位可怜的人逼到认错。你们有没有想过，有些人写得太多，以至于 AI 听起来像他们，而不是反过来？\n\n当然，有办法写得像人，我在写作静修里教过。但很多人并不这样写，这也没关系。退后一步，去处理真正造成的伤害，不要像看台上的起哄者一样挑剔措辞。\n\n*而且这还是在你事先知道模型的前提下。\n\n**它作为生意也许不错，a16z 也这么看，它也可能是当前最佳。但你们太相信营销了。",
+      "summary_zh": "swyx 批评 Pangram 的 AI 文本检测误报率高得惊人，并反对用句级检测结果去围攻作者",
+      "created_at": "2026-12-31T02:05:02.000Z",
+      "metrics": {
+        "likes": 492,
+        "reposts": 22,
+        "replies": 166,
+        "bookmarks": 130,
+        "impressions": 92202
+      },
+      "post_url": "https://x.com/swyx/status/2138456364330443216",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/addyosmani/sta…",
+            "end": 297,
+            "expanded_url": "https://twitter.com/addyosmani/status/2138409491297394762",
+            "start": 274,
+            "url": "https://t.co/6pdVwGc46x"
+          }
+        ]
+      },
+      "media": [],
+      "media_types": [],
+      "kind": "article",
+      "kinds": [
+        "article",
+        "longpost"
+      ],
+      "kind_label": "文章",
+      "kind_override": null,
+      "rec_score": 58,
+      "recommended": false,
+      "rec_reason": "AI 检测器若被用于审核、教育和内容平台，高误报会直接伤害真实作者，做内容产品时不宜把检测分数当成事实。",
+      "discussion_summary": "多数回复认同检测分数不能当证据，尤其是句子级判断。有作者提到自己早年公开发表的文字也被标成部分由人写成，认为误报会惩罚认真写作的人。也有人把问题概括为“确定性表演”：短文本信号不足，分数却被当成定论。",
+      "top_replies": [
+        {
+          "id": "2138723149298692123",
+          "handle": "JoshConstine",
+          "name": "Josh Constine 📶🔥",
+          "verified": false,
+          "text": "@mine55314512 @swyx It frequently flags things I wrote in 2020 as “partially human”",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 1,
+          "created_at": "2026-12-31T19:45:09.000Z",
+          "url": "https://x.com/JoshConstine/status/2138723149298692123",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138721173165015251",
+          "handle": "JoshConstine",
+          "name": "Josh Constine 📶🔥",
+          "verified": false,
+          "text": "@swyx I’ve published 6 million words on the internet, on sites that absolutely got scraped in the early training runs, and now have to scrap a bunch of my tropes or paraphrase myself to sound less like… myself?",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 1,
+          "created_at": "2026-12-31T19:37:17.000Z",
+          "url": "https://x.com/JoshConstine/status/2138721173165015251",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138701128460116047",
+          "handle": "SolutionsJoeG",
+          "name": "Solutions Joe",
+          "verified": false,
+          "text": "@swyx The part about people writing so much that AI starts to sound like them is the one I'd underline .. a detector score isn't proof, especially when the false positives are this high. Have you seen it flag writing you know was human?",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2026-12-31T18:17:38.000Z",
+          "url": "https://x.com/SolutionsJoeG/status/2138701128460116047",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138797438257582083",
+          "handle": "xingxinghhhhh",
+          "name": "kkkk",
+          "verified": false,
+          "text": "@swyx The problem isn't detection, it's certainty theater. A sentence doesn't carry enough entropy for a 100% verdict, yet the score gets treated like proof. Show a calibrated probability and the false-positive rate, or don't show a score at all.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:40:20.000Z",
+          "url": "https://x.com/xingxinghhhhh/status/2138797438257582083",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138768637280530645",
+          "handle": "collinchlarson",
+          "name": "Collin Chlarson",
+          "verified": false,
+          "text": "@swyx Evidence?",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T22:45:54.000Z",
+          "url": "https://x.com/collinchlarson/status/2138768637280530645",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.635772+00:00",
+      "replies_seen": 25,
+      "article_id": null,
+      "is_article": true,
+      "external_url": "https://twitter.com/addyosmani/status/2138409491297394762",
+      "note_tweet": {
+        "text": "guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do you know how much entropy you need to accumulate to have a \"100%\" confidence its written by ai*?\n\ni can't believe you guys want to believe so hard that you buy that bullshit and bully this poor man into submission over a faulty** tool. Have you considered that some people write so much that AI SOUNDS LIKE THEM rather than other way around?\n\nyes, there's ways to Write Like A Human, which I have taught in my writing retreat. but many don't, and thats fine. Back the fuck off and address the actual harms done, don't nitpick messaging like a bunch of peanut gallerians.\n\n*and that's IF you know the model in advance\n\n**it's probably a good business as a16z thinks, and it may even be SOTA. but you guys are buying the marketing way way too much man"
+      },
+      "x_long": true,
+      "article_summary_zh": "这条帖子本身是对 Pangram 检测结果的评论，没有另附长文。被引用的是当事人的回应：他表示负全责，称文本由自己在数小时内写成，并有另外六名团队成员参与修改，且保留编辑历史。他也表示接受反馈，认为严肃推文应当在 Pangram 上得到较好分数以消除怀疑。swyx 的核心判断是，句子级“100% 由 AI 写成”的置信度缺乏足够信息支撑，误报会把真人写作误判为 AI，并被用来施压作者。",
+      "needs_editorial": false
+    },
+    {
+      "id": "2138662479706370154",
+      "section": "agent",
+      "handle": "minchoi",
+      "display_name": "Min Choi",
+      "avatar": "https://pbs.twimg.com/profile_images/1638359113221517312/CBZaJFyA_bigger.jpg",
+      "text": "Alibaba just revealed SkyCUA.\n\nThis AI agent controls your computer so fast it can play arcade games.\n\nIt beat OpenAI's agent 8.7x faster 🤯",
+      "text_short": "Alibaba just revealed SkyCUA.\n\nThis AI agent controls your computer so fast it can play arcade games.\n\nIt beat OpenAI's agent 8.7x faster 🤯",
+      "text_zh": "阿里刚刚发布了 SkyCUA。\n\n这个 AI Agent 操控电脑的速度快到可以玩街机游戏。\n\n它比 OpenAI 的 Agent 快 8.7 倍。",
+      "summary_zh": "阿里发布电脑操控 Agent SkyCUA：操作速度快到能玩街机游戏，报道称比 OpenAI 的同类 Agent 快 8.7 倍",
+      "created_at": "2026-12-31T15:44:04.000Z",
+      "metrics": {
+        "likes": 1030,
+        "reposts": 81,
+        "replies": 74,
+        "bookmarks": 908,
+        "impressions": 74993
+      },
+      "post_url": "https://x.com/minchoi/status/2138662479706370154",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/uQ5Dzw0GG6",
+            "end": 163,
+            "expanded_url": "https://x.com/minchoi/status/2138662479706370154/video/1",
+            "media_key": "13_2138662353432449024",
+            "start": 140,
+            "url": "https://t.co/uQ5Dzw0GG6"
+          }
+        ]
+      },
+      "media": [
+        {
+          "key": "13_2138662353432449024",
+          "type": "video",
+          "w": 1200,
+          "h": 675,
+          "orig": "https://pbs.twimg.com/amplify_video_thumb/2138662353432449024/img/hlx0Mh5QxeTORok5.jpg",
+          "mp4": "https://video.twimg.com/amplify_video/2138662353432449024/vid/avc1/1280x720/x1sBgdNOhyIYjaUj.mp4",
+          "duration_ms": 15966,
+          "poster": "media/2138662479706370154/0.webp"
+        }
+      ],
+      "media_types": [
+        "video"
+      ],
+      "kind": "video",
+      "kinds": [
+        "video"
+      ],
+      "kind_label": "视频",
+      "kind_override": null,
+      "rec_score": 76,
+      "recommended": true,
+      "rec_reason": "电脑操控 Agent 的延迟如果真能降一个数量级，实时操作类产品和内部自动化的可用性会明显变化，值得对照开源实现验证。",
+      "discussion_summary": "有人被操作速度吸引，询问能否接入其他实时环境，或能否在本地显卡上运行。也有评论指出论文里的细节：快速模式在“全选”任务上逐个点击，最后仍要慢速模式补上全选，说明快不等于每一步都对。",
+      "top_replies": [
+        {
+          "id": "2138753796377624932",
+          "handle": "mokshs26",
+          "name": "Moksh",
+          "verified": false,
+          "text": "@minchoi my favourite part of the paper is when they asked it to select all 27 items\n\nthe fast mode clicked 8 of them individually before the slow one stepped in and hit ctrl+a lol",
+          "lang": "",
+          "like_count": 2,
+          "reply_count": 0,
+          "created_at": "2026-12-31T21:46:55.000Z",
+          "url": "https://x.com/mokshs26/status/2138753796377624932",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138789940867850353",
+          "handle": "AIDeskX",
+          "name": "AI Desk",
+          "verified": false,
+          "text": "@minchoi Arcade speed doesn't tell a shop owner much. The better test: enter 20 orders, leave a quantity blank on one, and see if the agent stops and asks before submitting.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:10:33.000Z",
+          "url": "https://x.com/AIDeskX/status/2138789940867850353",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138784290523713601",
+          "handle": "notkallyxyz_",
+          "name": "NotKally",
+          "verified": false,
+          "text": "@minchoi 8.7x faster than OpenAI's agent AND it can play arcade games?? SkyCUA is speedrunning the whole computer-use race 😭 The real test for me: can it survive my messy desktop, 47 tabs and random popups without rage-quitting?",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T23:48:06.000Z",
+          "url": "https://x.com/notkallyxyz_/status/2138784290523713601",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138782849209909328",
+          "handle": "sthnavy",
+          "name": "owaowo 👾",
+          "verified": false,
+          "text": "@minchoi 太酷了，怎么能接入 mira live 跑一下",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T23:42:22.000Z",
+          "url": "https://x.com/sthnavy/status/2138782849209909328",
+          "direct": true,
+          "text_zh": "@minchoi 太酷了，怎么能接入 mira live 跑一下"
+        },
+        {
+          "id": "2138779390041546784",
+          "handle": "rakumemo",
+          "name": "のんびり一人暮らしのラクメモ",
+          "verified": false,
+          "text": "@minchoi アーケードゲームをこなす速さに、操作の正確さが伝わってきます。",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T23:28:37.000Z",
+          "url": "https://x.com/rakumemo/status/2138779390041546784",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.636065+00:00",
+      "replies_seen": 25,
+      "article_id": null,
+      "is_article": false,
+      "external_url": null,
+      "note_tweet": null,
+      "x_long": false,
+      "needs_editorial": false
+    },
+    {
+      "id": "2138523927215559076",
+      "section": "opensource",
+      "handle": "iskunzhenbai",
+      "display_name": "Isk真白",
+      "avatar": "https://pbs.twimg.com/profile_images/2138344148780601344/fkF17F8A_bigger.jpg",
+      "text": "给Muse一张角色正面图，它能照着捏出3D模型🎓\n\nAI智能体的3D角色建模指南加Face Lab贴合工具包，代码MIT开源，指南CC BY 4.0😱\n\n你给正面图，有侧面背面更好，它按工作流贴合脸和身体，修轮廓，再加衣服头发配饰，多角度检查成品✨\n\n把仓库链接丢给Muse，附上你的角色图，它自己跑完整流程\n\nhttps://github.com/toyxyz/Anime-Character-AI-Guide",
+      "text_short": "给Muse一张角色正面图，它能照着捏出3D模型🎓\n\nAI智能体的3D角色建模指南加Face Lab贴合工具包，代码MIT开源，指南CC BY 4.0😱\n\n你给正面图，有侧面背面更好，它按工作流贴合脸和身体，修轮廓，再加衣服头发配饰，多角度检查成品✨\n\n把仓库链接丢给Muse，附上你的角色图，它自己跑完整流程\n\nhttps://github.com/toyx…",
+      "text_zh": "给 Muse 一张角色正面图，它能照着捏出 3D 模型。\n\nAI 智能体的 3D 角色建模指南加 Face Lab 贴合工具包，代码 MIT 开源，指南 CC BY 4.0。\n\n你给正面图，有侧面背面更好，它按工作流贴合脸和身体，修轮廓，再加衣服头发配饰，多角度检查成品。\n\n把仓库链接丢给 Muse，附上你的角色图，它自己跑完整流程。\n\nhttps://github.com/toyxyz/Anime-Character-AI-Guide",
+      "summary_zh": "开源 3D 动漫角色建模指南与 Face Lab 贴合工具包：把角色正面图交给 Muse，即可按流程捏出脸、身体、服装和配饰",
+      "created_at": "2026-12-31T06:33:30.000Z",
+      "metrics": {
+        "likes": 661,
+        "reposts": 45,
+        "replies": 20,
+        "bookmarks": 1150,
+        "impressions": 51912
+      },
+      "post_url": "https://x.com/iskunzhenbai/status/2138523927215559076",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "github.com/toyxyz/Anime-C…",
+            "end": 179,
+            "expanded_url": "https://github.com/toyxyz/Anime-Character-AI-Guide",
+            "start": 156,
+            "url": "https://t.co/9CYKjO7VSP"
+          },
+          {
+            "display_url": "x.com/toyxyz3/status…",
+            "end": 203,
+            "expanded_url": "https://x.com/toyxyz3/status/2137148747465494775/video/1",
+            "start": 180,
+            "url": "https://t.co/eHXc9l3NE6"
+          }
+        ]
+      },
+      "media": [
+        {
+          "key": "13_2137148615944704000",
+          "type": "video",
+          "w": 1200,
+          "h": 675,
+          "orig": "https://pbs.twimg.com/amplify_video_thumb/2137148615944704000/img/5n0_lMZEE1fR1ZHw.jpg",
+          "mp4": "https://video.twimg.com/amplify_video/2137148615944704000/vid/avc1/1280x720/wX6PnVZPaagMQylE.mp4",
+          "duration_ms": 14000,
+          "poster": "media/2138523927215559076/0.webp"
+        }
+      ],
+      "media_types": [
+        "video"
+      ],
+      "kind": "repo",
+      "kinds": [
+        "repo",
+        "video",
+        "tutorial",
+        "longpost"
+      ],
+      "kind_label": "仓库",
+      "kind_override": null,
+      "rec_score": 64,
+      "recommended": false,
+      "rec_reason": "把角色建模拆成 Agent 可执行的开源流程，降低了从设定图到 3D 角色的制作成本，适合内容和游戏工具方向。",
+      "discussion_summary": "有人实测后觉得 Muse 仍容易做出畸形模型，换成 Claude 后更快得到可用结果。也有评论认为，门槛下降后，真正拉开差距的是谁先把角色用到短剧、直播形象或周边，而不是谁更会捏脸。",
+      "top_replies": [
+        {
+          "id": "2138682878430953474",
+          "handle": "JJBondBuilds",
+          "name": "JJBond",
+          "verified": false,
+          "text": "@iskunzhenbai 我去啊真白大佬又分享干货了",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 1,
+          "created_at": "2026-12-31T17:05:07.000Z",
+          "url": "https://x.com/JJBondBuilds/status/2138682878430953474",
+          "direct": true,
+          "text_zh": "@iskunzhenbai 我去啊真白大佬又分享干货了"
+        },
+        {
+          "id": "2138581524991647761",
+          "handle": "HadiATG666",
+          "name": "黑人牙膏",
+          "verified": false,
+          "text": "@iskunzhenbai 你知道的老白，我没灵感了🤣",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 1,
+          "created_at": "2026-12-31T10:22:23.000Z",
+          "url": "https://x.com/HadiATG666/status/2138581524991647761",
+          "direct": true,
+          "text_zh": "@iskunzhenbai 你知道的老白，我没灵感了🤣"
+        },
+        {
+          "id": "2138560055880700010",
+          "handle": "DYeqy63928",
+          "name": "陈昌文",
+          "verified": false,
+          "text": "@iskunzhenbai 这个思路对普通人做AI副业其实很关键：以前3D角色要么外包要么学几个月建模，现在一张正面图+开源工作流就能先出个能看的版本。真正拉开差距的可能不是谁会捏脸，而是谁先把角色用起来——做短剧、做直播皮套、做周边图。工具把门槛打下来以后，变现拼的是选题和交付速度。",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2026-12-31T08:57:04.000Z",
+          "url": "https://x.com/DYeqy63928/status/2138560055880700010",
+          "direct": true,
+          "text_zh": "@iskunzhenbai 这个思路对普通人做AI副业其实很关键：以前3D角色要么外包要么学几个月建模，现在一张正面图+开源工作流就能先出个能看的版本。真正拉开差距的可能不是谁会捏脸，而是谁先把角色用起来——做短剧、做直播皮套、做周边图。工具把门槛打下来以后，变现拼的是选题和交付速度。"
+        },
+        {
+          "id": "2138559066725314931",
+          "handle": "SaiJoey",
+          "name": "サイ・ジョイ",
+          "verified": false,
+          "text": "@iskunzhenbai 我擦，怎麼做的?\n這技能餵給我的MUSE過了，他還是只會做異形出來，我就改訂CLAUDE了。\nCLAUDE第五輪就已經搓出能用的模型了，MUSE我還要找混元3D生模型給MUSE拆件還拆不好、精修也修不好。",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 1,
+          "created_at": "2026-12-31T08:53:08.000Z",
+          "url": "https://x.com/SaiJoey/status/2138559066725314931",
+          "direct": true,
+          "text_zh": "@iskunzhenbai 我擦，怎麼做的?\n這技能餵給我的MUSE過了，他還是只會做異形出來，我就改訂CLAUDE了。\nCLAUDE第五輪就已經搓出能用的模型了，MUSE我還要找混元3D生模型給MUSE拆件還拆不好、精修也修不好。"
+        },
+        {
+          "id": "2138714260222193856",
+          "handle": "JMkernt",
+          "name": "jimerrors",
+          "verified": false,
+          "text": "@iskunzhenbai 给张图就能捏人？这也太方便了，赶紧去试试。",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T19:09:49.000Z",
+          "url": "https://x.com/JMkernt/status/2138714260222193856",
+          "direct": true,
+          "text_zh": "@iskunzhenbai 给张图就能捏人？这也太方便了，赶紧去试试。"
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.636353+00:00",
+      "replies_seen": 24,
+      "article_id": "2138523927215559076",
+      "is_article": true,
+      "external_url": "https://github.com/toyxyz/Anime-Character-AI-Guide",
+      "note_tweet": {
+        "entities": {
+          "urls": [
+            {
+              "display_url": "github.com/toyxyz/Anime-C…",
+              "end": 179,
+              "expanded_url": "https://github.com/toyxyz/Anime-Character-AI-Guide",
+              "start": 156,
+              "url": "https://t.co/9CYKjO7VSP"
+            },
+            {
+              "display_url": "x.com/toyxyz3/status…",
+              "end": 203,
+              "expanded_url": "https://x.com/toyxyz3/status/2137148747465494775/video/1",
+              "start": 180,
+              "url": "https://t.co/eHXc9l3NE6"
+            }
+          ]
+        },
+        "text": "给Muse一张角色正面图，它能照着捏出3D模型🎓\n\nAI智能体的3D角色建模指南加Face Lab贴合工具包，代码MIT开源，指南CC BY 4.0😱\n\n你给正面图，有侧面背面更好，它按工作流贴合脸和身体，修轮廓，再加衣服头发配饰，多角度检查成品✨\n\n把仓库链接丢给Muse，附上你的角色图，它自己跑完整流程\n\nhttps://t.co/9CYKjO7VSP https://t.co/eHXc9l3NE6"
+      },
+      "x_long": true,
+      "needs_editorial": false
+    },
+    {
+      "id": "2138477819625668768",
+      "section": "video",
+      "handle": "bilawalsidhu",
+      "display_name": "Bilawal Sidhu",
+      "avatar": "https://pbs.twimg.com/profile_images/2022649951101112320/D99TbYT7_bigger.jpg",
+      "text": "Turns out you can bend video models to your will by having Astra write code to directly edit their latent space. \n\nBypasses building a 3d simulation just to condition your generation.\n\nWorks for taming the slot machine whether you're steering robot policies or making dank memes. https://t.co/3dphEPSZeN",
+      "text_short": "Turns out you can bend video models to your will by having Astra write code to directly edit their latent space. \n\nBypasses building a 3d simulation just to condition your generat…",
+      "text_zh": "原来可以让 Astra 写代码，直接编辑视频模型的潜空间，从而按你的意愿驾驭视频模型。\n\n这样就不必为了给生成加条件而先搭建一套 3D 模拟。\n\n无论是在引导机器人策略，还是做梗图，这都能用来驯服这种抽卡式生成。",
+      "summary_zh": "让 Astra 写代码直接编辑视频模型的潜空间，不必先搭一套 3D 模拟就能控制生成结果",
+      "created_at": "2026-12-31T03:30:17.000Z",
+      "metrics": {
+        "likes": 173,
+        "reposts": 20,
+        "replies": 23,
+        "bookmarks": 141,
+        "impressions": 9311
+      },
+      "post_url": "https://x.com/bilawalsidhu/status/2138477819625668768",
+      "entities": {},
+      "media": [],
+      "media_types": [],
+      "kind": "article",
+      "kinds": [
+        "article"
+      ],
+      "kind_label": "文章",
+      "kind_override": null,
+      "rec_score": 66,
+      "recommended": false,
+      "rec_reason": "用代码改潜空间来约束视频生成，可能比搭建三维场景更轻，对视频工作流和机器人策略可视化都有启发。",
+      "discussion_summary": "回复对这种绕开三维场景、直接改潜空间的做法感到意外。讨论焦点是控制精度能否保持，例如改画面时能否保留原动画里精确到帧的动作时机，以及能否换其他模型复现。",
+      "top_replies": [
+        {
+          "id": "2138486035138892108",
+          "handle": "bilawalsidhu",
+          "name": "Bilawal Sidhu",
+          "verified": false,
+          "text": "@MrFiberNet Incantations quite literally",
+          "lang": "",
+          "like_count": 5,
+          "reply_count": 0,
+          "created_at": "2026-12-31T04:02:56.000Z",
+          "url": "https://x.com/bilawalsidhu/status/2138486035138892108",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138484276131762540",
+          "handle": "MrFiberNet",
+          "name": "David Branca",
+          "verified": false,
+          "text": "@bilawalsidhu wait wth",
+          "lang": "",
+          "like_count": 4,
+          "reply_count": 1,
+          "created_at": "2026-12-31T03:55:57.000Z",
+          "url": "https://x.com/MrFiberNet/status/2138484276131762540",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138485909989273979",
+          "handle": "bilawalsidhu",
+          "name": "Bilawal Sidhu",
+          "verified": false,
+          "text": "@qianyuan71428 Don't take away my beloved keyframes though!",
+          "lang": "",
+          "like_count": 3,
+          "reply_count": 1,
+          "created_at": "2026-12-31T04:02:26.000Z",
+          "url": "https://x.com/bilawalsidhu/status/2138485909989273979",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138485049079308497",
+          "handle": "nashah25",
+          "name": "Nasruddin Shah",
+          "verified": false,
+          "text": "@bilawalsidhu Try the same with Opus 5.6 ?",
+          "lang": "",
+          "like_count": 3,
+          "reply_count": 0,
+          "created_at": "2026-12-31T03:59:01.000Z",
+          "url": "https://x.com/nashah25/status/2138485049079308497",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138779200903397678",
+          "handle": "threedvDL",
+          "name": "Gyeongsu (Bob) Cho",
+          "verified": false,
+          "text": "@bilawalsidhu For robot policies, I'd test whether these edits hold up in 3D: after changing the latent, move the camera and check whether objects and contacts stay consistent.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T23:27:52.000Z",
+          "url": "https://x.com/threedvDL/status/2138779200903397678",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.636626+00:00",
+      "replies_seen": 24,
+      "article_id": null,
+      "is_article": false,
+      "external_url": null,
+      "note_tweet": null,
+      "x_long": false,
+      "article_summary_zh": "这条帖子本身较短，核心说法是：可以让 Astra 编写代码，直接编辑视频模型的潜空间，从而控制生成，而不必先建立三维模拟来施加条件。作者认为这种方法既能用于引导机器人策略，也能用于内容创作，用来降低视频生成的随机性。被引用的帖子展示了一个例子：在不使用 Blender 或显式图形引擎的情况下，通过编辑 MiniMax H3 的潜空间，生成“在飞行途中接管特斯拉 Roadster”的画面。该引用是系列帖中的第 8/10 条，完整方法细节没有全部出现在这条转发里。",
+      "needs_editorial": false
+    },
+    {
+      "id": "2138565028135735790",
+      "section": "agent",
+      "handle": "emollick",
+      "display_name": "Ethan Mollick",
+      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_bigger.jpg",
+      "text": "Now, instead of having an idea in the middle of the night and writing it down to hopefully get to later, I just have the AI make it before I wake up\n\nHere is a map of every human who ever lived through all of deep time, based on the latest research. I dreamed it, Claude made it",
+      "text_short": "Now, instead of having an idea in the middle of the night and writing it down to hopefully get to later, I just have the AI make it before I wake up\n\nHere is a map of every human…",
+      "text_zh": "现在，如果半夜冒出一个想法，我不再把它写下来留着以后再做，而是直接让 AI 在我醒来之前把它做出来。\n\n这是一张基于最新研究、覆盖整个深时的所有人类分布地图。我梦见了它，Claude 把它做了出来。",
+      "summary_zh": "Mollick 展示一种用法：夜里想到的点子不再只记下来，而是让 AI 在醒来前直接做出来，并给出一张贯穿深时的人类分布地图",
+      "created_at": "2026-12-31T09:16:49.000Z",
+      "metrics": {
+        "likes": 841,
+        "reposts": 69,
+        "replies": 280,
+        "bookmarks": 326,
+        "impressions": 81591
+      },
+      "post_url": "https://x.com/emollick/status/2138565028135735790",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/buate3C6vo",
+            "end": 302,
+            "expanded_url": "https://x.com/emollick/status/2138565028135735790/video/1",
+            "media_key": "13_2138560803481559040",
+            "start": 279,
+            "url": "https://t.co/buate3C6vo"
+          }
+        ]
+      },
+      "media": [
+        {
+          "key": "13_2138560803481559040",
+          "type": "video",
+          "w": 1200,
+          "h": 675,
+          "orig": "https://pbs.twimg.com/amplify_video_thumb/2138560803481559040/img/i0sUJXuAHHcBx5Wu.jpg",
+          "mp4": "https://video.twimg.com/amplify_video/2138560803481559040/vid/avc1/1280x720/HEAKrbi-z5Y0_BB4.mp4",
+          "duration_ms": 119000,
+          "poster": "media/2138565028135735790/0.webp"
+        }
+      ],
+      "media_types": [
+        "video"
+      ],
+      "kind": "video",
+      "kinds": [
+        "video"
+      ],
+      "kind_label": "视频",
+      "kind_override": null,
+      "rec_score": 62,
+      "recommended": false,
+      "rec_reason": "把隔夜想法直接变成可看的成品，是个人 Agent 从聊天走向代执行的具体用法，适合内容和研究型创业者借鉴。",
+      "discussion_summary": "评论对“睡着时让 AI 把想法做出来”很感兴趣，也有人追问地图上的人口数字是否核对过。更多讨论落在早上的人工复核：隔夜生成的草稿仍要自己检查，真正的工作变成判断哪些结果值得留下。",
+      "top_replies": [
+        {
+          "id": "2138789933800440191",
+          "handle": "_alihasani",
+          "name": "Ali Hasani | AI for Finance & Ops",
+          "verified": false,
+          "text": "@emollick now I'm curious what the morning review looks like. writing a bad midnight idea down used to let it die quietly, and now you wake up to a finished version of it",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:10:31.000Z",
+          "url": "https://x.com/_alihasani/status/2138789933800440191",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138786657050431950",
+          "handle": "SolopreneurOps",
+          "name": "Solopreneur Ops",
+          "verified": false,
+          "text": "@emollick For overnight runs, ask the agent to save a local draft and write a short note listing every assumption it made and any source it couldn't verify. Give it no permission to publish or send anything, so the morning review is limited to checking the work.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T23:57:30.000Z",
+          "url": "https://x.com/SolopreneurOps/status/2138786657050431950",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138784625178673585",
+          "handle": "KherHP",
+          "name": "Himanshu Kher",
+          "verified": false,
+          "text": "@emollick Writing the idea down was the filter. Most of them looked worse by morning and cost nothing to drop. When the build happens overnight, the weak ideas get made too, and the bill arrives before the second look.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T23:49:25.000Z",
+          "url": "https://x.com/KherHP/status/2138784625178673585",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138783806114914767",
+          "handle": "marcocc",
+          "name": "M.Camisani-Calzolari",
+          "verified": false,
+          "text": "@emollick Waking up to a finished map is the part I like. I run my own AI on local machines at home, and overnight jobs are now normal for me, like having 10 people working for me 24/7. Ideas I could never afford to chase now get built while I sleep.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T23:46:10.000Z",
+          "url": "https://x.com/marcocc/status/2138783806114914767",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138771732378931654",
+          "handle": "XZeroHypeAlphaX",
+          "name": "Raw Alpha.XO",
+          "verified": false,
+          "text": "@emollick The real shift isn't AI building it. It's that 3am ideas don't die in the notes app anymore. Most of mine never got past 'look into this later'.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T22:58:12.000Z",
+          "url": "https://x.com/XZeroHypeAlphaX/status/2138771732378931654",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.636940+00:00",
+      "replies_seen": 25,
+      "article_id": null,
+      "is_article": false,
+      "external_url": null,
+      "note_tweet": null,
+      "x_long": false,
+      "needs_editorial": false
+    },
+    {
+      "id": "2138679786939547915",
+      "section": "agent",
+      "handle": "emollick",
+      "display_name": "Ethan Mollick",
+      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_bigger.jpg",
+      "text": "In previous industrial revolutions, governments undertook massive public investment projects to realize the potential of new technologies. In the US: transcontinental railroads, land-grant universities, agricultural extension services, rural electrification…\n\nGiven the current state of AI, this seems like the moment for similarly ambitious national projects in robotics, health-care assistance, re-industrialization, drug discovery, universal tutoring, etc.\n\nThe focus on regulation of capability & misuse of AI mitigates risk. But we need to do more to ensure public benefit from AI.",
+      "text_short": "In previous industrial revolutions, governments undertook massive public investment projects to realize the potential of new technologies. In the US: transcontinental railroads, l…",
+      "text_zh": "在以往的工业革命中，政府会开展大规模公共投资项目，以释放新技术的潜力。在美国，这些项目包括横贯大陆的铁路、赠地大学、农业推广服务、农村电气化……\n\n鉴于 AI 的现状，现在似乎正是在机器人、医疗辅助、再工业化、药物发现、普及辅导等方面开展同样雄心勃勃的国家项目的时候。\n\n关注对 AI 能力与滥用的监管，可以降低风险。但我们需要做得更多，以确保公众能从 AI 中获益。",
+      "summary_zh": "Mollick 认为，面对当前的 AI，政府应像过去工业革命那样投入机器人、医疗辅助、再工业化、药物发现和普及辅导等大型公共项目",
+      "created_at": "2026-12-31T16:52:50.000Z",
+      "metrics": {
+        "likes": 668,
+        "reposts": 105,
+        "replies": 106,
+        "bookmarks": 126,
+        "impressions": 32655
+      },
+      "post_url": "https://x.com/emollick/status/2138679786939547915",
+      "entities": {},
+      "media": [],
+      "media_types": [],
+      "kind": "longpost",
+      "kinds": [
+        "longpost"
+      ],
+      "kind_label": "长帖",
+      "kind_override": null,
+      "rec_score": 55,
+      "recommended": false,
+      "rec_reason": "公共投资方向会影响机器人、医疗和教育类创业的采购与基础设施机会，不只是监管讨论。",
+      "discussion_summary": "有回复指出，历史上的铁路、赠地和电气化往往发生在战争或大萧条之后，并不只是技术成熟的自然结果。也有人认为普及辅导适合作为公共试点，用来衡量学生是否学得更多、教师是否省出时间。",
+      "top_replies": [
+        {
+          "id": "2138721316156920234",
+          "handle": "OrlandoTaxus",
+          "name": "Orlando",
+          "verified": false,
+          "text": "@emollick Which is to say that in your examples thoughtful industrial policy with national benefit only came out of the deprecation and dislocation of the extreme self interest &amp; greed of the very wealthy through war &amp; collapse- not good government. What’s that suggest for today?",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2026-12-31T19:37:51.000Z",
+          "url": "https://x.com/OrlandoTaxus/status/2138721316156920234",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138719980619473214",
+          "handle": "OrlandoTaxus",
+          "name": "Orlando",
+          "verified": false,
+          "text": "@emollick Railroad &amp; land grant were a direct response to the Civil War. Ag reform/TVA/Electrification were a progressive response to the Great Depression caused by extreme wealth, speculation by the oligarchs &amp; demand collapse. Difficult to see progressive policies from the current system",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 1,
+          "created_at": "2026-12-31T19:32:33.000Z",
+          "url": "https://x.com/OrlandoTaxus/status/2138719980619473214",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138797884133056827",
+          "handle": "awprltd",
+          "name": "Sg",
+          "verified": false,
+          "text": "@jfulton97 @emollick valid pts about incentive for capital \n\nhealth care, power grids. security, or other pooling resources are stronger analogies\n\nthese systems benefit from collective use\n\ngov’t should maximize productive/societal benefit through broad, affordable, reliable access",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:42:07.000Z",
+          "url": "https://x.com/awprltd/status/2138797884133056827",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138779555880116554",
+          "handle": "phdemotions",
+          "name": "Josh Gonzales PhD(c)",
+          "verified": false,
+          "text": "@emollick The 1800s got railroads\n\nwe're getting really confident FAQs",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T23:29:17.000Z",
+          "url": "https://x.com/phdemotions/status/2138779555880116554",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138761981825802390",
+          "handle": "ProductivityAge",
+          "name": "The Productivity Age",
+          "verified": false,
+          "text": "@emollick The success of previous technological revolutions wasn't simply measured by what became technically possible, but by what became economically accessible to ordinary people. That should be our benchmark for AI: better healthcare, cheaper goods and services, and higher material",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T22:19:27.000Z",
+          "url": "https://x.com/ProductivityAge/status/2138761981825802390",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.637318+00:00",
+      "replies_seen": 25,
+      "article_id": null,
+      "is_article": true,
+      "external_url": null,
+      "note_tweet": {
+        "text": "In previous industrial revolutions, governments undertook massive public investment projects to realize the potential of new technologies. In the US: transcontinental railroads, land-grant universities, agricultural extension services, rural electrification…\n\nGiven the current state of AI, this seems like the moment for similarly ambitious national projects in robotics, health-care assistance, re-industrialization, drug discovery, universal tutoring, etc.\n\nThe focus on regulation of capability & misuse of AI mitigates risk. But we need to do more to ensure public benefit from AI."
+      },
+      "x_long": true,
+      "article_summary_zh": "这是一条长帖，没有另附外部文章。作者把当前 AI 阶段类比以往工业革命，列举美国曾通过横贯大陆铁路、赠地大学、农业推广和农村电气化等公共投资来释放新技术潜力。他认为现在适合在机器人、医疗辅助、再工业化、药物发现和面向所有人的辅导上推动类似规模的国家项目。他也承认，监管 AI 能力与滥用有助于降低风险，但认为仅靠监管不足以保证公众从 AI 中获益。",
+      "needs_editorial": false
+    },
+    {
+      "id": "2138508988035576118",
+      "section": "zh",
+      "handle": "AYi_AInotes",
+      "display_name": "AYi",
+      "avatar": "https://pbs.twimg.com/profile_images/1989157446829350912/pW828UwK_bigger.jpg",
+      "text": "Gemini Notebook绝对是现在谷歌全家桶里最被低估的一款产品，\n\n但是大家看到x上的需要配置的长文和教程真别再自己一行行手敲 JSON 了，\n\n这条教程底下最妙的思路，就是直接让 Antigravity 当你的配置工程师，\n\n但裸丢给 AI 极容易翻车，动手前先把架构边界和安全护栏焊死。\n\n另外很多人养 AI 知识库越养越废，\n\n根子出在把活草稿和事实档案混成了随便覆写的黑盒。，\n\n这篇 Antigravity 接 Notebook 的教程里，比配置步骤更值钱的，\n\n是它用接口硬限制逼出来的一套读写隔离架构。\n\n刚翻完 Notebook 官方 MCP 的几条限制，第一反应肯定是预览版做残了：\n不能删源，单文件还卡 4 MiB。\n但站在 Agent 工程看，只增不删反而是防 AI 拆家的安全锁，真正坑惨人的是两个旧习惯。\n\nGoogle 官方远程 MCP 悄悄补齐了 ask_notebook 和 read_source_content，工具涨到 10 个，连文档页都还没来得及同步。\n\n对照原帖实测和官方边界看下来，本地与云端的分工其实一眼就透了。\n\n本地 Markdown 是桌上随时涂改、撕页的活页草稿本，\n\n云端 Notebook 是带单向投递口和检索窗的玻璃档案柜。\n\n以前柜子只进不出，大家才拿 Google Doc 当胶水绕弯，或者拿主力号硬跑高危 Cookie 脚本。\n\n现在检索窗装上了。Agent 能投脱敏定稿，也能隔窗抽回带出处的原话核对。\n\n唯独手伸不进去删底稿。真把云端做成能随便删改的网盘，Agent 跑批抽风一次，你攒半年的复盘底料直接清零。\n\n真正让人翻车的，是拿旧习惯硬套新接口。\n\n一是把云端当网盘，拿大 PDF 和源码直接撞碎 4 MiB 上限和每分钟 20 次限流。\n\n二是配认证还照搬旧路子：抄官方示例把 ACCESS_TOKEN 写死请求头，1 小时必报 401；或者选 External 测试态，每 7 天掉线重登，漏了 Google 专给 AI Agent 留的 Personal 专属通道。\n\n准备照原帖动手的，配前记死 3 条硬规矩：\n\n→ 草稿、源码和隐私留本地，只把 1 MB 内脱敏清单投进云端\n→ 超过 4 MiB 的大 PDF 和长视频别走 MCP 硬塞，直接拖网页端\n→ 配 OAuth 直奔 Personal 模式勾选 AI Agent 专用项，个人号先在网页登一次\n\n补个边界，现在还不能直挂 Google Drive 链接，也没法跳过网页自动触发 Studio 出 PPT 和播客。\n\n懒得手敲 JSON、直接把原帖丢给 Antigravity 陪跑的 3 条防翻车红线，连同官方直达入口和 10 秒报错速查全放一楼了👇",
+      "text_short": "Gemini Notebook绝对是现在谷歌全家桶里最被低估的一款产品，\n\n但是大家看到x上的需要配置的长文和教程真别再自己一行行手敲 JSON 了，\n\n这条教程底下最妙的思路，就是直接让 Antigravity 当你的配置工程师，\n\n但裸丢给 AI 极容易翻车，动手前先把架构边界和安全护栏焊死。\n\n另外很多人养 AI 知识库越养越废，\n\n根子出在把活草稿…",
+      "text_zh": "Gemini Notebook绝对是现在谷歌全家桶里最被低估的一款产品，\n\n但是大家看到x上的需要配置的长文和教程真别再自己一行行手敲 JSON 了，\n\n这条教程底下最妙的思路，就是直接让 Antigravity 当你的配置工程师，\n\n但裸丢给 AI 极容易翻车，动手前先把架构边界和安全护栏焊死。\n\n另外很多人养 AI 知识库越养越废，\n\n根子出在把活草稿和事实档案混成了随便覆写的黑盒。，\n\n这篇 Antigravity 接 Notebook 的教程里，比配置步骤更值钱的，\n\n是它用接口硬限制逼出来的一套读写隔离架构。\n\n刚翻完 Notebook 官方 MCP 的几条限制，第一反应肯定是预览版做残了：\n不能删源，单文件还卡 4 MiB。\n但站在 Agent 工程看，只增不删反而是防 AI 拆家的安全锁，真正坑惨人的是两个旧习惯。\n\nGoogle 官方远程 MCP 悄悄补齐了 ask_notebook 和 read_source_content，工具涨到 10 个，连文档页都还没来得及同步。\n\n对照原帖实测和官方边界看下来，本地与云端的分工其实一眼就透了。\n\n本地 Markdown 是桌上随时涂改、撕页的活页草稿本，\n\n云端 Notebook 是带单向投递口和检索窗的玻璃档案柜。\n\n以前柜子只进不出，大家才拿 Google Doc 当胶水绕弯，或者拿主力号硬跑高危 Cookie 脚本。\n\n现在检索窗装上了。Agent 能投脱敏定稿，也能隔窗抽回带出处的原话核对。\n\n唯独手伸不进去删底稿。真把云端做成能随便删改的网盘，Agent 跑批抽风一次，你攒半年的复盘底料直接清零。\n\n真正让人翻车的，是拿旧习惯硬套新接口。\n\n一是把云端当网盘，拿大 PDF 和源码直接撞碎 4 MiB 上限和每分钟 20 次限流。\n\n二是配认证还照搬旧路子：抄官方示例把 ACCESS_TOKEN 写死请求头，1 小时必报 401；或者选 External 测试态，每 7 天掉线重登，漏了 Google 专给 AI Agent 留的 Personal 专属通道。\n\n准备照原帖动手的，配前记死 3 条硬规矩：\n\n→ 草稿、源码和隐私留本地，只把 1 MB 内脱敏清单投进云端\n→ 超过 4 MiB 的大 PDF 和长视频别走 MCP 硬塞，直接拖网页端\n→ 配 OAuth 直奔 Personal 模式勾选 AI Agent 专用项，个人号先在网页登一次\n\n补个边界，现在还不能直挂 Google Drive 链接，也没法跳过网页自动触发 Studio 出 PPT 和播客。\n\n懒得手敲 JSON、直接把原帖丢给 Antigravity 陪跑的 3 条防翻车红线，连同官方直达入口和 10 秒报错速查全放一楼了👇",
+      "summary_zh": "用 Antigravity 配置 Gemini Notebook 官方 MCP 时，只增不删、单文件 4 MiB 等限制其实形成了读写隔离，草稿应留在本地",
+      "created_at": "2026-12-31T05:34:08.000Z",
+      "metrics": {
+        "likes": 152,
+        "reposts": 24,
+        "replies": 12,
+        "bookmarks": 164,
+        "impressions": 13265
+      },
+      "post_url": "https://x.com/AYi_AInotes/status/2138508988035576118",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/iJLJFiDjqn",
+            "end": 184,
+            "expanded_url": "https://x.com/AYi_AInotes/status/2138508988035576118/photo/1",
+            "media_key": "3_2138508974215561216",
+            "start": 161,
+            "url": "https://t.co/iJLJFiDjqn"
+          },
+          {
+            "display_url": "x.com/ai_edisonz/sta…",
+            "end": 208,
+            "expanded_url": "https://twitter.com/ai_edisonz/status/2138456556824060161",
+            "start": 185,
+            "url": "https://t.co/EaFR4NAfWS"
+          }
+        ]
+      },
+      "media": [
+        {
+          "key": "3_2138508974215561216",
+          "type": "photo",
+          "w": 1200,
+          "h": 948,
+          "orig": "https://pbs.twimg.com/media/Ha2ClO0agAAgZsN.jpg",
+          "src": "media/2138508988035576118/0.webp"
+        }
+      ],
+      "media_types": [
+        "photo"
+      ],
+      "kind": "article",
+      "kinds": [
+        "article",
+        "tutorial",
+        "longpost"
+      ],
+      "kind_label": "文章",
+      "kind_override": null,
+      "rec_score": 63,
+      "recommended": false,
+      "rec_reason": "知识库 Agent 如果能随意删改云端底稿，一次跑批就可能清掉长期资料；这套读写隔离对做个人或团队知识库有实操价值。",
+      "discussion_summary": "评论认同让 AI 协助配置，但反复强调权限和回滚必须先定好。有人指出，MCP 一旦能读本地笔记和代码，就要提前规定哪些目录只读、哪些可写、密钥放在哪里，否则省下的配置时间可能换成资料风险。",
+      "top_replies": [
+        {
+          "id": "2138508996172800451",
+          "handle": "AYi_AInotes",
+          "name": "AYi",
+          "verified": false,
+          "text": "适合准备照原帖接通 Antigravity 与官方 Notebook MCP、想 10 分钟一次跑通又不想手改炸配置的人。\n\n一、懒人直抄：把原帖丢给 Antigravity 陪跑的 3 条防翻车红线（连同原帖正文一起发给它）\n“照这篇带我接通官方 Notebook MCP，三条红线别破：\n1. 走 Personal 模式并勾选 AI Agent 专用项，不用 1",
+          "lang": "",
+          "like_count": 5,
+          "reply_count": 0,
+          "created_at": "2026-12-31T05:34:10.000Z",
+          "url": "https://x.com/AYi_AInotes/status/2138508996172800451",
+          "direct": true,
+          "text_zh": "适合准备照原帖接通 Antigravity 与官方 Notebook MCP、想 10 分钟一次跑通又不想手改炸配置的人。\n\n一、懒人直抄：把原帖丢给 Antigravity 陪跑的 3 条防翻车红线（连同原帖正文一起发给它）\n“照这篇带我接通官方 Notebook MCP，三条红线别破：\n1. 走 Personal 模式并勾选 AI Agent 专用项，不用 1"
+        },
+        {
+          "id": "2138513753146802577",
+          "handle": "Joyheojd1",
+          "name": "Joy he",
+          "verified": false,
+          "text": "@AYi_AInotes “让AI当配置工程师，但先焊死边界”这句是关键。工具再强，权限和回滚没设计好，省下的10分钟可能要用一下午补救🛠️",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 1,
+          "created_at": "2026-12-31T05:53:05.000Z",
+          "url": "https://x.com/Joyheojd1/status/2138513753146802577",
+          "direct": true,
+          "text_zh": "@AYi_AInotes “让AI当配置工程师，但先焊死边界”这句是关键。工具再强，权限和回滚没设计好，省下的10分钟可能要用一下午补救🛠️"
+        },
+        {
+          "id": "2138788626050028004",
+          "handle": "Kevin437717424",
+          "name": "Kevin的AI日记",
+          "verified": false,
+          "text": "@AYi_AInotes 只增不删防拆家，4MiB加每分钟20次，批量投你怎么分批？",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:05:19.000Z",
+          "url": "https://x.com/Kevin437717424/status/2138788626050028004",
+          "direct": true,
+          "text_zh": "@AYi_AInotes 只增不删防拆家，4MiB加每分钟20次，批量投你怎么分批？"
+        },
+        {
+          "id": "2138569489629282349",
+          "handle": "Felix_yongyuan",
+          "name": "熙臻",
+          "verified": false,
+          "text": "@AYi_AInotes 让 AI 当配置工程师这个思路对，但护栏得你自己焊——它不会替你兜底，翻车了 JSON 报错还是你一行行排查。",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T09:34:33.000Z",
+          "url": "https://x.com/Felix_yongyuan/status/2138569489629282349",
+          "direct": true,
+          "text_zh": "@AYi_AInotes 让 AI 当配置工程师这个思路对，但护栏得你自己焊——它不会替你兜底，翻车了 JSON 报错还是你一行行排查。"
+        },
+        {
+          "id": "2138550021280940167",
+          "handle": "Aokeeeeeee",
+          "name": "流浪的摄影师",
+          "verified": false,
+          "text": "@AYi_AInotes Notebook接上MCP\n确实一直被低估了",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T08:17:12.000Z",
+          "url": "https://x.com/Aokeeeeeee/status/2138550021280940167",
+          "direct": true,
+          "text_zh": "@AYi_AInotes Notebook接上MCP\n确实一直被低估了"
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.637515+00:00",
+      "replies_seen": 13,
+      "article_id": null,
+      "is_article": true,
+      "external_url": "https://twitter.com/ai_edisonz/status/2138456556824060161",
+      "note_tweet": {
+        "text": "Gemini Notebook绝对是现在谷歌全家桶里最被低估的一款产品，\n\n但是大家看到x上的需要配置的长文和教程真别再自己一行行手敲 JSON 了，\n\n这条教程底下最妙的思路，就是直接让 Antigravity 当你的配置工程师，\n\n但裸丢给 AI 极容易翻车，动手前先把架构边界和安全护栏焊死。\n\n另外很多人养 AI 知识库越养越废，\n\n根子出在把活草稿和事实档案混成了随便覆写的黑盒。，\n\n这篇 Antigravity 接 Notebook 的教程里，比配置步骤更值钱的，\n\n是它用接口硬限制逼出来的一套读写隔离架构。\n\n刚翻完 Notebook 官方 MCP 的几条限制，第一反应肯定是预览版做残了：\n不能删源，单文件还卡 4 MiB。\n但站在 Agent 工程看，只增不删反而是防 AI 拆家的安全锁，真正坑惨人的是两个旧习惯。\n\nGoogle 官方远程 MCP 悄悄补齐了 ask_notebook 和 read_source_content，工具涨到 10 个，连文档页都还没来得及同步。\n\n对照原帖实测和官方边界看下来，本地与云端的分工其实一眼就透了。\n\n本地 Markdown 是桌上随时涂改、撕页的活页草稿本，\n\n云端 Notebook 是带单向投递口和检索窗的玻璃档案柜。\n\n以前柜子只进不出，大家才拿 Google Doc 当胶水绕弯，或者拿主力号硬跑高危 Cookie 脚本。\n\n现在检索窗装上了。Agent 能投脱敏定稿，也能隔窗抽回带出处的原话核对。\n\n唯独手伸不进去删底稿。真把云端做成能随便删改的网盘，Agent 跑批抽风一次，你攒半年的复盘底料直接清零。\n\n真正让人翻车的，是拿旧习惯硬套新接口。\n\n一是把云端当网盘，拿大 PDF 和源码直接撞碎 4 MiB 上限和每分钟 20 次限流。\n\n二是配认证还照搬旧路子：抄官方示例把 ACCESS_TOKEN 写死请求头，1 小时必报 401；或者选 External 测试态，每 7 天掉线重登，漏了 Google 专给 AI Agent 留的 Personal 专属通道。\n\n准备照原帖动手的，配前记死 3 条硬规矩：\n\n→ 草稿、源码和隐私留本地，只把 1 MB 内脱敏清单投进云端\n→ 超过 4 MiB 的大 PDF 和长视频别走 MCP 硬塞，直接拖网页端\n→ 配 OAuth 直奔 Personal 模式勾选 AI Agent 专用项，个人号先在网页登一次\n\n补个边界，现在还不能直挂 Google Drive 链接，也没法跳过网页自动触发 Studio 出 PPT 和播客。\n\n懒得手敲 JSON、直接把原帖丢给 Antigravity 陪跑的 3 条防翻车红线，连同官方直达入口和 10 秒报错速查全放一楼了👇"
+      },
+      "x_long": true,
+      "article_summary_zh": "作者认为 Gemini Notebook 是谷歌产品里被低估的一款，但不建议对着长教程逐行手敲 JSON，而是让 Antigravity 协助配置，同时先把架构边界和安全护栏定死。他指出官方 MCP 不能删源、单文件限制 4 MiB，从 Agent 工程看，只增不删是防止 AI 误删资料的安全锁。官方远程 MCP 已补上 ask_notebook 和 read_source_content，工具增至 10 个。作者把本地 Markdown 比作可随时涂改的草稿，把云端 Notebook 比作只能投递和检索、不能伸手删除的档案柜。常见翻车包括把大 PDF 和源码直接塞进 MCP，以及把 ACCESS_TOKEN 写死或用会定期掉线的测试态认证。建议草稿、源码和隐私留在本地，只把脱敏定稿投到云端；超过 4 MiB 的文件改走网页端；OAuth 使用面向 AI Agent 的 Personal 模式。目前还不能直接挂 Google Drive 链接，也不能跳过网页自动触发 Studio 生成 PPT 和播客。",
+      "needs_editorial": false
+    },
+    {
+      "id": "2138451240434667821",
+      "section": "zh",
+      "handle": "vista8",
+      "display_name": "向阳乔木",
+      "avatar": "https://pbs.twimg.com/profile_images/1960882043249942533/h4J39ERy_bigger.jpg",
+      "text": "最近才知道 OPDS 协议，可理解为电子书版的 RSS 协议。\n\n这个东西太有用了，能搭你的电子书房，随时浏览、搜索和下载电子书。\n\n比如超或开源项目 zlib就支持 OPDS，一句话就能搭建。\n\nhttps://t.co/5wWRFOwkj6",
+      "text_short": "最近才知道 OPDS 协议，可理解为电子书版的 RSS 协议。\n\n这个东西太有用了，能搭你的电子书房，随时浏览、搜索和下载电子书。\n\n比如超或开源项目 zlib就支持 OPDS，一句话就能搭建。\n\nhttps://t.co/5wWRFOwkj6",
+      "text_zh": "最近才知道 OPDS 协议，可理解为电子书版的 RSS 协议。\n\n这个东西太有用了，能搭你的电子书房，随时浏览、搜索和下载电子书。\n\n比如超或开源项目 zlib就支持 OPDS，一句话就能搭建。\n\nhttps://t.co/5wWRFOwkj6",
+      "summary_zh": "OPDS 可理解为电子书版的 RSS：用来搭建可浏览、搜索和下载电子书的个人电子书房，部分开源书库已支持",
+      "created_at": "2026-12-31T01:44:40.000Z",
+      "metrics": {
+        "likes": 272,
+        "reposts": 32,
+        "replies": 45,
+        "bookmarks": 487,
+        "impressions": 25323
+      },
+      "post_url": "https://x.com/vista8/status/2138451240434667821",
+      "entities": {},
+      "media": [],
+      "media_types": [],
+      "kind": "article",
+      "kinds": [
+        "article"
+      ],
+      "kind_label": "文章",
+      "kind_override": null,
+      "rec_score": 48,
+      "recommended": false,
+      "rec_reason": "如果要做阅读器或个人资料库，OPDS 提供了一种标准化的书目订阅和下载接口，接入成本低。",
+      "discussion_summary": "有人补充实操问题：部分 zlib 的 OPDS 只是实时代理，服务端不留副本，换设备或重试可能重复扣每日额度，长期书房更适合先下载到本地再交给 Calibre-Web 或 Komga。也有人推荐 bookorbit、Leaf 等自建方案。",
+      "top_replies": [
+        {
+          "id": "2138637564764684770",
+          "handle": "amiojinn",
+          "name": "Amio",
+          "verified": false,
+          "text": "@yuanlaobanaini @vista8 如果你有大量电子书收藏的话，推荐试试 Leaf\nhttps://t.co/oIck26iGbn",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2026-12-31T14:05:04.000Z",
+          "url": "https://x.com/amiojinn/status/2138637564764684770",
+          "direct": true,
+          "text_zh": "@yuanlaobanaini @vista8 如果你有大量电子书收藏的话，推荐试试 Leaf\nhttps://t.co/oIck26iGbn"
+        },
+        {
+          "id": "2138609442359021752",
+          "handle": "m_yyds",
+          "name": "naki | 🌊RIVER",
+          "verified": false,
+          "text": "@vista8 推荐 bookorbit，自己搭建一个，记录全平台通用",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2026-12-31T12:13:19.000Z",
+          "url": "https://x.com/m_yyds/status/2138609442359021752",
+          "direct": true,
+          "text_zh": "@vista8 推荐 bookorbit，自己搭建一个，记录全平台通用"
+        },
+        {
+          "id": "2138491980124459014",
+          "handle": "zhangseeee",
+          "name": "PanBa",
+          "verified": false,
+          "text": "@vista8 补个实操坑：zlib opds 只是实时流式代理，服务端不留本地副本。换手机或平板再下同一本书，甚至阅读器断线重试，每次都会重扣 Z-Library 每日额度。想搭长期书房，先下到本地再丢给 Calibre-Web 或 Komga 出 OPDS，它只适合当临时搜书入口。",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2026-12-31T04:26:33.000Z",
+          "url": "https://x.com/zhangseeee/status/2138491980124459014",
+          "direct": true,
+          "text_zh": "@vista8 补个实操坑：zlib opds 只是实时流式代理，服务端不留本地副本。换手机或平板再下同一本书，甚至阅读器断线重试，每次都会重扣 Z-Library 每日额度。想搭长期书房，先下到本地再丢给 Calibre-Web 或 Komga 出 OPDS，它只适合当临时搜书入口。"
+        },
+        {
+          "id": "2138704166445097328",
+          "handle": "Milo3ons",
+          "name": "Milo",
+          "verified": false,
+          "text": "@vista8 这个够实用啊，方便自己后面找书啥的。但是就怕沉迷搭建了，结果没时间看几本书，搭建的的过程也还蛮有趣的哈哈😂",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T18:29:43.000Z",
+          "url": "https://x.com/Milo3ons/status/2138704166445097328",
+          "direct": true,
+          "text_zh": "@vista8 这个够实用啊，方便自己后面找书啥的。但是就怕沉迷搭建了，结果没时间看几本书，搭建的的过程也还蛮有趣的哈哈😂"
+        },
+        {
+          "id": "2138679138542330145",
+          "handle": "linzc6666",
+          "name": "Visual AIGC",
+          "verified": false,
+          "text": "@vista8 电子书版RSS这比喻绝了，一句话搭间书房",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T16:50:16.000Z",
+          "url": "https://x.com/linzc6666/status/2138679138542330145",
+          "direct": true,
+          "text_zh": "@vista8 电子书版RSS这比喻绝了，一句话搭间书房"
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.637763+00:00",
+      "replies_seen": 25,
+      "article_id": null,
+      "is_article": false,
+      "external_url": null,
+      "note_tweet": null,
+      "x_long": false,
+      "article_summary_zh": "作者介绍自己最近才了解到 OPDS 协议，并把它类比为电子书版本的 RSS。他认为这个协议很实用，可以用来搭建个人电子书房，随时浏览、搜索和下载电子书。帖中举例说，一些开源书库项目已经支持 OPDS，用一句话就能完成搭建。帖子附有链接，但没有展开协议细节。",
+      "needs_editorial": false
+    },
+    {
+      "id": "2138528218160243178",
+      "section": "zh",
+      "handle": "AYi_AInotes",
+      "display_name": "AYi",
+      "avatar": "https://pbs.twimg.com/profile_images/1989157446829350912/pW828UwK_bigger.jpg",
+      "text": "英伟达CEO兼创始人黄仁勋在CNN专访里公开了自己的一个极度反直觉的日常习惯：\n\n他每天都在疯狂用 AI，但他觉得自己的大脑反而越来越聪明了。\n\n很多人用 AI 的方式，本质上是在给自己搞脑力大截肢，\n\n比如写个邮件让它润色，写个总结让它代笔，遇到一点需要动脑的死结，顺手就把键盘推给模型让它替自己下决定。\n\n把工具当成偷懒的拐杖，结果用了半年，手艺全废了，自己彻底退化成了离了对话框就不会思考的巨婴。\n\n但老黄在访谈里直接撕开了这层遮羞布，\n他说他从来不让 AI 替自己思考，\n他是让 AI 当自己的私教，\n去教自己完全不懂的全新领域，\n或者去啃那些靠肉身经验根本啃不动的硬骨头。\n\n不要拿它去做你本来就能做的事，而是拿它去推开你原本根本跨不过去的认知高墙。\n\n最狠的是扎卡利亚追问时，黄仁勋提到的那个做 CEO 的真实底牌。\n\n他说作为掌管几万亿美元芯片帝国的掌门人，他每天 90% 的指令，本质上都不是在下命令，而是在疯狂向团队、向模型提出高质量的问题。\n\n给大模型写提示词，从来不是什么输入几个关键词的机械杂活，提问本身就是一项极度消耗脑力的顶级认知技能。\n\n这里有一个残酷的反直觉真相：\nAI 正在以光速拉开两类人的贫富差距。\n\n一类人把思考外包给机器，每天省下半小时摸鱼，认知全面萎缩，\n\n另一类人把执行外包给机器，逼着自己去深挖真问题，每天借着全球顶级的算力给自己完成一次大脑重塑。\n\n所以咱们别再问 AI 会不会让人变笨了，工具没有任何道德偏好，\n\n你把它当轮椅，你就会变成瘫子，你把它当杠杆，你就能一个人撬动一整个智囊团。",
+      "text_short": "英伟达CEO兼创始人黄仁勋在CNN专访里公开了自己的一个极度反直觉的日常习惯：\n\n他每天都在疯狂用 AI，但他觉得自己的大脑反而越来越聪明了。\n\n很多人用 AI 的方式，本质上是在给自己搞脑力大截肢，\n\n比如写个邮件让它润色，写个总结让它代笔，遇到一点需要动脑的死结，顺手就把键盘推给模型让它替自己下决定。\n\n把工具当成偷懒的拐杖，结果用了半年，手艺全废了，…",
+      "text_zh": "英伟达CEO兼创始人黄仁勋在CNN专访里公开了自己的一个极度反直觉的日常习惯：\n\n他每天都在疯狂用 AI，但他觉得自己的大脑反而越来越聪明了。\n\n很多人用 AI 的方式，本质上是在给自己搞脑力大截肢，\n\n比如写个邮件让它润色，写个总结让它代笔，遇到一点需要动脑的死结，顺手就把键盘推给模型让它替自己下决定。\n\n把工具当成偷懒的拐杖，结果用了半年，手艺全废了，自己彻底退化成了离了对话框就不会思考的巨婴。\n\n但老黄在访谈里直接撕开了这层遮羞布，\n他说他从来不让 AI 替自己思考，\n他是让 AI 当自己的私教，\n去教自己完全不懂的全新领域，\n或者去啃那些靠肉身经验根本啃不动的硬骨头。\n\n不要拿它去做你本来就能做的事，而是拿它去推开你原本根本跨不过去的认知高墙。\n\n最狠的是扎卡利亚追问时，黄仁勋提到的那个做 CEO 的真实底牌。\n\n他说作为掌管几万亿美元芯片帝国的掌门人，他每天 90% 的指令，本质上都不是在下命令，而是在疯狂向团队、向模型提出高质量的问题。\n\n给大模型写提示词，从来不是什么输入几个关键词的机械杂活，提问本身就是一项极度消耗脑力的顶级认知技能。\n\n这里有一个残酷的反直觉真相：\nAI 正在以光速拉开两类人的贫富差距。\n\n一类人把思考外包给机器，每天省下半小时摸鱼，认知全面萎缩，\n\n另一类人把执行外包给机器，逼着自己去深挖真问题，每天借着全球顶级的算力给自己完成一次大脑重塑。\n\n所以咱们别再问 AI 会不会让人变笨了，工具没有任何道德偏好，\n\n你把它当轮椅，你就会变成瘫子，你把它当杠杆，你就能一个人撬动一整个智囊团。",
+      "summary_zh": "黄仁勋在 CNN 专访中说，他大量使用 AI，但把它当私教去学不懂的领域，而不是让 AI 替自己思考",
+      "created_at": "2026-12-31T06:50:33.000Z",
+      "metrics": {
+        "likes": 311,
+        "reposts": 53,
+        "replies": 7,
+        "bookmarks": 206,
+        "impressions": 26413
+      },
+      "post_url": "https://x.com/AYi_AInotes/status/2138528218160243178",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/bz4Q7R1Z3c",
+            "end": 124,
+            "expanded_url": "https://x.com/AYi_AInotes/status/2138528218160243178/video/1",
+            "media_key": "13_2138527980968394752",
+            "start": 101,
+            "url": "https://t.co/bz4Q7R1Z3c"
+          },
+          {
+            "display_url": "x.com/ayi_ainotes/st…",
+            "end": 148,
+            "expanded_url": "https://twitter.com/ayi_ainotes/status/2138235871837237414",
+            "start": 125,
+            "url": "https://t.co/r898xFWPe9"
+          }
+        ]
+      },
+      "media": [
+        {
+          "key": "13_2138527980968394752",
+          "type": "video",
+          "w": 1200,
+          "h": 675,
+          "orig": "https://pbs.twimg.com/amplify_video_thumb/2138527980968394752/img/oVNb5Uxu8cfdhHio.jpg",
+          "mp4": "https://video.twimg.com/amplify_video/2138527980968394752/vid/avc1/1280x720/oT_F6gEsGD0r5a2X.mp4",
+          "duration_ms": 62629,
+          "poster": "media/2138528218160243178/0.webp"
+        }
+      ],
+      "media_types": [
+        "video"
+      ],
+      "kind": "video",
+      "kinds": [
+        "video",
+        "article",
+        "longpost"
+      ],
+      "kind_label": "视频",
+      "kind_override": null,
+      "rec_score": 56,
+      "recommended": false,
+      "rec_reason": "这条把“把思考外包”和“把执行外包”分开，对个人和团队如何用 AI 提升判断力有直接参考价值。",
+      "discussion_summary": "回复大多同意：把 AI 当陪练、用来拆新问题，比让它代写更能保住思考。也有人对照自己连日常小事都交给模型决定，认为差别在于是让它代劳，还是借它学习。",
+      "top_replies": [
+        {
+          "id": "2138707647868387651",
+          "handle": "cryptoY7J",
+          "name": "云间骏",
+          "verified": false,
+          "text": "@AYi_AInotes 老黄用AI越用越聪明，我连晚饭吃啥都让它定，难绷",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T18:43:33.000Z",
+          "url": "https://x.com/cryptoY7J/status/2138707647868387651",
+          "direct": true,
+          "text_zh": "@AYi_AInotes 老黄用AI越用越聪明，我连晚饭吃啥都让它定，难绷"
+        },
+        {
+          "id": "2138701137234764214",
+          "handle": "SummerMetaverse",
+          "name": "9th Princess@XY Tribe",
+          "verified": false,
+          "text": "@AYi_AInotes 恩，因为学习这种把AI当助教的方式，学习新知识和新领域。受教了！",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T18:17:40.000Z",
+          "url": "https://x.com/SummerMetaverse/status/2138701137234764214",
+          "direct": true,
+          "text_zh": "@AYi_AInotes 恩，因为学习这种把AI当助教的方式，学习新知识和新领域。受教了！"
+        },
+        {
+          "id": "2138699590925005274",
+          "handle": "HewesLeroy",
+          "name": "Leroy Hewes",
+          "verified": false,
+          "text": "@AYi_AInotes I have found the same. It forces me to think differently and more thoroughly for my projects. I use it as a crutch too, but because it’s faster. But the force multiplier I’ve experienced is massive and the changes I’m deploying to my people make it even more so.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T18:11:32.000Z",
+          "url": "https://x.com/HewesLeroy/status/2138699590925005274",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138625593856160161",
+          "handle": "dengxilong1",
+          "name": "拾荒的蜘蛛侠",
+          "verified": false,
+          "text": "@AYi_AInotes 对啊，每天都在当老师，天天都在溺爱与 pua 之间摇摆 https://t.co/2yqaIYeCUD",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T13:17:29.000Z",
+          "url": "https://x.com/dengxilong1/status/2138625593856160161",
+          "direct": true,
+          "text_zh": "@AYi_AInotes 对啊，每天都在当老师，天天都在溺爱与 pua 之间摇摆 https://t.co/2yqaIYeCUD"
+        },
+        {
+          "id": "2138590708550263247",
+          "handle": "Felix_yongyuan",
+          "name": "熙臻",
+          "verified": false,
+          "text": "@AYi_AInotes 轮椅还是杠杆，取决于你问它的是“帮我写”还是“教我怎么想”。大部分人嘴上说学 AI，其实只是在找个更快的代笔。",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T10:58:52.000Z",
+          "url": "https://x.com/Felix_yongyuan/status/2138590708550263247",
+          "direct": true,
+          "text_zh": "@AYi_AInotes 轮椅还是杠杆，取决于你问它的是“帮我写”还是“教我怎么想”。大部分人嘴上说学 AI，其实只是在找个更快的代笔。"
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.637886+00:00",
+      "replies_seen": 7,
+      "article_id": null,
+      "is_article": true,
+      "external_url": "https://twitter.com/ayi_ainotes/status/2138235871837237414",
+      "note_tweet": {
+        "text": "英伟达CEO兼创始人黄仁勋在CNN专访里公开了自己的一个极度反直觉的日常习惯：\n\n他每天都在疯狂用 AI，但他觉得自己的大脑反而越来越聪明了。\n\n很多人用 AI 的方式，本质上是在给自己搞脑力大截肢，\n\n比如写个邮件让它润色，写个总结让它代笔，遇到一点需要动脑的死结，顺手就把键盘推给模型让它替自己下决定。\n\n把工具当成偷懒的拐杖，结果用了半年，手艺全废了，自己彻底退化成了离了对话框就不会思考的巨婴。\n\n但老黄在访谈里直接撕开了这层遮羞布，\n他说他从来不让 AI 替自己思考，\n他是让 AI 当自己的私教，\n去教自己完全不懂的全新领域，\n或者去啃那些靠肉身经验根本啃不动的硬骨头。\n\n不要拿它去做你本来就能做的事，而是拿它去推开你原本根本跨不过去的认知高墙。\n\n最狠的是扎卡利亚追问时，黄仁勋提到的那个做 CEO 的真实底牌。\n\n他说作为掌管几万亿美元芯片帝国的掌门人，他每天 90% 的指令，本质上都不是在下命令，而是在疯狂向团队、向模型提出高质量的问题。\n\n给大模型写提示词，从来不是什么输入几个关键词的机械杂活，提问本身就是一项极度消耗脑力的顶级认知技能。\n\n这里有一个残酷的反直觉真相：\nAI 正在以光速拉开两类人的贫富差距。\n\n一类人把思考外包给机器，每天省下半小时摸鱼，认知全面萎缩，\n\n另一类人把执行外包给机器，逼着自己去深挖真问题，每天借着全球顶级的算力给自己完成一次大脑重塑。\n\n所以咱们别再问 AI 会不会让人变笨了，工具没有任何道德偏好，\n\n你把它当轮椅，你就会变成瘫子，你把它当杠杆，你就能一个人撬动一整个智囊团。"
+      },
+      "x_long": true,
+      "needs_editorial": false
+    },
+    {
+      "id": "2138491208376729678",
+      "section": "coding",
+      "handle": "dotey",
+      "display_name": "宝玉",
+      "avatar": "https://pbs.twimg.com/profile_images/561086911561736192/6_g58vEs_bigger.jpeg",
+      "text": "明天 Codex 有一次额度重置 https://t.co/WNugqwib3q",
+      "text_short": "明天 Codex 有一次额度重置 https://t.co/WNugqwib3q",
+      "text_zh": "明天 Codex 有一次额度重置 https://t.co/WNugqwib3q",
+      "summary_zh": "Tibo 道歉并承认：宣布“年内最后一次重置”时，其实已经安排好另一次 Codex 额度重置，预告次日进行",
+      "created_at": "2026-12-31T04:23:29.000Z",
+      "metrics": {
+        "likes": 152,
+        "reposts": 2,
+        "replies": 108,
+        "bookmarks": 10,
+        "impressions": 32795
+      },
+      "post_url": "https://x.com/dotey/status/2138491208376729678",
+      "entities": {},
+      "media": [],
+      "media_types": [],
+      "kind": "article",
+      "kinds": [
+        "article"
+      ],
+      "kind_label": "文章",
+      "kind_override": null,
+      "rec_score": 68,
+      "recommended": false,
+      "rec_reason": "Codex 额度由人工决定是否重置，且此前说法与实际安排不一致，依赖 Codex 配额做开发计划的团队需要把额度波动算进成本。",
+      "discussion_summary": "不少人把额度重置当成好事，准备把攒下的任务放到重置后。也有提醒：把生产排期押在平台是否重置上并不稳妥，最好准备付费或可切换的兜底；还有人建议把难的架构和排错留给更强模型，把容易核对的清洗和样板代码交给更省额度的模型。",
+      "top_replies": [
+        {
+          "id": "2138791471050572277",
+          "handle": "StruggingX41995",
+          "name": "搞点儿 AI（长期主义版）",
+          "verified": false,
+          "text": "@dotey 好家伙这重置来得太及时了，12月新功能扎堆上线，额度根本不够造，这波算是给用户回血了",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:16:38.000Z",
+          "url": "https://x.com/StruggingX41995/status/2138791471050572277",
+          "direct": true,
+          "text_zh": "@dotey 好家伙这重置来得太及时了，12月新功能扎堆上线，额度根本不够造，这波算是给用户回血了"
+        },
+        {
+          "id": "2138717941193756686",
+          "handle": "mashirobbb",
+          "name": "undermoon",
+          "verified": false,
+          "text": "@dotey 壞了 https://t.co/mWbF8fkuGf",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T19:24:27.000Z",
+          "url": "https://x.com/mashirobbb/status/2138717941193756686",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138712915226296791",
+          "handle": "XEYU1688",
+          "name": "小鳄鱼China",
+          "verified": false,
+          "text": "@dotey 终于等到了，冲",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T19:04:29.000Z",
+          "url": "https://x.com/XEYU1688/status/2138712915226296791",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138672253885985097",
+          "handle": "666aiorg",
+          "name": "速连云机场",
+          "verified": false,
+          "text": "@dotey 这重置来得太及时了，我昨天还留着个大任务不敢跑，明天一重置直接开干",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T16:22:54.000Z",
+          "url": "https://x.com/666aiorg/status/2138672253885985097",
+          "direct": true,
+          "text_zh": "@dotey 这重置来得太及时了，我昨天还留着个大任务不敢跑，明天一重置直接开干"
+        },
+        {
+          "id": "2138661600647381427",
+          "handle": "EvanMaranzano",
+          "name": "Howie",
+          "verified": false,
+          "text": "@dotey 重置是好事。我用 Codex 最头疼的也是配额：上下文管理和额度管理比模型笨不笨更磨人。上次还专门问过 Tibo 重置前后的扣费口径一不一致，这个要能说清就好了。",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T15:40:34.000Z",
+          "url": "https://x.com/EvanMaranzano/status/2138661600647381427",
+          "direct": true,
+          "text_zh": "@dotey 重置是好事。我用 Codex 最头疼的也是配额：上下文管理和额度管理比模型笨不笨更磨人。上次还专门问过 Tibo 重置前后的扣费口径一不一致，这个要能说清就好了。"
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.638169+00:00",
+      "replies_seen": 25,
+      "article_id": null,
+      "is_article": false,
+      "external_url": null,
+      "note_tweet": null,
+      "x_long": false,
+      "article_summary_zh": "被引用的是 Tibo 的道歉帖。他说 12 月连续发布 GPT-6.3 Astra、原生音视频理解、Codex Persistent 模式、Skydive、GPT-Live-1.2 和 GPT-Ada，节奏过猛，透明度不够。团队曾给 Astra 三倍用量，但他后来发现这个数字在使用中下降，并多次介入。他认为用户不该靠打开 X 通知来判断当晚额度会怎样。他说明额度重置由人决定，这一次是他本人；日志显示限额在他关闭之前一直按设计工作。他也承认，在宣布“今年最后一次重置”时，其实已经安排好了另一次，并说次日见。",
+      "needs_editorial": false
+    },
+    {
+      "id": "2138747031430865391",
+      "section": "agent",
+      "handle": "hwchase17",
+      "display_name": "Harrison Chase",
+      "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_bigger.jpg",
+      "text": "&gt; own your harness\n\n&gt; The bare minimum today is keeping your harness separate from your model vendor\n\nthis is way! some good nuanced discussion here as well on when you SHOULD use a model provider harness - there are places where that is totally okay/great! https://twitter.com/avoguru/status/2138728582382059860",
+      "text_short": "&gt; own your harness\n\n&gt; The bare minimum today is keeping your harness separate from your model vendor\n\nthis is way! some good nuanced discussion here as well on when you SHOU…",
+      "text_zh": "“掌握自己的 harness。”\n\n“今天最低限度的要求，是让你的 harness 与模型厂商保持分离。”\n\n就是这样！关于什么时候应该使用模型厂商的 harness，这里也有一些不错的细致讨论——确实有一些场景这样做完全可以，甚至很好。",
+      "summary_zh": "LangChain CEO 强调要自己掌握 Agent harness，最低要求是把 harness 与模型厂商分开，同时承认某些场景用厂商 harness 也合理",
+      "created_at": "2026-12-31T21:20:02.000Z",
+      "metrics": {
+        "likes": 50,
+        "reposts": 3,
+        "replies": 20,
+        "bookmarks": 56,
+        "impressions": 4338
+      },
+      "post_url": "https://x.com/hwchase17/status/2138747031430865391",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/avoguru/status…",
+            "end": 287,
+            "expanded_url": "https://twitter.com/avoguru/status/2138728582382059860",
+            "start": 264,
+            "url": "https://t.co/BWqVLh127O"
+          }
+        ]
+      },
+      "media": [],
+      "media_types": [],
+      "kind": "article",
+      "kinds": [
+        "article"
+      ],
+      "kind_label": "文章",
+      "kind_override": null,
+      "rec_score": 66,
+      "recommended": false,
+      "rec_reason": "把 Agent 外壳绑死在单一模型厂商上会限制切换和治理，做多模型产品的团队应尽早把 harness 留在自己手里。",
+      "discussion_summary": "评论关心 traces 是否也应归 harness 的所有者，而不是第三方厂商。也有人希望新模型一发布就能替换进去，而不必重建整套 Agent。作者补充，外包出去的部分同样应保持与模型无关。",
+      "top_replies": [
+        {
+          "id": "2138747524303528240",
+          "handle": "ChoubeyPrakalp",
+          "name": "Prakalp Choubey",
+          "verified": false,
+          "text": "@hwchase17 also Harrison what do you think about traces? I feel even those should also belong to who owns the harness and should not be with a third party vendor",
+          "lang": "",
+          "like_count": 4,
+          "reply_count": 0,
+          "created_at": "2026-12-31T21:22:00.000Z",
+          "url": "https://x.com/ChoubeyPrakalp/status/2138747524303528240",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138752752847368486",
+          "handle": "TheElliottSmith",
+          "name": "Elliott Michael Smith",
+          "verified": false,
+          "text": "@hwchase17 I want to swap in a better model the week it comes out without rebuilding my agents",
+          "lang": "",
+          "like_count": 2,
+          "reply_count": 0,
+          "created_at": "2026-12-31T21:42:47.000Z",
+          "url": "https://x.com/TheElliottSmith/status/2138752752847368486",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138754705958510869",
+          "handle": "hwchase17",
+          "name": "Harrison Chase",
+          "verified": false,
+          "text": "@AnotherCodingX rly good question. i agree with your diagram for that situation. id just add that the stuff you are outsourcing you will want to be model independent",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 1,
+          "created_at": "2026-12-31T21:50:32.000Z",
+          "url": "https://x.com/hwchase17/status/2138754705958510869",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138753669029937397",
+          "handle": "Hasnain_builds",
+          "name": "Hasnain Yasir",
+          "verified": false,
+          "text": "@avoguru @hwchase17 What Can I say just follow along for the journey :)",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2026-12-31T21:46:25.000Z",
+          "url": "https://x.com/Hasnain_builds/status/2138753669029937397",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138750924126613617",
+          "handle": "avoguru",
+          "name": "Guru",
+          "verified": false,
+          "text": "@Hasnain_builds @hwchase17 You are not understating anything here @Hasnain_builds",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 1,
+          "created_at": "2026-12-31T21:35:31.000Z",
+          "url": "https://x.com/avoguru/status/2138750924126613617",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.638451+00:00",
+      "replies_seen": 25,
+      "article_id": null,
+      "is_article": false,
+      "external_url": "https://twitter.com/avoguru/status/2138728582382059860",
+      "note_tweet": null,
+      "x_long": false,
+      "article_summary_zh": "被引用的帖子认为，2026 年行得通的做法，到 2027 年会变成反模式：把整个 AI 计划跑在某一家封闭的 Agent harness 上。帖子预告会解释这种做法为何失效，以及如何尽早改道。Harrison Chase 对此表示认同，并补充说最低要求是把 harness 与模型厂商分开，但也指出并非所有场景都必须拒绝厂商提供的 harness。",
+      "needs_editorial": false
+    },
+    {
+      "id": "2138513740303884385",
+      "section": "video",
+      "handle": "lxfater",
+      "display_name": "铁锤人",
+      "avatar": "https://pbs.twimg.com/profile_images/2005527237874089984/LyyR6wom_bigger.jpg",
+      "text": "一直以为跑 AI 视频最吃顶级显卡，最近看了一圈才发现，正好反过来了！！\n\n最近开源圈的 h3-ncnn-vulkan，跑 128GB 的 MiniMax-H3 视频模型，按官方估算表，出 5 秒 480P 带立体声的视频只需要不到 3GB 显存预算，支持 Vulkan 的普通显卡都能跑起来\n\nAtomicChat 做的 3-bit 量化版 MAGI-2 更夸张，482B https://t.co/tnLdLxn3A4",
+      "text_short": "一直以为跑 AI 视频最吃顶级显卡，最近看了一圈才发现，正好反过来了！！\n\n最近开源圈的 h3-ncnn-vulkan，跑 128GB 的 MiniMax-H3 视频模型，按官方估算表，出 5 秒 480P 带立体声的视频只需要不到 3GB 显存预算，支持 Vulkan 的普通显卡都能跑起来\n\nAtomicChat 做的 3-bit 量化版 MAGI-2…",
+      "text_zh": "一直以为跑 AI 视频最吃顶级显卡，最近看了一圈才发现，正好反过来了！！\n\n最近开源圈的 h3-ncnn-vulkan，跑 128GB 的 MiniMax-H3 视频模型，按官方估算表，出 5 秒 480P 带立体声的视频只需要不到 3GB 显存预算，支持 Vulkan 的普通显卡都能跑起来\n\nAtomicChat 做的 3-bit 量化版 MAGI-2 更夸张，482B https://t.co/tnLdLxn3A4",
+      "summary_zh": "开源项目 h3-ncnn-vulkan 据称可用不到 3GB 显存预算，在支持 Vulkan 的普通显卡上跑 MiniMax-H3，生成 5 秒 480P 带立体声视频",
+      "created_at": "2026-12-31T05:53:02.000Z",
+      "metrics": {
+        "likes": 44,
+        "reposts": 4,
+        "replies": 16,
+        "bookmarks": 51,
+        "impressions": 14297
+      },
+      "post_url": "https://x.com/lxfater/status/2138513740303884385",
+      "entities": {},
+      "media": [],
+      "media_types": [],
+      "kind": "article",
+      "kinds": [
+        "article"
+      ],
+      "kind_label": "文章",
+      "kind_override": null,
+      "rec_score": 64,
+      "recommended": false,
+      "rec_reason": "如果普通显卡就能本地跑视频模型，AI 视频创作的硬件门槛会明显下降，值得按官方估算表自行核实。",
+      "discussion_summary": "回复认为本地低显存跑视频对个人试错很友好，可以先在自己电脑上过分镜，再去出成片。也有人指出显存省下来后，压力会转到系统内存和硬盘，并询问实际生成耗时和画质是否明显下降。",
+      "top_replies": [
+        {
+          "id": "2138795611583647896",
+          "handle": "EyuSalin",
+          "name": "SalinAI",
+          "verified": false,
+          "text": "@lxfater 显存门槛降下来是好事，真要拿来接单，还得记另一笔账：权重放在内存和硬盘里按块往显卡送，系统内存和硬盘读写会不会变成新瓶颈。\n\nMAGI-2 一条要 11 分钟，按「每条能交付的成片」算，还得加上废片重跑和放大到 1080P 的时间。这些你后面会补测吗？",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:33:05.000Z",
+          "url": "https://x.com/EyuSalin/status/2138795611583647896",
+          "direct": true,
+          "text_zh": "@lxfater 显存门槛降下来是好事，真要拿来接单，还得记另一笔账：权重放在内存和硬盘里按块往显卡送，系统内存和硬盘读写会不会变成新瓶颈。\n\nMAGI-2 一条要 11 分钟，按「每条能交付的成片」算，还得加上废片重跑和放大到 1080P 的时间。这些你后面会补测吗？"
+        },
+        {
+          "id": "2138629924600660395",
+          "handle": "TX88686",
+          "name": "Tx · AI 资讯/工具",
+          "verified": false,
+          "text": "@lxfater 3GB 显存跑 480P 这事比参数规模有意思，能在普通卡上跑起来才有人真用。",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T13:34:42.000Z",
+          "url": "https://x.com/TX88686/status/2138629924600660395",
+          "direct": true,
+          "text_zh": "@lxfater 3GB 显存跑 480P 这事比参数规模有意思，能在普通卡上跑起来才有人真用。"
+        },
+        {
+          "id": "2138625953031229524",
+          "handle": "yiten885",
+          "name": "一腾｜AI搞钱实验室",
+          "verified": false,
+          "text": "@lxfater 反直觉但合理，出海做视频工具成本一下就下来了。我翻译工具才2个用户都在愁获客。你实测5秒要多久？",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T13:18:55.000Z",
+          "url": "https://x.com/yiten885/status/2138625953031229524",
+          "direct": true,
+          "text_zh": "@lxfater 反直觉但合理，出海做视频工具成本一下就下来了。我翻译工具才2个用户都在愁获客。你实测5秒要多久？"
+        },
+        {
+          "id": "2138583872850055679",
+          "handle": "Ki86Kiki",
+          "name": "KIKI",
+          "verified": false,
+          "text": "@lxfater 圖片和影片瓶頸在處理器速度,所以存儲速度多少接近沒差別.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T10:31:42.000Z",
+          "url": "https://x.com/Ki86Kiki/status/2138583872850055679",
+          "direct": true,
+          "text_zh": "@lxfater 圖片和影片瓶頸在處理器速度,所以存儲速度多少接近沒差別."
+        },
+        {
+          "id": "2138581743901004195",
+          "handle": "Ethan__Fang",
+          "name": "EthanFang",
+          "verified": false,
+          "text": "@lxfater 内存27G峰值吓人",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T10:23:15.000Z",
+          "url": "https://x.com/Ethan__Fang/status/2138581743901004195",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.638653+00:00",
+      "replies_seen": 17,
+      "article_id": null,
+      "is_article": false,
+      "external_url": null,
+      "note_tweet": null,
+      "x_long": false,
+      "article_summary_zh": "作者原本以为跑 AI 视频最依赖顶级显卡，后来看到开源项目后改变了判断。帖中说，开源圈的 h3-ncnn-vulkan 用于运行体积约 128GB 的 MiniMax-H3 视频模型；按官方估算表，生成 5 秒、480P、带立体声的视频，显存预算不到 3GB，支持 Vulkan 的普通显卡也能跑。作者还提到 AtomicChat 做的 3-bit 量化版 MAGI-2，参数规模写到 482B，但帖文在这里被链接截断，后续数字未能从正文完整读出。这些是转述和估算，不是本次实测。",
+      "needs_editorial": false
+    },
+    {
+      "id": "2138635564509462928",
+      "section": "zh",
+      "handle": "Gorden_Sun",
+      "display_name": "Gorden Sun",
+      "avatar": "https://pbs.twimg.com/profile_images/1522159828231409664/GPpXyPT1_bigger.jpg",
+      "text": "stem-fission：最佳开源歌曲分离模型\n\nMeta开源，效果神了，吊打市面上的收费产品。能把歌曲拆分为人声、鼓点、贝斯、其他四个音轨，几乎听不出杂音，效果出奇的好！\n\n模型：https://t.co/UfWy8aQDHQ\n在线体验：https://t.co/I0hYIeUuxS https://t.co/d57ybc2UpM",
+      "text_short": "stem-fission：最佳开源歌曲分离模型\n\nMeta开源，效果神了，吊打市面上的收费产品。能把歌曲拆分为人声、鼓点、贝斯、其他四个音轨，几乎听不出杂音，效果出奇的好！\n\n模型：https://t.co/UfWy8aQDHQ\n在线体验：https://t.co/I0hYIeUuxS https://t.co/d57ybc2UpM",
+      "text_zh": "stem-fission：最佳开源歌曲分离模型\n\nMeta开源，效果神了，吊打市面上的收费产品。能把歌曲拆分为人声、鼓点、贝斯、其他四个音轨，几乎听不出杂音，效果出奇的好！\n\n模型：https://t.co/UfWy8aQDHQ\n在线体验：https://t.co/I0hYIeUuxS https://t.co/d57ybc2UpM",
+      "summary_zh": "Meta 开源歌曲分离模型 stem-fission，可把歌曲拆成人声、鼓、贝斯和其他四轨，作者称几乎听不出杂音",
+      "created_at": "2026-12-31T13:57:07.000Z",
+      "metrics": {
+        "likes": 78,
+        "reposts": 13,
+        "replies": 9,
+        "bookmarks": 123,
+        "impressions": 5107
+      },
+      "post_url": "https://x.com/Gorden_Sun/status/2138635564509462928",
+      "entities": {},
+      "media": [
+        {
+          "key": "13_2138635116675317760",
+          "type": "video",
+          "w": 1200,
+          "h": 559,
+          "orig": "https://pbs.twimg.com/amplify_video_thumb/2138635116675317760/img/QeRhoAIUU-MV2hnj.jpg",
+          "mp4": "https://video.twimg.com/amplify_video/2138635116675317760/vid/avc1/1546x720/fmtxKN31FYwfpD2_.mp4",
+          "duration_ms": 52458,
+          "poster": "media/2138635564509462928/0.webp"
+        }
+      ],
+      "media_types": [
+        "video"
+      ],
+      "kind": "video",
+      "kinds": [
+        "video",
+        "article"
+      ],
+      "kind_label": "视频",
+      "kind_override": null,
+      "rec_score": 60,
+      "recommended": false,
+      "rec_reason": "高质量开源分轨能降低音乐后期和二次创作成本，做音频产品的人可以拿来对比现有收费工具。",
+      "discussion_summary": "评论把它用到短片配乐和混剪：抽出人声后，背景音乐不必再压着原声。也有人觉得对普通人最实用的是扒歌练琴，因为收费工具在扫弦时容易把人声和乐器糊在一起。有人反馈在线体验需要排队。",
+      "top_replies": [
+        {
+          "id": "2138795540397576578",
+          "handle": "EyuSalin",
+          "name": "SalinAI",
+          "verified": false,
+          "text": "@Gorden_Sun 拿来剪短视频挺实用，比如把背景音乐里的人声去掉。\n\n商用前有两件事要分开看：模型本身的许可证允不允许商用，原曲有没有授权。把别人的歌拆成四轨，原曲版权还在，给商家做宣传片照样得先拿到授权。",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:32:48.000Z",
+          "url": "https://x.com/EyuSalin/status/2138795540397576578",
+          "direct": true,
+          "text_zh": "@Gorden_Sun 拿来剪短视频挺实用，比如把背景音乐里的人声去掉。\n\n商用前有两件事要分开看：模型本身的许可证允不允许商用，原曲有没有授权。把别人的歌拆成四轨，原曲版权还在，给商家做宣传片照样得先拿到授权。"
+        },
+        {
+          "id": "2138775686819254525",
+          "handle": "huishu96225748",
+          "name": "会输",
+          "verified": false,
+          "text": "@Gorden_Sun 四个音轨拆干净，这步比混音难",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T23:13:54.000Z",
+          "url": "https://x.com/huishu96225748/status/2138775686819254525",
+          "direct": true,
+          "text_zh": "@Gorden_Sun 四个音轨拆干净，这步比混音难"
+        },
+        {
+          "id": "2138689481742180685",
+          "handle": "herryhengAI",
+          "name": "Herry AI",
+          "verified": false,
+          "text": "@Gorden_Sun 在线体验那个 Space 我点开排队排半天，是免费额度限流吗",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T17:31:22.000Z",
+          "url": "https://x.com/herryhengAI/status/2138689481742180685",
+          "direct": true,
+          "text_zh": "@Gorden_Sun 在线体验那个 Space 我点开排队排半天，是免费额度限流吗"
+        },
+        {
+          "id": "2138672959976058903",
+          "handle": "grokkkyyy",
+          "name": "黑帝",
+          "verified": false,
+          "text": "@Gorden_Sun 开源人声分离模型值得试试。",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T16:25:42.000Z",
+          "url": "https://x.com/grokkkyyy/status/2138672959976058903",
+          "direct": true,
+          "text_zh": "@Gorden_Sun 开源人声分离模型值得试试。"
+        },
+        {
+          "id": "2138654459953643779",
+          "handle": "MiloAIDiary",
+          "name": "Milo的AI日记",
+          "verified": false,
+          "text": "@Gorden_Sun 这个对普通人最实用的其实是扒歌练琴，之前我试收费工具，吉他一扫弦人声就糊成一团，根本没法听。能把贝斯和鼓单独拎出来，开源这点比效果本身还让我意外。",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T15:12:12.000Z",
+          "url": "https://x.com/MiloAIDiary/status/2138654459953643779",
+          "direct": true,
+          "text_zh": "@Gorden_Sun 这个对普通人最实用的其实是扒歌练琴，之前我试收费工具，吉他一扫弦人声就糊成一团，根本没法听。能把贝斯和鼓单独拎出来，开源这点比效果本身还让我意外。"
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.638791+00:00",
+      "replies_seen": 9,
+      "article_id": null,
+      "is_article": false,
+      "external_url": null,
+      "note_tweet": null,
+      "x_long": false,
+      "needs_editorial": false
+    },
+    {
+      "id": "2138711492568764815",
+      "section": "agent",
+      "handle": "hwchase17",
+      "display_name": "Harrison Chase",
+      "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_bigger.jpg",
+      "text": "&gt;Persistent agents will move into governed cloud runtimes\n\nYes! Will combine tool auth with durable execution with a policy engine for governance\n\nThis *exactly* why we're doubling down on LangSmith Managed Agents\n\nhttps://www.langchain.com/langsmith/managed-agents https://twitter.com/mardehaym/status/2138667796854894751",
+      "text_short": "&gt;Persistent agents will move into governed cloud runtimes\n\nYes! Will combine tool auth with durable execution with a policy engine for governance\n\nThis *exactly* why we're doub…",
+      "text_zh": "“持久化 Agent 将进入受治理的云端运行时。”\n\n没错！这会把工具授权、持久执行和用于治理的策略引擎结合起来。\n\n这正是我们加码 LangSmith Managed Agents 的原因。",
+      "summary_zh": "LangChain CEO 表示，持久化 Agent 会进入受治理的云端运行时，这也是他们加码 LangSmith Managed Agents 的原因",
+      "created_at": "2026-12-31T18:58:49.000Z",
+      "metrics": {
+        "likes": 64,
+        "reposts": 1,
+        "replies": 37,
+        "bookmarks": 36,
+        "impressions": 4747
+      },
+      "post_url": "https://x.com/hwchase17/status/2138711492568764815",
+      "entities": {
+        "urls": [
+          {
+            "description": "Build, deploy, and improve persistent agents on a single platform.",
+            "display_url": "langchain.com/langsmith/mana…",
+            "end": 241,
+            "expanded_url": "https://www.langchain.com/langsmith/managed-agents",
+            "images": [
+              {
+                "height": 630,
+                "url": "https://pbs.twimg.com/news_img/2138711503159402496/ExPAtqUI?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138711503159402496/ExPAtqUI?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 218,
+            "status": 200,
+            "title": "LangSmith Managed Agents | LangChain",
+            "unwound_url": "https://www.langchain.com/langsmith/managed-agents",
+            "url": "https://t.co/2Ai3rXn8IS"
+          },
+          {
+            "display_url": "x.com/mardehaym/stat…",
+            "end": 265,
+            "expanded_url": "https://twitter.com/mardehaym/status/2138667796854894751",
+            "start": 242,
+            "url": "https://t.co/YAIq2WYuLD"
+          }
+        ]
+      },
+      "media": [],
+      "media_types": [],
+      "kind": "article",
+      "kinds": [
+        "article"
+      ],
+      "kind_label": "文章",
+      "kind_override": null,
+      "rec_score": 64,
+      "recommended": false,
+      "rec_reason": "企业 Agent 要从个人电脑迁到带身份、持久执行和策略引擎的托管环境，做 Agent 平台或企业交付的团队可以对照这条产品方向。",
+      "discussion_summary": "讨论集中在治理：有人认为安全团队签字看的是审计日志和可撤销权限，而不是模型分数。也有人指出，Agent 放在个人电脑上合盖就停，迁到云端才能被团队看见和管理；涉及资金时，还要能看到是哪条规则允许了操作并可以撤回。",
+      "top_replies": [
+        {
+          "id": "2138791183975584218",
+          "handle": "marketarbitrage",
+          "name": "Chris Lewis",
+          "verified": false,
+          "text": "@hwchase17 Durable handoffs are what small operators feel first. My routines pass work between bots, and a handoff doesn't count until the receiving bot writes a receipt. 'Sent' and 'received' turned out to be different things.",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:15:29.000Z",
+          "url": "https://x.com/marketarbitrage/status/2138791183975584218",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138773564991914427",
+          "handle": "MarkGerrardAI",
+          "name": "Mark Gerrard",
+          "verified": false,
+          "text": "@hwchase17 Love the focus on tool auth and governance. For me the key is that an agent never gets wider access than the person it's working for. How would these cloud agents work alongside ones running on your own dev boxes?",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T23:05:29.000Z",
+          "url": "https://x.com/MarkGerrardAI/status/2138773564991914427",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138771774967795966",
+          "handle": "Dubyafree",
+          "name": "Wayne Freeman",
+          "verified": false,
+          "text": "@hwchase17 the policy engine is where I'd spend the time. someone has to own those rules after launch, or every exception quietly becomes a permanent allow",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T22:58:22.000Z",
+          "url": "https://x.com/Dubyafree/status/2138771774967795966",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138762002516332941",
+          "handle": "celine100100",
+          "name": "💎 Celine 💎",
+          "verified": false,
+          "text": "@hwchase17 @hwchase17 The days-long human approval is the part I'd stress-test. An approval granted Monday on \"merge PR #412\" shouldn't still be valid Thursday if the branch moved.\n\nFix: bind each approval to a hash of the exact tool call + its preconditions (head SHA, recipients,",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T22:19:32.000Z",
+          "url": "https://x.com/celine100100/status/2138762002516332941",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138756007073341515",
+          "handle": "amannhq",
+          "name": "aman",
+          "verified": false,
+          "text": "@hwchase17 policy decides what an agent is allowed to call\nthe sandbox decides what it can actually reach when it ignores that, so a governed runtime needs both",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T21:55:42.000Z",
+          "url": "https://x.com/amannhq/status/2138756007073341515",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.639063+00:00",
+      "replies_seen": 25,
+      "article_id": null,
+      "is_article": false,
+      "external_url": "https://www.langchain.com/langsmith/managed-agents",
+      "note_tweet": null,
+      "x_long": false,
+      "article_summary_zh": "LangSmith Managed Agents 的产品页把它定位为构建和运行持久化 Agent 的托管运行时。页面称可以用自然语言或代码构建，每个 Agent 预置记忆、渠道、沙箱、追踪和评测，并可使用任意模型。部署后 Agent 可按日程或事件唤醒，崩溃后恢复，并支持等待人工审批的长任务。治理方面包括敏感操作前的人工批准、终止运行、工具网关策略、凭证吊销，以及沙箱和出口白名单。它也强调按用户和按 Agent 的权限隔离，以及接入 Slack、Teams 或 webhook。被引用的 2027 预测则认为，持久 Agent 会从员工个人电脑迁到带企业身份、权限范围和明确负责人的托管环境，并用持久执行避免重启后重复执行付款等动作。",
+      "needs_editorial": false
+    },
+    {
+      "id": "2138519520000286970",
+      "section": "video",
+      "handle": "dreamina_ai",
+      "display_name": "Dreamina AI",
+      "avatar": "https://pbs.twimg.com/profile_images/2036336259707314177/mqRCJ-mH_bigger.jpg",
+      "text": "Ever wondered how to create your own superhero blockbuster with AI?\n\nIn our new tutorial, we break down the entire creative process with Dreamina, from designing superpowers and characters to building cinematic worlds and choreographing epic battles.\n\nWatch the full tutorial on our YouTube channel.\nComment \"Hero\" to get the link.\n\n#superhero #DreaminaAI #Tutorial #AIGC #DreaminaAcademy",
+      "text_short": "Ever wondered how to create your own superhero blockbuster with AI?\n\nIn our new tutorial, we break down the entire creative process with Dreamina, from designing superpowers and c…",
+      "text_zh": "有没有想过用 AI 拍一部自己的超级英雄大片？\n\n在新教程里，我们拆解了用即梦完成的整个创作过程：从设计超能力与角色，到搭建电影感世界，再到编排史诗级打斗。\n\n完整教程可在我们的 YouTube 频道观看。\n评论“Hero”获取链接。",
+      "summary_zh": "即梦发布超级英雄大片教程，拆解从设计超能力、角色，到搭建电影感世界和编排打斗场面的完整创作过程",
+      "created_at": "2026-12-31T06:15:59.000Z",
+      "metrics": {
+        "likes": 110,
+        "reposts": 6,
+        "replies": 17,
+        "bookmarks": 41,
+        "impressions": 7501
+      },
+      "post_url": "https://x.com/dreamina_ai/status/2138519520000286970",
+      "entities": {
+        "hashtags": [
+          {
+            "end": 343,
+            "start": 333,
+            "tag": "superhero"
+          },
+          {
+            "end": 355,
+            "start": 344,
+            "tag": "DreaminaAI"
+          },
+          {
+            "end": 365,
+            "start": 356,
+            "tag": "Tutorial"
+          },
+          {
+            "end": 371,
+            "start": 366,
+            "tag": "AIGC"
+          },
+          {
+            "end": 388,
+            "start": 372,
+            "tag": "DreaminaAcademy"
+          }
+        ]
+      },
+      "media": [
+        {
+          "key": "13_2138511189877690368",
+          "type": "video",
+          "w": 675,
+          "h": 1200,
+          "orig": "https://pbs.twimg.com/amplify_video_thumb/2138511189877690368/img/97sC3rebBePoM-YZ.jpg",
+          "mp4": "https://video.twimg.com/amplify_video/2138511189877690368/vid/avc1/720x1280/cTykz5oQ3ANBd_gQ.mp4",
+          "duration_ms": 15066,
+          "poster": "media/2138519520000286970/0.webp"
+        }
+      ],
+      "media_types": [
+        "video"
+      ],
+      "kind": "video",
+      "kinds": [
+        "video",
+        "tutorial",
+        "longpost"
+      ],
+      "kind_label": "视频",
+      "kind_override": null,
+      "rec_score": 55,
+      "recommended": false,
+      "rec_reason": "官方把超级英雄短片拆成可跟随的步骤，适合想用 AI 视频做类型片的创作者直接对照练习。",
+      "discussion_summary": "不少回复只是按教程要求评论“Hero”以获取链接。也有人认为从角色设计拆到成片的教程确实有用，并追问如果做成系列该怎么改；另有评论提到打斗场面里的角色一致性会是关键。",
+      "top_replies": [
+        {
+          "id": "2138727262560440459",
+          "handle": "Tec_shams",
+          "name": "Shams Tech",
+          "verified": false,
+          "text": "@dreamina_ai Best of ai",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T20:01:29.000Z",
+          "url": "https://x.com/Tec_shams/status/2138727262560440459",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138689776257577201",
+          "handle": "ZarnishNael",
+          "name": "Zarnish",
+          "verified": false,
+          "text": "@dreamina_ai Time to create superhero magic",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T17:32:32.000Z",
+          "url": "https://x.com/ZarnishNael/status/2138689776257577201",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138654437056929978",
+          "handle": "miraai395",
+          "name": "Mira AI",
+          "verified": false,
+          "text": "@dreamina_ai Awesome post",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T15:12:06.000Z",
+          "url": "https://x.com/miraai395/status/2138654437056929978",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138616690589995420",
+          "handle": "bullarmy5",
+          "name": "ANIQ-AI",
+          "verified": false,
+          "text": "@dreamina_ai Turning a superhero idea into a cinematic AI blockbuster is a fun use case. Dreamina is making AI storytelling more accessible. 🎬🔥",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T12:42:07.000Z",
+          "url": "https://x.com/bullarmy5/status/2138616690589995420",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138605113195344119",
+          "handle": "thejayjaysay",
+          "name": "Jeffry Miguel",
+          "verified": false,
+          "text": "@dreamina_ai Breaking it down from character design to the final cut is the kind of tutorial that actually helps. What would you change if someone used this process for a whole series? 👑",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T11:56:07.000Z",
+          "url": "https://x.com/thejayjaysay/status/2138605113195344119",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.639208+00:00",
+      "replies_seen": 18,
+      "article_id": null,
+      "is_article": true,
+      "external_url": null,
+      "note_tweet": {
+        "entities": {
+          "hashtags": [
+            {
+              "end": 343,
+              "start": 333,
+              "tag": "superhero"
+            },
+            {
+              "end": 355,
+              "start": 344,
+              "tag": "DreaminaAI"
+            },
+            {
+              "end": 365,
+              "start": 356,
+              "tag": "Tutorial"
+            },
+            {
+              "end": 371,
+              "start": 366,
+              "tag": "AIGC"
+            },
+            {
+              "end": 388,
+              "start": 372,
+              "tag": "DreaminaAcademy"
+            }
+          ]
+        },
+        "text": "Ever wondered how to create your own superhero blockbuster with AI?\n\nIn our new tutorial, we break down the entire creative process with Dreamina, from designing superpowers and characters to building cinematic worlds and choreographing epic battles.\n\nWatch the full tutorial on our YouTube channel.\nComment \"Hero\" to get the link.\n\n#superhero #DreaminaAI #Tutorial #AIGC #DreaminaAcademy"
+      },
+      "x_long": true,
+      "needs_editorial": false
+    },
+    {
+      "id": "2138475235339047093",
+      "section": "opensource",
+      "handle": "GithubProjects",
+      "display_name": "GitHub Projects Community",
+      "avatar": "https://pbs.twimg.com/profile_images/1679831765744259073/hoVtsOZ9_bigger.jpg",
+      "text": "Your terminal can do more than run commands: it can run your mailbox.\n\nHimalaya is a CLI that searches and manages email across IMAP, Gmail, Microsoft Graph and local stores, with JSON output for scripts and agents.",
+      "text_short": "Your terminal can do more than run commands: it can run your mailbox.\n\nHimalaya is a CLI that searches and manages email across IMAP, Gmail, Microsoft Graph and local stores, with…",
+      "text_zh": "你的终端不只可以运行命令，还可以运行你的邮箱。\n\nHimalaya 是一个命令行工具，可在 IMAP、Gmail、Microsoft Graph 和本地存储之间搜索和管理邮件，并为脚本和 Agent 输出 JSON。",
+      "summary_zh": "GitHub 项目推荐 Himalaya：在终端里管理邮箱的命令行工具，支持 IMAP、Gmail、Microsoft Graph 和本地存储，并输出 JSON 方便脚本和 Agent 调用",
+      "created_at": "2026-12-31T03:20:01.000Z",
+      "metrics": {
+        "likes": 81,
+        "reposts": 4,
+        "replies": 4,
+        "bookmarks": 83,
+        "impressions": 10399
+      },
+      "post_url": "https://x.com/GithubProjects/status/2138475235339047093",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/ogD4BgeDwp",
+            "end": 239,
+            "expanded_url": "https://x.com/GithubProjects/status/2138475235339047093/photo/1",
+            "media_key": "3_2138475232411463680",
+            "start": 216,
+            "url": "https://t.co/ogD4BgeDwp"
+          }
+        ]
+      },
+      "media": [
+        {
+          "key": "3_2138475232411463680",
+          "type": "photo",
+          "w": 960,
+          "h": 1200,
+          "orig": "https://pbs.twimg.com/media/Ha1j5MzbMAALU5p.jpg",
+          "src": "media/2138475235339047093/0.webp"
+        }
+      ],
+      "media_types": [
+        "photo"
+      ],
+      "kind": "post",
+      "kinds": [
+        "post"
+      ],
+      "kind_label": "帖子",
+      "kind_override": null,
+      "rec_score": 58,
+      "recommended": false,
+      "rec_reason": "邮件是 Agent 常见的执行入口，一个可脚本化、可输出 JSON 的终端邮箱工具，适合接到自动化工作流里。",
+      "discussion_summary": "回复不多。有人认为 JSON 输出才让它适合给 Agent 用，但建议把发信放在单独的确认步骤后面，读邮件和发邮件不应共用同一权限。也有人补充可通过 Proton Bridge 使用，Fastmail 则可走 JMAP。",
+      "top_replies": [
+        {
+          "id": "2138475247628386722",
+          "handle": "GithubProjects",
+          "name": "GitHub Projects Community",
+          "verified": false,
+          "text": "Explore it here:\nhttps://t.co/Dv6d8NwxBE",
+          "lang": "",
+          "like_count": 6,
+          "reply_count": 0,
+          "created_at": "2026-12-31T03:20:04.000Z",
+          "url": "https://x.com/GithubProjects/status/2138475247628386722",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138609498788962698",
+          "handle": "adewole033",
+          "name": "franklinspaine",
+          "verified": false,
+          "text": "@GithubProjects https://t.co/5wI3Bvwxga",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T12:13:32.000Z",
+          "url": "https://x.com/adewole033/status/2138609498788962698",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138599442966045173",
+          "handle": "2000tillnow",
+          "name": "Muhammad Ahmad",
+          "verified": false,
+          "text": "@GithubProjects JSON output is what makes this usable for agents. I'd still keep send behind a separate confirm step though, reading mail and sending mail shouldn't share one permission",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T11:33:35.000Z",
+          "url": "https://x.com/2000tillnow/status/2138599442966045173",
+          "direct": true,
+          "text_zh": null
+        },
+        {
+          "id": "2138498731188076678",
+          "handle": "11pmdev",
+          "name": "elevenpmdev",
+          "verified": false,
+          "text": "@GithubProjects proton works with it too through proton bridge, you just have to use the password the bridge generates. and there's jmap support if you're on fastmail",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2026-12-31T04:53:23.000Z",
+          "url": "https://x.com/11pmdev/status/2138498731188076678",
+          "direct": true,
+          "text_zh": null
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.639286+00:00",
+      "replies_seen": 4,
+      "article_id": null,
+      "is_article": false,
+      "external_url": null,
+      "note_tweet": null,
+      "x_long": false,
+      "needs_editorial": false
+    },
+    {
+      "id": "2138734557658513498",
+      "section": "zh",
+      "handle": "dotey",
+      "display_name": "宝玉",
+      "avatar": "https://pbs.twimg.com/profile_images/561086911561736192/6_g58vEs_bigger.jpeg",
+      "text": "特斯拉 12 月 31 日放出 Optimus Gen 3 的首段视频，两分半钟，主角是两台在草地上一对一踢足球的机器人。它们会跑动、带球、防守，还会穿裆过人。\n\n特斯拉强调，画面里全是机器人自主完成，没有人遥控，只靠机身上的摄像头和自带的 AI 芯片运行。 https://t.co/v4vJGVjPyC https://t.co/ndFaKNONWA",
+      "text_short": "特斯拉 12 月 31 日放出 Optimus Gen 3 的首段视频，两分半钟，主角是两台在草地上一对一踢足球的机器人。它们会跑动、带球、防守，还会穿裆过人。\n\n特斯拉强调，画面里全是机器人自主完成，没有人遥控，只靠机身上的摄像头和自带的 AI 芯片运行。 https://t.co/v4vJGVjPyC https://t.co/ndFaKNONWA",
+      "text_zh": "特斯拉 12 月 31 日放出 Optimus Gen 3 的首段视频，两分半钟，主角是两台在草地上一对一踢足球的机器人。它们会跑动、带球、防守，还会穿裆过人。\n\n特斯拉强调，画面里全是机器人自主完成，没有人遥控，只靠机身上的摄像头和自带的 AI 芯片运行。 https://t.co/v4vJGVjPyC https://t.co/ndFaKNONWA",
+      "summary_zh": "特斯拉放出 Optimus Gen 3 首段约两分半视频：两台机器人在草地上一对一踢足球，官方称全程自主、没有遥控",
+      "created_at": "2026-12-31T20:30:28.000Z",
+      "metrics": {
+        "likes": 69,
+        "reposts": 9,
+        "replies": 24,
+        "bookmarks": 27,
+        "impressions": 13229
+      },
+      "post_url": "https://x.com/dotey/status/2138734557658513498",
+      "entities": {},
+      "media": [
+        {
+          "key": "13_2138733524697915392",
+          "type": "video",
+          "w": 1200,
+          "h": 675,
+          "orig": "https://pbs.twimg.com/amplify_video_thumb/2138733524697915392/img/BE7skMO6Zgw8nRHM.jpg",
+          "mp4": "https://video.twimg.com/amplify_video/2138733524697915392/vid/avc1/1280x720/1zsZgBUy3e6-XHuW.mp4",
+          "duration_ms": 158908,
+          "poster": "media/2138734557658513498/0.webp"
+        }
+      ],
+      "media_types": [
+        "video"
+      ],
+      "kind": "video",
+      "kinds": [
+        "video",
+        "article"
+      ],
+      "kind_label": "视频",
+      "kind_override": null,
+      "rec_score": 67,
+      "recommended": false,
+      "rec_reason": "人形机器人从演示动作走向对抗性运动，是观察具身智能进展的直观样本，但视频本身仍是厂商展示。",
+      "discussion_summary": "评论不只看踢球动作。有人更在意两台机器人协作时的力反馈同步，以及捡球失败后自己调整再试。讨论认为，出错后能否自己恢复，比高光动作更接近真正落地；也有人追问这类任务的成功率是否公布过。",
+      "top_replies": [
+        {
+          "id": "2138773744135118876",
+          "handle": "zhezhiquhuo",
+          "name": "折枝取火",
+          "verified": false,
+          "text": "@dotey 抬沙发那儿我就想喊一句，先别放！等我把底下那块地拖了🤣",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2026-12-31T23:06:11.000Z",
+          "url": "https://x.com/zhezhiquhuo/status/2138773744135118876",
+          "direct": true,
+          "text_zh": "@dotey 抬沙发那儿我就想喊一句，先别放！等我把底下那块地拖了🤣"
+        },
+        {
+          "id": "2138750173274615820",
+          "handle": "cuckoofund",
+          "name": "Cuckoo Studio",
+          "verified": false,
+          "text": "@dotey 踢球最难的其实不是动作，是两台机器人抬沙发时的力反馈同步——一端先发力就会扭转、滑脱。加上捡球失败能自己重试，这套失败恢复比穿裆更接近真实干活。特斯拉有公布这类任务的成功率吗，还是只放了成功的那次？",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 1,
+          "created_at": "2026-12-31T21:32:32.000Z",
+          "url": "https://x.com/cuckoofund/status/2138750173274615820",
+          "direct": true,
+          "text_zh": "@dotey 踢球最难的其实不是动作，是两台机器人抬沙发时的力反馈同步——一端先发力就会扭转、滑脱。加上捡球失败能自己重试，这套失败恢复比穿裆更接近真实干活。特斯拉有公布这类任务的成功率吗，还是只放了成功的那次？"
+        },
+        {
+          "id": "2138746182583320827",
+          "handle": "liub55670",
+          "name": "宏观夜猫子",
+          "verified": false,
+          "text": "@dotey 纯靠视觉和板载芯片踢全场对抗，说明端到端运动控制已经跨过演示门槛了。下一步拼的就是硬件良率和量产成本。",
+          "lang": "",
+          "like_count": 1,
+          "reply_count": 0,
+          "created_at": "2026-12-31T21:16:40.000Z",
+          "url": "https://x.com/liub55670/status/2138746182583320827",
+          "direct": true,
+          "text_zh": "@dotey 纯靠视觉和板载芯片踢全场对抗，说明端到端运动控制已经跨过演示门槛了。下一步拼的就是硬件良率和量产成本。"
+        },
+        {
+          "id": "2138798471796990366",
+          "handle": "moumoubin_inx",
+          "name": "moumoubin-蓝V互关",
+          "verified": false,
+          "text": "@dotey 把捡球失手再重新调整那段保留下来挺加分的，现实干活哪有一次就顺顺当当的。比起秀踢球这种高光动作，这种出错后自己能圆回来的容错力才更接近真正落地。",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:44:27.000Z",
+          "url": "https://x.com/moumoubin_inx/status/2138798471796990366",
+          "direct": true,
+          "text_zh": "@dotey 把捡球失手再重新调整那段保留下来挺加分的，现实干活哪有一次就顺顺当当的。比起秀踢球这种高光动作，这种出错后自己能圆回来的容错力才更接近真正落地。"
+        },
+        {
+          "id": "2138797013349097548",
+          "handle": "Hajimivov",
+          "name": "Hajimiooo",
+          "verified": false,
+          "text": "@dotey 第一次没抓住、第二次才捡起来，这段还留在片子里。比起踢球，这个失手反而更让人信是它自己在做。",
+          "lang": "",
+          "like_count": 0,
+          "reply_count": 0,
+          "created_at": "2027-01-01T00:38:39.000Z",
+          "url": "https://x.com/Hajimivov/status/2138797013349097548",
+          "direct": true,
+          "text_zh": "@dotey 第一次没抓住、第二次才捡起来，这段还留在片子里。比起踢球，这个失手反而更让人信是它自己在做。"
+        }
+      ],
+      "replies_fetched_at": "2027-01-01T00:45:42.639529+00:00",
+      "replies_seen": 25,
+      "article_id": null,
+      "is_article": false,
+      "external_url": null,
+      "note_tweet": null,
+      "x_long": false,
+      "needs_editorial": false
+    }
+  ],
+  "stats": {
+    "posts": 24,
+    "articles": 3,
+    "extract_failures": 5,
+    "by_section": {
+      "agent": 6,
+      "models": 3,
+      "coding": 3,
+      "creative": 0,
+      "industry": 1,
+      "opensource": 2,
+      "zh": 6,
+      "video": 3,
+      "gossip": 0
+    },
+    "translation": {
+      "posts_done": 0,
+      "posts_cached": 0,
+      "posts_skip": 9,
+      "posts_fail": 15,
+      "articles_done": 0,
+      "articles_cached": 0,
+      "articles_skip": 0,
+      "articles_fail": 3
+    },
+    "articles_missing_summary": [],
+    "media": {
+      "photos": 3,
+      "videos": 9,
+      "gifs": 0,
+      "fail": 0,
+      "skipped": 0
+    },
+    "by_kind": {
+      "video": 8,
+      "repo": 3,
+      "longpost": 2,
+      "post": 2,
+      "article": 9
+    },
+    "recommended": 8,
+    "rec_missing": [],
+    "replies": {
+      "posts": 24,
+      "with_replies": 24,
+      "with_summary": 24,
+      "missing_raw": []
+    },
+    "editorial": {
+      "source": "agent",
+      "posts": 24
+    }
+  }
+}
