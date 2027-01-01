@@ -141,7 +141,120 @@
         "text": "I built a game where time only moves wherever I shine my flashlight\n\nBuilt with Astra 6.3. It built its own game engine and physics engine from scratch in C++, with procedurally generated water particles, GPU-based fluid simulations supporting up to 10 million water particles, volumetric fire simulated across over a million cells, custom rigid body dynamics, foliage motion, sand deformation and a custom rendering pipeline with hardware-accelerated ray tracing, HDR lighting, reflections and refraction\n\nMy favorite part is the local time simulation. Time is simulated independently across different parts of the world, down to individual water droplets and tiny pockets of fire. 120 times a second, the engine calculates how much light reaches each one and determines how fast time moves for it\n\nVERY impressed by how well the physics simulation turned out"
       },
       "x_long": true,
-      "needs_editorial": false
+      "needs_editorial": false,
+      "attached_posts": [
+        {
+          "id": "2138581224855834645",
+          "url": "https://x.com/op7418/status/2138581224855834645",
+          "handle": "op7418",
+          "display_name": "歸藏(guizang.ai)",
+          "avatar": "https://pbs.twimg.com/profile_images/1636981205504786434/xDl77JIw_normal.jpg",
+          "verified": true,
+          "followers": 195924,
+          "created_at": "2026-12-31T10:21:11.000Z",
+          "lang": "zh",
+          "text": "这个用 6.3 Astra 做的游戏可以啊\n\n只有在角色手电筒照到的地方才会运动，物理效果相当顶 https://t.co/lIxuWMj8nB",
+          "text_zh": "这个用 6.3 Astra 做的游戏可以啊\n\n只有在角色手电筒照到的地方才会运动，物理效果相当顶",
+          "summary_zh": "归藏（@op7418）分享原游戏演示视频，称赞只有手电筒照到的地方才会运动，并认为物理效果很好。",
+          "relation_zh": "以简短中文介绍原帖的局部时间玩法，并附上同一段游戏演示视频。",
+          "metrics": {
+            "likes": 122,
+            "retweets": 4,
+            "replies": 70,
+            "quotes": 1,
+            "bookmarks": 64,
+            "views": 31289
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138473411500212224/vid/avc1/3840x2160/froAtMyJYnnMAzDf.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138473411500212224/img/5cl4-s14Q3LhnTlc.jpg",
+              "duration_ms": 53600
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/jankrom123/status/2138474705061310571/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2027-01-01T05:55:17.262212+00:00"
+        },
+        {
+          "id": "2138688738876436634",
+          "url": "https://x.com/jankrom123/status/2138688738876436634",
+          "handle": "jankrom123",
+          "display_name": "Justin Ankrom",
+          "avatar": "https://pbs.twimg.com/profile_images/2013888828205887488/1WHxksbm_normal.jpg",
+          "verified": true,
+          "followers": 5405,
+          "created_at": "2026-12-31T17:28:24.000Z",
+          "lang": "en",
+          "text": "link: https://t.co/07leqWhX8a",
+          "text_zh": "链接：https://jankrom-games.openai.chatgpt.site/Still",
+          "summary_zh": "作者在原帖下补充了游戏 STILL 的在线体验链接。",
+          "relation_zh": "提供可直接在浏览器中体验原帖所示手电筒游戏的地址。",
+          "metrics": {
+            "likes": 187,
+            "retweets": 16,
+            "replies": 10,
+            "quotes": 1,
+            "bookmarks": 267,
+            "views": 41736
+          },
+          "media": [],
+          "media_types": [],
+          "links": [
+            "https://jankrom-games.openai.chatgpt.site/Still"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2027-01-01T05:55:17.262212+00:00"
+        },
+        {
+          "id": "2138571831590182943",
+          "url": "https://x.com/jankrom123/status/2138571831590182943",
+          "handle": "jankrom123",
+          "display_name": "Justin Ankrom",
+          "avatar": "https://pbs.twimg.com/profile_images/2013888828205887488/1WHxksbm_normal.jpg",
+          "verified": true,
+          "followers": 5405,
+          "created_at": "2026-12-31T09:43:52.000Z",
+          "lang": "en",
+          "text": "“if this is real, game developers are cooked”\n\nI keep seeing these comments over and over again and I think you're completely missing the point.\n\nI actually think the exact opposite is going to happen. I think game developers are going to thrive more than ever before AND we're going to see a massive increase in the number of people building games.\n\nThe overall pie is going to get a LOT bigger.\n\nYes, my game is real. Yes, it's playable. And yes, it's a tech demo.\n\nIt's nowhere near a fully fleshed out game with a compelling gameplay loop, progression system, learning curve, storyline, multiplayer, etc. \n\nBUT IT'S COOL AS SHIT.\n\nIt is an example of what AI enables someone with a cool idea, creativity, and willingness to put in effort can accomplish.\n\nI had an idea for a game mechanic that I thought would be incredibly cool, so I built it. I got to walk around and interact with a world that previously only existed in my brain. Do you realize how cool that is?\n\nTHAT is the beauty of building with AI. Being able to take YOUR imagination, YOUR creativity, YOUR vision and turn it into something tangible that you and other people can actually experience. That is what made me want to build software in the first place.\n\nNOW imagine putting these same tools in the hands of experienced game developers who have spent the last 10-20 years learning what makes a game genuinely fun to play.\n\nImagine how many more ideas they could experiment with, how much faster they could prototype new mechanics, how many different iterations of a game they could play through before committing to a direction.\n\nThey get to spend significantly more time focusing on the actual GAME part of making a game. The mechanics, gameplay loop, world building, player interactions, story, art direction, skill expression, etc.\n\nTake my game for example. I built a world where time only moves wherever you shine your flashlight. Cool. Now how do you take that mechanic and turn it into something people want to play over and over again?\n\nTHAT is where the talent, creativity and experience of a great game developer comes in.\n\nI think AI is going to massively AMPLIFY what these people are capable of accomplishing.\n\nA small studio with an ambitious idea that previously would've required millions of dollars and a team of 100 people might be able to build it. Or a solo dev finally being able to build the game they've been wanting to make for the last 10 years.\n\nSomeone with absolutely zero experience in game development can now bring an idea in their head to life.\n\nThink about how many incredibly creative people have had brilliant ideas for games but never had the technical skills, time, or resources to bring them to life.\n\nWe're about to unlock so much human creativity.\n\nWe've already seen this happen with software engineering. Experienced developers who have embraced AI are building things at a pace that would've been unimaginable a few years ago. People who have never written a line of code in their lives are starting businesses, building their own websites and creating custom software to solve their own problems.\n\nI genuinely believe we're going to see the same thing happen in gaming.\n\nAI is another tool in the shed. You still need creativity, taste, vision and a willingness to experiment and adapt.\n\nMaking a truly great game takes a tremendous amount of love, effort, passion and attention to detail. I don't think AI is going to change that.\n\nI just think a LOT more people are going to get the opportunity to make one.",
+          "text_zh": "“如果这是真的，游戏开发者就完了”\n\n我一次又一次地看到这些评论，我觉得你们完全没理解重点。\n\n事实上，我认为会发生完全相反的情况。我认为游戏开发者将比以往任何时候都更加兴旺，而且做游戏的人数会出现大规模增长。\n\n整个蛋糕会变大很多。\n\n是的，我的游戏是真的。是的，它能玩。而且没错，它是一个技术演示。\n\n它离一款完整的游戏还差得很远，完整的游戏应该有引人入胜的玩法循环、成长系统、学习曲线、剧情、多人模式等等。\n\n但它真的酷毙了。\n\n它展示了一个有好点子、有创造力、又愿意付出努力的人，借助 AI 能够做出什么。\n\n我想到了一个自己觉得会非常酷的游戏机制，于是把它做了出来。我可以在一个此前只存在于我脑海中的世界里走动，并与它互动。你们意识到这有多酷吗？\n\n这正是用 AI 创作的美妙之处。你可以把你自己的想象、你自己的创意、你自己的愿景，变成你和其他人都能实际体验的东西。这就是我当初想做软件的原因。\n\n现在想象一下，把同样的工具交给那些经验丰富的游戏开发者，他们过去 10 到 20 年一直在研究什么才能让游戏真正好玩。\n\n想象一下，他们能多尝试多少想法，能多快地为新机制做出原型，在确定方向之前，又能玩上一款游戏的多少个不同迭代版本。\n\n他们可以把多得多的时间投入到做游戏中真正属于“游戏”的部分。机制、玩法循环、世界构建、玩家互动、故事、美术方向、技巧表现等等。\n\n就拿我的游戏来说。我做了一个只有手电筒照到的地方时间才会流动的世界。很酷。那么，接下来怎样把这个机制变成人们愿意一遍又一遍去玩的东西？\n\n这正是伟大游戏开发者的天赋、创造力和经验发挥作用的地方。\n\n我认为 AI 会极大地放大这些人的能力。\n\n一家有着宏大构想的小型工作室，以前可能需要数百万美元和 100 人的团队才能实现，现在也许就能把它做出来。或者，一个独立开发者也终于能做出自己过去 10 年一直想做的游戏。\n\n一个完全没有游戏开发经验的人，现在可以把脑海中的一个想法变成现实。\n\n想想看，有多少极富创造力的人对游戏有过绝妙的想法，却始终没有技术能力、时间或资源把它们实现出来。\n\n我们即将释放出如此多的人类创造力。\n\n我们已经在软件工程中看到了这种情况。拥抱 AI 的资深开发者正在以几年前难以想象的速度构建东西。一辈子没写过一行代码的人，开始创办企业、搭建自己的网站，并定制软件来解决自己的问题。\n\n我真心相信，游戏领域也会发生同样的变化。\n\nAI 只是工具库里又多了一件工具。你仍然需要创造力、审美、愿景，以及愿意尝试和适应的态度。\n\n做出一款真正伟大的游戏，需要大量的热爱、努力、热情和对细节的关注。我不认为 AI 会改变这一点。\n\n我只是认为，会有多得多的人获得做出这样一款游戏的机会。",
+          "summary_zh": "作者确认这款游戏真实存在且可以玩，同时说明它只是技术演示，并认为 AI 会让游戏开发者迎来更大的发展空间。",
+          "relation_zh": "作者引用原帖，回应关于游戏真实性及 AI 取代游戏开发者的讨论，补充说明作品的完成程度。",
+          "metrics": {
+            "likes": 741,
+            "retweets": 60,
+            "replies": 87,
+            "quotes": 24,
+            "bookmarks": 266,
+            "views": 169765
+          },
+          "media": [],
+          "media_types": [],
+          "links": [
+            "https://twitter.com/i/status/2138474705061310571"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2138474705061310571",
+          "article_title": null,
+          "attached_at": "2027-01-01T05:55:17.262212+00:00"
+        }
+      ]
     },
     {
       "id": "2138705110570336332",
@@ -530,7 +643,176 @@
       "external_url": null,
       "note_tweet": null,
       "x_long": false,
-      "needs_editorial": false
+      "needs_editorial": false,
+      "attached_posts": [
+        {
+          "id": "2138743424945881331",
+          "url": "https://x.com/poteto/status/2138743424945881331",
+          "handle": "poteto",
+          "display_name": "lauren",
+          "avatar": "https://pbs.twimg.com/profile_images/2093473719830315008/oo09g1Ov_normal.jpg",
+          "verified": true,
+          "followers": 605083,
+          "created_at": "2026-12-31T21:05:43.000Z",
+          "lang": "en",
+          "text": "here's some 3d scenes i made with Grok 5 - everything is rendered in real time at 60 fps or higher, and with 0 dependencies. it wrote its own custom engine tailored to each scene, and everything is made with code only https://t.co/l9UPnjSsLO",
+          "text_zh": "这些是我用 Grok 5 制作的一些 3D 场景——所有场景都以 60 fps 或更高的帧率实时渲染，且没有任何依赖。它为每个场景编写了专门定制的引擎，所有内容都只用代码实现。",
+          "summary_zh": "poteto 发布四段 Grok 5 制作的 3D 场景视频，称这些场景纯代码生成、零依赖，实时渲染帧率达到 60 fps 或更高。",
+          "relation_zh": "用多个独立的实时 3D 演示展示 Grok 5 在工程基准之外的图形编程能力。",
+          "metrics": {
+            "likes": 11777,
+            "retweets": 712,
+            "replies": 841,
+            "quotes": 449,
+            "bookmarks": 2125,
+            "views": 1063510
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138742660198174720/vid/avc1/3840x2160/9MXHjnZ6U2H2MtAO.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138742660198174720/img/OX1yLWx6Mpl8ldr1.jpg",
+              "duration_ms": 30000
+            },
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138742660424777728/vid/avc1/3840x2160/tgLb1clOdxfnmjQ5.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138742660424777728/img/Mz6qFu4C4kqLA-Br.jpg",
+              "duration_ms": 30000
+            },
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138742656251363328/vid/avc1/3840x2160/NVfiL_uo9o6auEzx.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138742656251363328/img/bchWu_rvSev0DsDx.jpg",
+              "duration_ms": 18400
+            },
+            {
+              "type": "video",
+              "w": 3840,
+              "h": 2160,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138742660386979840/vid/avc1/3840x2160/-Tn3QVPrQ8shSXXC.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138742660386979840/img/QZouaQQMLAmru-Go.jpg",
+              "duration_ms": 34000
+            }
+          ],
+          "media_types": [
+            "video",
+            "video",
+            "video",
+            "video"
+          ],
+          "links": [
+            "https://x.com/poteto/status/2138743424945881331/video/1",
+            "https://x.com/poteto/status/2138743424945881331/video/2",
+            "https://x.com/poteto/status/2138743424945881331/video/3",
+            "https://x.com/poteto/status/2138743424945881331/video/4"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2027-01-01T05:55:17.262212+00:00"
+        },
+        {
+          "id": "2138737894349029794",
+          "url": "https://x.com/SpaceXSI/status/2138737894349029794",
+          "handle": "SpaceXSI",
+          "display_name": "SpaceX Super Intelligence",
+          "avatar": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_normal.jpg",
+          "verified": true,
+          "followers": 2117755,
+          "created_at": "2026-12-31T20:43:44.000Z",
+          "lang": "en",
+          "text": "Grok 5 is also exceptional at creating games, 3D environments, photo realistic scenes, and at solving other difficult tasks https://t.co/1XW6mkxuYK",
+          "text_zh": "Grok 5 在创建游戏、3D 环境、逼真场景，以及解决其他困难任务方面同样表现出色。",
+          "summary_zh": "SpaceXSI 发布 25 秒官方视频，介绍 Grok 5 创建游戏、3D 环境和逼真场景的能力。",
+          "relation_zh": "官方发布线程的后续演示，补充原帖基准成绩之外的生成与创作能力。",
+          "metrics": {
+            "likes": 7722,
+            "retweets": 456,
+            "replies": 117,
+            "quotes": 131,
+            "bookmarks": 656,
+            "views": 577839
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138733852075884544/vid/avc1/1920x1080/62gVLvA5_ODd2fka.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138733852075884544/img/W6Y2akFziHN4Par9.jpg",
+              "duration_ms": 25000
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/SpaceXSI/status/2138737894349029794/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2027-01-01T05:55:17.262212+00:00"
+        },
+        {
+          "id": "2138737892050514315",
+          "url": "https://x.com/SpaceXSI/status/2138737892050514315",
+          "handle": "SpaceXSI",
+          "display_name": "SpaceX Super Intelligence",
+          "avatar": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_normal.jpg",
+          "verified": true,
+          "followers": 2117755,
+          "created_at": "2026-12-31T20:43:43.000Z",
+          "lang": "en",
+          "text": "Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level https://t.co/RjH0GFfWIy",
+          "text_zh": "Grok 5 在 CodeBench 4.1 的各个推理强度级别上都树立了新的性价比标杆。",
+          "summary_zh": "SpaceXSI 发布配图，称 Grok 5 在 CodeBench 4.1 的每个推理强度级别上都达到新的性价比前沿。",
+          "relation_zh": "官方后续帖补充 Grok 5 的编程基准和成本表现，而不只是原帖中的工程基准与综合智能指数。",
+          "metrics": {
+            "likes": 6625,
+            "retweets": 355,
+            "replies": 89,
+            "quotes": 98,
+            "bookmarks": 361,
+            "views": 530140
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1200,
+              "h": 675,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/Ha5Pw8WWgAEjI0u.jpg",
+              "src": "media/2138737892050514315/0.webp"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/SpaceXSI/status/2138737892050514315/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2027-01-01T05:55:17.262212+00:00"
+        }
+      ]
     },
     {
       "id": "2138766014485864878",
@@ -950,7 +1232,143 @@
         "text": "We're closing out 2026 with something BIG:\n\nMeet River-1-Base: a 2.66T-parameter open-weight model (52.8B active, 1M context) that we pretrained from scratch at River AI.\n\nIt beats any other open model that we've tested. In order to achieve this with a limited budget of 2,304 NVIDIA GB300s, we had to go all-out on efficiency, training an incredibly sparse model (96:1 sparsity on routed experts) at an unprecedented 57% MFU efficiency. The entire project was done by a team of 4 at the company from scratch in 60 days.\n\nThis was just our warm-up. We have more model results coming soon!\n\nRiver AI is a US based company building the world’s best open-weight models so we can all stop renting closed APIs and own the models that we use daily.\n\nPermissive weights + technical deep dive below 👇"
       },
       "x_long": true,
-      "needs_editorial": false
+      "needs_editorial": false,
+      "attached_posts": [
+        {
+          "id": "2138699336477466649",
+          "url": "https://x.com/river_ai_inc/status/2138699336477466649",
+          "handle": "river_ai_inc",
+          "display_name": "River AI",
+          "avatar": "https://pbs.twimg.com/profile_images/2110874314774085632/uAS63vko_normal.jpg",
+          "verified": true,
+          "followers": 23509,
+          "created_at": "2026-12-31T18:10:31.000Z",
+          "lang": "en",
+          "text": "Blog post: https://t.co/BU5yXk2rOE\n\nWe achieve a lower loss on unseen code data than any other open model available right now. https://t.co/7yGQkFHsf7",
+          "text_zh": "博客文章：https://river.ai/river-1-base\n我们在未见过的代码数据上取得了比目前任何其他开放模型都低的损失。",
+          "summary_zh": "River AI 发布技术博客链接，称 River-1-Base 在未见过的代码数据上的损失低于目前其他开放模型。",
+          "relation_zh": "官方后续帖提供原帖提到的技术详解，并补充代码数据上的评估结果。",
+          "metrics": {
+            "likes": 694,
+            "retweets": 24,
+            "replies": 10,
+            "quotes": 8,
+            "bookmarks": 209,
+            "views": 118006
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1200,
+              "h": 675,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/Ha3KKweaEAAtIoO.jpg",
+              "src": "media/2138699336477466649/0.webp"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://river.ai/river-1-base",
+            "https://x.com/river_ai_inc/status/2138699336477466649/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2027-01-01T05:55:17.262212+00:00"
+        },
+        {
+          "id": "2138699341154111556",
+          "url": "https://x.com/river_ai_inc/status/2138699341154111556",
+          "handle": "river_ai_inc",
+          "display_name": "River AI",
+          "avatar": "https://pbs.twimg.com/profile_images/2110874314774085632/uAS63vko_normal.jpg",
+          "verified": true,
+          "followers": 23509,
+          "created_at": "2026-12-31T18:10:32.000Z",
+          "lang": "en",
+          "text": "In order to maximize our use of the GPUs, we pushed our training code to unprecedented efficiency, writing the entire training stack from scratch in Rust and even replacing NCCL with a faster custom library called RuCCL. https://t.co/DJKNtXASM9",
+          "text_zh": "为了最大限度地利用 GPU，我们将训练代码的效率推到了前所未有的高度，用 Rust 从零编写了整个训练栈，甚至用一个更快的自定义库 RuCCL 取代了 NCCL。",
+          "summary_zh": "River AI 用图片介绍其从零编写的 Rust 训练栈，以及用于替代 NCCL 的自研通信库 RuCCL。",
+          "relation_zh": "官方后续帖解释原帖所说训练效率背后的工程实现。",
+          "metrics": {
+            "likes": 644,
+            "retweets": 25,
+            "replies": 12,
+            "quotes": 5,
+            "bookmarks": 111,
+            "views": 83655
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1199,
+              "h": 609,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/Ha3LQbIbYAAwq49.jpg",
+              "src": "media/2138699341154111556/0.webp"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/river_ai_inc/status/2138699341154111556/photo/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2027-01-01T05:55:17.262212+00:00"
+        },
+        {
+          "id": "2138730982228242836",
+          "url": "https://x.com/kimmonismus/status/2138730982228242836",
+          "handle": "kimmonismus",
+          "display_name": "Chubby♨️",
+          "avatar": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_normal.jpg",
+          "verified": true,
+          "followers": 176425,
+          "created_at": "2026-12-31T20:16:16.000Z",
+          "lang": "en",
+          "text": "Absolutely amazing! Four people, about 60 days, roughly $7.5M in GPU time: River AI, the startup of xAI co-founder Igor Babuschkin, just released a 2.66T parameter open-weight base model.\n\nRiver-1-Base has a 1M token context and used about half the pretraining compute of DeepSeek V4 Pro Base. It still scores 59.9% vs 44.4% on River's SWE-bench Verified test, according to the company.\n\nYou can download the weights today, and companies can train their own coding models on top. Way to go to end the year!\n\nThe US is finally back in the open-weight race. DeepSeek, your turn.",
+          "text_zh": "太惊人了！四个人，大约 60 天，GPU 使用时间成本约 750 万美元：xAI 联合创始人 Igor Babuschkin 创办的初创公司 River AI，刚刚发布了一个拥有 2.66 万亿参数的开放权重基础模型。\nRiver-1-Base 支持 100 万 token 的上下文，预训练算力约为 DeepSeek V4 Pro Base 的一半。据该公司称，在 River 的 SWE-bench Verified 测试中，它仍然取得了 59.9% 的成绩，而后者为 44.4%。\n今天就可以下载权重，企业可以在此基础上训练自己的编程模型。这真是给这一年画上了精彩的句号！\n美国终于重返开放权重模型的竞赛。DeepSeek，轮到你们了。",
+          "summary_zh": "kimmonismus 补充称 River AI 由 xAI 联合创始人 Igor Babuschkin 创办，GPU 成本约 750 万美元，并列出 SWE-bench Verified 对比成绩。",
+          "relation_zh": "补充原帖未给出的团队背景、训练成本估算和编程基准对比。",
+          "metrics": {
+            "likes": 947,
+            "retweets": 40,
+            "replies": 53,
+            "quotes": 6,
+            "bookmarks": 226,
+            "views": 55833
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 1037,
+              "h": 673,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/Ha5MfhmWIAAOrhb.jpg",
+              "src": "media/2138730982228242836/0.webp"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://x.com/kimmonismus/status/2138730982228242836/photo/1",
+            "https://twitter.com/river_ai_inc/status/2138699333369495631"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": "https://x.com/i/status/2138699333369495631",
+          "article_title": null,
+          "attached_at": "2027-01-01T05:55:17.262212+00:00"
+        }
+      ]
     },
     {
       "id": "2138456364330443216",
@@ -1214,7 +1632,145 @@
       "external_url": null,
       "note_tweet": null,
       "x_long": false,
-      "needs_editorial": false
+      "needs_editorial": false,
+      "attached_posts": [
+        {
+          "id": "2138791387596279990",
+          "url": "https://x.com/HuggingPapers/status/2138791387596279990",
+          "handle": "HuggingPapers",
+          "display_name": "DailyPapers",
+          "avatar": "https://pbs.twimg.com/profile_images/2115820961320620032/i_2pvULS_normal.jpg",
+          "verified": true,
+          "followers": 23873,
+          "created_at": "2027-01-01T00:16:18.000Z",
+          "lang": "en",
+          "text": "SkyCUA: real-time computer-use agents from Alibaba\n\nAccio team decouples fast one-pass action prediction from on-demand reasoning on a shared frozen VLM. 4.56× faster on average, 558 clicks/min on Click Grid. https://t.co/smF3wXUEVZ",
+          "text_zh": "SkyCUA：阿里巴巴的实时计算机操作智能体\nAccio 团队在一个共享的冻结视觉语言模型上，将快速的单次前向动作预测与按需推理分开。平均速度提升至原来的 4.56 倍，在 Click Grid 上每分钟可点击 558 次。",
+          "summary_zh": "HuggingPapers 用 50 秒视频介绍 SkyCUA 的快慢双路径设计，提到平均提速 4.56 倍、Click Grid 每分钟点击 558 次。",
+          "relation_zh": "补充 SkyCUA 的技术原理，以及原帖未提及的平均加速倍数和点击频率测试结果。",
+          "metrics": {
+            "likes": 47,
+            "retweets": 8,
+            "replies": 1,
+            "quotes": 1,
+            "bookmarks": 51,
+            "views": 3781
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1920,
+              "h": 1080,
+              "alt": null,
+              "mp4": "https://video.twimg.com/ext_tw_video/2138791362849832960/pu/vid/avc1/1280x720/wPuVa_X59tht0ENW.mp4?tag=12",
+              "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2138791362849832960/pu/img/GALAk2uyP1z9Ulln.jpg",
+              "duration_ms": 49500
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/HuggingPapers/status/2138791387596279990/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2027-01-01T05:55:17.262212+00:00"
+        },
+        {
+          "id": "2138783152319668523",
+          "url": "https://x.com/heydengai/status/2138783152319668523",
+          "handle": "heydengai",
+          "display_name": "小邓同学",
+          "avatar": "https://pbs.twimg.com/profile_images/2128170225501880320/wgdYcD54_normal.jpg",
+          "verified": true,
+          "followers": 12706,
+          "created_at": "2026-12-31T23:43:34.000Z",
+          "lang": "zh",
+          "text": "阿里刚开源的 AI，玩射击游戏的速度是 OpenAI 的 8.7 倍。\n\n同样是打掉 5 波飞鸟，OpenAI 的 Skydive 用了 10.88 秒，阿里的 SkyCUA 只用了 1.25 秒。\n\n更离谱的是，翻了下论文，发现同一个 90 亿参数的模型：\n\n每次点击前都先推理，一分钟只能点 26 次。\n\n换上 SkyCUA，简单操作靠“条件反射”，遇到复杂问题再思考，一分钟能点 558 次，命中率 100%。\n\n毕竟，等 AI 想明白该往哪儿点，鸟早就飞走了。",
+          "text_zh": "阿里刚开源的 AI，玩射击游戏的速度是 OpenAI 的 8.7 倍。\n\n同样是打掉 5 波飞鸟，OpenAI 的 Skydive 用了 10.88 秒，阿里的 SkyCUA 只用了 1.25 秒。\n\n更离谱的是，翻了下论文，发现同一个 90 亿参数的模型：\n\n每次点击前都先推理，一分钟只能点 26 次。\n\n换上 SkyCUA，简单操作靠“条件反射”，遇到复杂问题再思考，一分钟能点 558 次，命中率 100%。\n\n毕竟，等 AI 想明白该往哪儿点，鸟早就飞走了。",
+          "summary_zh": "heydengai 用中文复述 SkyCUA 与 OpenAI Skydive 的射击游戏对比，并介绍 9B 模型从每分钟 26 次点击提升到 558 次。",
+          "relation_zh": "用中文解释原帖 8.7 倍速度差异的具体测试场景和快慢结合的实现方式。",
+          "metrics": {
+            "likes": 9,
+            "retweets": 1,
+            "replies": 9,
+            "quotes": 0,
+            "bookmarks": 4,
+            "views": 1451
+          },
+          "media": [
+            {
+              "type": "video",
+              "w": 1408,
+              "h": 772,
+              "alt": null,
+              "mp4": "https://video.twimg.com/amplify_video/2138783132337963008/vid/avc1/1408x772/v8LqR8o7a0JmqNHu.mp4",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2138783132337963008/img/bYLoifHpZ02IPUwl.jpg",
+              "duration_ms": 15958
+            }
+          ],
+          "media_types": [
+            "video"
+          ],
+          "links": [
+            "https://x.com/heydengai/status/2138783152319668523/video/1"
+          ],
+          "hashtags": [],
+          "mentions": [],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2027-01-01T05:55:17.262212+00:00"
+        },
+        {
+          "id": "2138787630594527512",
+          "url": "https://x.com/paperswithcodee/status/2138787630594527512",
+          "handle": "paperswithcodee",
+          "display_name": "PapersWithCode",
+          "avatar": "https://pbs.twimg.com/profile_images/2110655532730105856/n1Fgw3BC_normal.jpg",
+          "verified": true,
+          "followers": 1908,
+          "created_at": "2027-01-01T00:01:22.000Z",
+          "lang": "en",
+          "text": "Wenjun Zeng and colleagues at Eastern Institute of Technology, Ningbo, with the Accio team at @AlibabaGroup, just released SkyCUA, a computer-use agent that clicks in one forward pass instead of writing out its reasoning first! ⚡\n\n\"SkyCUA: Towards Real-Time Computer-Use Agents\"\n\nGenerating a reasoning trace before every click is slow, so agents miss moving targets and drag out multi-step tasks. But simply switching reasoning off hurts: on their 27B backbone, WebArena-282 completion drops from 54.26% to 40.78%.\n\nIt covers learned thinking slots and structured action heads on a shared frozen backbone, distilling a slow teacher's pre-action state into the fast policy, routing hard steps to the slow model, real-time games, and much more!\n\nRead this paper by Yuhan Guo, Pengfei Wang, Qiankun Shi, Wenjun Zeng and collaborators: https://t.co/Mzlt9NkD9T",
+          "text_zh": "宁波东方理工大学的 Wenjun Zeng 等人与阿里巴巴 @AlibabaGroup 的 Accio 团队合作，刚刚发布了 SkyCUA。这是一种计算机操作智能体，无需先写出推理过程，只需一次前向传播即可完成点击！⚡\n\n“SkyCUA：迈向实时计算机操作智能体”\n\n每次点击前生成推理过程很慢，因此智能体会错过移动目标，并拖长多步骤任务。但简单地关闭推理会带来负面影响：在他们的 27B 基座模型上，WebArena-282 的完成率从 54.26% 降至 40.78%。\n\n论文涵盖共享冻结基座上的可学习思考槽和结构化动作头、将慢速教师模型的动作前状态蒸馏到快速策略中、把困难步骤路由给慢速模型、实时游戏等诸多内容！\n\n阅读 Yuhan Guo、Pengfei Wang、Qiankun Shi、Wenjun Zeng 及合作者的这篇论文：",
+          "summary_zh": "paperswithcodee 介绍 SkyCUA 的研究团队和论文内容，指出若在 27B 基座上直接关闭推理，WebArena-282 完成率会从 54.26% 降至 40.78%。",
+          "relation_zh": "补充 SkyCUA 的研发方、论文作者，以及为什么不能简单地关闭推理来提速。",
+          "metrics": {
+            "likes": 4,
+            "retweets": 0,
+            "replies": 1,
+            "quotes": 0,
+            "bookmarks": 1,
+            "views": 213
+          },
+          "media": [
+            {
+              "type": "photo",
+              "w": 800,
+              "h": 1200,
+              "alt": null,
+              "orig": "https://pbs.twimg.com/media/Ha6AA8wXwAAtX2u.jpg",
+              "src": "media/2138787630594527512/0.webp"
+            }
+          ],
+          "media_types": [
+            "photo"
+          ],
+          "links": [
+            "https://paperswithcode.co/paper/2612.48821"
+          ],
+          "hashtags": [],
+          "mentions": [
+            "AlibabaGroup"
+          ],
+          "quoted_post_url": null,
+          "article_title": null,
+          "attached_at": "2027-01-01T05:55:17.262212+00:00"
+        }
+      ]
     },
     {
       "id": "2138523927215559076",
